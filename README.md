@@ -11,7 +11,7 @@ We are trying to build a language model that invents jazz, trained only on music
 
 
 <!-- showreel -->
-https://github.com/user-attachments/assets/77ed497b-2446-44f9-849e-9b8fe12e68bd
+https://github.com/user-attachments/assets/cccd772c-b172-451b-ab10-bc258c9133af
 
 <p align="center"><sub>The short film (128 seconds, with sound): records from 1906 to 1925 (the United States Marine Band, Sousa's Band, the Original Dixieland Jass Band, Mamie Smith, King Oliver's Creole Jazz Band, Bessie Smith with Louis Armstrong); scores by Schubert, Chopin, Cervantes and Bach and <i>Roll, Jordan, Roll</i> (Slave Songs of the United States, 1867; Marcus Brinkmann's 2007 digital edition, CC BY-SA 2.0 or later), played by the project's studio; archival film from the Library of Congress and the National Archives; and two pieces by the project's model, research output: a phase-one sample (not picked for quality) and v2's piece (gen-v2-main1909-A-s0 sample s100000, chosen in advance by its protocol for illustration). Narration: a synthetic voice (Supertonic, OpenRAIL-M), made with showtime (github.com/FavioVazquez/showtime). Every recording, score, picture and film clip in the film, with its licence: <a href="assets/films/musictheory-short-v39-credits.txt">the film's credits</a>. Full quality: <a href="https://github.com/FavioVazquez/musictheory/releases/download/films/musictheory-short-v39.mp4">musictheory-short-v39.mp4</a> (GitHub Release). The film is released under CC BY-SA 4.0.</sub></p>
 <!-- /showreel -->
