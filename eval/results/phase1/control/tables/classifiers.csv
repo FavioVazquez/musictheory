@@ -1,0 +1,5 @@
+classifier,kind,group,share_above,mean_score,threshold
+clf_features.joblib,features,model:A_scores_only,0.28078817733990147,0.5560290315861397,0.7917021588005176
+clf_features.joblib,features,heldout_pre1910,0.044848484848484846,0.281288576090135,0.7917021588005176
+clf_sequence.joblib,sequence,model:A_scores_only,0.8177339901477833,0.30146875088246716,0.051750431834162856
+clf_sequence.joblib,sequence,heldout_pre1910,0.0496969696969697,0.021262442260045863,0.051750431834162856

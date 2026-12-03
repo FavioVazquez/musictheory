@@ -1,0 +1,373 @@
+{
+ "id": "reading-6-the-marks",
+ "number": "R6",
+ "page": {
+  "title": "The marks around the notes: <em>Chopin's Waltz in C-sharp minor</em>",
+  "kicker": "Reading music · Lesson 6",
+  "description": "Learn to read the signs a pianist reads besides the notes (tempo words, dynamics, hairpins, slurs, accents, staccato and the pedal) on Chopin's Waltz in C-sharp minor, Op. 64 No. 2, as a modern pianist plays it.",
+  "promise": "Read the marks around the notes: how fast, how loud, joined or detached, and when the pedal goes down, and hear the time a player bends on their own."
+ },
+ "tracks": [
+  {
+   "id": "waltz",
+   "source": "rec-chopin-op64-2-gurevich",
+   "title": "Waltz in C-sharp minor, Op. 64 No. 2",
+   "performer": "Olga Gurevich (piano)",
+   "year": "about 2014",
+   "composer": "Frédéric Chopin",
+   "composed": "1846-47",
+   "start": 0.0,
+   "end": null,
+   "rec": "Olga Gurevich, piano. Recorded for Musopen's \"Set Chopin Free\" project (about 2014); credited under the Creative Commons Attribution 4.0 licence.",
+   "lede": "Chopin composed the waltz in 1846-47, and it was printed in Paris in 1847.[[imslp-op64,brandus-1847]] This lesson reads its marks: six tempo words, three pp, hairpins, slurs, accents, staccato dots and a pedal mark in almost every bar.[[brandus-1847]]",
+   "sections": [
+    {
+     "k": "A",
+     "label": "A: the opening tune (bars 0–32)",
+     "t0": 0.0,
+     "t1": 47.409
+    },
+    {
+     "k": "B",
+     "label": "B: chains of eighth notes (bars 33–64)",
+     "t0": 47.409,
+     "t1": 76.423
+    },
+    {
+     "k": "C",
+     "label": "C: five flats, D-flat major (bars 65–97)",
+     "t0": 76.423,
+     "t1": 116.5
+    },
+    {
+     "k": "B",
+     "label": "B again: four sharps (bars 98–129)",
+     "t0": 116.5,
+     "t1": 147.023
+    },
+    {
+     "k": "A",
+     "label": "A again (bars 130–161)",
+     "t0": 147.023,
+     "t1": 195.878
+    },
+    {
+     "k": "B",
+     "label": "B, the last time (bars 162–193)",
+     "t0": 195.878,
+     "t1": 230.1
+    }
+   ],
+   "score": {
+    "svg": "work/reading/waltz-op64-2/index/score.svg",
+    "sync": "work/reading/waltz-op64-2/sync.json",
+    "source": "score-chopin-op64-2-pdmx",
+    "label": "Chopin's score, from a CC0 transcription in the PDMX collection, corrected bar by bar against the first French edition (Paris: Brandus, 1847), engraved for this course, synced to Olga Gurevich's recording note by note.",
+    "keys": [
+     [
+      0,
+      "C#",
+      "minor"
+     ],
+     [
+      76423,
+      "Db",
+      "major"
+     ],
+     [
+      116500,
+      "C#",
+      "minor"
+     ]
+    ]
+   },
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Above the first note: Tempo giusto, the right, steady speed. The first note has two curves: a short tie to the same G♯ in bar 1, and a longer slur into bar 2. Under the lower staff, Ped. and a star-like release sign mark the pedal down and up."
+    },
+    {
+     "t": 16.562,
+     "title": "Bar 12: getting louder",
+     "text": "An opening hairpin runs from bar 12 into bar 13, the loudest moment of the opening. From bar 14 a closing one fades to bar 16."
+    },
+    {
+     "t": 44.797,
+     "title": "Bar 32: time held back",
+     "text": "No tempo mark here, but Gurevich stretches bar 32 to 2.6 seconds before the new music at bar 33: rubato."
+    },
+    {
+     "t": 53.772,
+     "title": "Bar 39: an accent and a long slur",
+     "text": "A > under the second note of the bar, the low G♯, where one slur starts over the climb to the end of bar 41."
+    },
+    {
+     "t": 61.515,
+     "title": "Bar 48: the highest note, with a dot",
+     "text": "The high C♯, printed an octave low under the octave sign (an 8 with a dashed line), has a staccato dot: short and detached. The Ped. in this bar holds the left hand's low C♯ under the next chord."
+    },
+    {
+     "t": 62.56,
+     "title": "Bar 49: pp",
+     "text": "Very soft: the first of the score's three dynamic letters, all pp. This bar has no pedal mark."
+    },
+    {
+     "t": 76.423,
+     "title": "Bar 65: Più lento",
+     "text": "More slowly: bars 53-60 average 0.77 seconds a bar; bars 65-72 average 1.13 seconds."
+    },
+    {
+     "t": 109.778,
+     "title": "Bar 93: poco ritenuto",
+     "text": "Held back a little, at once. Gurevich stretches bars 94 and 97 most: 1.5 seconds and more than 2, against about 1 second for the bars around them."
+    },
+    {
+     "t": 147.023,
+     "title": "Bar 130: Tempo primo",
+     "text": "Back to the first speed: bars 130 to 137 take 12.0 seconds; bars 1 to 8 took 11.8."
+    },
+    {
+     "t": 224.148,
+     "title": "Bar 193: the last dot",
+     "text": "The right hand's last note is the high C♯ again, under the octave sign, staccato, with the pedal down."
+    }
+   ]
+  },
+  {
+   "id": "pedalon",
+   "source": "score-chopin-op64-2-pdmx",
+   "render": "work/reading/waltz-pedal-on",
+   "render_pending": true,
+   "title": "Waltz in C-sharp minor, Op. 64 No. 2, bars 0-8, with the sustain pedal",
+   "performer": "Score played by computer",
+   "year": "render",
+   "composer": "Frédéric Chopin",
+   "composed": "1846-47",
+   "rec": "Score played by computer: bars 0-8 (the pickup and eight bars) with the sustain pedal where the first French edition marks it (seven Ped. marks; none in bar 4), at one steady speed of 120 quarter notes a minute. Same notes, speed and loudness as the version without the pedal.",
+   "lede": "The opening of the waltz, played by computer at one steady speed, with the pedal down and up where Chopin's first French edition prints Ped. and its release sign.[[brandus-1847]]",
+   "score": {
+    "source": "score-chopin-op64-2-pdmx",
+    "label": "Bars 0-8 of the same engraving of Chopin's score, with the first French edition's pedal marks drawn (Ped. and the release sign in bars 1, 2, 3, 5, 6, 7 and 8; none in bar 4)."
+   },
+   "features": [],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Under the lower staff, find the pedal marks: Ped. where the pedal goes down, and the star-like sign where it comes up. They are in bars 1, 2, 3 and 5 to 8; bar 4 has none.[[brandus-1847]]"
+    },
+    {
+     "t": 0.5,
+     "title": "Bar 1: Ped.",
+     "text": "The pedal goes down with the low C♯ and comes up just before the third beat (the release sign): the low note rings under the first chord."
+    },
+    {
+     "t": 5.0,
+     "title": "Bar 4: no pedal",
+     "text": "No Ped. in this bar: it sounds the same as in the version without the pedal."
+    },
+    {
+     "t": 6.5,
+     "title": "Bar 5: Ped. again",
+     "text": "The pedal is back for every bar to the end of bar 8."
+    }
+   ]
+  },
+  {
+   "id": "pedaloff",
+   "source": "score-chopin-op64-2-pdmx",
+   "render": "work/reading/waltz-pedal-off",
+   "render_pending": true,
+   "title": "Waltz in C-sharp minor, Op. 64 No. 2, bars 0-8, without the sustain pedal",
+   "performer": "Score played by computer",
+   "year": "render",
+   "composer": "Frédéric Chopin",
+   "composed": "1846-47",
+   "rec": "Score played by computer: bars 0-8 (the pickup and eight bars) without the sustain pedal, at one steady speed of 120 quarter notes a minute. Same notes, speed and loudness as the version with the pedal.",
+   "lede": "The same opening, played by computer with no pedal at all: each note stops when its written length ends.",
+   "score": {
+    "source": "score-chopin-op64-2-pdmx",
+    "label": "Bars 0-8 of the same engraving of Chopin's score, with the first French edition's pedal marks drawn (Ped. and the release sign in bars 1, 2, 3, 5, 6, 7 and 8; none in bar 4). This version ignores them."
+   },
+   "features": [],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "The same pedal marks are drawn under the lower staff, but this version ignores them: listen for each note stopping when its written length ends."
+    },
+    {
+     "t": 0.5,
+     "title": "Bar 1: no pedal",
+     "text": "The low C♯ lasts one beat and stops when the first chord comes."
+    },
+    {
+     "t": 5.0,
+     "title": "Bar 4",
+     "text": "No pedal is marked here anyway: this bar sounds the same in both versions."
+    }
+   ]
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "How the first French edition writes the pedal",
+   "block": "deeper-pedal"
+  },
+  {
+   "title": "Chopin and rubato",
+   "block": "deeper-rubato"
+  },
+  {
+   "title": "From pp to ff",
+   "block": "deeper-dynamics"
+  },
+  {
+   "title": "The numbers our score leaves out",
+   "block": "deeper-fingering"
+  },
+  {
+   "title": "Slow to fast, and a number",
+   "block": "deeper-tempo"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Tempo marking",
+   "html": "A word or phrase above the staff that says how fast to play, most often in Italian, such as Più lento (more slowly) or Tempo primo (back to the first speed)."
+  },
+  {
+   "term": "Rubato",
+   "html": "Italian for \"stolen time\": the player speeds up a little here and slows a little there, by their own choice, while the written notes stay the same."
+  },
+  {
+   "term": "Dynamics",
+   "html": "The marks for loud and soft, such as pp (very soft)."
+  },
+  {
+   "term": "Pianissimo (pp)",
+   "html": "Very soft."
+  },
+  {
+   "term": "Hairpin",
+   "html": "A pair of lines under the notes that open or close as you read left to right: opening for a crescendo (getting louder), closing for a diminuendo (getting softer)."
+  },
+  {
+   "term": "Crescendo",
+   "html": "Getting gradually louder; drawn as a hairpin that opens to the right."
+  },
+  {
+   "term": "Diminuendo",
+   "html": "Getting gradually softer; drawn as a hairpin that closes towards the right."
+  },
+  {
+   "term": "Slur",
+   "html": "A curve over or under a group of notes, usually of different pitches: play them smoothly, without a gap (legato). A tie joins two neighbouring notes of the same pitch into one sound; a curve between two same-pitch notes can still be a slur, and then the second is played again."
+  },
+  {
+   "term": "Legato",
+   "html": "Joined: notes played smoothly, one into the next, without a gap."
+  },
+  {
+   "term": "Accent",
+   "html": "The sign > on a note: play that note louder than the notes around it."
+  },
+  {
+   "term": "Sustain pedal",
+   "html": "The rightmost piano pedal. It lifts the dampers off the strings, so notes keep sounding after the fingers let go. Ped. marks where it goes down, a star-like release sign where it comes up."
+  },
+  {
+   "term": "Staccato",
+   "html": "Italian for \"detached\": a dot above or below a note, asking for it short and separated from what follows."
+  }
+ ],
+ "sources": [
+  {
+   "id": "imslp-op64",
+   "text": "\"Waltzes, Op.64 (Chopin, Frédéric)\", IMSLP (composed 1846-47; file #400822: the first French edition, Paris: Brandus, n.d. [1847], plate B. et Cie. 4743).",
+   "url": "https://imslp.org/wiki/Waltzes,_Op.64_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "brandus-1847",
+   "text": "F. Chopin, Trois Valses, Op. 64, No. 2, first French edition, Paris: Brandus et Cie, [1847], plate B. et Cie. 4743; scan of the copy in the Bibliothèque nationale de France, IMSLP #400822 (public domain): the tempo words, the three pp, the hairpins, the accents, the staccato dots, the pedal marks and its few fingering numbers as printed.",
+   "url": "https://imslp.org/wiki/Waltzes,_Op.64_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "score-chopin-op64-2-pdmx",
+   "text": "PDMX: the MuseScore transcription of Op. 64 No. 2 our score was engraved from, corrected bar by bar against the first French edition for this course (its fingerings, and its Più mosso at bar 33, which the 1847 print does not have, were removed). The PDMX collection on Zenodo (record 15571083) is CC BY 4.0 (Long, Novack, McAuley, Berg-Kirkpatrick, 2025); this file's licence in the PDMX metadata is CC0 (no licence conflict).",
+   "url": "https://zenodo.org/records/15571083"
+  },
+  {
+   "id": "wiki-tempo",
+   "text": "\"Tempo\", Wikipedia (tempo words most commonly in Italian, the language of most composers when they became commonplace; tempo giusto, più mosso, tempo primo; ritenuto slower, achieved more immediately than ritardando; poco).",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tempo&oldid=1387373427"
+  },
+  {
+   "id": "libre-tempo",
+   "text": "Lumen Learning, \"Tempo Markings and Changes\", Music Appreciation II, section 4.2 (LibreTexts, CC BY-SA 4.0; page as of 19 December 2024): Largo 45-50, Adagio 55-65, Andante 73-77, Moderato 86-97, Allegro 109-132, Presto 168-177 beats per minute.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Appreciation/Music_Appreciation_II_(Kuznetsova)/04%3A_Tempo_and_Dynamics/4.02%3A_Tempo_Markings_and_Changes"
+  },
+  {
+   "id": "wiki-glossary",
+   "text": "\"Glossary of musical terminology\", Wikipedia (lento, più, mosso, primo, giusto, ritenuto \"suddenly slower, held back\", poco, legato).",
+   "url": "https://en.wikipedia.org/wiki/Glossary_of_musical_terminology"
+  },
+  {
+   "id": "wiki-rubato",
+   "text": "\"Tempo rubato\", Wikipedia (Italian for \"stolen time\"; speeding up and slowing down at the soloist's discretion; Chopin's accompaniment \"at least relatively, if not strictly, in time\", after Rosenblum; the word in fourteen of his works).",
+   "url": "https://en.wikipedia.org/wiki/Tempo_rubato"
+  },
+  {
+   "id": "mikuli-1879",
+   "text": "Carl Mikuli, preface to his edition of Chopin's works (Leipzig: F. Kistner, 1879), as quoted in Wikipedia \"Tempo rubato\" (in his rubato \"one hand, the accompanying hand, always played in strict tempo\" while the singing hand hesitated or came in ahead of the beat).",
+   "url": "https://en.wikipedia.org/wiki/Tempo_rubato"
+  },
+  {
+   "id": "wiki-dynamics",
+   "text": "\"Dynamics (music)\", Wikipedia (pp, p, f, ff; dynamics are relative; hairpins: crescendo opens to the right, diminuendo closes).",
+   "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+   "id": "wiki-slur",
+   "text": "\"Slur (music)\", Wikipedia (notes under a slur played without separation, legato; a tie joins notes of the same pitch).",
+   "url": "https://en.wikipedia.org/wiki/Slur_(music)"
+  },
+  {
+   "id": "wiki-accent",
+   "text": "\"Accent (music)\", Wikipedia (an accent mark indicates a louder dynamic and a stronger attack on a single note; the horizontal wedge > is the most common accent mark).",
+   "url": "https://en.wikipedia.org/wiki/Accent_(music)"
+  },
+  {
+   "id": "wiki-staccato",
+   "text": "\"Staccato\", Wikipedia (Italian for \"detached\"; a dot above or below the note; shortened and separated from the next).",
+   "url": "https://en.wikipedia.org/wiki/Staccato"
+  },
+  {
+   "id": "wiki-piano-pedals",
+   "text": "\"Piano pedals\", Wikipedia (the damper or sustain pedal, to the right of the others, raises all the dampers so the strings keep vibrating after the keys are released).",
+   "url": "https://en.wikipedia.org/wiki/Piano_pedals"
+  },
+  {
+   "id": "wiki-sustain",
+   "text": "\"Sustain pedal\", Wikipedia (Ped. where the pedal goes down, an asterisk where it is lifted; a common modern symbol is a horizontal line below the staff that lifts up and down with the pedal).",
+   "url": "https://en.wikipedia.org/wiki/Sustain_pedal"
+  },
+  {
+   "id": "wiki-symbols",
+   "text": "\"List of musical symbols\", Wikipedia (variable pedal mark: short vertical lines for the first press and the final release, a horizontal line while the pedal is held, an inverted V where it is released and pressed again at once).",
+   "url": "https://en.wikipedia.org/wiki/List_of_musical_symbols"
+  },
+  {
+   "id": "wiki-fingering",
+   "text": "\"Fingering (music)\", Wikipedia (fingers numbered 1 to 5 on each hand, thumb to little finger).",
+   "url": "https://en.wikipedia.org/wiki/Fingering_(music)"
+  }
+ ]
+}

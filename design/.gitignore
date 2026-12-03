@@ -1,0 +1,17 @@
+out/**/.hallmark/
+node_modules/
+.hallmark/
+out/concepts/_data/
+out/concepts/_media/
+art/raw/
+study/raw/
+out/_h4build/
+out/_h7build/
+out/_h8build/
+out/_h9build/
+out/_b_*/
+out/_usability/
+out/inner/**/shot-*.png
+out/inner/**/full-*.png
+out/inner/**/restricted-1440.png
+out/inner/_gate/*.png

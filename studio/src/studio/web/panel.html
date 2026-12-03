@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file: blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Listening study</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="testbar" class="testbar" hidden>Test build: not for participants</div>
+<main id="app" class="wrap">
+  <section id="intro" class="card">
+    <h1>Listening study</h1>
+    <p class="lead">Thank you for taking part. You will hear <b>{{N}}</b> short pieces of piano music, one at a time.</p>
+    <ol class="steps">
+      <li>Press <b>Play</b> and listen. You can play a piece as often as you like.</li>
+      <li><b>When do you think this music was written?</b> Give your best guess of a year, even if you are unsure.</li>
+      <li><b>Describe what you hear</b> in a few words: anything that strikes you.</li>
+    </ol>
+    <p>Every piece is played by the same computer piano at a steady speed, so please leave aside the sound and the
+      playing and listen to the music itself. Some pieces stop mid-phrase and fade out; that is expected.</p>
+    <p>It takes about an hour. Your answers stay in this browser on this computer while you work, so you can stop and
+      come back later. At the end you will save a file with your answers and send it back to the person who gave you
+      this study. Please do not look anything up or discuss the pieces with anyone while you take part.</p>
+    <p class="muted">Use headphones or good speakers if you can. Participant {{RATER}}.</p>
+    <div class="row"><button id="start" class="btn primary">Start</button></div>
+  </section>
+
+  <section id="item" class="card" hidden>
+    <div class="top">
+      <span id="pos" class="muted"></span>
+      <span id="code" class="tag"></span>
+    </div>
+    <div class="bar" aria-hidden="true"><div id="done" class="bar-in"></div></div>
+    <div class="player">
+      <button id="play" class="btn play" aria-label="Play">&#9654; Play</button>
+      <button id="again" class="btn ghost" aria-label="Play from the start">&#8634; From the start</button>
+      <div class="track" aria-hidden="true"><div id="prog" class="track-in"></div></div>
+      <span id="time" class="muted mono">0:00</span>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    <p id="audioerr" class="warn" hidden>This piece could not be played in this browser. Please write "could not play"
+      below, give no year, and continue.</p>
+    <label class="q" for="year">When do you think this music was written? <span class="muted">(a year)</span></label>
+    <input id="year" type="number" inputmode="numeric" min="1000" max="2100" step="1" placeholder="year" autocomplete="off">
+    <p id="yearerr" class="warn" hidden>Please give a year between 1000 and 2100, your best guess.</p>
+    <label class="q" for="text">Describe what you hear, in a few words</label>
+    <textarea id="text" rows="3" autocomplete="off"></textarea>
+    <p id="listenerr" class="warn" hidden>Please listen to the piece before you go on.</p>
+    <div class="row">
+      <button id="back" class="btn ghost">&larr; Back</button>
+      <button id="next" class="btn primary">Next &rarr;</button>
+    </div>
+  </section>
+
+  <section id="final" class="card" hidden>
+    <h2>One last question</h2>
+    <label class="q" for="about">What do you think this study was about?</label>
+    <textarea id="about" rows="4" autocomplete="off"></textarea>
+    <div class="row">
+      <button id="back2" class="btn ghost">&larr; Back to the pieces</button>
+      <button id="finish" class="btn primary">Save my answers</button>
+    </div>
+  </section>
+
+  <section id="thanks" class="card" hidden>
+    <h2>Thank you</h2>
+    <p>Your answers were saved as <b id="fname"></b> (usually in your Downloads folder). Please send that file back
+      to the person who gave you this study.</p>
+    <p class="muted">If no file appeared, press the button again.</p>
+    <div class="row"><button id="again2" class="btn primary">Save my answers again</button></div>
+  </section>
+
+  <footer class="foot">
+    <button id="savenow" class="link">Save my answers so far</button>
+    <span id="saved" class="muted"></span>
+  </footer>
+</main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*JS*/</script>
+</body>
+</html>

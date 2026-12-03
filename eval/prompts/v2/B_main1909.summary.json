@@ -1,0 +1,88 @@
+{
+ "build": "v2",
+ "experiment": "main1909",
+ "arm": "B",
+ "inputs_sha256": {
+  "test.jsonl": "69819f3c9a26479efc0b497e356e90f3a54202a56b4a015e5d09c101a8923c61",
+  "val.jsonl": "e8f93428f4afd7101b922000bff20495f7c6694804ef9b2e2a39efae5c177a83"
+ },
+ "excluded_composers": [],
+ "categories": {
+  "habanera_danza": {
+   "status": "dropped: 0 eligible < 5",
+   "eligible": 0
+  },
+  "rag_cakewalk": {
+   "status": "short: 8 prompts",
+   "eligible": 8,
+   "drawn": 8,
+   "sources": {
+    "craigsapp/joplin": 7,
+    "pdmx-v9 (zenodo 15571083)": 1
+   },
+   "composers": {
+    "Joplin, Scott": 7,
+    "(none)": 1
+   }
+  },
+  "minstrel_parlour": {
+   "status": "short: 12 prompts",
+   "eligible": 12,
+   "drawn": 12,
+   "sources": {
+    "humdrum-tools/foster-songs": 9,
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "music21-corpus/ryansMammoth": 1
+   },
+   "composers": {
+    "Foster, Stephen Collins": 11,
+    "(none)": 1
+   }
+  },
+  "spiritual": {
+   "status": "ok",
+   "eligible": 24,
+   "drawn": 20,
+   "sources": {
+    "brinkmann/slave-songs-1867": 20
+   },
+   "composers": {
+    "(none)": 20
+   }
+  },
+  "march": {
+   "status": "ok",
+   "eligible": 30,
+   "drawn": 20,
+   "sources": {
+    "music21-corpus/airdsAirs": 13,
+    "pl-wnifc/humdrum-polish-scores": 5,
+    "MutopiaProject/MutopiaProject": 2
+   },
+   "composers": {
+    "(none)": 13,
+    "Stefani, J\u00f3zef": 2,
+    "G. F. H\u00e4ndel (1685-1758)": 1,
+    "Kasprzykowski, Ignacy": 1,
+    "Schumann, Robert": 1,
+    "Wolfgang Amadeus Mozart (1756-1791)": 1,
+    "Wysocki, Kasper Napoleon": 1
+   }
+  },
+  "hornpipe_reel": {
+   "status": "ok",
+   "eligible": 123,
+   "drawn": 20,
+   "sources": {
+    "music21-corpus/oneills1850": 9,
+    "music21-corpus/ryansMammoth": 9,
+    "music21-corpus/airdsAirs": 2
+   },
+   "composers": {
+    "(none)": 20
+   }
+  }
+ },
+ "n_prompts": 80,
+ "sha256": "135b69502993068201cb9639d1a8630fd0be2855dcd0db212d9d32c0d0f8f55f"
+}

@@ -1,0 +1,2778 @@
+{
+ "id": "new-music-1600",
+ "number": 1,
+ "page": {
+  "outcomes": ["hear one solo voice sing over a bass line", "tell singing that follows speech from a busy run", "hear music act out the meaning of its words"],
+  "title": "The new music: <em>opera, the solo voice and the bass</em>",
+  "span": [
+   1600,
+   1650
+  ],
+  "kicker": "1600–1650",
+  "description": "A listening chapter on Italian music 1600-1650: monody and basso continuo, the first operas of Peri and Monteverdi, recitative and song, word painting and the ground bass, with a 1923 record of Caccini's \"Amarilli\" and score-synced renders of Monteverdi and Sances.",
+  "promise": "Hear why one voice over a bass was new, tell speech-like singing from song, and follow a melody over a repeating bass.",
+  "hero": {
+   "img": "lute-player-gentileschi",
+   "alt": "A young woman in a gold dress tunes a lute at a table laid with open music, a violin and wind instruments",
+   "caption": "Orazio Gentileschi, <em>The Lute Player</em>, about 1612–1620 (National Gallery of Art, Washington, open access). Look at her left hand on the pegs at the top of the lute and her head bent close to the strings, and at the table beside her: a violin, wind instruments and open music."
+  },
+  "stats": [
+   [
+    3,
+    "guided listens: a 1923 record and two scores"
+   ],
+   [
+    8,
+    "instruments to play"
+   ],
+   [
+    4,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1600,
+    "label": "Euridice",
+    "pos": 1
+   },
+   {
+    "year": 1602,
+    "label": "Le nuove musiche",
+    "pos": 4.0
+   },
+   {
+    "year": 1607,
+    "label": "L'Orfeo",
+    "pos": 14.0
+   },
+   {
+    "year": 1610,
+    "label": "Vespers",
+    "pos": 20.0
+   },
+   {
+    "year": 1613,
+    "label": "Monteverdi to St Mark's",
+    "pos": 26.0
+   },
+   {
+    "year": 1615,
+    "label": "Frescobaldi's toccatas",
+    "pos": 30.0
+   },
+   {
+    "year": 1619,
+    "label": "Syntagma musicum",
+    "pos": 38.0
+   },
+   {
+    "year": 1624,
+    "label": "Combattimento",
+    "pos": 48.0
+   },
+   {
+    "year": 1627,
+    "label": "A German Dafne",
+    "pos": 54.0
+   },
+   {
+    "year": 1632,
+    "label": "Zefiro torna",
+    "pos": 64.0
+   },
+   {
+    "year": 1637,
+    "label": "A public opera house",
+    "pos": 74.0
+   },
+   {
+    "year": 1643,
+    "label": "Monteverdi's last opera",
+    "pos": 86.0
+   }
+  ],
+  "story_heading": "Five scenes, fifty years",
+  "listen_heading": "A record of 1923 and two scores",
+  "ideas_heading": "One voice, the continuo, painted words, a repeating bass",
+  "ideas_intro": "Four ideas that made the new music new. Each plays twice with one thing changed.",
+  "band_heading": "Play a continuo group of about 1620",
+  "meanwhile_heading": "The same years, elsewhere"
+ },
+ "tracks": [
+  {
+   "id": "amarilli",
+   "source": "rec-amarilli-stuckgold-moliner",
+   "title": "Amarilli, mia bella",
+   "performer": "Grete Stückgold, soprano, with piano",
+   "year": "1923",
+   "composer": "Giulio Caccini",
+   "composed": "printed 1602",
+   "lede": "Caccini's best-known song, printed in <em>Le nuove musiche</em> in 1602, sung on a record made in November 1923. Caccini's print gives only the voice and a bass line for a lute or keyboard player to fill in; Stückgold sings with a pianist.[[wiki-amarilli,wiki-nuove]]",
+   "rec": "Grete Stückgold, soprano, with piano. Vox 02146, matrix 1539 A, recorded November 1923. Transfer from the Internet Archive. Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki).",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Piano chord",
+     "short": "pf",
+     "t0": 0.0,
+     "t1": 1.83
+    },
+    {
+     "k": "A",
+     "label": "First part: \"Amarilli, mia bella\"",
+     "t0": 1.83,
+     "t1": 36.48
+    },
+    {
+     "k": "B",
+     "label": "Second part",
+     "t0": 36.48,
+     "t1": 100.9
+    },
+    {
+     "k": "x",
+     "label": "Piano alone",
+     "short": "pf",
+     "t0": 100.9,
+     "t1": 116.8
+    },
+    {
+     "k": "x",
+     "label": "Lead-in phrase",
+     "short": "lead",
+     "t0": 116.8,
+     "t1": 128.73
+    },
+    {
+     "k": "B",
+     "label": "Second part again",
+     "t0": 128.73,
+     "t1": 193.6
+    },
+    {
+     "k": "x",
+     "label": "Piano alone",
+     "short": "pf",
+     "t0": 193.6,
+     "t1": 211.1
+    },
+    {
+     "k": "x",
+     "label": "Lead-in phrase",
+     "short": "lead",
+     "t0": 211.1,
+     "t1": 221.33
+    },
+    {
+     "k": "B",
+     "label": "Second part, last time, new ending",
+     "t0": 221.33,
+     "t1": 263.87
+    },
+    {
+     "k": "x",
+     "label": "Piano close",
+     "short": "end",
+     "t0": 263.87,
+     "t1": 272.9
+    }
+   ],
+   "cues": [
+    {
+     "t": 1.83,
+     "title": "One voice, one long note",
+     "text": "After a single piano chord the voice enters on a long high note for the first syllable, \"A-\", held for over a second, then steps down: by 0:08 it is more than half an octave lower. One voice carries the words; everything else stays underneath.",
+     "ask": "How many people are singing?"
+    },
+    {
+     "t": 11.4,
+     "title": "A held note",
+     "text": "From 0:11 to 0:15 the voice holds one note for more than three seconds, the longest so far. The song moves at the pace of the words, stretching some and hurrying others."
+    },
+    {
+     "t": 36.48,
+     "title": "High again: the second part",
+     "text": "The voice climbs back to the high note it began on and starts the song's second part. Remember this moment: it comes back at 2:09 and again at 3:41.",
+     "ask": "Have you heard this high note before?"
+    },
+    {
+     "t": 98.22,
+     "title": "Down to the lowest notes",
+     "text": "The first time through, the second part ends on the lowest sung notes so far, about ten half steps below the opening note (1:38 to 1:41)."
+    },
+    {
+     "t": 100.9,
+     "title": "The piano alone",
+     "text": "The voice stops and the piano plays alone for about sixteen seconds, to 1:57."
+    },
+    {
+     "t": 116.8,
+     "title": "A lead-in",
+     "text": "The voice returns with a short phrase that was not sung the first time round. It leads into the high start of the second part at 2:09."
+    },
+    {
+     "t": 128.73,
+     "title": "The second part again",
+     "text": "From 2:09 to 3:14 she sings the music of 0:36 to 1:41 again, at almost the same speed all the way: compare the low ending at 3:11 with the one at 1:38."
+    },
+    {
+     "t": 193.6,
+     "title": "Piano, then the lead-in again",
+     "text": "The piano plays alone again (3:14 to 3:31), and the voice comes back with the same lead-in phrase as at 1:57."
+    },
+    {
+     "t": 240.79,
+     "title": "The top note",
+     "text": "The highest note of the record, held for almost six seconds (4:01 to 4:07). This third time the second part does not drop to the low ending: it has a new, higher close."
+    },
+    {
+     "t": 261.2,
+     "title": "The last note",
+     "text": "The last sung note is held from 4:21 to 4:24, and the piano closes the record at 4:33."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the voice stops and the piano plays alone. It happens twice.",
+    "targets": [
+     100900,
+     193600
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap when the piano is left alone"
+   }
+  },
+  {
+   "id": "et-resurrexit",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Soprano 1", "short": "S. 1"}, {"name": "Soprano 2", "short": "S. 2"}, {"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Basso continuo (organ)", "short": "B.c."}],
+   "source": "score-monteverdi-etresurrexit",
+   "render": "work/new-music-1600/et-resurrexit",
+   "title": "Et resurrexit",
+   "performer": "Our render: General MIDI voices, violins and organ",
+   "year": "render",
+   "composer": "Claudio Monteverdi",
+   "composed": "printed 1640–41",
+   "lede": "A section of the Creed for two sopranos (or tenors), two violins and continuo, printed in Monteverdi's <em>Selva morale e spirituale</em> (Venice, 1640–41). On \"resurrexit\" (he rose again) and \"ascendit\" (he ascended) the lines climb, and the violins echo the voices.[[wiki-selva,mutopia-etresurrexit]]",
+   "rec": "Our render of the Mutopia Project edition no. 1774, typeset by Björn Sothmann from the 1640 print (CC BY-SA 3.0): studio renderer, General MIDI sounds (choir \"aah\" for the two sopranos, violins, church organ for the continuo), one steady tempo of 240 quarter notes a minute, so the last three bars, in duple time, pass quickly. For the render the continuo staff was named \"Basso continuo (organo)\"; no notes were changed.",
+   "score": {
+    "source": "score-monteverdi-etresurrexit",
+    "label": "Mutopia edition by Björn Sothmann (CC BY-SA 3.0), engraved by the studio."
+   },
+   "sections": [
+    {
+     "k": "A",
+     "label": "\"Et resurrexit tertia die\"",
+     "t0": 0.0,
+     "t1": 33.0
+    },
+    {
+     "k": "B",
+     "label": "\"Secundum scripturas\"",
+     "t0": 33.0,
+     "t1": 60.0
+    },
+    {
+     "k": "C",
+     "label": "\"Et ascendit\": the staircase",
+     "t0": 60.0,
+     "t1": 81.0
+    },
+    {
+     "k": "x",
+     "label": "\"Sedet ad dexteram Patris\"",
+     "t0": 81.0,
+     "t1": 99.0
+    },
+    {
+     "k": "C",
+     "label": "\"Ascendit\" again, higher",
+     "t0": 99.0,
+     "t1": 129.0
+    },
+    {
+     "k": "x",
+     "label": "\"Sedet\" and close",
+     "short": "end",
+     "t0": 129.0,
+     "t1": 152.0
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Two voices, climbing",
+     "text": "The two sopranos sing together, a third apart, and run up four steps on \"Et resurrexit\" (and he rose again) before falling back.",
+     "ask": "Which way do the two voices run on \"Et resurrexit\" (and he rose again)?"
+    },
+    {
+     "t": 6.0,
+     "title": "The violins answer",
+     "text": "At 0:06 the two violins play the voices' phrase back: the same notes, without words.",
+     "ask": "The voices stop. Who plays next, and what do they play?"
+    },
+    {
+     "t": 12.0,
+     "title": "Again, higher",
+     "text": "The voices start again from a higher note, and at 0:22 reach their top G on \"tertia die\" (on the third day)."
+    },
+    {
+     "t": 60.0,
+     "title": "A staircase on \"ascendit\"",
+     "text": "\"Et ascendit\": each little rising figure starts one step higher than the last (1:00 to 1:06), and the organ bass climbs C, D, E, F, G, A under it.",
+     "ask": "On \"ascendit\" (he ascended), do the lines go up or down?"
+    },
+    {
+     "t": 66.0,
+     "title": "The violins keep climbing",
+     "text": "The voices stop and the violins carry the climb on, up to a high A at 1:11, while the bass climbs again from low G."
+    },
+    {
+     "t": 75.0,
+     "title": "\"In caelum\": the top",
+     "text": "The voices rise to their top G again on \"in caelum\" (into heaven) at 1:17."
+    },
+    {
+     "t": 81.0,
+     "title": "\"Sedet\": sitting down",
+     "text": "\"Sedet\" (he sits) is two notes, falling, and then the voices stop; the violins fill 1:24 to 1:30.",
+     "ask": "\"Sedet\" is \"he sits\". Do its notes rise or fall?"
+    },
+    {
+     "t": 111.0,
+     "title": "The staircase again",
+     "text": "From 1:51 voices and violins take turns, bar by bar, each turn higher. The first violin reaches B at 2:03, the highest note of the piece."
+    },
+    {
+     "t": 129.0,
+     "title": "A long \"sedet\"",
+     "text": "This time \"sedet\" gets a nine-note figure (2:09), and the violins echo it at 2:12."
+    },
+    {
+     "t": 141.0,
+     "title": "To the right hand of the Father",
+     "text": "\"Ad dexteram Patris\" closes the section; the last three bars (from 2:24) change to four beats and end on C."
+    }
+   ]
+  },
+  {
+   "id": "sances-nonsia",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Soprano", "short": "S."}, {"name": "Basso continuo", "short": "B.c."}],
+   "source": "score-sances-nonsia",
+   "render": "work/new-music-1600/sances-nonsia",
+   "title": "Non sia chi mi riprenda",
+   "performer": "Our render: General MIDI voice and harpsichord",
+   "year": "render",
+   "composer": "Giovanni Felice Sances",
+   "composed": "printed 1636",
+   "lede": "A song for solo voice over a two-bar ground bass, printed in Venice in 1636 in Sances's fourth book of cantatas and arias. \"Let no one reproach me for loving a heart of stone\", the singer begins; the bass repeats thirty-six times before it changes.[[wiki-sances,mutopia-sances]]",
+   "rec": "Our render of the Mutopia Project edition no. 1460, typeset by Björn Sothmann from the 1636 print (CC BY-SA 3.0): studio renderer, General MIDI sounds (choir \"aah\" for the soprano, harpsichord for the continuo), one steady tempo of 96 quarter notes a minute. For the render the bass staff was named \"Basso continuo\" and two beamed pairs of notes were marked as slurred, so the words line up; no notes were changed.",
+   "score": {
+    "source": "score-sances-nonsia",
+    "label": "Mutopia edition by Björn Sothmann (CC BY-SA 3.0), engraved by the studio."
+   },
+   "sections": [
+    {
+     "k": "i",
+     "label": "The ground alone",
+     "short": "bass",
+     "t0": 0.0,
+     "t1": 7.5
+    },
+    {
+     "k": "A",
+     "label": "Over the ground: \"Non sia chi mi riprenda\"",
+     "t0": 7.5,
+     "t1": 62.5
+    },
+    {
+     "k": "A",
+     "label": "Over the ground: \"Altri rida fastoso\"",
+     "t0": 62.5,
+     "t1": 112.5
+    },
+    {
+     "k": "A",
+     "label": "Over the ground: \"Non amo la mercede\"",
+     "t0": 112.5,
+     "t1": 180.0
+    },
+    {
+     "k": "B",
+     "label": "The bass moves: speech-like singing",
+     "t0": 180.0,
+     "t1": 227.5
+    },
+    {
+     "k": "A",
+     "label": "The ground returns: \"Lusinghe, scherzi e vezzi\"",
+     "short": "Ground again",
+     "t0": 227.5,
+     "t1": 272.5
+    },
+    {
+     "k": "B",
+     "label": "Free again: \"Misero ma contento\"",
+     "t0": 272.5,
+     "t1": 292.5
+    },
+    {
+     "k": "A",
+     "label": "The ground, last time",
+     "short": "Last A",
+     "t0": 292.5,
+     "t1": 310.0
+    },
+    {
+     "k": "x",
+     "label": "Close",
+     "short": "end",
+     "t0": 310.0,
+     "t1": 332.0
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "The bass alone",
+     "text": "The harpsichord plays the bass by itself: C, G, A, E, then F, G, C, two bars in five seconds. Hum it once. It will come round thirty-six times before it changes at 3:00.",
+     "ask": "How many notes does the bass play before its pattern starts again?"
+    },
+    {
+     "t": 8.125,
+     "title": "The voice enters",
+     "text": "The voice comes in at 0:08, on the second beat of bar 4, halfway through the bass's second round, so its phrases and the bass's rounds do not start together."
+    },
+    {
+     "t": 57.19,
+     "title": "A sour note for \"unlucky\"",
+     "text": "On \"sfortunato\" (unlucky) the voice touches E-flat (0:57), the first note outside the scale of C, just after the bass has played its E."
+    },
+    {
+     "t": 65.0,
+     "title": "A laugh on \"rida\"",
+     "text": "\"Altri rida\": let others laugh. The syllable \"ri-\" gets a run of fourteen quick notes (1:05 to 1:07): the voice laughs.",
+     "ask": "How many notes does the voice sing on \"ri-\" of \"rida\" (laugh)?"
+    },
+    {
+     "t": 130.0,
+     "title": "Falling on \"cadrà\"",
+     "text": "\"Non cadrà la mia fede\": my faith will not fall. The word \"cadrà\" (will fall) runs down ten notes, from high G to E (2:10 to 2:12)."
+    },
+    {
+     "t": 152.5,
+     "title": "Waves on \"mar\"",
+     "text": "\"In mar d'orgoglio\": in a sea of pride. \"Mar\" (sea) is sung to twenty-four notes rocking up and down for three bars (2:32 to 2:40)."
+    },
+    {
+     "t": 164.69,
+     "title": "A rock on one note",
+     "text": "\"Un sasso ... la fede un scoglio\": a stone, faith a rock. From 2:45 to 3:00 the voice stays on one note, G, while the ground keeps turning under it."
+    },
+    {
+     "t": 180.0,
+     "title": "The bass lets go",
+     "text": "At 3:00 the ground stops. The bass moves slowly to new notes (G, F-sharp, E) and the voice sets the words almost as speech, many syllables on one note: \"a i favori d'Amor\" at 3:15. This is the speech-like style of recitative.[[libre-opera]]",
+     "ask": "Listen to the bass. Does it keep repeating its two-bar pattern?"
+    },
+    {
+     "t": 227.5,
+     "title": "The ground returns",
+     "text": "C, G, A, E, F, G, C again at 3:47. The voice re-enters at 3:52 with ornamented runs on \"Lusinghe, scherzi e vezzi\" (flatteries, jests and charms)."
+    },
+    {
+     "t": 272.5,
+     "title": "\"Misero\": a darker turn",
+     "text": "At 4:32 the bass leaves the ground again and falls B, A, G-sharp for \"misero ma contento\" (wretched but content); the G-sharp pulls the music towards A minor. The ground comes back once more at 4:52."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the bass stops repeating its two-bar pattern. It happens twice.",
+    "targets": [
+     180000,
+     272500
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap when the ground stops"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "monody",
+   "title": "One voice over a bass",
+   "block": "idea-monody",
+   "pair": [
+    {
+     "name": "four-voices",
+     "label": "Four voices in chords",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 52,
+     "melody": [
+      [
+       0,
+       2,
+       74,
+       88
+      ],
+      [
+       2,
+       1,
+       72,
+       86
+      ],
+      [
+       3,
+       1,
+       70,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       86
+      ],
+      [
+       5,
+       0.5,
+       70,
+       84
+      ],
+      [
+       5.5,
+       0.5,
+       72,
+       84
+      ],
+      [
+       6,
+       1,
+       69,
+       86
+      ],
+      [
+       7,
+       1,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       62,
+       64
+      ],
+      [
+       0,
+       2,
+       58,
+       64
+      ],
+      [
+       0,
+       2,
+       43,
+       64
+      ],
+      [
+       2,
+       1,
+       63,
+       64
+      ],
+      [
+       2,
+       1,
+       55,
+       64
+      ],
+      [
+       2,
+       1,
+       48,
+       64
+      ],
+      [
+       3,
+       1,
+       62,
+       64
+      ],
+      [
+       3,
+       1,
+       55,
+       64
+      ],
+      [
+       3,
+       1,
+       46,
+       64
+      ],
+      [
+       4,
+       1,
+       62,
+       64
+      ],
+      [
+       4,
+       1,
+       54,
+       64
+      ],
+      [
+       4,
+       1,
+       50,
+       64
+      ],
+      [
+       5,
+       1,
+       58,
+       64
+      ],
+      [
+       5,
+       1,
+       55,
+       64
+      ],
+      [
+       5,
+       1,
+       51,
+       64
+      ],
+      [
+       6,
+       1,
+       62,
+       64
+      ],
+      [
+       6,
+       1,
+       54,
+       64
+      ],
+      [
+       6,
+       1,
+       50,
+       64
+      ],
+      [
+       7,
+       1,
+       58,
+       64
+      ],
+      [
+       7,
+       1,
+       50,
+       64
+      ],
+      [
+       7,
+       1,
+       43,
+       64
+      ]
+     ]
+    },
+    {
+     "name": "voice-and-bass",
+     "label": "One voice over a bass",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 52,
+     "melody": [
+      [
+       0,
+       2,
+       74,
+       88
+      ],
+      [
+       2,
+       1,
+       72,
+       86
+      ],
+      [
+       3,
+       1,
+       70,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       86
+      ],
+      [
+       5,
+       0.5,
+       70,
+       84
+      ],
+      [
+       5.5,
+       0.5,
+       72,
+       84
+      ],
+      [
+       6,
+       1,
+       69,
+       86
+      ],
+      [
+       7,
+       1,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       43,
+       66
+      ],
+      [
+       2,
+       1,
+       48,
+       66
+      ],
+      [
+       3,
+       1,
+       46,
+       66
+      ],
+      [
+       4,
+       1,
+       50,
+       66
+      ],
+      [
+       5,
+       1,
+       51,
+       66
+      ],
+      [
+       6,
+       1,
+       50,
+       66
+      ],
+      [
+       7,
+       1,
+       43,
+       66
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "continuo",
+   "title": "The bass and the player's chords",
+   "block": "idea-continuo",
+   "pair": [
+    {
+     "name": "bass-printed",
+     "label": "The bass as printed",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       48,
+       84
+      ],
+      [
+       1,
+       1,
+       43,
+       84
+      ],
+      [
+       2,
+       1,
+       45,
+       84
+      ],
+      [
+       3,
+       1,
+       40,
+       84
+      ],
+      [
+       4,
+       1,
+       41,
+       84
+      ],
+      [
+       5,
+       1,
+       43,
+       84
+      ],
+      [
+       6,
+       2,
+       36,
+       84
+      ],
+      [
+       8,
+       1,
+       48,
+       84
+      ],
+      [
+       9,
+       1,
+       43,
+       84
+      ],
+      [
+       10,
+       1,
+       45,
+       84
+      ],
+      [
+       11,
+       1,
+       40,
+       84
+      ],
+      [
+       12,
+       1,
+       41,
+       84
+      ],
+      [
+       13,
+       1,
+       43,
+       84
+      ],
+      [
+       14,
+       2,
+       36,
+       84
+      ]
+     ]
+    },
+    {
+     "name": "bass-filled",
+     "label": "The same bass, chords filled in",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       48,
+       84
+      ],
+      [
+       1,
+       1,
+       43,
+       84
+      ],
+      [
+       2,
+       1,
+       45,
+       84
+      ],
+      [
+       3,
+       1,
+       40,
+       84
+      ],
+      [
+       4,
+       1,
+       41,
+       84
+      ],
+      [
+       5,
+       1,
+       43,
+       84
+      ],
+      [
+       6,
+       2,
+       36,
+       84
+      ],
+      [
+       8,
+       1,
+       48,
+       84
+      ],
+      [
+       9,
+       1,
+       43,
+       84
+      ],
+      [
+       10,
+       1,
+       45,
+       84
+      ],
+      [
+       11,
+       1,
+       40,
+       84
+      ],
+      [
+       12,
+       1,
+       41,
+       84
+      ],
+      [
+       13,
+       1,
+       43,
+       84
+      ],
+      [
+       14,
+       2,
+       36,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.95,
+       60,
+       62
+      ],
+      [
+       0,
+       0.95,
+       64,
+       62
+      ],
+      [
+       0,
+       0.95,
+       67,
+       62
+      ],
+      [
+       1,
+       0.95,
+       59,
+       62
+      ],
+      [
+       1,
+       0.95,
+       62,
+       62
+      ],
+      [
+       1,
+       0.95,
+       67,
+       62
+      ],
+      [
+       2,
+       0.95,
+       60,
+       62
+      ],
+      [
+       2,
+       0.95,
+       64,
+       62
+      ],
+      [
+       2,
+       0.95,
+       69,
+       62
+      ],
+      [
+       3,
+       0.95,
+       59,
+       62
+      ],
+      [
+       3,
+       0.95,
+       64,
+       62
+      ],
+      [
+       3,
+       0.95,
+       67,
+       62
+      ],
+      [
+       4,
+       0.95,
+       60,
+       62
+      ],
+      [
+       4,
+       0.95,
+       65,
+       62
+      ],
+      [
+       4,
+       0.95,
+       69,
+       62
+      ],
+      [
+       5,
+       0.95,
+       59,
+       62
+      ],
+      [
+       5,
+       0.95,
+       62,
+       62
+      ],
+      [
+       5,
+       0.95,
+       67,
+       62
+      ],
+      [
+       6,
+       2,
+       60,
+       62
+      ],
+      [
+       6,
+       2,
+       64,
+       62
+      ],
+      [
+       6,
+       2,
+       67,
+       62
+      ],
+      [
+       8,
+       0.95,
+       60,
+       62
+      ],
+      [
+       8,
+       0.95,
+       64,
+       62
+      ],
+      [
+       8,
+       0.95,
+       67,
+       62
+      ],
+      [
+       9,
+       0.95,
+       59,
+       62
+      ],
+      [
+       9,
+       0.95,
+       62,
+       62
+      ],
+      [
+       9,
+       0.95,
+       67,
+       62
+      ],
+      [
+       10,
+       0.95,
+       60,
+       62
+      ],
+      [
+       10,
+       0.95,
+       64,
+       62
+      ],
+      [
+       10,
+       0.95,
+       69,
+       62
+      ],
+      [
+       11,
+       0.95,
+       59,
+       62
+      ],
+      [
+       11,
+       0.95,
+       64,
+       62
+      ],
+      [
+       11,
+       0.95,
+       67,
+       62
+      ],
+      [
+       12,
+       0.95,
+       60,
+       62
+      ],
+      [
+       12,
+       0.95,
+       65,
+       62
+      ],
+      [
+       12,
+       0.95,
+       69,
+       62
+      ],
+      [
+       13,
+       0.95,
+       59,
+       62
+      ],
+      [
+       13,
+       0.95,
+       62,
+       62
+      ],
+      [
+       13,
+       0.95,
+       67,
+       62
+      ],
+      [
+       14,
+       2,
+       60,
+       62
+      ],
+      [
+       14,
+       2,
+       64,
+       62
+      ],
+      [
+       14,
+       2,
+       67,
+       62
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "word-painting",
+   "title": "Painting a word",
+   "block": "idea-word-painting",
+   "pair": [
+    {
+     "name": "plain",
+     "label": "\"Ascendit in caelum\" on one note",
+     "tempo": 76,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 52,
+     "melody": [
+      [
+       0,
+       1,
+       64,
+       86
+      ],
+      [
+       1,
+       1,
+       64,
+       86
+      ],
+      [
+       2,
+       1,
+       64,
+       86
+      ],
+      [
+       3,
+       1,
+       62,
+       84
+      ],
+      [
+       4,
+       1,
+       64,
+       86
+      ],
+      [
+       5,
+       3,
+       64,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       66
+      ],
+      [
+       4,
+       1,
+       45,
+       66
+      ],
+      [
+       5,
+       3,
+       48,
+       66
+      ]
+     ]
+    },
+    {
+     "name": "painted",
+     "label": "\"Ascendit in caelum\" climbing",
+     "tempo": 76,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 52,
+     "melody": [
+      [
+       0,
+       1,
+       60,
+       86
+      ],
+      [
+       1,
+       1,
+       62,
+       86
+      ],
+      [
+       2,
+       1,
+       64,
+       86
+      ],
+      [
+       3,
+       1,
+       67,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       86
+      ],
+      [
+       5,
+       3,
+       72,
+       90
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       66
+      ],
+      [
+       4,
+       1,
+       45,
+       66
+      ],
+      [
+       5,
+       3,
+       48,
+       66
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ground",
+   "title": "A tune over a ground",
+   "block": "idea-ground",
+   "pair": [
+    {
+     "name": "ground-alone",
+     "label": "The ground alone",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       48,
+       84
+      ],
+      [
+       1,
+       1,
+       43,
+       84
+      ],
+      [
+       2,
+       1,
+       45,
+       84
+      ],
+      [
+       3,
+       1,
+       40,
+       84
+      ],
+      [
+       4,
+       1,
+       41,
+       84
+      ],
+      [
+       5,
+       1,
+       43,
+       84
+      ],
+      [
+       6,
+       2,
+       36,
+       84
+      ],
+      [
+       8,
+       1,
+       48,
+       84
+      ],
+      [
+       9,
+       1,
+       43,
+       84
+      ],
+      [
+       10,
+       1,
+       45,
+       84
+      ],
+      [
+       11,
+       1,
+       40,
+       84
+      ],
+      [
+       12,
+       1,
+       41,
+       84
+      ],
+      [
+       13,
+       1,
+       43,
+       84
+      ],
+      [
+       14,
+       2,
+       36,
+       84
+      ]
+     ]
+    },
+    {
+     "name": "ground-tune",
+     "label": "The same ground with a tune",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       86
+      ],
+      [
+       1,
+       1,
+       74,
+       86
+      ],
+      [
+       2,
+       1,
+       72,
+       86
+      ],
+      [
+       3,
+       1,
+       71,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       86
+      ],
+      [
+       5,
+       1,
+       71,
+       86
+      ],
+      [
+       6,
+       2,
+       72,
+       86
+      ],
+      [
+       8,
+       0.5,
+       76,
+       86
+      ],
+      [
+       8.5,
+       0.5,
+       74,
+       86
+      ],
+      [
+       9,
+       1,
+       74,
+       86
+      ],
+      [
+       10,
+       1,
+       76,
+       86
+      ],
+      [
+       11,
+       1,
+       71,
+       86
+      ],
+      [
+       12,
+       0.5,
+       72,
+       86
+      ],
+      [
+       12.5,
+       0.5,
+       69,
+       86
+      ],
+      [
+       13,
+       1,
+       71,
+       86
+      ],
+      [
+       14,
+       2,
+       72,
+       86
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       48,
+       76
+      ],
+      [
+       1,
+       1,
+       43,
+       76
+      ],
+      [
+       2,
+       1,
+       45,
+       76
+      ],
+      [
+       3,
+       1,
+       40,
+       76
+      ],
+      [
+       4,
+       1,
+       41,
+       76
+      ],
+      [
+       5,
+       1,
+       43,
+       76
+      ],
+      [
+       6,
+       2,
+       36,
+       76
+      ],
+      [
+       8,
+       1,
+       48,
+       76
+      ],
+      [
+       9,
+       1,
+       43,
+       76
+      ],
+      [
+       10,
+       1,
+       45,
+       76
+      ],
+      [
+       11,
+       1,
+       40,
+       76
+      ],
+      [
+       12,
+       1,
+       41,
+       76
+      ],
+      [
+       13,
+       1,
+       43,
+       76
+      ],
+      [
+       14,
+       2,
+       36,
+       76
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "away", "away", "leaning", "home", "away", "away", "leaning", "home", "away", "away", "leaning", "home", "away", "away", "leaning"],
+  "title": "A continuo group with voice and instruments, about 1620",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "voice",
+    "name": "Solo voice (soprano)",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "Voice",
+    "range": [
+     60,
+     81
+    ],
+    "range_text": "About C4 to A5",
+    "range_cite": "wiki-soprano",
+    "role": "The centre of the new music: one voice carrying the words, with the continuo underneath.[[lumen-continuo,wiki-nuove]]",
+    "more": "Caccini was a singer, and the preface to his <em>Le nuove musiche</em> is about how to sing and ornament.[[wiki-nuove]] The sound here is the General MIDI \"voice oohs\", a stand-in.",
+    "img": "caravaggio-musicians",
+    "img_alt": "Caravaggio's The Musicians: four young men, one tuning a lute, another holding a part-book",
+    "real": {
+     "source": "rec-amarilli-stuckgold-moliner",
+     "start": 1.5,
+     "end": 16.0,
+     "label": "Grete Stückgold, 1923",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Melody instruments",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "A newcomer in church music: in Monteverdi's \"Et resurrexit\" two violins answer the two voices, phrase for phrase.[[mutopia-etresurrexit]]",
+    "more": "Praetorius pictured the whole violin family, from the small violin to the bass, in 1620.[[imslp-syntagma]] Chapter 2 follows the violin as it takes the lead.",
+    "img": "praetorius-violins",
+    "img_alt": "Woodcut plates of viols and of the violin family, from Praetorius's Theatrum instrumentorum, 1620"
+   },
+   {
+    "id": "cornett",
+    "name": "Cornett",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Melody instruments",
+    "range": [
+     57,
+     81
+    ],
+    "range_text": "About A3 to A5 (treble cornett)",
+    "range_cite": "wiki-cornett",
+    "role": "A curved wooden tube with finger holes, played with the lips like a trumpet. Its tone was thought the closest of any instrument to the human voice.[[wiki-cornett]]",
+    "more": "It was made of two pieces of wood joined and covered with leather.[[vam-cornett]] Cornetts often played with sackbuts.[[wiki-cornett]] General MIDI has no cornett: the sound here is a trumpet, a stand-in.",
+    "img": "praetorius-cornetts-sackbuts",
+    "img_alt": "Woodcut of sackbuts, cornetts and trumpets, Praetorius, 1620"
+   },
+   {
+    "id": "sackbut",
+    "name": "Sackbut",
+    "family": "brass",
+    "gm_program": 57,
+    "group": "Melody instruments",
+    "range": [
+     40,
+     77
+    ],
+    "range_text": "About E2 to F5 (tenor trombone)",
+    "range_cite": "vsl-trombone",
+    "role": "The early trombone, with a slide. With cornetts it played among the voices in church.[[wiki-sackbut,wiki-cornett]]",
+    "more": "In <em>L'Orfeo</em> Monteverdi used trombones for the underworld.[[wiki-orfeo]] The sound here is a General MIDI trombone, a stand-in.",
+    "img": "praetorius-cornetts-sackbuts",
+    "img_alt": "Woodcut of sackbuts, cornetts and trumpets, Praetorius, 1620"
+   },
+   {
+    "id": "viol",
+    "name": "Bass viol (viola da gamba)",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Continuo",
+    "range": [
+     38,
+     62
+    ],
+    "range_text": "Open strings D2 to D4 (six strings)",
+    "range_cite": "wiki-viol",
+    "role": "Plays the bass line itself, under the chords of the harpsichord or theorbo.[[lumen-continuo]]",
+    "more": "A viol has six strings, and frets like a lute.[[case-viol,wiki-viol]] The sound here is a General MIDI cello, a stand-in.",
+    "img": "praetorius-viols",
+    "img_alt": "Woodcut of viols of several sizes, Praetorius, 1620"
+   },
+   {
+    "id": "theorbo",
+    "name": "Theorbo",
+    "family": "plucked",
+    "gm_program": 24,
+    "group": "Continuo",
+    "range": [
+     31,
+     59
+    ],
+    "range_text": "Open strings about G1 to B3 on a 15-course theorbo (the top two strings tuned an octave down)",
+    "range_cite": "wiki-theorbo",
+    "role": "Plays the bass on its long open strings and fills in the chords above it.[[wiki-theorbo,lumen-continuo]]",
+    "more": "Its extra bass strings run up an extended neck to a second pegbox. Caccini found it ideal for accompanying a singer.[[wiki-theorbo]] The sound here is a General MIDI nylon-string guitar, a stand-in.",
+    "img": "praetorius-theorbo",
+    "img_alt": "Seventeenth-century woodcut of a theorbo with its long extended neck"
+   },
+   {
+    "id": "harpsichord",
+    "name": "Harpsichord",
+    "family": "keyboard",
+    "gm_program": 6,
+    "group": "Continuo",
+    "range": [
+     36,
+     89
+    ],
+    "range_text": "C2 to F6 (a Florentine harpsichord of 1631, with a short bottom octave)",
+    "range_cite": "yale-harpsichord",
+    "role": "Plays the chords the bass asks for, in a steady pattern under the voice.[[lumen-continuo]]",
+    "more": "Frescobaldi's first book of toccatas (1615) was written for it.[[sscm-frescobaldi-1615]] The sound here is the General MIDI harpsichord.",
+    "img": "praetorius-harpsichord",
+    "img_alt": "Woodcut of a harpsichord, Praetorius, 1620"
+   },
+   {
+    "id": "organ",
+    "name": "Chamber organ",
+    "family": "keyboard",
+    "gm_program": 19,
+    "group": "Continuo",
+    "range": [
+     36,
+     84
+    ],
+    "range_text": "About C2 to C6, a typical Italian compass of the time",
+    "role": "The continuo instrument of church music, as in Viadana's concertos of 1602 with their organ bass.[[nce-viadana]]",
+    "more": "Praetorius pictured a small positive organ beside a regal, the reed organ Monteverdi gave to the underworld in <em>L'Orfeo</em>.[[wiki-orfeo]] The sound here is a General MIDI church organ, a stand-in.",
+    "img": "praetorius-positive-regal",
+    "img_alt": "Woodcut of a small positive organ and a regal, Praetorius, 1620"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full group",
+    "parts": [
+     "voice",
+     "violin",
+     "cornett",
+     "sackbut",
+     "viol",
+     "theorbo",
+     "harpsichord",
+     "organ"
+    ]
+   },
+   {
+    "label": "Continuo alone",
+    "parts": [
+     "viol",
+     "theorbo",
+     "harpsichord"
+    ]
+   },
+   {
+    "label": "Monody: voice and continuo",
+    "parts": [
+     "voice",
+     "viol",
+     "theorbo"
+    ]
+   },
+   {
+    "label": "Church: voice, cornett, sackbut, organ",
+    "parts": [
+     "voice",
+     "cornett",
+     "sackbut",
+     "organ"
+    ]
+   },
+   {
+    "label": "Voice, violin and harpsichord",
+    "parts": [
+     "voice",
+     "violin",
+     "viol",
+     "harpsichord"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+ {
+  "year": 1600,
+  "title": "<em>Euridice</em>",
+  "text": "Peri's opera is performed in the Pitti Palace, Florence, on 6 October: the earliest opera whose music survives.[[wiki-euridice]]"
+ },
+ {
+  "year": 1602,
+  "title": "<em>Le nuove musiche</em>",
+  "text": "Caccini prints songs for one voice and a bass, with a preface on how to sing them.[[wiki-nuove]]"
+ },
+ {
+  "year": 1607,
+  "title": "<em>L'Orfeo</em>",
+  "text": "Monteverdi's \"fable in music\" is first performed in Mantua on 24 February; the score, printed in 1609, names about forty instruments.[[wiki-orfeo]]"
+ },
+ {
+  "year": 1610,
+  "title": "Monteverdi's Vespers in print",
+  "text": "Printed in Venice with a Mass and dedicated to Pope Paul V; the opening reuses the <em>Orfeo</em> toccata.[[wiki-vespers]]"
+ },
+ {
+  "year": 1615,
+  "title": "Toccatas for the keyboard",
+  "text": "The organist of St Peter's prints his first book of toccatas for harpsichord in Rome.[[sscm-frescobaldi-1615]]"
+ },
+ {
+  "year": 1627,
+  "title": "Opera crosses the Alps",
+  "text": "Heinrich Schütz, who had studied in Venice from 1609 to 1612, sets <em>Dafne</em> at Torgau: counted as the first German opera, its music lost.[[wiki-schutz]]"
+ },
+ {
+  "year": 1637,
+  "title": "A public opera house",
+  "text": "The Teatro San Cassiano opens in Venice: opera for anyone who buys a ticket.[[wiki-sancassiano]]"
+ }
+],
+ "deeper": [
+  {
+   "title": "Reading a figured bass",
+   "block": "deeper-figured"
+  },
+  {
+   "title": "Reading a ground: the Sances bass",
+   "block": "deeper-ground"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "<em>Euridice</em>",
+   "who": "Jacopo Peri",
+   "year": "1600",
+   "note": "The earliest surviving opera: hear how close to speech the singing stays."
+  },
+  {
+   "work": "<em>Le nuove musiche</em>", "hear": "amarilli 1.83-14.72", "hear_label": "\"Amarilli\", 1923",
+   "who": "Giulio Caccini",
+   "year": "1602",
+   "note": "Twelve madrigals and ten arias for voice and bass, \"Amarilli, mia bella\" among them."
+  },
+  {
+   "work": "<em>L'Orfeo</em>",
+   "who": "Claudio Monteverdi",
+   "year": "1607",
+   "note": "\"Tu se' morta\" for recitative, \"Possente spirto\" for ornament. A 1914 record of \"Tu se' morta\" by the baritone Reinald Werrenrath is in the Library of Congress National Jukebox.[[loc-tusemorta]]"
+  },
+  {
+   "work": "\"Lamento d'Arianna\"",
+   "who": "Claudio Monteverdi",
+   "year": "1608; printed 1614 and 1623",
+   "note": "All that survives of his second opera."
+  },
+  {
+   "work": "Vespers (<em>Vespro della Beata Vergine</em>)",
+   "who": "Claudio Monteverdi",
+   "year": "1610",
+   "note": "Church music in the new style, opening with the <em>Orfeo</em> toccata."
+  },
+  {
+   "work": "<em>Toccate e partite</em>, book 1",
+   "who": "Girolamo Frescobaldi",
+   "year": "1615",
+   "note": "Keyboard pieces to be played with a free beat, like a singer's phrases (the 1616 edition's preface asks for it)."
+  },
+  {
+   "work": "<em>Il combattimento di Tancredi e Clorinda</em>",
+   "who": "Claudio Monteverdi",
+   "year": "1624, printed 1638",
+   "note": "A battle in fast repeated notes: the \"agitated style\" Monteverdi claimed as his own.[[wiki-combattimento,wiki-stile-concitato]]"
+  },
+  {
+   "work": "\"Zefiro torna\"",
+   "who": "Claudio Monteverdi",
+   "year": "printed 1632",
+   "note": "Two tenors over a ciaccona bass."
+  },
+  {
+   "work": "<em>Il quarto libro delle cantate et arie</em>",
+   "who": "Giovanni Felice Sances",
+   "year": "1636",
+   "note": "Solo songs, \"Non sia chi mi riprenda\" among them: hear the whole guide above."
+  },
+  {
+   "work": "\"Lamento della ninfa\"",
+   "who": "Claudio Monteverdi",
+   "year": "printed 1638",
+   "note": "A lament over four falling bass notes."
+  },
+  {
+   "work": "<em>L'incoronazione di Poppea</em>",
+   "who": "Claudio Monteverdi",
+   "year": "1643",
+   "note": "His last opera, written for the public stages of Venice."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1610",
+   "title": "Venice: the stars and the Vespers",
+   "block": "bridge-1610"
+  },
+  {
+   "kicker": "Bridge · 1598–1627",
+   "title": "Daphne in music and in marble",
+   "block": "bridge-daphne"
+  },
+  {
+   "kicker": "Bridge · 1619",
+   "title": "Two books of harmony",
+   "block": "bridge-1619"
+  }
+ ],
+ "meanwhile_from": 1600,
+ "meanwhile_to": 1650,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  }
+ ],
+ "meanwhile": [
+ {
+  "id": "vespers-1610",
+  "lane": "music",
+  "year": 1610,
+  "title": "Monteverdi's Vespers",
+  "text": "Printed in Venice with a Mass and dedicated to Pope Paul V; the opening reuses the <em>Orfeo</em> toccata.[[wiki-vespers]]",
+  "img": "vespers-1610-title",
+  "alt": "Title page of the cantus part of Monteverdi's 1610 Vespers",
+  "bridge": true
+ },
+ {
+  "id": "st-marks-1613",
+  "lane": "music",
+  "year": 1613,
+  "title": "Monteverdi to St Mark's",
+  "text": "In August Monteverdi becomes director of music at St Mark's, Venice, where he stays until his death in 1643.[[wiki-monteverdi]]",
+  "img": "monteverdi-strozzi",
+  "alt": "Portrait of Monteverdi by Bernardo Strozzi",
+  "bridge": false
+ },
+ {
+  "id": "frescobaldi-1615",
+  "lane": "music",
+  "year": 1615,
+  "title": "Frescobaldi's toccatas",
+  "text": "The organist of St Peter's prints his first book of toccatas for harpsichord in Rome.[[sscm-frescobaldi-1615]]",
+  "img": "frescobaldi-mellan",
+  "alt": "Engraved portrait of Frescobaldi, 1619",
+  "bridge": false
+ },
+ {
+  "id": "praetorius-1619",
+  "lane": "music",
+  "year": 1619,
+  "title": "<em>Syntagma musicum</em> II",
+  "text": "Michael Praetorius describes the instruments of his time; a book of woodcuts follows in 1620.[[imslp-syntagma]]",
+  "img": "praetorius-positive-regal",
+  "alt": "Woodcut of a positive organ and a regal",
+  "bridge": true
+ },
+ {
+  "id": "schutz-1627",
+  "lane": "music",
+  "year": 1627,
+  "title": "A German <em>Dafne</em>",
+  "text": "Heinrich Schütz, who had studied in Venice from 1609 to 1612, sets <em>Dafne</em> at Torgau: counted as the first German opera, its music lost.[[wiki-schutz]]",
+  "img": "mw-schutz-1627",
+  "alt": "Matthäus Merian's view of Torgau on the Elbe",
+  "bridge": true
+ },
+ {
+  "id": "mersenne-1636",
+  "lane": "music",
+  "year": 1636,
+  "when": "1636–37",
+  "title": "<em>Harmonie universelle</em>",
+  "text": "In Paris Marin Mersenne publishes his great treatise on sound and music (1636–37).[[imslp-mersenne,sep-mersenne]]",
+  "img": "mersenne-title",
+  "alt": "Title page of Mersenne's Harmonie universelle, 1636",
+  "bridge": false
+ },
+ {
+  "id": "san-cassiano-1637",
+  "lane": "music",
+  "year": 1637,
+  "title": "Opera for a paying public",
+  "text": "The Teatro San Cassiano opens in Venice with <em>Andromeda</em>, music by Francesco Manelli.[[wiki-sancassiano]]",
+  "img": "mw-san-cassiano-1637",
+  "alt": "Frontispiece of the libretto of L'Andromeda, Venice, 1637",
+  "bridge": false
+ },
+ {
+  "id": "calling-1600",
+  "lane": "painting",
+  "year": 1600,
+  "when": "1599–1600",
+  "title": "Caravaggio's light",
+  "text": "<em>The Calling of Saint Matthew</em> (1599–1600), for a chapel in San Luigi dei Francesi, Rome: a beam of light points to the man being called.[[lumen-caravaggio]]",
+  "img": "calling-st-matthew",
+  "alt": "Caravaggio's Calling of Saint Matthew: a beam of light falls across men at a table",
+  "bridge": false
+ },
+ {
+  "id": "rubens-1610",
+  "lane": "painting",
+  "year": 1610,
+  "when": "1610–11",
+  "title": "Rubens in Antwerp",
+  "text": "Peter Paul Rubens paints <em>The Raising of the Cross</em> (1610–11), now in Antwerp Cathedral.[[balat-rubens]]",
+  "img": "rubens-raising-cross",
+  "alt": "Rubens's Raising of the Cross: men straining to lift the cross",
+  "bridge": false
+ },
+ {
+  "id": "judith-1620",
+  "lane": "painting",
+  "year": 1620,
+  "when": "c. 1620",
+  "title": "Artemisia Gentileschi",
+  "text": "<em>Judith Slaying Holofernes</em>, about 1620, now in the Uffizi, Florence.[[uffizi-judith]]",
+  "img": "judith-artemisia",
+  "alt": "Artemisia Gentileschi's Judith Slaying Holofernes",
+  "bridge": false
+ },
+ {
+  "id": "waterseller-1620",
+  "lane": "painting",
+  "year": 1620,
+  "when": "c. 1620",
+  "title": "Velázquez in Seville",
+  "text": "Diego Velázquez paints <em>The Waterseller of Seville</em> when he is about twenty.[[eh-apsley]]",
+  "img": "waterseller-velazquez",
+  "alt": "Velázquez's Waterseller: an old man hands a glass of water to a boy",
+  "bridge": false
+ },
+ {
+  "id": "apollo-daphne-1622",
+  "lane": "painting",
+  "year": 1622,
+  "when": "1622–25",
+  "title": "Bernini's <em>Apollo and Daphne</em>",
+  "text": "Carved in marble between 1622 and 1625: Daphne turning into a laurel as Apollo catches her, the story of the first opera.[[borghese-apollo]]",
+  "img": "apollo-daphne-photo",
+  "alt": "Bernini's marble Apollo and Daphne, in an old photograph",
+  "bridge": true
+ },
+ {
+  "id": "concert-1623",
+  "lane": "painting",
+  "year": 1623,
+  "title": "Honthorst's <em>Concert</em>",
+  "text": "Gerrit van Honthorst, back in Utrecht from Rome, paints musicians singing with lute and viol.[[nga-honthorst]]",
+  "img": "honthorst-concert",
+  "alt": "Honthorst's The Concert: musicians with violin, lute, bandora and bass viol around a table, in daylight",
+  "bridge": false
+ },
+ {
+  "id": "night-watch-1642",
+  "lane": "painting",
+  "year": 1642,
+  "title": "<em>The Night Watch</em>",
+  "text": "Rembrandt paints a militia company in Amsterdam, its members caught in action.[[rijks-nightwatch]]",
+  "img": "night-watch",
+  "alt": "Rembrandt's Night Watch: a militia company marching out",
+  "bridge": false
+ },
+ {
+  "id": "quixote-1605",
+  "lane": "literature",
+  "year": 1605,
+  "title": "<em>Don Quixote</em>",
+  "text": "Cervantes publishes Part I in Madrid; Part II follows in 1615.[[loc-quixote,wiki-quixote]]",
+  "img": "quixote-title-1605",
+  "alt": "Title page of the first edition of Don Quixote, 1605",
+  "bridge": false
+ },
+ {
+  "id": "tempest-1611",
+  "lane": "literature",
+  "year": 1611,
+  "title": "<em>The Tempest</em>",
+  "text": "Shakespeare's late play, probably written in 1610–11, is performed at court on 1 November 1611.[[folger-tempest]]",
+  "img": "mw-tempest-1611",
+  "alt": "First page of The Tempest in Shakespeare's First Folio",
+  "bridge": false
+ },
+ {
+  "id": "kjv-1611",
+  "lane": "literature",
+  "year": 1611,
+  "title": "The King James Bible",
+  "text": "The English Authorised Version is printed.[[hrc-kjv]]",
+  "img": "kjv-title-1611",
+  "alt": "Title page of the 1611 King James Bible",
+  "bridge": false
+ },
+ {
+  "id": "globe-1613",
+  "lane": "literature",
+  "year": 1613,
+  "title": "The Globe burns",
+  "text": "On 29 June a cannon fired during Shakespeare's <em>Henry VIII</em> sets the thatch alight; the theatre burns down in about an hour.[[globe-1613]]",
+  "img": "globe-hollar",
+  "alt": "Hollar's drawing of the rebuilt Globe playhouse",
+  "bridge": false
+ },
+ {
+  "id": "folio-1623",
+  "lane": "literature",
+  "year": 1623,
+  "title": "The First Folio",
+  "text": "Seven years after Shakespeare's death, his plays are collected in one book.[[folger-folio]]",
+  "img": "first-folio-title",
+  "alt": "Title page of Shakespeare's First Folio with Droeshout's portrait",
+  "bridge": false
+ },
+ {
+  "id": "kepler-1609",
+  "lane": "science",
+  "year": 1609,
+  "title": "<em>Astronomia nova</em>",
+  "text": "Johannes Kepler publishes his first two laws of planetary motion.[[nasa-kepler]]",
+  "img": "kepler-portrait",
+  "y": "18%",
+  "alt": "Portrait of Johannes Kepler, 1620",
+  "bridge": false
+ },
+ {
+  "id": "sidereus-1610",
+  "lane": "science",
+  "year": 1610,
+  "title": "<em>Sidereus nuncius</em>",
+  "text": "Galileo publishes in Venice, on 12 March, what his telescope showed, among it four moons of Jupiter.[[museogalileo-life,hps-starry]]",
+  "img": "sidereus-moon",
+  "alt": "Galileo's drawing of the crescent Moon, 1610",
+  "bridge": true
+ },
+ {
+  "id": "harmonices-1619",
+  "lane": "science",
+  "year": 1619,
+  "title": "<em>Harmonices mundi</em>",
+  "text": "Kepler's third law, and the planets' motions heard as harmonies.[[nasa-kepler,lindahall-kepler]]",
+  "img": "harmonices-mundi-title",
+  "alt": "Title page of Kepler's Harmonices mundi, 1619",
+  "bridge": true
+ },
+ {
+  "id": "harvey-1628",
+  "lane": "science",
+  "year": 1628,
+  "title": "The circulation of the blood",
+  "text": "William Harvey's <em>De motu cordis</em>, printed in Frankfurt, shows the heart pumping the blood around the body.[[caius-harvey]]",
+  "img": "mw-harvey-1628",
+  "alt": "Title page of William Harvey's De motu cordis, Frankfurt, 1628",
+  "bridge": false
+ },
+ {
+  "id": "galileo-1633",
+  "lane": "science",
+  "year": 1633,
+  "title": "Galileo's trial",
+  "text": "After his <em>Dialogue</em> on the two world systems (Florence, 1632), Galileo is tried by the Holy Office in 1633.[[museogalileo-life]]",
+  "img": "galileo-sustermans",
+  "alt": "Portrait of Galileo by Justus Sustermans",
+  "bridge": false
+ },
+ {
+  "id": "descartes-1637",
+  "lane": "science",
+  "year": 1637,
+  "title": "<em>Discourse on Method</em>",
+  "text": "René Descartes publishes it in French; his first book, written in 1618, had been a short treatise on music.[[sep-descartes,cambridge-compendium]]",
+  "img": "descartes-hals",
+  "alt": "Portrait of René Descartes after Frans Hals",
+  "bridge": false
+ },
+ {
+  "id": "mw-nuove-1602",
+  "lane": "music",
+  "year": 1602,
+  "title": "<em>Le nuove musiche</em>",
+  "text": "Caccini prints his songs for one voice and a bass line in Florence, \"Amarilli\" among them.[[wiki-amarilli,wiki-nuove]]",
+  "img": "mw-nuove-1602",
+  "alt": "Title page of Caccini's Le nuove musiche, Florence",
+  "hear": "amarilli 1.83-14.72",
+  "hear_label": "hear \"Amarilli\" (1923 record)"
+ },
+ {
+  "id": "mw-sances-1636",
+  "lane": "music",
+  "year": 1636,
+  "title": "Sances's fourth book",
+  "text": "Giovanni Felice Sances prints his fourth book of cantatas and arias in Venice, with a song over a two-bar repeating bass.[[wiki-sances,mutopia-sances]]",
+  "hear": "sances-nonsia 0-12.5",
+  "hear_label": "hear the song (our render)"
+ },
+ {
+  "id": "mw-selva-1641",
+  "lane": "music",
+  "year": 1641,
+  "title": "<em>Selva morale e spirituale</em>",
+  "text": "Monteverdi's great collection of church music is printed in Venice (1640–41).[[wiki-selva,mutopia-etresurrexit]]",
+  "img": "mw-selva-1641",
+  "alt": "Title page of the basso continuo part of Monteverdi's Selva morale e spirituale",
+  "hear": "et-resurrexit 60-66",
+  "hear_label": "hear \"Et resurrexit\" (our render)"
+ }
+],
+ "glossary": [
+  {
+   "term": "Monody",
+   "html": "Music for one solo voice over a bass line, the new style of about 1600; a player usually filled in chords above the bass.[[lumen-continuo,unideb-monody]]"
+  },
+  {
+   "term": "Basso continuo",
+   "html": "The bass line that runs under almost all ensemble music from about 1600 to 1750, with chords filled in by a keyboard or plucked instrument.[[lumen-continuo]]"
+  },
+  {
+   "term": "Figured bass",
+   "html": "A bass line with numbers that show the intervals of the chord to play above each note.[[lumen-continuo,columbia-continuo]]"
+  },
+  {
+   "term": "Recitative",
+   "html": "Singing that follows the rhythm and inflection of speech over a slow-moving bass.[[libre-opera,wiki-recitative]]"
+  },
+  {
+   "term": "Aria",
+   "html": "A song-like piece, as against recitative: in early opera usually in a regular metre, with phrases of similar length.[[libre-opera]]"
+  },
+  {
+   "term": "Ground bass",
+   "html": "A short bass line repeated over and over while the music above it changes.[[wiki-chaconne]]"
+  },
+  {
+   "term": "Ciaccona (chaconne)",
+   "html": "A Spanish dance-song over a short repeating pattern of chords, said to have come from the Americas.[[wiki-chaconne]]"
+  },
+  {
+   "term": "Passacaglia",
+   "html": "A Spanish strummed interlude played between songs, over a repeating pattern of chords; it later became a form of variations over a ground.[[wiki-passacaglia]]"
+  },
+  {
+   "term": "Word painting",
+   "html": "Music that acts out a word: high notes on \"sky\" or \"sun\", a chromatic slide on \"pain\".[[unideb-monody,wiki-wordpainting]]"
+  },
+  {
+   "term": "Seconda pratica",
+   "html": "Monteverdi's name for the new style in which the words may justify dissonances the old rules forbade.[[jscm-siegele,wiki-artusi]]"
+  },
+  {
+   "term": "Toccata",
+   "html": "In <em>L'Orfeo</em> a fanfare for all the instruments before the curtain rises; for Frescobaldi a free keyboard piece.[[jscm-till,hammond-frescobaldi]]"
+  },
+  {
+   "term": "Theorbo",
+   "html": "A large lute with an extended neck and extra open bass strings, a favourite continuo instrument.[[wiki-theorbo]]"
+  },
+  {
+   "term": "Cornett",
+   "html": "A wooden, leather-covered instrument with finger holes, played with the lips; prized for its voice-like tone.[[wiki-cornett,vam-cornett]]"
+  },
+  {
+   "term": "Sackbut",
+   "html": "The early trombone.[[wiki-sackbut]]"
+  },
+  {
+   "term": "Regal",
+   "html": "A small portable organ whose pipes are reeds.[[case-regal]]"
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-euridice",
+   "text": "Wikipedia, \"Euridice (Peri)\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Euridice_(Peri)"
+  },
+  {
+   "id": "lk-peri",
+   "text": "Andrew Lawrence-King, \"Logical Captain: the implications of Peri's preface\" (2015), with a translation of Peri's preface to Euridice (weak: performer's essay).",
+   "url": "https://andrewlawrenceking.com/2015/09/27/logical-captain-the-implications-of-peris-preface/"
+  },
+  {
+   "id": "grove1-peri",
+   "text": "George Grove (ed.), A Dictionary of Music and Musicians (1st ed., 1879-89), \"Peri, Jacopo\", via Wikisource.",
+   "url": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Peri,_Jacopo"
+  },
+  {
+   "id": "wiki-intermedio",
+   "text": "Wikipedia, \"Intermedio\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Intermedio"
+  },
+  {
+   "id": "wiki-peri",
+   "text": "Wikipedia, \"Jacopo Peri\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Jacopo_Peri"
+  },
+  {
+   "id": "unideb-monody",
+   "text": "University of Debrecen, Faculty of Music, \"Vocal genres in Italy at the turn of the 16th and 17th centuries: the birth of the monodic style\".",
+   "url": "https://music.unideb.hu/vocal-genres-italy-turn-16th-and-17th-centuries-birth-monodic-style"
+  },
+  {
+   "id": "wiki-camerata",
+   "text": "Wikipedia, \"Florentine Camerata\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Florentine_Camerata"
+  },
+  {
+   "id": "museogalileo-vincenzo",
+   "text": "Museo Galileo, Florence, \"Vincenzo Galilei\".",
+   "url": "https://brunelleschi.imss.fi.it/itineraries/biography/VincenzoGalilei.html"
+  },
+  {
+   "id": "wiki-nuove",
+   "text": "Wikipedia, \"Le nuove musiche\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Le_nuove_musiche"
+  },
+  {
+   "id": "wiki-amarilli",
+   "text": "Wikipedia, \"Amarilli, mia bella\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Amarilli,_mia_bella"
+  },
+  {
+   "id": "wiki-theorbo",
+   "text": "Wikipedia, \"Theorbo\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Theorbo"
+  },
+  {
+   "id": "lumen-continuo",
+   "text": "Elliott Jones, Music Appreciation: Medieval to Modern (Lumen Learning, open textbook), \"Basso continuo\".",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/basso-continuo-e/"
+  },
+  {
+   "id": "columbia-continuo",
+   "text": "Columbia University, Sonic Glossary, \"Basso continuo\".",
+   "url": "https://ccnmtl.columbia.edu/projects/sonicg/terms/basso_continuo.html"
+  },
+  {
+   "id": "wiki-orfeo",
+   "text": "Wikipedia, \"L'Orfeo\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/L%27Orfeo"
+  },
+  {
+   "id": "wiki-orfeo-items",
+   "text": "Wikipedia, \"List of musical items in Claudio Monteverdi's L'Orfeo\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/List_of_musical_items_in_Claudio_Monteverdi%27s_L%27Orfeo"
+  },
+  {
+   "id": "jscm-till",
+   "text": "Nicholas Till, \"A Free and Knightly Art\", Journal of Seventeenth-Century Music 25/1, with the rubric of the Orfeo toccata.",
+   "url": "https://sscm-jscm.org/jscm-issues/volume-25-no-1/till-a-free-and-knightly-art/"
+  },
+  {
+   "id": "jscm-siegele",
+   "text": "Ulrich Siegele, \"Seconda pratica: counterpoint and politics\", Journal of Seventeenth-Century Music 18/1.",
+   "url": "https://sscm-jscm.org/jscm-issues/volume-18-no-1/seconda-pratica-counterpoint-and-politics/"
+  },
+  {
+   "id": "wiki-artusi",
+   "text": "Wikipedia, \"Giovanni Artusi\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Artusi"
+  },
+  {
+   "id": "wiki-monteverdi",
+   "text": "Wikipedia, \"Claudio Monteverdi\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Claudio_Monteverdi"
+  },
+  {
+   "id": "wiki-vespers",
+   "text": "Wikipedia, \"Vespro della Beata Vergine\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Vespro_della_Beata_Vergine"
+  },
+  {
+   "id": "wiki-cornett",
+   "text": "Wikipedia, \"Cornett\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Cornett"
+  },
+  {
+   "id": "vam-cornett",
+   "text": "Victoria and Albert Museum, cornett, museum no. O157423.",
+   "url": "https://collections.vam.ac.uk/item/O157423/cornett-unknown/"
+  },
+  {
+   "id": "wiki-sackbut",
+   "text": "Wikipedia, \"Sackbut\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Sackbut"
+  },
+  {
+   "id": "wiki-frescobaldi",
+   "text": "Wikipedia, \"Girolamo Frescobaldi\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Girolamo_Frescobaldi"
+  },
+  {
+   "id": "hammond-frescobaldi",
+   "text": "Frederick Hammond, \"The performance of Frescobaldi's keyboard music\", girolamofrescobaldi.com (quotes the preface of the 1615/1616 toccatas).",
+   "url": "https://girolamofrescobaldi.com/19-the-performance-of-frescobaldis-keyboard-music/"
+  },
+  {
+   "id": "wiki-sancassiano",
+   "text": "Wikipedia, \"Teatro San Cassiano\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Teatro_San_Cassiano"
+  },
+  {
+   "id": "wiki-chaconne",
+   "text": "Wikipedia, \"Chaconne\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Chaconne"
+  },
+  {
+   "id": "wiki-passacaglia",
+   "text": "Wikipedia, \"Passacaglia\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Passacaglia"
+  },
+  {
+   "id": "bham-ascima",
+   "text": "University of Birmingham, ASCIMA (Anthologies of Sacred and Secular Italian Music), Monteverdi: Scherzi musicali (Venice, 1632).",
+   "url": "https://www.birmingham.ac.uk/schools/lcahm/departments/music/research/ascima/monteverdi"
+  },
+  {
+   "id": "jackson-ninfa",
+   "text": "Roland Jackson, article on Monteverdi's Lamento della ninfa, Performance Practice Review 14/1 (Claremont).",
+   "url": "https://scholarship.claremont.edu/ppr/vol14/iss1/4"
+  },
+  {
+   "id": "bakers-sances",
+   "text": "Baker's Biographical Dictionary of Musicians, \"Sances, Giovanni Felice\", via Encyclopedia.com.",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/sances-giovanni-felice"
+  },
+  {
+   "id": "wiki-sances",
+   "text": "Wikipedia, \"Giovanni Felice Sances\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Felice_Sances"
+  },
+  {
+   "id": "mutopia-sances",
+   "text": "Mutopia Project no. 1460, Sances, \"Non sia chi mi riprenda\", from Il quarto libro delle cantate et arie a voce sola (Venice, 1636); the score and its words.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1460"
+  },
+  {
+   "id": "mutopia-etresurrexit",
+   "text": "Mutopia Project no. 1774, Monteverdi, \"Et resurrexit\" SV 260, from Selva morale e spirituale; the score and its words.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1774"
+  },
+  {
+   "id": "wiki-selva",
+   "text": "Wikipedia, \"Selva morale e spirituale\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Selva_morale_e_spirituale"
+  },
+  {
+   "id": "wiki-combattimento",
+   "text": "Wikipedia, \"Il combattimento di Tancredi e Clorinda\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Il_combattimento_di_Tancredi_e_Clorinda"
+  },
+  {
+   "id": "libre-opera",
+   "text": "Clark et al., Understanding Music: Past and Present (LibreTexts, open textbook), \"Birth of opera\".",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Appreciation/Understanding_Music_-_Past_and_Present_(Clark_et_al.)/04%3A_Music_of_the_Baroque_Period/4.03%3A_Birth_of_Opera"
+  },
+  {
+   "id": "wiki-recitative",
+   "text": "Wikipedia, \"Recitative\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Recitative"
+  },
+  {
+   "id": "wiki-wordpainting",
+   "text": "Wikipedia, \"Word painting\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Word_painting"
+  },
+  {
+   "id": "wiki-viol",
+   "text": "Wikipedia, \"Viol\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Viol"
+  },
+  {
+   "id": "case-viol",
+   "text": "Case Western Reserve University, Early Music Instrument Database, \"Viola da gamba\".",
+   "url": "https://caslabs.case.edu/medren/?p=48"
+  },
+  {
+   "id": "case-regal",
+   "text": "Case Western Reserve University, Early Music Instrument Database, \"Regal\".",
+   "url": "https://caslabs.case.edu/medren/?p=515"
+  },
+  {
+   "id": "yale-harpsichord",
+   "text": "Yale Collection of Musical Instruments, harpsichord by Bolcioni, Florence, 1631 (compass C/E to f''').",
+   "url": "https://music.yale.edu/browse-collection/harpsichord-48891972"
+  },
+  {
+   "id": "vsl-trombone",
+   "text": "Vienna Symphonic Library Academy, \"Tenor trombone\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/tenor-trombone"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range G3-A7).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "wiki-soprano",
+   "text": "Wikipedia, \"Soprano\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Soprano"
+  },
+  {
+   "id": "wiki-schutz",
+   "text": "Wikipedia, \"Heinrich Schütz\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Sch%C3%BCtz"
+  },
+  {
+   "id": "wiki-syntagma",
+   "text": "Wikipedia, \"Syntagma Musicum\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Syntagma_Musicum"
+  },
+  {
+   "id": "loc-tusemorta",
+   "text": "Library of Congress, National Jukebox, \"Tu se' morta\", Reinald Werrenrath, Victor matrix B-15524, recorded 17 December 1914.",
+   "url": "https://www.loc.gov/item/jukebox-11876/"
+  },
+  {
+   "id": "museogalileo-life",
+   "text": "Museo Galileo, Florence, \"Galileo's life\" (chronology).",
+   "url": "https://www.museogalileo.it/en/galileo/life.html"
+  },
+  {
+   "id": "hps-starry",
+   "text": "University of Cambridge, Department of History and Philosophy of Science, \"Starry Messenger\".",
+   "url": "https://www.sites.hps.cam.ac.uk/starry/galsidnun.html"
+  },
+  {
+   "id": "nasa-kepler",
+   "text": "NASA Science, \"Orbits and Kepler's Laws\".",
+   "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws"
+  },
+  {
+   "id": "lindahall-kepler",
+   "text": "Linda Hall Library, Scientist of the Day, \"Paul Hindemith\" (on Kepler's Harmonices mundi).",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/paul-hindemith/"
+  },
+  {
+   "id": "borghese-apollo",
+   "text": "Galleria Borghese, \"Apollo and Daphne\" (Gian Lorenzo Bernini, 1622-1625).",
+   "url": "https://www.collezionegalleriaborghese.it/en/opere/apollo-and-daphne"
+  },
+  {
+   "id": "lumen-caravaggio",
+   "text": "Beth Harris and Steven Zucker, \"Caravaggio's Calling of St. Matthew\", Art History II (Lumen Learning, from Smarthistory).",
+   "url": "https://courses.lumenlearning.com/suny-arthistory2/chapter/caravaggios-calling-of-st-matthew/"
+  },
+  {
+   "id": "balat-rubens",
+   "text": "KIK-IRPA (Royal Institute for Cultural Heritage), BALaT, Rubens, \"Kruisoprichting\", Cathedral of Our Lady, Antwerp.",
+   "url": "https://balat.kikirpa.be/en/object/24/"
+  },
+  {
+   "id": "uffizi-judith",
+   "text": "Uffizi Galleries, \"Judith Beheading Holofernes\".",
+   "url": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes"
+  },
+  {
+   "id": "eh-apsley",
+   "text": "English Heritage, \"Curators' Collections: Apsley House\".",
+   "url": "https://www.english-heritage.org.uk/learn/teaching-resources/curators-collections/-curators-collections-apsley-house/"
+  },
+  {
+   "id": "nga-honthorst",
+   "text": "National Gallery of Art, Washington, Gerrit van Honthorst, \"The Concert\", 1623.",
+   "url": "https://www.nga.gov/artworks/163184-concert"
+  },
+  {
+   "id": "rijks-nightwatch",
+   "text": "Rijksmuseum, \"The Night Watch\", SK-C-5.",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5"
+  },
+  {
+   "id": "loc-quixote",
+   "text": "Library of Congress, Insights blog, \"Cervantes' Don Quixote: a celebration of the Spanish language\" (2016).",
+   "url": "https://blogs.loc.gov/international-collections/2016/05/cervantes-don-quixote-a-celebration-of-the-spanish-language/"
+  },
+  {
+   "id": "wiki-quixote",
+   "text": "Wikipedia, \"Don Quixote\" (weak).",
+   "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+   "id": "folger-tempest",
+   "text": "Folgerpedia (Folger Shakespeare Library), \"The Tempest\".",
+   "url": "https://folgerpedia.folger.edu/The_Tempest"
+  },
+  {
+   "id": "hrc-kjv",
+   "text": "Harry Ransom Center, University of Texas, \"The King James Bible: Its History and Influence\".",
+   "url": "https://www.hrc.utexas.edu/exhibitions/2012/king-james-bible/"
+  },
+  {
+   "id": "globe-1613",
+   "text": "Shakespeare's Globe, \"The Globe\".",
+   "url": "https://www.shakespearesglobe.com/discover/shakespeares-world/the-globe/"
+  },
+  {
+   "id": "folger-folio",
+   "text": "Folger Shakespeare Library, \"First Folio\".",
+   "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"
+  },
+  {
+   "id": "caius-harvey",
+   "text": "Gonville and Caius College, Cambridge, \"De motu cordis, 1628\".",
+   "url": "https://www.cai.cam.ac.uk/discover/library/online-exhibitions/out-cradle-print/de-motu-cordis-1628"
+  },
+  {
+   "id": "sep-descartes",
+   "text": "Stanford Encyclopedia of Philosophy, \"René Descartes\".",
+   "url": "https://plato.stanford.edu/entries/descartes/"
+  },
+  {
+   "id": "cambridge-compendium",
+   "text": "F. de Buzon, \"Compendium of Music\", in The Cambridge Descartes Lexicon.",
+   "url": "https://www.cambridge.org/core/books/cambridge-descartes-lexicon/compendium-of-music/BA53FEEB4B74501A5F317D06A94AEEE6"
+  },
+  {
+   "id": "imslp-mersenne",
+   "text": "IMSLP, \"Harmonie universelle (Mersenne, Marin)\" (Paris, 1636-37).",
+   "url": "https://imslp.org/wiki/Harmonie_universelle_(Mersenne,_Marin)"
+  },
+  {
+   "id": "sep-mersenne",
+   "text": "Stanford Encyclopedia of Philosophy, \"Marin Mersenne\".",
+   "url": "https://plato.stanford.edu/entries/mersenne/"
+  },
+  {
+   "id": "sscm-frescobaldi-1615",
+   "text": "Frescobaldi Thematic Catalogue (Society for Seventeenth-Century Music): <em>Toccate e partite d'intavolatura di cimbalo</em>, Rome: Borboni, 1615.",
+   "url": "https://frescobaldi.sscm-jscm.org/source/?sID=142"
+  },
+  {
+   "id": "imslp-syntagma",
+   "text": "IMSLP, Michael Praetorius, <em>Syntagma musicum</em> (vol. II Wolfenbüttel 1619; <em>Theatrum instrumentorum</em> 1620).",
+   "url": "https://imslp.org/wiki/Syntagma_musicum_(Praetorius,_Michael)"
+  },
+  {
+   "id": "wiki-stile-concitato",
+   "text": "Wikipedia, \"Stile concitato\" (Monteverdi's preface to the eighth book of madrigals, 1638).",
+   "url": "https://en.wikipedia.org/wiki/Stile_concitato"
+  },
+  {
+   "id": "nce-viadana",
+   "text": "New Catholic Encyclopedia (via Encyclopedia.com), \"Viadana, Lodovico da\".",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/viadana-lodovico-da"
+  },
+  {
+   "id": "hanning-opera",
+   "text": "Barbara Russano Hanning, \"Opera Is Born\", in <em>The Cambridge Companion to Seventeenth-Century Opera</em> (Cambridge, 2017).",
+   "url": "https://assets.cambridge.org/97805218/23593/excerpt/9780521823593_excerpt.pdf"
+  },
+  {
+   "id": "solerti-peri",
+   "text": "Angelo Solerti, <em>Le origini del melodramma</em> (Turin, 1903), with Peri's preface to <em>Euridice</em> (1600).",
+   "url": "https://archive.org/stream/leoriginidelmelo00sole/leoriginidelmelo00sole_djvu.txt"
+  },
+  {
+   "id": "jscm-monteverdi",
+   "text": "Journal of Seventeenth-Century Music, \"Claudio Monteverdi: a chronology\".",
+   "url": "https://sscm-jscm.org/jscm-issues/volume-18-no-1/claudio-monteverdi-a-chronology/"
+  },
+  {
+   "id": "frescobaldi-performance",
+   "text": "Girolamo Frescobaldi (girolamofrescobaldi.com), \"The performance of Frescobaldi's keyboard music\".",
+   "url": "https://girolamofrescobaldi.com/19-the-performance-of-frescobaldis-keyboard-music/"
+  }
+ ]
+}

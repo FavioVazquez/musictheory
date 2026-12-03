@@ -1,0 +1,21 @@
+{
+ "source": "rec-hornpipe-usmc",
+ "file": "assets/raw/upload.wikimedia.org/rec-hornpipe-usmc.mp3",
+ "sha256": "0f3536732732afb75092ac5b61865f7552a844fe06459ecca9d6af6596d4d416",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 115.829,
+   "near": 115.82,
+   "step_db": -4.0
+  },
+  {
+   "t": 168.043,
+   "near": 168.04,
+   "step_db": 11.2
+  }
+ ],
+ "events_from": "a blind map from the audio alone (work/blind-maps/hornpipe.json, 2026-11-26), made without chapter.json or MEASURE.md"
+}

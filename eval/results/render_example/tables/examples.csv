@@ -1,0 +1,21 @@
+arm,list,label,rank,sample_id,run,path,cooccurrence_count
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",1,A_00000,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00000.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",2,A_00001,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00001.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",3,A_00002,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00002.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",4,A_00004,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00004.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",5,A_00005,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00005.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",6,A_00006,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00006.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",7,A_00007,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00007.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",8,A_00009,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00009.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",9,A_00010,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00010.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",10,A_00011,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00011.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",1,A_00000,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00000.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",2,A_00001,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00001.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",3,A_00002,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00002.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",4,A_00004,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00004.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",5,A_00005,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00005.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",6,A_00006,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00006.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",7,A_00007,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00007.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",8,A_00009,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00009.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",9,A_00010,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00010.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",10,A_00011,<tmp>/e2e2/test_end_to_end0/run_model,<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00011.abc,0

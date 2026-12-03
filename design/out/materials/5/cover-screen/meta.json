@@ -1,0 +1,22 @@
+{
+ "world": "5",
+ "name": "cover-screen",
+ "file": "wustl/b88454630_0000.jp2",
+ "crop": [
+  1200,
+  1800,
+  512,
+  512
+ ],
+ "size": 512,
+ "kind": "print",
+ "tile": false,
+ "strength": 5,
+ "delattice": true,
+ "sha256_raw": "020539eef744599ddc59cfe27c244ee0056f469e646f25f74291cf6cb010d051",
+ "mean_srgb": [
+  0.4035,
+  0.3005,
+  0.229
+ ]
+}

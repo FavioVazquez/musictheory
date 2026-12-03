@@ -1,0 +1,304 @@
+{
+ "items": {
+  "sampled": 1000,
+  "omr run": 1000,
+  "musicxml exported": 631,
+  "with sheets dropped (A6)": 59,
+  "admitted (>= 1 train movement)": 16,
+  "omr outcome": {
+   "no MusicXML": 369,
+   "musicxml": 631
+  }
+ },
+ "movements": {
+  "exported": 1556,
+  "stage": {
+   "bar-length gate": 1307,
+   "chord symbols in OMR output (chord-symbol screen)": 45,
+   "pass": 20,
+   "fewer than 32 notes (0)": 16,
+   "fewer than 32 notes (7)": 14,
+   "fewer than 32 notes (9)": 11,
+   "fewer than 32 notes (24)": 11,
+   "fewer than 32 notes (1)": 9,
+   "fewer than 32 notes (16)": 9,
+   "fewer than 32 notes (18)": 8,
+   "fewer than 32 notes (14)": 7,
+   "fewer than 32 notes (6)": 7,
+   "fewer than 32 notes (29)": 6,
+   "fewer than 32 notes (28)": 6,
+   "fewer than 32 notes (19)": 6,
+   "fewer than 32 notes (13)": 6,
+   "fewer than 32 notes (22)": 5,
+   "fewer than 32 notes (5)": 5,
+   "fewer than 32 notes (17)": 5,
+   "fewer than 32 notes (8)": 5,
+   "fewer than 32 notes (20)": 4,
+   "fewer than 32 notes (25)": 4,
+   "fewer than 32 notes (27)": 4,
+   "fewer than 32 notes (15)": 4,
+   "fewer than 32 notes (3)": 4,
+   "fewer than 32 notes (26)": 4,
+   "fewer than 32 notes (2)": 4,
+   "fewer than 32 notes (23)": 3,
+   "fewer than 32 notes (4)": 3,
+   "fewer than 32 notes (31)": 3,
+   "fewer than 32 notes (11)": 3,
+   "fewer than 32 notes (12)": 2,
+   "fewer than 32 notes (10)": 2,
+   "fewer than 32 notes (30)": 2,
+   "fewer than 32 notes (21)": 1,
+   "canonical ABC failed": 1
+  },
+  "set": {
+   "excluded": 1536,
+   "train": 20
+  },
+  "experiments_of_train": {
+   "main1909+calib1890": 7,
+   "main1909": 13
+  },
+  "notes_train": 10191
+ },
+ "stage_detail": {
+  "bar-length gate: 0% of 0 bars match the time signature (< 90%)": 615,
+  "chord symbols in OMR output (chord-symbol screen)": 45,
+  "fewer than 32 notes (0)": 16,
+  "fewer than 32 notes (7)": 14,
+  "fewer than 32 notes (9)": 11,
+  "fewer than 32 notes (24)": 11,
+  "fewer than 32 notes (1)": 9,
+  "fewer than 32 notes (16)": 9,
+  "fewer than 32 notes (18)": 8,
+  "fewer than 32 notes (14)": 7,
+  "fewer than 32 notes (6)": 7,
+  "fewer than 32 notes (29)": 6,
+  "fewer than 32 notes (28)": 6,
+  "fewer than 32 notes (19)": 6,
+  "fewer than 32 notes (13)": 6,
+  "fewer than 32 notes (22)": 5,
+  "fewer than 32 notes (5)": 5,
+  "fewer than 32 notes (17)": 5,
+  "fewer than 32 notes (8)": 5,
+  "fewer than 32 notes (20)": 4,
+  "fewer than 32 notes (25)": 4,
+  "fewer than 32 notes (27)": 4,
+  "fewer than 32 notes (15)": 4,
+  "fewer than 32 notes (3)": 4,
+  "fewer than 32 notes (26)": 4,
+  "bar-length gate: 35% of 31 bars match the time signature (< 90%)": 4,
+  "fewer than 32 notes (2)": 4,
+  "bar-length gate: 35% of 72 bars match the time signature (< 90%)": 3,
+  "bar-length gate: 50% of 6 bars match the time signature (< 90%)": 3,
+  "bar-length gate: 41% of 51 bars match the time signature (< 90%)": 3
+ },
+ "by_catalogue": {
+  "imslp-ia": {
+   "sampled": 496,
+   "musicxml": 277,
+   "admitted_items": 12,
+   "movements_train": 16,
+   "notes_train": 9928
+  },
+  "loc": {
+   "sampled": 504,
+   "musicxml": 354,
+   "admitted_items": 4,
+   "movements_train": 4,
+   "notes_train": 263
+  }
+ },
+ "by_stratum": {
+  "1750-1829": {
+   "sampled": 111,
+   "musicxml": 47,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 115
+  },
+  "1830s": {
+   "sampled": 111,
+   "musicxml": 75,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 356
+  },
+  "1840s": {
+   "sampled": 111,
+   "musicxml": 76,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 68
+  },
+  "1850s": {
+   "sampled": 111,
+   "musicxml": 73,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 46
+  },
+  "1860s": {
+   "sampled": 111,
+   "musicxml": 59,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 212
+  },
+  "1870s": {
+   "sampled": 111,
+   "musicxml": 71,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "1880s": {
+   "sampled": 111,
+   "musicxml": 80,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 2696
+  },
+  "1890s": {
+   "sampled": 111,
+   "musicxml": 69,
+   "admitted_items": 5,
+   "movements_train": 5,
+   "notes_train": 2329
+  },
+  "1900s": {
+   "sampled": 112,
+   "musicxml": 81,
+   "admitted_items": 5,
+   "movements_train": 9,
+   "notes_train": 4369
+  }
+ },
+ "by_catalogue_stratum": {
+  "imslp-ia 1750-1829": {
+   "sampled": 55,
+   "musicxml": 10,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "imslp-ia 1830s": {
+   "sampled": 55,
+   "musicxml": 32,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 356
+  },
+  "imslp-ia 1840s": {
+   "sampled": 55,
+   "musicxml": 32,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "imslp-ia 1850s": {
+   "sampled": 55,
+   "musicxml": 29,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "imslp-ia 1860s": {
+   "sampled": 55,
+   "musicxml": 26,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 212
+  },
+  "imslp-ia 1870s": {
+   "sampled": 55,
+   "musicxml": 32,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "imslp-ia 1880s": {
+   "sampled": 55,
+   "musicxml": 37,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 2696
+  },
+  "imslp-ia 1890s": {
+   "sampled": 55,
+   "musicxml": 33,
+   "admitted_items": 4,
+   "movements_train": 4,
+   "notes_train": 2295
+  },
+  "imslp-ia 1900s": {
+   "sampled": 56,
+   "musicxml": 46,
+   "admitted_items": 5,
+   "movements_train": 9,
+   "notes_train": 4369
+  },
+  "loc 1750-1829": {
+   "sampled": 56,
+   "musicxml": 37,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 115
+  },
+  "loc 1830s": {
+   "sampled": 56,
+   "musicxml": 43,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "loc 1840s": {
+   "sampled": 56,
+   "musicxml": 44,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 68
+  },
+  "loc 1850s": {
+   "sampled": 56,
+   "musicxml": 44,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 46
+  },
+  "loc 1860s": {
+   "sampled": 56,
+   "musicxml": 33,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "loc 1870s": {
+   "sampled": 56,
+   "musicxml": 39,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "loc 1880s": {
+   "sampled": 56,
+   "musicxml": 43,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  },
+  "loc 1890s": {
+   "sampled": 56,
+   "musicxml": 36,
+   "admitted_items": 1,
+   "movements_train": 1,
+   "notes_train": 34
+  },
+  "loc 1900s": {
+   "sampled": 56,
+   "musicxml": 35,
+   "admitted_items": 0,
+   "movements_train": 0,
+   "notes_train": 0
+  }
+ }
+}

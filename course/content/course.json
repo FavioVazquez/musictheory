@@ -1,0 +1,147 @@
+{
+ "reading": true,
+ "title": "Listen",
+ "subtitle": "A course in hearing music, 1600 to the first jazz age",
+ "chapters": [
+  {
+   "number": 0,
+   "slug": "how-to-listen",
+   "title": "How to listen",
+   "span": "Prelude"
+  },
+  {
+   "number": 1,
+   "slug": "new-music-1600",
+   "title": "The new music: opera, the solo voice and the bass",
+   "span": "1600–1650"
+  },
+  {
+   "number": 2,
+   "slug": "dance-and-the-violin",
+   "title": "Dance, the violin and the major key",
+   "span": "1650–1700"
+  },
+  {
+   "number": 3,
+   "slug": "late-baroque",
+   "title": "The late Baroque: Bach, Handel, Vivaldi",
+   "span": "1700–1750"
+  },
+  {
+   "number": 4,
+   "slug": "classical-style",
+   "title": "The Classical style: Haydn and Mozart",
+   "span": "1750–1800"
+  },
+  {
+   "number": 5,
+   "slug": "beethoven-schubert",
+   "title": "Beethoven, Schubert and the new self",
+   "span": "1800–1830"
+  },
+  {
+   "number": 6,
+   "slug": "romantic-piano-and-song",
+   "title": "Romantic piano and song",
+   "span": "1830–1850"
+  },
+  {
+   "number": 7,
+   "slug": "opera-orchestra-nations",
+   "title": "Opera, the orchestra and the nations",
+   "span": "1850–1890"
+  },
+  {
+   "number": 8,
+   "slug": "american-roots",
+   "card_title": "American roots",
+   "title": "American roots: spirituals, minstrelsy, marches and the banjo",
+   "span": "1840–1900"
+  },
+  {
+   "number": 9,
+   "slug": "spanish-tinge",
+   "title": "The Spanish tinge: Latin America and the Caribbean",
+   "span": "1840–1920"
+  },
+  {
+   "number": 10,
+   "slug": "colour-and-the-key",
+   "title": "Colour and the edge of the key",
+   "span": "1888–1913"
+  },
+  {
+   "number": 11,
+   "slug": "ragtime-to-jazz",
+   "title": "From ragtime to jazz",
+   "span": "1895–1917"
+  },
+  {
+   "number": 12,
+   "slug": "blues-and-jazz-age",
+   "title": "The blues and the first jazz age",
+   "span": "1912–1925"
+  },
+  {
+   "number": 13,
+   "slug": "what-came-after",
+   "title": "What came after",
+   "span": "After 1925"
+  }
+ ],
+ "lede": "A free course in hearing music, from the first operas to the first jazz records, one stretch of the line at a time. No account, nothing to install.",
+ "films": {
+  "credits": "https://github.com/FavioVazquez/musictheory/blob/main/assets/films/course-short-credits.txt",
+  "showtime": "https://github.com/FavioVazquez/showtime",
+  "source": "github.com/FavioVazquez/musictheory (Release films)",
+  "licence": "CC BY-SA 4.0",
+  "creator": "musictheory project",
+  "short": {
+   "reading": {
+    "cut": "reading-r2",
+    "file": "work/films/reading-r2/course-short.mp4",
+    "poster": "work/films/reading-r2/course-short.poster.jpg",
+    "vtt": {
+     "en": "work/films/reading-r2/course-short.en.vtt",
+     "es": "work/films/reading-r2/course-short.es.vtt"
+    },
+    "duration": "2:03",
+    "width": 1920,
+    "height": 1080
+   },
+   "plain": {
+    "cut": "x11",
+    "file": "work/films/x11/course-short.mp4",
+    "poster": "work/films/x11/course-short.poster.jpg",
+    "vtt": {
+     "en": "work/films/x11/course-short.en.vtt",
+     "es": "work/films/x11/course-short.es.vtt"
+    },
+    "duration": "2:03",
+    "width": 1920,
+    "height": 1080
+   }
+  },
+  "long": {
+   "reading": {
+    "cut": "reading-r3",
+    "href": "https://github.com/FavioVazquez/musictheory/releases/download/films/course-long.mp4",
+    "poster": "work/films/long/course-long-reading-r3.thumb.jpg",
+    "duration": "10:28",
+    "size": "336 MB"
+   },
+   "plain": {
+    "cut": "x13",
+    "href": "https://github.com/FavioVazquez/musictheory/releases/download/films/course-long.mp4",
+    "poster": "work/films/long/course-long-x13.thumb.jpg",
+    "duration": "9:57",
+    "size": "321 MB"
+   }
+  },
+  "titles": {
+   "short": "Listen: the course in two minutes (narrated short film), site encode of the release master",
+   "long": "Listen: the whole course (narrated long film), thumbnail from the release master"
+  },
+  "date": "2026-11-29"
+ }
+}

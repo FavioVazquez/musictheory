@@ -1,0 +1,9 @@
+[
+ { "name": "w-start", "w": 1440, "h": 900, "steps": [ {"wait": 3500, "shot": "1440"} ] },
+ { "name": "w-early", "w": 1440, "h": 900, "steps": [ {"wait": 2500}, {"wheel": 120, "times": 16, "gap": 40}, {"wait": 1800, "shot": "a"} ] },
+ { "name": "w-1899", "w": 1440, "h": 900, "query": "#at=1899", "steps": [ {"wait": 4500, "shot": "arrive"} ] },
+ { "name": "w-1909", "w": 1440, "h": 900, "query": "#at=1909", "steps": [ {"wait": 4000, "shot": "0"}, {"wheel": 100, "times": 8, "gap": 60}, {"wait": 1200, "shot": "punch"}, {"frames": 16, "every": 120, "scrollBy": 40} ] },
+ { "name": "w-sound", "w": 1440, "h": 900, "query": "#at=1909", "steps": [ {"wait": 4000}, {"click": "#sound", "wait": 4500, "shot": "on"} ] },
+ { "name": "w-after", "w": 1440, "h": 900, "query": "#at=after", "steps": [ {"wait": 3500}, {"wheel": 100, "times": 10, "gap": 60}, {"wait": 1500, "shot": "bar"} ] },
+ { "name": "w-mobile", "w": 390, "h": 844, "dpr": 2, "mobile": true, "query": "#at=1909", "steps": [ {"wait": 4500, "shot": "1909"} ] }
+]

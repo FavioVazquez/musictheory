@@ -1,0 +1,11 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s0
+X:1
+ clef=treble
+K:G
+V:1 clef=treble-8
+V:2 clef=alto
+V:3 clef=treble-8
+V:5 clef=bass
+V:8 clef=bass
+[V:1]z16|[V:2]z16|[V:3]D2 A,2 B,2 B,8|[V:4]G,8 B,,4 B,,2 B,,2|
+[V:1]z8|[V:2]z2 A, B, A, G, E, ^B, C B, C B, A, G, C8 A,2|[V:4]B,,4 F,,2 E,2 F,2 F,4 A,8|

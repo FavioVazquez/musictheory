@@ -1,0 +1,54 @@
+[
+ {
+  "name": "perf-mid-phone",
+  "w": 412,
+  "h": 823,
+  "dpr": 2,
+  "mobile": true,
+  "throttle": {
+   "kbps": 1638,
+   "rtt": 150,
+   "cpu": 4
+  },
+  "steps": [
+   {
+    "wait": 6000,
+    "shot": "6s"
+   }
+  ]
+ },
+ {
+  "name": "perf-mid-phone-moved",
+  "w": 412,
+  "h": 823,
+  "dpr": 2,
+  "mobile": true,
+  "throttle": {
+   "kbps": 1638,
+   "rtt": 150,
+   "cpu": 4
+  },
+  "steps": [
+   {
+    "wait": 6000
+   },
+   {
+    "scroll": 600
+   },
+   {
+    "wait": 9000,
+    "shot": "moved"
+   }
+  ]
+ },
+ {
+  "name": "perf-desktop",
+  "w": 1440,
+  "h": 900,
+  "steps": [
+   {
+    "wait": 3000
+   }
+  ]
+ }
+]

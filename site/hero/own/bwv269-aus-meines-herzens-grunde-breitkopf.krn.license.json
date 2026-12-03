@@ -1,0 +1,12 @@
+{
+ "id": "bwv269-aus-meines-herzens-grunde-breitkopf.krn",
+ "title": "Aus meines Herzens Grunde, BWV 269 (four-part chorale)",
+ "author": "Johann Sebastian Bach (music); typeset by the musictheory project from the 1871 Breitkopf & Härtel print",
+ "source_print": "371 vierstimmige Choralgesänge, ed. Alfred Dörffel, Leipzig: Breitkopf & Härtel, Edition Breitkopf V.A. 10 (first issued 1871), No. 1, p. 1",
+ "source_scan": "Sibley Music Library (University of Rochester) scan, IMSLP SIBLEY1802.26185 (sha1 f0407269de834b1ba0318880c3e867a23f080e0c); the same file: https://archive.org/details/bach-john-sebastian-371-vierstimmige-choral",
+ "license": "CC BY 4.0 (this encoding); the music and the print are public domain",
+ "attribution": "\"Aus meines Herzens Grunde\" (BWV 269), J. S. Bach, typeset by the musictheory project from the 1871 Breitkopf & Härtel edition (ed. Dörffel), CC BY 4.0.",
+ "attribution_required": true,
+ "checked_against": "the corpus encoding DDMAL Flexible_harmonic_chorale_annotations Chorales_Bach_001.krn, read only: every pitch of all four voices agrees (62, 77, 81, 80 notes); the print ends on half notes where the corpus has dotted halves",
+ "used_by": "public/data/line/6.json (the line's chorale; atlas point 0 keeps its place in the sky)"
+}

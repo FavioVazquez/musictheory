@@ -1,0 +1,254 @@
+{
+ "id": "reading-2-note-names",
+ "number": "R2",
+ "page": {
+  "title": "Names for the notes: <em>treble and bass clef</em>",
+  "kicker": "Reading music · Lesson 2",
+  "description": "Learn the seven note names, find them on a piano, and read them in the treble and bass clefs, with Beethoven's Ode to Joy and Bach's Prelude in C.",
+  "promise": "Name the notes on a treble or bass staff, find middle C on its ledger line, and find each note on a piano."
+ },
+ "tracks": [
+  {
+   "id": "ode",
+   "source": "score-reading-ode-theme",
+   "title": "“Ode to Joy” theme, from Symphony No. 9, finale (melody, set in C major)",
+   "performer": "Score played by computer",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1824",
+   "render": "work/reading/ode-theme",
+   "render_pending": true,
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "lede": "The tune as the cellos and double basses play it alone in its first full statement, in the finale of Beethoven's Ninth Symphony, first performed in 1824. Beethoven wrote it in D major; it is set here in C so that every note is a white key.[[wiki-ninth,schott-1826]]",
+   "rec": "Score played by computer (General MIDI piano): our setting of the theme's first 16 bars, melody only, moved from D major to C major and written in the treble clef, from the first edition of the full score (Mainz: Schott, 1826).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Bars 1–4: the tune",
+     "t0": 0.0,
+     "t1": 6.0
+    },
+    {
+     "k": "A",
+     "label": "Bars 5–8: the tune again, ending on middle C",
+     "t0": 6.0,
+     "t1": 12.0
+    },
+    {
+     "k": "B",
+     "label": "Bars 9–12: something new",
+     "t0": 12.0,
+     "t1": 18.0
+    },
+    {
+     "k": "A",
+     "label": "Bars 13–16: the tune returns",
+     "t0": 18.0,
+     "t1": 24.0
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Bar 1: E, F, G",
+     "text": "The tune starts on E, on the bottom line, and steps up to G, the line the treble clef curls around."
+    },
+    {
+     "t": 3.0,
+     "title": "Bar 3: middle C",
+     "text": "The long note is middle C, on one ledger line below the staff."
+    },
+    {
+     "t": 10.5,
+     "title": "Bar 8: home on middle C",
+     "text": "The second phrase comes down to middle C to finish."
+    },
+    {
+     "t": 12.0,
+     "title": "Bar 9: something new",
+     "text": "A long D just under the staff, then pairs of quicker notes in bars 10 and 11."
+    },
+    {
+     "t": 16.5,
+     "title": "Bar 12: the lowest note",
+     "text": "The tune leaps down to the G below middle C, under two ledger lines, then up to E. That E is joined to bar 13, so the last phrase comes in a beat early.[[schott-1826]]"
+    },
+    {
+     "t": 21.0,
+     "title": "Bar 15: middle C again",
+     "text": "The last phrase ends as the second one did, on a long middle C in bar 16."
+    }
+   ]
+  },
+  {
+   "id": "bwv846",
+   "source": "rec-ishizaka-wtc1-p1",
+   "title": "Prelude in C major, BWV 846",
+   "performer": "Kimiko Ishizaka (piano)",
+   "year": "2014",
+   "composer": "Johann Sebastian Bach",
+   "composed": "1722",
+   "start": 0.0,
+   "end": null,
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "lede": "The first prelude of Bach's The Well-Tempered Clavier, Book I (1722). In its first four bars the left hand plays around middle C, so on its bass-clef staff the notes sit above the top line, most of them on ledger lines.[[wiki-bwv846,mutopia-bwv846]]",
+   "rec": "Kimiko Ishizaka, piano, recorded in 2014, released in 2015 as the Open Well-Tempered Clavier under CC0 1.0 (public domain dedication), via Wikimedia Commons.",
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Look at the lower staff, in the bass clef: the left hand's notes sit above its top line, on short ledger lines. The lowest of them, on the first ledger line, is middle C.[[mutopia-bwv846]]"
+    },
+    {
+     "t": 1.451,
+     "title": "Bar 1: middle C in the bass clef",
+     "text": "The left hand's low note is middle C, on one ledger line above the bass staff, with E above it on the second ledger line.[[mutopia-bwv846]]"
+    },
+    {
+     "t": 5.747,
+     "title": "Bar 2: the same C",
+     "text": "The low note stays on middle C; the note above it is now D, sitting on top of the first ledger line.[[mutopia-bwv846]]"
+    },
+    {
+     "t": 9.979,
+     "title": "Bar 3: one step lower",
+     "text": "The low note moves down a step to B, just above the top line of the bass staff. D stays above it.[[mutopia-bwv846]]"
+    },
+    {
+     "t": 14.298,
+     "title": "Bar 4: back to C",
+     "text": "Middle C again, with E above it, as in bar 1.[[mutopia-bwv846]]"
+    },
+    {
+     "t": 53.0,
+     "title": "Bar 13: the F line",
+     "text": "The left hand has come down to the bass clef's own line: F, on the line that runs between the clef's two dots, with A held on the top line.[[mutopia-bwv846]]"
+    }
+   ],
+   "score": {
+    "svg": "work/how-to-listen/bwv846/index/score.svg",
+    "sync": "work/how-to-listen/bwv846/sync.json",
+    "source": "score-bwv846-mutopia",
+    "label": "Bach's score (from the Mutopia Project's public-domain edition, engraved for this course), synced to Kimiko Ishizaka's recording note by note.",
+    "keys": [
+     [
+      0,
+      "C",
+      "major"
+     ]
+    ]
+   }
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "Why the clefs look as they do",
+   "block": "deeper-clefs"
+  },
+  {
+   "title": "Beethoven's own page",
+   "block": "deeper-beethoven"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "note name",
+   "html": "The letter, A to G, that names a note; after G the letters start again at A, one step higher."
+  },
+  {
+   "term": "clef",
+   "html": "A sign at the start of a staff that gives one line its note name, and with it every other line and space."
+  },
+  {
+   "term": "treble clef",
+   "html": "The clef that curls around the second line from the bottom and makes that line G, the G above middle C."
+  },
+  {
+   "term": "middle C",
+   "html": "The C nearest the middle of the piano keyboard, written on one ledger line below the treble staff or above the bass staff."
+  },
+  {
+   "term": "ledger line",
+   "html": "A short extra line above or below the staff, for a note that does not fit on it."
+  },
+  {
+   "term": "bass clef",
+   "html": "The clef whose two dots sit either side of the fourth line from the bottom and make that line F, the F below middle C."
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-ninth",
+   "text": "\"Symphony No. 9 (Beethoven)\", Wikipedia (premiere in Vienna, 7 May 1824; the finale's form table: Allegro assai, D major, 4/4, at bar 92; the theme first played by the cellos and double basses).",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
+  },
+  {
+   "id": "schott-1826",
+   "text": "Beethoven, Sinfonie mit Schluss-Chor, Op. 125, first edition of the full score (Mainz: B. Schott's Söhne, [1826], plate 2322), pp. 101–102; scan on Wikimedia Commons (public domain), also IMSLP #46254.",
+   "url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Symphonie_Nr.9,_Partiturerstausgabe_1826.pdf"
+  },
+  {
+   "id": "wiki-clef",
+   "text": "\"Clef\", Wikipedia (the letters F, C and G as the first clefs, later stylised; the G clef's curl on G4, the F clef's dots around F3, the C clef on middle C, the alto clef for violas).",
+   "url": "https://en.wikipedia.org/wiki/Clef"
+  },
+  {
+   "id": "wiki-solfege",
+   "text": "\"Solfège\", Wikipedia (do, re, mi, fa, sol, la, si as the ordinary note names in the major Romance and Slavic languages; letter names in Germanic countries).",
+   "url": "https://en.wikipedia.org/wiki/Solf%C3%A8ge"
+  },
+  {
+   "id": "wiki-guido",
+   "text": "\"Guido of Arezzo\", Wikipedia (c. 991 – after 1033; taught singers at Arezzo Cathedral; the syllables ut, re, mi, fa, sol, la from the hymn Ut queant laxis; ut renamed do and si added later).",
+   "url": "https://en.wikipedia.org/wiki/Guido_of_Arezzo"
+  },
+  {
+   "id": "wiki-ode",
+   "text": "\"Ode to Joy\", Wikipedia (Schiller's poem \"An die Freude\", written in the summer of 1785).",
+   "url": "https://en.wikipedia.org/wiki/Ode_to_Joy"
+  },
+  {
+   "id": "wiki-c-note",
+   "text": "\"C (musical note)\", Wikipedia (middle C, the fourth C key from the left on a standard 88-key piano keyboard, is C4).",
+   "url": "https://en.wikipedia.org/wiki/C_(musical_note)"
+  },
+  {
+   "id": "wiki-ledger",
+   "text": "\"Ledger line\", Wikipedia (a short line above or below the staff, for pitches outside its lines and spaces).",
+   "url": "https://en.wikipedia.org/wiki/Ledger_line"
+  },
+  {
+   "id": "wiki-spn",
+   "text": "\"Scientific pitch notation\", Wikipedia (middle C is C4; the octave number goes up by one from B to C).",
+   "url": "https://en.wikipedia.org/wiki/Scientific_pitch_notation"
+  },
+  {
+   "id": "wiki-bwv846",
+   "text": "\"Prelude and Fugue in C major, BWV 846\", Wikipedia (Book I autograph 1722).",
+   "url": "https://en.wikipedia.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846"
+  },
+  {
+   "id": "hugill-owtc",
+   "text": "Review of Kimiko Ishizaka's Well-Tempered Clavier, Book 1, Planet Hugill (blog), March 2015 (\"Recorded at Teldex Studio in Berlin, Germany, July 2014\").",
+   "url": "https://www.planethugill.com/2015/03/book-1-of-bachs-48-from-kimiko-ishizaka.html"
+  },
+  {
+   "id": "owtc-press",
+   "text": "\"Kimiko Ishizaka releases Open Well-Tempered Clavier\", press release, Cologne, 19 March 2015 (Creative Commons Zero; recorded at Teldex Studio, Berlin).",
+   "url": "https://welltemperedclavier.org/kimiko-ishizaka-releases-open-well-tempered-clavier"
+  },
+  {
+   "id": "mutopia-bwv846",
+   "text": "J. S. Bach, Das Wohltemperierte Clavier I, Praeludium I, BWV 846, Mutopia Project no. 5 (public-domain engraving: the notes and clefs of bars 1–4 and 13).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "reading-1-the-staff",
+ "number": "R1",
+ "page": {
+  "title": "Higher is higher: <em>the staff</em>",
+  "kicker": "Reading music · Lesson 1",
+  "description": "The staff, up close: the five lines of the staff, higher and lower, steps and leaps, and bars, on the theme of Mozart's variations on the tune known as Twinkle, Twinkle.",
+  "promise": "Follow a tune on the staff: tell where a note sits, which way the tune moves, a step from a leap, and where each bar begins."
+ },
+ "tracks": [
+  {
+   "id": "k265",
+   "render": "work/reading/k265-theme",
+   "render_pending": true,
+   "source": "score-k265-theme",
+   "title": "Ah, vous dirai-je, Maman: theme of the 12 Variations, K. 265",
+   "performer": "Score played by computer",
+   "year": "",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1781–82",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "The theme of Mozart's twelve variations on a song known in France as \"Ah, vous dirai-je, maman\", the tune many people know as \"Twinkle, Twinkle, Little Star\". He wrote them in 1781 or 1782, probably in Vienna;[[henle-hn165,nma-ba4779]] Christoph Torricella printed them in Vienna in 1785.[[henle-hn165]]",
+   "rec": "Score played by computer: our setting of the theme (24 bars, both repeats played) from the Peters edition, Leipzig, plate 6695, checked against a manuscript copy in the Bibliothèque nationale de France; General MIDI piano.",
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "It jumps up: two notes in the third space, then in bar 2 a leap to just above the top line.",
+     "ask": "After the first two notes, does the tune jump up or step down?"
+    },
+    {
+     "t": 1.304,
+     "title": "The leap",
+     "text": "Two notes in the third space, then in bar 2 a leap to just above the top line, over the fourth line, the top space and the top line."
+    },
+    {
+     "t": 2.609,
+     "title": "A step up, a step down",
+     "text": "Bar 3 climbs one step higher, onto a short line above the staff; bar 4 steps back down to just above the top line."
+    },
+    {
+     "t": 5.217,
+     "title": "Walking down",
+     "text": "Bars 5, 6 and 7 come down one step a bar: top line, top space, fourth line. Bar 8 rests on one long note in the third space, where bar 1 began."
+    },
+    {
+     "t": 9.13,
+     "title": "Play it again",
+     "text": "The thick bar line with dots after bar 8 sends the music back: bars 1 to 8 are played a second time."
+    },
+    {
+     "t": 20.87,
+     "title": "A new part, high up",
+     "text": "Bar 9 starts just above the top line and steps down one notch a bar to bar 12. Bars 13 to 16 do it again, with a different ending in bars 15 and 16."
+    },
+    {
+     "t": 31.304,
+     "title": "Bar 1 again",
+     "text": "Bars 17 to 24 are bars 1 to 8, note for note: the same dots on the same lines and spaces. Then bars 9 to 24 are played a second time, and the theme ends on the long note of bar 24."
+    }
+   ]
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "The theme in note names",
+   "block": "deeper-letters"
+  },
+  {
+   "title": "Which notes this score follows",
+   "block": "deeper-edition"
+  },
+  {
+   "title": "Counting the size of a move",
+   "block": "deeper-intervals"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Pitch",
+   "html": "How high or low a note sounds."
+  },
+  {
+   "term": "Staff",
+   "html": "The five lines, with the four spaces between them, on which notes are written: the higher a note sits on the staff, the higher its pitch."
+  },
+  {
+   "term": "Step",
+   "html": "A move to the next note up or down on the staff: from a line to the very next space above or below it, or from a space to the very next line."
+  },
+  {
+   "term": "Leap",
+   "html": "A move that jumps over one or more lines or spaces: anything bigger than a step."
+  },
+  {
+   "term": "Bar line",
+   "html": "A vertical line across the staff that divides the music into bars."
+  },
+  {
+   "term": "Bar",
+   "html": "The stretch of music from one bar line to the next (the first bar starts after the signs at the beginning). In most pieces every bar holds the same number of beats; also called a measure."
+  }
+ ],
+ "sources": [
+  {
+   "id": "henle-hn165",
+   "text": "Ulrich Konrad, preface to W. A. Mozart, <em>12 Variations on \"Ah, vous dirai-je, Maman\" K. 265 (300e)</em>, G. Henle Verlag, HN 165 (Würzburg, autumn 2005): the tune traced to the 1760s; the French words; Jane Taylor's \"Twinkle, twinkle, little star\"; composed 1781/82 (Köchel's 1776 and Einstein's 1778 datings superseded); first edition Vienna, Christoph Torricella, 1785, titled \"Airs variés pour le Clavecin, ou Forte Piano\", no plate number, two incomplete copies known; Artaria's reprint of 1787 the first titled \"Ah! vous dirai-je Maman\"; the autograph's fragments.",
+   "url": "https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf"
+  },
+  {
+   "id": "nma-ba4779",
+   "text": "Kurt von Fischer, preface to W. A. Mozart, \"Ah, vous dirai-je Maman\" KV 265 (300e), urtext of the Neue Mozart-Ausgabe IX/26 (Bärenreiter BA 4779, 1961).",
+   "url": "https://www.barenreiter.co.uk/prefaces/9790006456352_Innenansicht.pdf"
+  },
+  {
+   "id": "imslp-k265",
+   "text": "IMSLP, \"12 Variations on 'Ah, vous dirai-je maman', K.265/300e (Mozart, Wolfgang Amadeus)\": first publication 1785; composition 1780–82?; the editions listed, among them C. F. Peters, Leipzig, plate 6695 (#40557).",
+   "url": "https://imslp.org/wiki/12_Variations_on_'Ah,_vous_dirai-je_maman',_K.265/300e_(Mozart,_Wolfgang_Amadeus)"
+  },
+  {
+   "id": "peters-6695",
+   "text": "W. A. Mozart, <em>Variationen für Pianoforte solo</em>, No. 3, \"Ah! Vous dirai-je, Maman\" (p. 24: Tema), ed. Louis Köhler and Adolf Ruthardt, Leipzig: C. F. Peters, n.d., plate 6695 (public domain; IMSLP #40557, read from the Internet Archive's copy of the IMSLP files). The source of our score.",
+   "url": "https://archive.org/details/imslp-variations-on-ah-vous-dirai-je-maman-k265300e-mozart-wolfgang-amadeus"
+  },
+  {
+   "id": "bnf-copy",
+   "text": "\"À vous dirais-je maman\". 12 Variazioni in C per Cembalo di W. A. Mozart, undated manuscript copy, Bibliothèque nationale de France, Rés. 2345 (Gallica btv1b10861389j; public domain), p. 2, \"Thema\". Our score is checked against it.",
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b10861389j"
+  },
+  {
+   "id": "wiki-interval",
+   "text": "\"Interval (music)\", Wikipedia (the distance between two pitches, named by counting letter names: second, third ... seventh, octave).",
+   "url": "https://en.wikipedia.org/wiki/Interval_(music)"
+  },
+  {
+   "id": "mt21c-intervals",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom (University of Puget Sound), section 5.1, \"Introduction to Intervals\" (odd-numbered intervals are always line to line or space to space; even-numbered ones line to space).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/IntervalsIntroduction.html"
+  }
+ ]
+}

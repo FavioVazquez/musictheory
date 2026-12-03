@@ -1,0 +1,224 @@
+{
+ "_about": "Atlas points whose source encoding has a part at the wrong pitch (director 2026-11-27): the point stays, its score, text and sound are not shown. Rows: studio's harmonic scan (handoff/lanes/studio-qa-4dd6562/itr/itrscan.py: each transposing part's notes against the chord the other parts sound at that moment; listed where another shift fits >= 0.80 and beats the encoded fit by >= 0.25 (>= 24 aligned notes)), plus two rows of data's KI-1 list (data/reports/v2/KNOWN-ISSUES.md, main f2d9b53) that the scan cannot judge or backs below its own bar (director 2026-11-27: the union where one method has strong evidence; rows where data's key-signature call contradicts the scan stay open: Elsner op. 81 Kyrie, Kreith Presto, Moniuszko Jawnuta, and Moniuszko Epilog, whose horns fit 1.00 as encoded). Each row's evidence says which. Not an editorial correction: no note is moved. sha256 pins the raw kern file the measurement read.",
+ "why": "score not shown: a part in the source encoding is at the wrong pitch",
+ "rows": [
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--ii-148--001-003_lessel-franciszek--msza-b-credo",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--ii-148--001-003_lessel-franciszek--msza-b-credo.krn",
+   "sha256": "0a9cd9398985bf35da3eb2edff056077f8fb1c446d7fc2f3ae11c2701df128a3",
+   "parts": [
+    {
+     "part": "Clarino 2do in C",
+     "itr": "*ITrd-3c-5",
+     "aligned_notes": 52,
+     "in_chord_as_encoded": 0.42,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 1.0
+    },
+    {
+     "part": "Clarino 1mo in C",
+     "itr": "*ITrd-3c-5",
+     "aligned_notes": 52,
+     "in_chord_as_encoded": 0.46,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 1.0
+    },
+    {
+     "part": "Corno 2do in C",
+     "itr": "*ITrd4c7",
+     "aligned_notes": 97,
+     "in_chord_as_encoded": 0.35,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 0.87
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1 also: written"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--iii-193--001-002_elsner-jozef--missa-b-op-47-gloria",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--iii-193--001-002_elsner-jozef--missa-b-op-47-gloria.krn",
+   "sha256": "b3e864915f218d419b084fb161e093165c1d3503d3c8f49b4b9148a54c833e88",
+   "parts": [
+    {
+     "part": "Corno Secondo in Es.",
+     "itr": "*ITrd4c7",
+     "aligned_notes": 166,
+     "in_chord_as_encoded": 0.07,
+     "best_shift_down_semitones": 2,
+     "in_chord_at_best_shift": 0.96
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1: sounding"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--iii-214--001-003_engel-jan--symfonia-in-d-mol-allegro",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--iii-214--001-003_engel-jan--symfonia-in-d-mol-allegro.krn",
+   "sha256": "b676929e2e754ea021eff5b6b19af82d46f6507b1f79fc5e67d4e41f1f35cfea",
+   "parts": [
+    {
+     "part": "Cornu 1o in F",
+     "itr": "*ITrd4c7",
+     "aligned_notes": 54,
+     "in_chord_as_encoded": 0.48,
+     "best_shift_down_semitones": 3,
+     "in_chord_at_best_shift": 0.83
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1: sounding"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--iii-446--001-001_maader-ludwik--requiem-in-es-requiem",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--iii-446--001-001_maader-ludwik--requiem-in-es-requiem.krn",
+   "sha256": "bf57d2736be2a52222530de48180ff35bd29bb153ba5105b8bfb191691bedbbd",
+   "parts": [
+    {
+     "part": "Clarinetto ſecondo obligato in Eb.",
+     "itr": "*ITrd-2c-3",
+     "aligned_notes": 351,
+     "in_chord_as_encoded": 0.16,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 0.94
+    },
+    {
+     "part": "Clarinetto primo obligato in Eb.",
+     "itr": "*ITrd-2c-3",
+     "aligned_notes": 358,
+     "in_chord_as_encoded": 0.28,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 0.86
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1 also: written"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--iii-446--001-002_maader-ludwik--requiem-in-es-dies-irae",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--iii-446--001-002_maader-ludwik--requiem-in-es-dies-irae.krn",
+   "sha256": "a1e4df57d5644b8c982362f0a70181f89d7adad372c79608159a4a507d6052a7",
+   "parts": [
+    {
+     "part": "Clarinetto ſecondo obligato in Eb.",
+     "itr": "*ITrd-2c-3",
+     "aligned_notes": 225,
+     "in_chord_as_encoded": 0.16,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 0.9
+    },
+    {
+     "part": "Clarinetto primo obligato in Eb.",
+     "itr": "*ITrd-2c-3",
+     "aligned_notes": 215,
+     "in_chord_as_encoded": 0.27,
+     "best_shift_down_semitones": 5,
+     "in_chord_at_best_shift": 0.86
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1 also: written"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-cz/kern/pl-cz--iii-591--001-003_rygall-ignacy--dum-natus-esset-aria-cape-panis-angelorum",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-cz/kern/pl-cz--iii-591--001-003_rygall-ignacy--dum-natus-esset-aria-cape-panis-angelorum.krn",
+   "sha256": "64f0b3ad7f7a64da53d298b75b8dc1870f1740144f3dda62db31b6a553419b1d",
+   "parts": [
+    {
+     "part": "Cornu 2do in D:",
+     "itr": "*ITrd-1c-2",
+     "aligned_notes": 124,
+     "in_chord_as_encoded": 0.49,
+     "best_shift_down_semitones": 7,
+     "in_chord_at_best_shift": 0.95
+    },
+    {
+     "part": "Cornu Imo in D",
+     "itr": "*ITrd-1c-2",
+     "aligned_notes": 128,
+     "in_chord_as_encoded": 0.37,
+     "best_shift_down_semitones": 7,
+     "in_chord_at_best_shift": 0.94
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1: sounding"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-wtm/kern/pl-wtm--r-1542--001-004_stefani-jozef--msza-in-es-no-3-credo",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-wtm/kern/pl-wtm--r-1542--001-004_stefani-jozef--msza-in-es-no-3-credo.krn",
+   "sha256": "87e690e12c50a0382040e08c7dfaa9b3f3bcfd23fb6fed8f2107603ab6f19070",
+   "parts": [
+    {
+     "part": "[Trombe in B.]",
+     "itr": "*ITrd1c2",
+     "aligned_notes": 103,
+     "in_chord_as_encoded": 0.1,
+     "best_shift_down_semitones": 10,
+     "in_chord_at_best_shift": 0.98
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1 also: written"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-wtm/kern/pl-wtm--r-1681_stefani-jozef--polonez-z-dawnych-lat",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-wtm/kern/pl-wtm--r-1681_stefani-jozef--polonez-z-dawnych-lat.krn",
+   "sha256": "9b002358e995c7dc2a72e630b365c913b251890f98e4d7b4fdfc5a58d6f79b72",
+   "parts": [
+    {
+     "part": "[Corno in G]",
+     "itr": "*ITrd3c5",
+     "aligned_notes": 240,
+     "in_chord_as_encoded": 0.45,
+     "best_shift_down_semitones": 7,
+     "in_chord_at_best_shift": 0.86
+    }
+   ],
+   "evidence": "harmonic (studio itrscan); data KI-1 also: written"
+  },
+  {
+   "id": "musedata__humdrum-bach-brandenburg:kern/bwv1046g",
+   "source": "musedata/humdrum-bach-brandenburg",
+   "source_path": "raw/github/musedata__humdrum-bach-brandenburg/kern/bwv1046g.krn",
+   "sha256": "c1ea910b46054c733b5756fd9b32ca9d94fa9cc18dc257ab01734f48e4663912",
+   "parts": [
+    {
+     "part": "horn (spine 1)",
+     "itr": "*ITrd-4c-7",
+     "aligned_notes": 110,
+     "in_chord_as_encoded": 0.2,
+     "best_shift_down_semitones": null,
+     "in_chord_at_best_shift": null
+    },
+    {
+     "part": "horn (spine 2)",
+     "itr": "*ITrd-4c-7",
+     "aligned_notes": 121,
+     "in_chord_as_encoded": 0.07,
+     "best_shift_down_semitones": null,
+     "in_chord_at_best_shift": null
+    }
+   ],
+   "evidence": "data KI-1: written (key signature: the horn spines carry *k[] in an F-major movement, *k[b-]); studio's harmonic test cannot judge the horns (at most 0.25 of their notes in the chord at any shift)"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--165-a-iv-15--001-001_staromiejski-j--vesperae-de-sanctis-ex-c-domine",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "source_path": "raw/github/pl-wnifc__humdrum-polish-scores/pl-sa/kern/pl-sa--165-a-iv-15--001-001_staromiejski-j--vesperae-de-sanctis-ex-c-domine.krn",
+   "sha256": "1d06426b2d208cd209022bf54f51f6f8bedf5c3cb833a6e010523a742d976ec8",
+   "parts": [
+    {
+     "part": "Violino 2do",
+     "itr": "*ITrd1c2",
+     "aligned_notes": 175,
+     "in_chord_as_encoded": 0.27,
+     "best_shift_down_semitones": 10,
+     "in_chord_at_best_shift": 0.62
+    }
+   ],
+   "evidence": "data KI-1: written (+ITr); studio's harmonic test agrees on Violino 2do (0.27 of its notes in the chord as encoded, 0.62 at encoded + *ITr; Violino 1mo, same *ITr, fits as encoded at 0.92), below the 0.80 the scan lists on its own"
+  }
+ ]
+}

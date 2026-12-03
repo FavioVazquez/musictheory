@@ -1,0 +1,23 @@
+{
+ "world": "5",
+ "name": "cover-paper",
+ "file": "wustl/b89641127_0000.jp2",
+ "crop": [
+  2640,
+  3420,
+  720,
+  720
+ ],
+ "size": 1024,
+ "kind": "paper",
+ "fine": 2.2,
+ "coarse": 36,
+ "strength": 2.5,
+ "delattice": true,
+ "sha256_raw": "6dca3c208dd4c858e58611ad56fd644b542efffdbcfb87546b71abda9c6e654b",
+ "mean_srgb": [
+  0.945,
+  0.8774,
+  0.7454
+ ]
+}

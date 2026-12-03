@@ -1,0 +1,224 @@
+/* The Experiment landing (design spec 3.1, section 6): the night ground, a vermilion double bar as the page's spine.
+   Before the bar everything is star-ink; after it, vermilion (the model's only ink). */
+:root {
+  --ground: oklch(16% 0.025 255); --night-deep: oklch(12.5% 0.022 258); --star: oklch(93% 0.035 85);
+  --ink-2: color-mix(in oklab, var(--star) 84%, var(--ground)); --ink-3: color-mix(in oklab, var(--star) 74%, var(--ground));
+  --hair: color-mix(in oklab, var(--star) 26%, transparent);
+  --after: oklch(70% 0.15 33); --after-2: color-mix(in oklab, var(--after) 80%, var(--ground));
+  --roll: oklch(91% 0.03 85); --roll-ink: oklch(22% 0.02 60); --roll-hole: oklch(20% 0.02 60);
+  --focus: oklch(74% 0.15 264); --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --font: "Newsreader", ui-serif, Georgia, serif; --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --pad: clamp(18px, 3.2vw, 48px); --bar: 64%;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ground); }
+body { margin: 0; background: var(--ground); color: var(--star); font-family: var(--font); font-size: 1.0625rem; line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--hair); }
+a:hover { text-decoration-color: currentColor; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+p, h1, h2, h3 { margin: 0; text-wrap: pretty; }
+.mono { font-family: var(--mono); font-size: .8125rem; letter-spacing: .04em; line-height: 1.5; }
+.k { font-family: var(--mono); font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.k, .wake-head b, .stg-fact dt { text-wrap: balance; }  /* no lone last word in an eyebrow (design, d9b2a59: "FIN") */
+p { text-wrap: pretty; }
+.skip { position: absolute; left: var(--pad); top: -60px; z-index: 60; background: var(--star); color: var(--ground); padding: 8px 14px; }
+.skip:focus { top: 12px; }
+/* chrome */
+.bar { position: relative; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: clamp(14px, 2vw, 26px) var(--pad); }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-size: 1.15rem; font-weight: 560; }
+.mark { width: 28px; height: 20px; } .mark path { stroke: currentColor; stroke-width: 1; fill: none; opacity: .55; } .mark .db { stroke: var(--after); stroke-width: 1.6; opacity: 1; }
+.doors-nav { display: flex; gap: clamp(14px, 2.4vw, 34px); font-size: 1.05rem; }
+.doors-nav a { text-decoration: none; padding: 6px 0; }
+.doors-nav a[aria-current="page"], .doors-nav a:hover { box-shadow: inset 0 -1px 0 currentColor; }
+/* the spine: the double bar, full height through screens 1 to 4 */
+.spine { position: relative; }
+.spine::before, .spine::after { content: ""; position: absolute; top: 0; bottom: 0; left: var(--bar); width: 1.5px; background: var(--after); z-index: 1; pointer-events: none; }
+.spine::after { margin-left: 6px; width: 4px; }
+.row { display: grid; grid-template-columns: minmax(0, var(--bar)) 1fr; }
+.row > .l { padding: 0 calc(var(--pad) + 8px) 0 var(--pad); min-width: 0; }
+.row > .r { padding: 0 var(--pad) 0 calc(var(--pad) + 14px); min-width: 0; color: var(--after); }
+/* 1. the question */
+.s1 { min-height: calc(100svh - 72px); display: grid; grid-template-rows: auto 1fr; }
+.s1 > .spine { display: grid; }
+.q { text-align: center; padding: clamp(24px, 6vh, 64px) var(--pad) clamp(18px, 4vh, 40px); }
+.q h1 { font-weight: 380; font-variation-settings: "opsz" 72; font-size: clamp(2.2rem, 3.6vw + .8rem, 4.4rem); line-height: 1.06; letter-spacing: -.018em; max-width: 17ch; margin: 0 auto; view-transition-name: door-experiment; }
+.s1 .row { align-items: stretch; }
+.s1 .l { display: flex; flex-direction: column; }
+.s1 .side { font-style: italic; font-size: 1.15rem; padding-bottom: 10px; }
+.s1 .l .side { text-align: right; color: var(--star); }
+.stars { flex: 1; min-height: 220px; position: relative; }
+.stars canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.axis { display: flex; justify-content: space-between; gap: 18px; padding: 8px 0 52px; color: var(--ink-3); border-top: 1px solid var(--hair); }  /* clears the bottom edge by 24 px or more (spec 3.9 item 10) */
+/* the roll starts on the first screen, under the question (spec 3.12): the model's first notes, already drawn */
+.s1 .r { display: flex; flex-direction: column; }
+.first-cv { display: block; width: 100%; flex: 1; min-height: 200px; }
+.go { display: inline-flex; gap: 10px; align-items: baseline; margin: 6px 0 14px; align-self: flex-start; text-decoration: none; color: var(--after); font-size: 1.35rem; box-shadow: inset 0 -1px 0 currentColor; }
+.go:hover { box-shadow: inset 0 -2px 0 currentColor; }
+/* sections */
+.sec { padding: clamp(56px, 9vh, 110px) 0 0; }
+.sec-head { display: grid; grid-template-columns: 14ch 1fr; gap: 12px 32px; align-items: baseline; margin-bottom: 26px; }
+.sec-head h2 { font-weight: 380; font-variation-settings: "opsz" 60; font-size: clamp(1.9rem, 2.2vw + 1rem, 3rem); line-height: 1.06; letter-spacing: -.015em; }
+.sec-head p { grid-column: 2; color: var(--ink-2); max-width: 46ch; }
+.big { font-family: var(--mono); font-size: clamp(2rem, 3vw, 3rem); letter-spacing: 0; color: var(--star); }
+.hist { width: 100%; height: 190px; display: block; margin-top: 10px; }
+.hist rect { fill: var(--star); } .hist .base { stroke: var(--hair); } .hist text { font-family: var(--mono); font-size: 12px; fill: var(--ink-3); }
+.cents { position: relative; height: 3.2em; margin-top: 6px; color: var(--ink-3); }  /* each century's label under its first bar (QA E1) */
+.cents span { position: absolute; top: 0; white-space: nowrap; }
+.cents span.end { transform: translateX(-100%); text-align: right; }
+.cents b { display: block; color: var(--star); font-weight: 400; }
+/* SM13 (design, 1badd15, 320 px): placed by percent, "1800s" and the right-aligned "1900s" ran together */
+@media (max-width: 420px) { .cents { height: 6.9em; } .cents span.end { top: 3.4em; } }  /* the last label on a second row, still under its bar (E1) */
+/* the right of the line, live (spec 3.9 item 7): the model's notes grow down the right column of screens 2 and 3 */
+.wake { position: relative; }
+.wake > section { position: relative; z-index: 1; }
+.wake-cv { position: absolute; top: 0; bottom: 0; left: calc(var(--bar) + 18px); right: var(--pad); width: calc(100% - var(--bar) - 18px - var(--pad)); height: 100%; pointer-events: none; z-index: 0; }
+.wake-head { padding-top: 8px; max-width: 40ch; }
+.wake-head b { font-family: var(--mono); font-weight: 400; font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; display: block; color: var(--after); }
+.wake-cap { font-size: .9375rem; line-height: 1.5; color: var(--ink-2); margin-top: 6px; }
+.wake-mini { display: none; width: 100%; height: 240px; margin-top: 12px; }
+/* 3. the rules, as a punched roll */
+.rules { margin-top: 10px; }
+.rule { display: grid; grid-template-columns: minmax(0, var(--bar)) 1fr; background: var(--roll); border-top: 1px solid oklch(78% 0.03 80); }
+.rule .paper { background: var(--roll); color: var(--roll-ink); padding: 14px var(--pad) 22px calc(var(--pad) + 14ch + 32px); position: relative; }
+.rule .paper canvas { display: block; width: 100%; height: 30px; margin-bottom: 14px; }
+.rule .paper .n { position: absolute; left: var(--pad); top: 58px; font-family: var(--mono); font-size: .8125rem; color: color-mix(in oklab, var(--roll-ink) 70%, var(--roll)); }
+.rule h3 { font-weight: 400; font-size: 1.5rem; line-height: 1.15; }
+.rule .paper p { margin-top: 6px; max-width: 60ch; color: color-mix(in oklab, var(--roll-ink) 82%, var(--roll)); }
+.rule .how { padding: 46px var(--pad) 18px calc(var(--pad) + 14px); color: var(--roll-ink); }
+.rule .how p { color: color-mix(in oklab, var(--roll-ink) 88%, var(--roll)); max-width: 42ch; }
+.rule .how .k { color: oklch(52% 0.17 33); }
+.rule .how .src { margin-top: 8px; color: color-mix(in oklab, var(--roll-ink) 80%, var(--roll)); }
+.roll-cap { padding: 12px var(--pad) 0 calc(var(--pad) + 14ch + 32px); color: var(--ink-3); max-width: calc(var(--bar) - 20px); }
+/* 4. what the model wrote */
+.ends { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 16px; }
+.ends button { width: 44px; height: 44px; border: 1px solid color-mix(in oklab, var(--star) 55%, transparent); cursor: pointer; background: transparent; color: var(--star); font-family: var(--mono); font-size: .8125rem; border-radius: 50%; box-shadow: none !important; opacity: 1 !important; box-shadow: inset 0 -6px 0 color-mix(in oklab, var(--roll) 80%, black); opacity: .62; }
+.ends button[aria-current="true"] { border: 1.5px solid var(--after); color: var(--after); background: color-mix(in oklab, var(--after) 12%, transparent); }
+.ends button:hover { border-color: var(--star); }
+.ends button:hover { opacity: 1; }
+.step { display: flex; align-items: center; gap: 14px; margin: 4px 0 10px; color: var(--after); }
+.step button { background: none; border: 0; cursor: pointer; color: var(--after); font-size: 1.2rem; padding: 2px 6px; }
+.step button[disabled] { opacity: .6; cursor: default; }  /* readable when disabled (QA minor: 1.8:1) */
+.sroll { width: 100%; height: 150px; display: block; background: var(--roll); }
+.splay { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.ring { display: inline-flex; align-items: center; gap: 10px; background: none; border: 0; padding: 0; cursor: pointer; flex: none; }
+.ring svg { width: 40px; height: 40px; overflow: visible; } .ring circle { fill: none; stroke: currentColor; stroke-width: 1; } .ring .sw { stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.ring[disabled] { opacity: .5; cursor: progress; }
+.time { margin-left: auto; white-space: nowrap; }
+.lab { margin-top: 12px; color: var(--after); font-family: var(--mono) !important; font-size: .8125rem !important; letter-spacing: .04em !important; }
+.prov, .cap { color: var(--ink-2); }
+.cap { margin-top: 6px; font-size: .9375rem; line-height: 1.5; }
+/* the rail notes (spec 3.9 item 9): Newsreader at 15 px, in the vermilion on the dark or star ink, never small vermilion mono */
+.row > .r .mono, .rule .how p:not(.k), .lab, .prov, .cred.m { font-family: var(--font); font-size: .9375rem; letter-spacing: 0; line-height: 1.5; }
+.cred.m { color: var(--ink-2); }
+.rule .how .src { color: color-mix(in oklab, var(--roll-ink) 72%, var(--roll)); }  /* on the roll's paper: dark ink (QA E2: the star ink read 1.4:1 on cream) */
+.wrote-intro { color: var(--ink-2); max-width: 46ch; }
+/* side by side */
+.sbs { padding: clamp(40px, 7vh, 80px) 0 10px; }
+.sbs .cols { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 56px; padding: 0 clamp(16px, 2.2vw, 36px); }
+.sbs .cols::before, .sbs .cols::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 4px); width: 1.5px; background: var(--after); pointer-events: none; }
+.sbs .cols::after { left: calc(50% + 2px); width: 4px; }
+.sbs .cols > div:empty { display: none; }
+.sbs .cols > .h { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; border-top: 1px solid var(--hair); }
+.sbs .cols > .h { padding-top: 8px; color: var(--ink-3); }
+.sbs .cols > .h b { flex: none; display: block; font-family: var(--font); font-size: 1.05rem; letter-spacing: 0; text-transform: none; color: var(--star); font-weight: 400; }
+.col-h { font-style: italic; font-size: 1.1rem; }
+.sbs .cols > * { min-width: 0; }
+.col-h select { width: 100%; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; font: inherit; font-style: normal; font-family: var(--mono); font-size: .8125rem; background: var(--ground); color: var(--star); border: 0; box-shadow: inset 0 -1px 0 var(--hair); max-width: 100%; }
+.col-h.m { color: var(--after); }
+.notation { height: 210px; overflow: hidden; background: var(--roll); position: relative; }  /* height set to whole systems by the page (QA E3) */
+.notation g.system.out, .notation g.staff.out { visibility: hidden; }  /* a system the box cannot show whole is not shown in part */
+.notation.m { background: color-mix(in oklab, var(--roll) 92%, var(--after)); }
+.notation svg { display: block; width: 100%; height: auto; color: var(--roll-ink); fill: var(--roll-ink); }
+.notation g.note.on, .notation g.note.on * { fill: var(--roll-ink) !important; stroke: var(--roll-ink); stroke-width: 26px; }
+.notation .msg, .pr .msg { font-family: var(--mono); font-size: .8rem; padding: 14px; color: color-mix(in oklab, var(--roll-ink) 70%, var(--roll)); }
+.pr { height: 170px; position: relative; background: color-mix(in oklab, var(--ground) 70%, black); cursor: crosshair; }
+.pr canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cred { color: var(--ink-3); margin-top: 6px; }
+.cred.m { color: var(--after-2); }
+/* 5. three ways on */
+.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 40px; padding: clamp(56px, 9vh, 110px) var(--pad) 40px; border-top: 1px solid var(--hair); margin-top: clamp(40px, 7vh, 80px); }
+.ways a { text-decoration: none; display: block; }
+.ways h3 { font-weight: 400; font-size: clamp(1.6rem, 1.6vw + 1rem, 2.3rem); margin: 6px 0 10px; }
+.ways p { color: var(--ink-2); max-width: 34ch; }
+.ways a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.foot { padding: 28px var(--pad) 40px; color: var(--ink-3); border-top: 1px solid var(--hair); display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.foot b { display: block; font-family: var(--font); font-weight: 400; color: var(--star); font-size: 1rem; letter-spacing: 0; margin-bottom: 4px; }
+@media (max-width: 860px) {
+  .licnote { margin-bottom: 28px; }  /* QA SX7: clear of the sample card's rule */
+  :root { --bar: 100%; }
+  .spine::before, .spine::after { display: none; }
+  .row, .rule { grid-template-columns: 1fr; }
+  .row > .r, .rule .how { padding-left: var(--pad); border-left: 4px double var(--after); margin-left: var(--pad); }
+  .rule .paper { padding-left: var(--pad); padding-top: 14px; }
+  .rule .paper .n { position: static; display: block; margin-bottom: 4px; }
+  .roll-cap { padding-left: var(--pad); }
+  .s1 .l .side { text-align: left; }
+  .go { margin-top: 18px; }
+  .wake-cv { display: none; } .wake-mini { display: block; }
+  .sec-head { grid-template-columns: 1fr; } .sec-head p { grid-column: 1; }
+  .sbs .cols { grid-template-columns: 1fr; } .sbs .cols > .h { padding-top: 18px; } .sbs .cols::before, .sbs .cols::after { display: none; }
+  .first-cv { min-height: 160px; max-height: 220px; }
+  .ways, .foot { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } @view-transition { navigation: none; } }
+@view-transition { navigation: auto; }
+
+/* the page's sound control (sound.js): mute and volume in the chrome; M toggles mute */
+.bar-r { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 30px); }
+@media (max-width: 760px) { .bar .brand > span { display: none; } .bar-r { gap: 14px; } }
+.bar-r > .mt-sound { margin-left: calc(24px - clamp(14px, 2.4vw, 30px)); }  /* the sound control: after the doors, 24 px from them in all (the bar gap included; spec 3.4, section 11) */
+@media (max-width: 760px) { .bar-r > .mt-sound { margin-left: 0; gap: 0; } }  /* the phone: beside the doors */
+
+/* ---- where it stands (studio stages.py, site/stages.json): the same three columns as on the showcase and the story,
+   in the night's ink. Complete = a star-ink rule; running = vermilion (the model's ink: it is still writing); queued = dashed. */
+.where .where-b { padding: 0 var(--pad); }
+.stg-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; }
+.stg-item { border-top: 1px solid var(--star); padding-top: 16px; min-width: 0; }
+.stg-running { border-top-color: var(--after); }
+.stg-queued { border-top: 1px dashed var(--ink-3); }
+.stg-top { display: flex; flex-direction: column; gap: 6px; }
+.stg-state { display: inline-flex; align-items: center; gap: 8px; font: 400 .75rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.stg-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--star); flex: none; }
+.stg-running .stg-state { color: var(--after); }
+.stg-running .stg-dot { background: var(--after); animation: stgPulse 2.4s ease-in-out infinite; }
+.stg-queued .stg-dot { background: transparent; box-shadow: inset 0 0 0 1px var(--ink-3); }
+@keyframes stgPulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .stg-running .stg-dot { animation: none; } }
+.stg-name { font-weight: 400; font-variation-settings: "opsz" 36; font-size: clamp(1.6rem, 1.4vw + 1rem, 2.2rem); line-height: 1.1; margin: 0; }
+.stg-status { margin: 12px 0 0; color: var(--star); }
+.stg-p { margin: 10px 0 0; color: var(--ink-2); font-size: .97rem; }
+.stg-facts { margin: 16px 0 0; }
+.stg-fact { padding: 10px 0; border-top: 1px solid var(--hair); }
+.stg-fact dt { font: 400 .72rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.stg-fact dd { margin: 4px 0 0; font-size: .94rem; line-height: 1.5; color: var(--ink-2); }
+.stg-src { white-space: nowrap; }
+.stg-src::after { content: " →"; }
+.stg-note { margin: 28px 0 0; font-size: .94rem; color: var(--ink-3); max-width: 60ch; }
+@media (max-width: 980px) { .stg-list { grid-template-columns: 1fr; gap: 36px; } }
+.stg-now { margin: 12px 0 0; padding: 10px 0 10px 14px; border-left: 1px solid var(--after); font-size: .97rem; line-height: 1.5; color: var(--star); }
+.stg-now time { display: block; font: 400 .72rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--after); margin-bottom: 4px; }
+/* W-WIDTH at 320 (director 2026-11-26: 320-wide phones are real; the doors and the sound control ran 17 px past the
+   edge and the mark touched "Listen"): on the narrowest phones the doors set a step smaller and closer, the mute
+   button keeps its 44 px target */
+@media (max-width: 360px) { .doors-nav { font-size: .94rem; gap: 10px; } .bar-r { gap: 8px; } .bar .brand { margin-right: 10px; } }
+/* design minors (011cbe7): "The sound" broke one word per line at 320 (the row label keeps its words, the note wraps under it); the piece selector cut its name with no "…" at 390 */
+/* the language picker (web/langbar.js; design's picker spec 2026-11-28): "EN · ES" after the doors in the doors' size;
+   under 520 px the bar is [mark] [Menu] ... [the other code] [sound], every target 44 px, the doors in the Menu's sheet */
+.bar-r > .mt-lang-pick, .bar .mt-lang-other, .bar .mt-lang-menu-btn { font-size: 1.05rem; }
+@media (max-width: 760px) { .bar-r > .mt-lang-pick { font-size: .98rem; } }
+@media (max-width: 519px) {
+  .bar .brand { min-width: 44px; min-height: 44px; margin-right: 0; }
+  .bar > .mt-lang-menu { margin-left: 8px; margin-right: auto; }
+  .bar-r { gap: 8px; }
+  .bar .mt-lang-other, .bar .mt-lang-menu-btn { font-size: .98rem; }
+}
+
+/* the theme switch (design's kit, web/theme/mt-theme.css; spec 2026-11-30): the bar's last control, 8 px after the sound
+   control at every width (the bar's gap is clamp(14px, 2.4vw, 30px), 14 px to 760, 8 px to 519) */
+.bar-r > .mt-theme { margin-left: calc(8px - clamp(14px, 2.4vw, 30px)); }
+@media (max-width: 760px) { .bar-r > .mt-theme { margin-left: -6px; } }
+@media (max-width: 519px) { .bar-r > .mt-theme { margin-left: 0; } }
+/* design's page note (theme spec, "The page note"): the switch's description, visually hidden */
+.mt-theme-note{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}

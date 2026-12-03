@@ -1,0 +1,167 @@
+[
+ {
+  "pool": "c1750-A-s0",
+  "origin": "generated",
+  "arm": "A",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s0/ckpt/best.pt",
+  "n_samples": 1987,
+  "n_frozen": 2000,
+  "n_removed": 13,
+  "bytes": 8958235,
+  "manifest": "results/frozen/c1750-A-s0.json"
+ },
+ {
+  "pool": "c1750-A-s1",
+  "origin": "generated",
+  "arm": "A",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/best.pt",
+  "n_samples": 1977,
+  "n_frozen": 2000,
+  "n_removed": 23,
+  "bytes": 9084338,
+  "manifest": "results/frozen/c1750-A-s1.json"
+ },
+ {
+  "pool": "c1750-A-s2",
+  "origin": "generated",
+  "arm": "A",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s2/ckpt/best.pt",
+  "n_samples": 1978,
+  "n_frozen": 2000,
+  "n_removed": 22,
+  "bytes": 10025321,
+  "manifest": "results/frozen/c1750-A-s2.json"
+ },
+ {
+  "pool": "c1750-Csel-s0",
+  "origin": "generated",
+  "arm": "C",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s0/ckpt/best.pt",
+  "n_samples": 1969,
+  "n_frozen": 2000,
+  "n_removed": 31,
+  "bytes": 11249605,
+  "manifest": "results/frozen/c1750-Csel-s0.json"
+ },
+ {
+  "pool": "c1750-Csel-s1",
+  "origin": "generated",
+  "arm": "C",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/best.pt",
+  "n_samples": 1991,
+  "n_frozen": 2000,
+  "n_removed": 9,
+  "bytes": 12936892,
+  "manifest": "results/frozen/c1750-Csel-s1.json"
+ },
+ {
+  "pool": "c1750-Csel-s2",
+  "origin": "generated",
+  "arm": "C",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s2/ckpt/best.pt",
+  "n_samples": 1955,
+  "n_frozen": 2000,
+  "n_removed": 45,
+  "bytes": 13557974,
+  "manifest": "results/frozen/c1750-Csel-s2.json"
+ },
+ {
+  "pool": "c1750-CN-s0",
+  "origin": "generated",
+  "arm": "C-N (exploratory)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s0/ckpt/best.pt",
+  "n_samples": 1976,
+  "n_frozen": 2000,
+  "n_removed": 24,
+  "bytes": 10271245,
+  "manifest": "results/frozen/c1750-CN-s0.json"
+ },
+ {
+  "pool": "c1750-CN-s1",
+  "origin": "generated",
+  "arm": "C-N (exploratory)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/best.pt",
+  "n_samples": 1991,
+  "n_frozen": 2000,
+  "n_removed": 9,
+  "bytes": 11784287,
+  "manifest": "results/frozen/c1750-CN-s1.json"
+ },
+ {
+  "pool": "c1750-CN-s2",
+  "origin": "generated",
+  "arm": "C-N (exploratory)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s2/ckpt/best.pt",
+  "n_samples": 1969,
+  "n_frozen": 2000,
+  "n_removed": 31,
+  "bytes": 11583585,
+  "manifest": "results/frozen/c1750-CN-s2.json"
+ },
+ {
+  "pool": "c1750-ckpt10-s0",
+  "origin": "generated",
+  "arm": "A baseline (10% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s0/ckpt/frac_0.10.pt",
+  "n_samples": 2000,
+  "n_frozen": 2000,
+  "n_removed": 0,
+  "bytes": 6716153,
+  "manifest": "results/frozen/c1750-ckpt10-s0.json"
+ },
+ {
+  "pool": "c1750-ckpt10-s1",
+  "origin": "generated",
+  "arm": "A baseline (10% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/frac_0.10.pt",
+  "n_samples": 2000,
+  "n_frozen": 2000,
+  "n_removed": 0,
+  "bytes": 7271447,
+  "manifest": "results/frozen/c1750-ckpt10-s1.json"
+ },
+ {
+  "pool": "c1750-ckpt10-s2",
+  "origin": "generated",
+  "arm": "A baseline (10% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s2/ckpt/frac_0.10.pt",
+  "n_samples": 1998,
+  "n_frozen": 2000,
+  "n_removed": 2,
+  "bytes": 8982003,
+  "manifest": "results/frozen/c1750-ckpt10-s2.json"
+ },
+ {
+  "pool": "c1750-ckpt30-s0",
+  "origin": "generated",
+  "arm": "A baseline (30% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s0/ckpt/frac_0.30.pt",
+  "n_samples": 1937,
+  "n_frozen": 2000,
+  "n_removed": 63,
+  "bytes": 11137768,
+  "manifest": "results/frozen/c1750-ckpt30-s0.json"
+ },
+ {
+  "pool": "c1750-ckpt30-s1",
+  "origin": "generated",
+  "arm": "A baseline (30% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/frac_0.30.pt",
+  "n_samples": 1998,
+  "n_frozen": 2000,
+  "n_removed": 2,
+  "bytes": 8930456,
+  "manifest": "results/frozen/c1750-ckpt30-s1.json"
+ },
+ {
+  "pool": "c1750-ckpt30-s2",
+  "origin": "generated",
+  "arm": "A baseline (30% checkpoint)",
+  "checkpoint": "runs/c1750main-c1750-v1-c1750-scores-30m-1x-s2/ckpt/frac_0.30.pt",
+  "n_samples": 1965,
+  "n_frozen": 2000,
+  "n_removed": 35,
+  "bytes": 9979119,
+  "manifest": "results/frozen/c1750-ckpt30-s2.json"
+ }
+]

@@ -1,0 +1,91 @@
+{
+ "id": "reading",
+ "page": {
+  "title": "Reading <em>music</em>",
+  "kicker": "Listen · optional companion",
+  "description": "Short, optional lessons that teach you to read the scores in the Listen course, by taking famous pieces by Bach, Mozart and Beethoven apart, ear first.",
+  "promise": "Follow a real piano score as it plays, from the five lines of the staff to the whole of Bach's Prelude in C.",
+  "intro_block": "landing-intro",
+  "why_block": "landing-why"
+ },
+ "lessons": [
+  {
+   "n": 0,
+   "slug": "0-the-page"
+  },
+  {
+   "n": 1,
+   "slug": "1-the-staff"
+  },
+  {
+   "n": 2,
+   "slug": "2-note-names"
+  },
+  {
+   "n": 3,
+   "slug": "3-rhythm"
+  },
+  {
+   "n": 4,
+   "slug": "4-keys"
+  },
+  {
+   "n": 5,
+   "slug": "5-piano-score"
+  },
+  {
+   "n": 6,
+   "slug": "6-the-marks"
+  },
+  {
+   "n": 7,
+   "slug": "7-chopin-waltz"
+  },
+  {
+   "n": 8,
+   "slug": "8-unseen-page"
+  }
+ ],
+ "ship": [
+  "0-the-page",
+  "1-the-staff",
+  "2-note-names",
+  "3-rhythm",
+  "4-keys",
+  "5-piano-score",
+  "6-the-marks",
+  "7-chopin-waltz",
+  "8-unseen-page",
+  "basics"
+ ],
+ "ui": {
+  "kicker": "Reading music · Lesson {n}",
+  "lesson_of": "Lesson {n} of {m}",
+  "lesson_link": "Lesson {n}: {title}",
+  "all_lessons": "All lessons",
+  "lessons_heading": "The lessons",
+  "story_heading": "The lesson",
+  "listen_heading": "The pieces, whole",
+  "listen_intro": "The pieces of this lesson, whole, with the score lit as they play. Tap a note to hear it, or slow the music down.",
+  "think_heading": "Read along",
+  "close_heading": "Now you can read",
+  "deeper_heading": "Deeper",
+  "practice_heading": "Practice",
+  "practice_hear": "Play it",
+  "practice_hear_check": "Now hear it",
+  "basics_line": "Every sign from these lessons is on one page, each with a small example to hear:",
+  "basics_link": "Reading music: the basics",
+  "nav_aria": "The lessons before and after this one",
+  "footer_sources": "Recordings, scores and images are in the public domain or under free licences, each credited on its lesson's page. Every fact in the lessons is checked against its numbered source.",
+  "lesson_zero": "Start here"
+ },
+ "held": [
+  "6-the-marks",
+  "7-chopin-waltz"
+ ],
+ "with_held": {
+  "description": "Short, optional lessons that teach you to read the scores in the Listen course, by taking famous pieces by Bach, Mozart, Beethoven and Chopin apart, ear first.",
+  "promise": "Follow a real piano score as it plays, from the five lines of the staff to the whole of Chopin's Waltz in C-sharp minor, and then read a page you have never seen.",
+  "intro_block": "landing-intro-chopin"
+ }
+}

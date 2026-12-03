@@ -1,0 +1,315 @@
+{
+ "version": "v1.4",
+ "files": {
+  "finalize_report.json": {
+   "bytes": 366,
+   "sha256": "bc702f96b3010462f67685d3149520ca85ad431fde1b872ac8da6a1871e7805e"
+  },
+  "patch_report.json": {
+   "bytes": 25098,
+   "sha256": "6aada9eba756be51d6795f526d2b6d988f611136912366106e3645950ed09702"
+  },
+  "scores_stats.json": {
+   "bytes": 4387,
+   "sha256": "d4c41db01c68aadc3a879e2007f55d69523328898b841b112924ae82421ec510"
+  },
+  "test.jsonl": {
+   "bytes": 3032537,
+   "sha256": "7d673bc6c91d0f3e4400207f6819fd5551ebfc180a61b082ec9fefc06d8a94b8"
+  },
+  "text_docs.parquet": {
+   "bytes": 45793450,
+   "sha256": "6432588ffd393b1e612886cba59f3f163ed57ef711c26450f7c09dd4f8aea35e"
+  },
+  "text_stats.json": {
+   "bytes": 44716,
+   "sha256": "f21338c9ff3bddd928504487af8a6cfbb1599374b47baf54c5aa0f18f1edc623"
+  },
+  "text_train.jsonl": {
+   "bytes": 23989131263,
+   "sha256": "42de94e407846da126619f929afcca65a9d44433456d679d181710a321270e78"
+  },
+  "text_val.jsonl": {
+   "bytes": 131736595,
+   "sha256": "ec93a4e9dfcff33a8f5753fcc02dccd22a0300028096c2c3248aa6f7c830e1c3"
+  },
+  "train.jsonl": {
+   "bytes": 81027605,
+   "sha256": "bdb3640ef637b73b703112ce93dc676bcf8a9151f66b87bf0e2766a16b160648"
+  },
+  "val.jsonl": {
+   "bytes": 2889439,
+   "sha256": "79c0c6f146561dadd74ecb4afd2b5b5a4140aeed50226c39af9a5199b8cb3d18"
+  },
+  "works.parquet": {
+   "bytes": 2263431,
+   "sha256": "771ba89eef7154265b31647f4a21c1b2793e2e6bd7f5da6f4e151b862da08824"
+  },
+  "calib1890/test.jsonl": {
+   "bytes": 2647079,
+   "sha256": "bfe7d768da895c832ff3b2d8c2fe462007e2f5075a309d15691139b8a8d45aec"
+  },
+  "calib1890/text_train.jsonl": {
+   "bytes": 16296427246,
+   "sha256": "3c60f932b95f1a8ec78f9ac64819516edbc5bee1f69b542f9e408f19016693b2"
+  },
+  "calib1890/text_val.jsonl": {
+   "bytes": 82525400,
+   "sha256": "a600140834f0b707cc67438c3dd392e77a97fd29e54434e273220f6c54d6fc7c"
+  },
+  "calib1890/train.jsonl": {
+   "bytes": 73814989,
+   "sha256": "3bb3f3a5f9f1118a64da27af1f0ba919c3f100b31b2d5a7747cf5deb91c6dac8"
+  },
+  "calib1890/val.jsonl": {
+   "bytes": 2598677,
+   "sha256": "dff0fe66bc24fa27a692ee8df3eca7c4916647a910c9064f1b335407960bb602"
+  },
+  "eval_only/reference_post1911.jsonl": {
+   "bytes": 580630,
+   "sha256": "14ae536bdf39fc82c1f34306ca3014780e04d4d46746be109ee0bc6caab12a48"
+  },
+  "audit_logs/date_checks.jsonl": {
+   "bytes": 11555845,
+   "sha256": "7d5100f93cf01a1b55464097eb4008bb96f581b872915f8354d3db6eea0d25e4"
+  },
+  "audit_logs/doc_actions.jsonl": {
+   "bytes": 65050546,
+   "sha256": "98b7ceba86f098cc798437ce43dc919f0da9fd427663cd5b3425f07932f526f9"
+  },
+  "audit_logs/modern_gate.jsonl": {
+   "bytes": 13237735,
+   "sha256": "6770c20517b9ed0014c6e5c96a54aa09256dfe83a0874e63302217947aa7760b"
+  },
+  "audit_logs/removed_spans.jsonl": {
+   "bytes": 1662813,
+   "sha256": "56428bc128190d51ca44543d2bd126a805c9a1a92b4f54633b5d6dbe64376b69"
+  }
+ },
+ "git_head": "330cb240f25bd4924b6b4f23513dcf28d1c3c563",
+ "scores": {
+  "train": {
+   "exp:main1909": {
+    "works": 15044,
+    "notes": 11667069,
+    "abc_chars": 70656627,
+    "est_tokens": 28262650
+   },
+   "exp:calib1890": {
+    "works": 10764,
+    "notes": 10869685,
+    "abc_chars": 66180368,
+    "est_tokens": 26472147
+   },
+   "all": {
+    "works": 15044,
+    "notes": 11667069,
+    "abc_chars": 70656627,
+    "est_tokens": 28262650
+   }
+  },
+  "val": {
+   "exp:main1909": {
+    "works": 691,
+    "notes": 404549,
+    "abc_chars": 2427050,
+    "est_tokens": 970820
+   },
+   "exp:calib1890": {
+    "works": 454,
+    "notes": 376495,
+    "abc_chars": 2286460,
+    "est_tokens": 914584
+   },
+   "all": {
+    "works": 691,
+    "notes": 404549,
+    "abc_chars": 2427050,
+    "est_tokens": 970820
+   }
+  },
+  "test": {
+   "exp:main1909": {
+    "works": 825,
+    "notes": 432000,
+    "abc_chars": 2484906,
+    "est_tokens": 993962
+   },
+   "exp:calib1890": {
+    "works": 585,
+    "notes": 387379,
+    "abc_chars": 2251078,
+    "est_tokens": 900431
+   },
+   "all": {
+    "works": 825,
+    "notes": 432000,
+    "abc_chars": 2484906,
+    "est_tokens": 993962
+   }
+  },
+  "reference_post1911": {
+   "exp:(none)": {
+    "works": 176,
+    "notes": 81047,
+    "abc_chars": 459934,
+    "est_tokens": 183973
+   },
+   "all": {
+    "works": 176,
+    "notes": 81047,
+    "abc_chars": 459934,
+    "est_tokens": 183973
+   }
+  }
+ },
+ "text": {
+  "records": {
+   "ia_music:duplicate": 2,
+   "ia_music:scrubbed_docs": 2,
+   "pg19:scrubbed_docs": 4232,
+   "pg19:duplicate": 20,
+   "loc:scrubbed_docs": 3398,
+   "loc:lccn_1998_1999_rejected": 13,
+   "blbooks:scrubbed_docs": 2,
+   "hmd:duplicate": 2865,
+   "hmd:scrubbed_docs": 3,
+   "train:music_prose": 1680,
+   "train:dropped_docs": 32067,
+   "train:general": 860856,
+   "train:cap_remove_calib1890": 107702,
+   "train:cap_drop": 682060,
+   "val:music_prose": 8,
+   "val:dropped_docs": 165,
+   "val:general": 4209,
+   "val:cap_remove_calib1890": 501,
+   "val:cap_drop": 3426
+  },
+  "est_tokens_chars_div_4": {
+   "train:music_prose": 83455496,
+   "train:general": 5727315246,
+   "val:music_prose": 549614,
+   "val:general": 31417594
+  },
+  "chars": {
+   "train:music_prose:main1909": 333821986,
+   "train:music_prose:calib1890": 147351971,
+   "train:general:main1909": 22909260987,
+   "train:general:calib1890": 15663725169,
+   "val:music_prose:main1909": 2198458,
+   "val:general:main1909": 125670377,
+   "val:general:calib1890": 80114897,
+   "val:music_prose:calib1890": 13189
+  },
+  "base": "v1.1"
+ },
+ "scores_build": {
+  "works_scanned": 30539,
+  "duplicates_removed": 2064,
+  "heldout_train_overlap": {
+   "heldout": 1519,
+   "share_any_4bar_span": 0,
+   "share_nonformulaic_4bar_span": 0,
+   "note": "v1.1 value; v1.4 only removes 3 straddling record(s), so the overlap cannot rise"
+  },
+  "records": {
+   "train": 15044,
+   "train:main1909": 15044,
+   "train:calib1890": 10764,
+   "val": 691,
+   "val:main1909": 691,
+   "val:calib1890": 454,
+   "test": 825,
+   "test:main1909": 825,
+   "test:calib1890": 585,
+   "reference_post1911": 176
+  },
+  "notes": {
+   "train": 11667069,
+   "train:main1909": 11667069,
+   "train:calib1890": 10869685,
+   "val": 404549,
+   "val:main1909": 404549,
+   "val:calib1890": 376495,
+   "test": 432000,
+   "test:main1909": 432000,
+   "test:calib1890": 387379,
+   "reference_post1911": 81047
+  },
+  "set_counts": {
+   "train": 16563,
+   "excluded": 13727,
+   "buffer": 73,
+   "reference": 176
+  },
+  "reasons": {
+   "train": 16563,
+   "essen non-European subset (asia) excluded": 2246,
+   "source excluded": 2126,
+   "anonymous work without dated source": 2104,
+   "canonicalization failed": 1297,
+   "essen BALLADE item not printed by a dated source (only written down, or undated)": 700,
+   "only an upper bound in the reference window (not dated)": 674,
+   "composer without dates": 616,
+   "essen database FINK undated or post-cutoff": 570,
+   "duplicate of DDMAL__Flexible_harmonic_chorale_annotations": 569,
+   "composer died after 1935, undated": 472,
+   "dated only by composer death within 1895-1909 (needs a composition/publication date)": 467,
+   "duplicate of ccarh__essen-folksong-collection": 312,
+   "essen database DVA undated or post-cutoff": 217,
+   "near-duplicate of openscore-sq": 181,
+   "reference": 176,
+   "near-duplicate of music21-corpus": 157,
+   "near-duplicate of pl-wnifc__humdrum-polish-scores": 150,
+   "duplicate of music21-corpus": 135,
+   "near-duplicate of ccarh__essen-folksong-collection": 105,
+   "after 1935": 83,
+   "near-duplicate of craigsapp__erk-liederschatz": 77,
+   "1910-1911 buffer": 73,
+   "near-duplicate of pl-wnifc__humdrum-chopin-first-editions": 66,
+   "duplicate of pl-wnifc__humdrum-chopin-first-editions": 65,
+   "duplicate of pl-wnifc__humdrum-polish-scores": 55,
+   "near-duplicate of asap": 46,
+   "near-duplicate of DDMAL__Flexible_harmonic_chorale_annotations": 32,
+   "duplicate of SEILSdataset__SEILSdataset": 29,
+   "essen database VARIANT undated or post-cutoff": 29,
+   "essen database ERK5 undated or post-cutoff": 27,
+   "near-duplicate of openscore-lieder": 24,
+   "essen non-European subset (america) excluded": 13,
+   "essen database TEST undated or post-cutoff": 10,
+   "duplicate of asap": 10,
+   "duplicate of openscore-sq": 10,
+   "near-duplicate of WolfgangDrescher__lassus-geistliche-psalmen": 8,
+   "duplicate of WolfgangDrescher__ulenberg-psalmen-davids": 8,
+   "essen KINDER K3xxx": 5,
+   "near-duplicate of pdmx": 5,
+   "duplicate of openscore-lieder": 3,
+   "near-duplicate of craigsapp__haydn-piano-sonatas": 3,
+   "near-duplicate of craigsapp__mozart-piano-sonatas": 3,
+   "conversion failed": 3,
+   "near-duplicate of WolfgangDrescher__ulenberg-psalmen-davids": 2,
+   "essen database None undated or post-cutoff": 2,
+   "duplicate of craigsapp__bach-370-chorales": 2,
+   "near-duplicate of slave-songs-1867": 2,
+   "duplicate of TassoInMusicProject__tasso-scores": 1,
+   "near-duplicate of SEILSdataset__SEILSdataset": 1,
+   "near-duplicate of benory__1520s-project-scores": 1,
+   "essen non-European subset (africa) excluded": 1,
+   "near-duplicate of craigsapp__beethoven-piano-sonatas": 1,
+   "duplicate of craigsapp__erk-liederschatz": 1,
+   "composer whose works were mostly first published long after death (availability rule)": 1
+  },
+  "seconds": 372,
+  "v1_2_patch": {
+   "dropped": {
+    "val.jsonl:dropped": 1,
+    "test.jsonl:dropped": 2
+   },
+   "reasons": {
+    "humdrum-tools__foster-songs:kern/fostr17": "Nelly Bly: same work as pdmx:QmWLHK8r2ELKgatkv7Ugwtx8BBT5PwDdVUJbPfCSQQT7ev in train (val/train straddle); the kern copy is dated only by the composer's death",
+    "music21-corpus:oneills1850/1276-1375#71": "Jenny Picking Cockles: same tune as Ryan's 'Maggie Picking Cockles' in train (test/train straddle)",
+    "pl-wnifc__humdrum-polish-scores:pl-gd/kern/pl-gd--ee-1638--006-029_marenzio-luca--il-quinto-libro-de-madrigalia-a-cinque-voci-o-fera-voglia": "Marenzio 'O fera voglia' shares 98% of its 24-note windows with 006-028 'S' io visci cieco' in train"
+   }
+  }
+ }
+}

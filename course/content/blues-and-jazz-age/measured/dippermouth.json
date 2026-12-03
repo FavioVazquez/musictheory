@@ -1,0 +1,26 @@
+{
+ "source": "rec-dippermouth",
+ "file": "assets/raw/archive.org/rec-dippermouth.mp3",
+ "sha256": "f7f95c043cbad789b6d0481dff2f158bfc95d3580569b6a498dfc6f428754fe7",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 75.767,
+   "near": 75.77,
+   "step_db": 1.1
+  },
+  {
+   "t": 89.697,
+   "near": 89.7,
+   "step_db": -0.5
+  },
+  {
+   "t": 103.513,
+   "near": 103.51,
+   "step_db": 0.7
+  }
+ ],
+ "events_from": "a blind map from the audio alone (work/blind-maps/dippermouth.json, 2026-11-26), made without chapter.json or MEASURE.md"
+}

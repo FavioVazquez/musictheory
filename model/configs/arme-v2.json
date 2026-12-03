@@ -1,0 +1,42 @@
+{
+ "_comment": "v2 arm E (docs/v2/prereg.json arm_E, Amendment 1 window). name, pool_n, keep, dose, window, generations and seeds are generated from the protocol at eval_src_commit (main's Amendment 6 manifest commit, config_pins.eval_src_commit) and re-checked by mtmodel.arme check_prereg_pins before anything runs. Paths outside this checkout are ${MT_DATA_BUILD} (the v2 data build dir) and ${MT_EVAL_PY} (the eval venv python), expanded from the environment by LoopConfig.load, which refuses unset ones; other paths are relative to the checkout root the loop runs from. Committed before any detector or judge reads a v2 stage-5 pool (config_pins.committed_before; director 2026-11-30).",
+ "name": "armE-v2",
+ "experiments": {
+  "main1909": {
+   "data": "runs/data/v2-main1909-fulltext",
+   "train_jsonl": "${MT_DATA_BUILD}/train.jsonl",
+   "val_jsonl": "${MT_DATA_BUILD}/val.jsonl"
+  },
+  "calib1890": {
+   "data": "runs/data/v2-calib1890-fulltext",
+   "train_jsonl": "${MT_DATA_BUILD}/calib1890/train.jsonl",
+   "val_jsonl": "${MT_DATA_BUILD}/calib1890/val.jsonl"
+  }
+ },
+ "seeds": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "train_config": "configs/v2-30m.json",
+ "budget_mult": 2.0,
+ "coherence": {
+  "main1909": "mtcoh.frozen:coherent_main1909",
+  "calib1890": "mtcoh.frozen:coherent_calib1890"
+ },
+ "eval_python": "${MT_EVAL_PY}",
+ "eval_src_commit": "4bb60488f8cba1c24c9b67680bfd7aceeea30969",
+ "generations": 4,
+ "frozen_dir": "../../../eval/frozen",
+ "pool_n": 10000,
+ "keep": 2000,
+ "dose": 0.3,
+ "window": 2
+}

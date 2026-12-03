@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "musictheory: can a language model invent a musical genre?"
+type: software
+authors:
+  - family-names: "Vázquez"
+    given-names: "Favio"
+repository-code: "https://github.com/FavioVazquez/musictheory"
+url: "https://faviovazquez.github.io/musictheory/"
+license: MIT
+date-released: 2026-11-30
+abstract: >-
+  Small language models trained from scratch on music and English prose dated on or before 31 December 1909, and a
+  pre-registered test of whether anything like jazz comes out. Phase one is a null result from an instrument that was
+  too weak; a larger second attempt (v2) wrote far more coherent music but showed no elevation over its corpus and
+  baselines; a positive control with a 1750 cutoff (Experiment C) showed proto-Classical features; a third attempt is
+  in preparation.
+keywords:
+  - music
+  - jazz
+  - ragtime
+  - language models
+  - pre-registration
+  - symbolic music

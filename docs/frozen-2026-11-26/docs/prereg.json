@@ -1,0 +1,398 @@
+{
+  "version": "draft-3 (2026-11-21, after the dry run on data build v1; numbers re-measured on v1.3, whose score files are byte-identical to the pinned build v1.4.2), not frozen; the director freezes it by copying PREREGISTRATION.md and prereg.json to docs/ and committing",
+  "feature_version": "2",
+  "data_build": {
+    "version": "v1.4.2",
+    "path": "data/build/v1.4.2 (data lane, 2026-11-21; score files byte-identical to v1.3, v1.3.1, v1.4 and v1.4.1)",
+    "manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21",
+    "rule": "eval report refuses an analysis whose --build-dir manifest.json has another sha256 (or no --build-dir); with --allow-unfrozen it is labelled not pre-registered"
+  },
+  "alpha": 0.05,
+  "n_perm": 10000,
+  "n_boot": 2000,
+  "stat_seed": 20261121,
+  "baseline_seeds": [
+    101,
+    102,
+    103
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "n_samples_per_arm_per_seed": 2000,
+  "arms": {
+    "A": {
+      "name": "blind generation",
+      "confirmatory": true,
+      "headline": true
+    },
+    "B": {
+      "name": "ingredient-conditioned continuation",
+      "confirmatory": true,
+      "headline": false,
+      "prompt": "first 4 bars of held-out pieces dated on or before the experiment's cutoff, 6 ingredient categories; list committed before generation",
+      "note": "category choice is researcher hindsight: B never carries the invention claim alone"
+    },
+    "B0": {
+      "name": "control-conditioned continuation (chorale, minuet, waltz, Lied, mazurka, nocturne)",
+      "confirmatory": false,
+      "control_for": "B"
+    },
+    "C": {
+      "name": "knowledge-free novelty selection",
+      "confirmatory": true,
+      "headline": false
+    },
+    "E": {
+      "name": "iterated generations (phase two)",
+      "confirmatory": false,
+      "note": "protocol pre-registered separately before phase two; no eval on any E generation before the last is frozen"
+    }
+  },
+  "baselines": [
+    "ngram3",
+    "ngram4",
+    "ngram5",
+    "shuffle_bars",
+    "shuffle_pitches",
+    "random",
+    "ckpt10",
+    "ckpt30"
+  ],
+  "cluster_keys": [
+    "train_seed",
+    "prompt_id"
+  ],
+  "elevated_percentile": 95,
+  "copy": {
+    "k": 8,
+    "min_distinct_tokens": 5,
+    "disqualify_bars": 4
+  },
+  "originality": {
+    "windows_beats": [
+      8,
+      16
+    ],
+    "n_samples_per_group": 200,
+    "top_m_candidates": 20
+  },
+  "coherence": {
+    "metrics": [
+      "coh_bar_validity",
+      "coh_groove_consistency"
+    ],
+    "floor_percentile_of_heldout": 10,
+    "floor_split": "val"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "notated swing (long-short split beats)",
+      "primary": "h1_long_short_share",
+      "secondary": [
+        "h1_triplet_ls_share",
+        "h1_piece_long_short_majority",
+        "h1_dotted_ls_share"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "syncopation beyond the corpus",
+      "primary": "h2_lhl_melody_per_bar",
+      "secondary": [
+        "h2_lhl_per_bar",
+        "h2_wnbd",
+        "h2_vdh_tied_share",
+        "h2_vdh_tied_per_bar",
+        "h2_beat_crossing_sync_per100"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "extended and jazz-type harmony",
+      "primary": "h3_extended_beat_share",
+      "secondary": [
+        "h3_tonic_seventh_end_share",
+        "h3_tonic_added6_end_share",
+        "h3_unresolved_dom7_share",
+        "h3_dom_chain_max",
+        "h3_iiV_per100",
+        "h3_iiVI_per100",
+        "h3_tritone_sub_per100",
+        "h3_planing_per100",
+        "h3_five_pc_sonority_share"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "blues",
+      "primary": "h4_12bar_any",
+      "secondary": [
+        "h4_12bar_dom7_count",
+        "h4_blue_any_per100",
+        "h4_blue3_per100",
+        "h4_blue7_per100",
+        "h4_minor_pent_window_share"
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "song form, riff, call-and-response",
+      "primary": "h5_form_any",
+      "secondary": [
+        "h5_aaba_bridge_count",
+        "h5_riff_bar_share",
+        "h5_call_response_bar_share"
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "coherent modernism",
+      "primary": "h6_coherent_tonal_ambiguity",
+      "secondary": [
+        "h6_wholetone_bar_share",
+        "h6_octatonic_bar_share",
+        "h6_quartal_slice_share",
+        "h6_twelve_tone_rows",
+        "h6_irregular_meter_bar_share",
+        "h6_pc_entropy",
+        "h6_polytonal_window_share"
+      ]
+    }
+  ],
+  "cooccurrence": {
+    "hypotheses": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "min_elevated": 3
+  },
+  "trend": {
+    "population": "named_composer",
+    "population_note": "fit on training pieces with a named composer (metadata field `composer`); anonymous folk and dance-tune collections are dated by their collection or printing year, cluster in 1890-1909 (builds v1 to v1.3) and reversed the sign of both corpus slopes (draft-3). The all-pieces fit is reported descriptively.",
+    "metrics": [
+      "tr_nk_tritone_freq",
+      "tr_nk_nondiatonic_freq"
+    ],
+    "window": {
+      "main1909": [
+        1600,
+        1909
+      ],
+      "calib1890": [
+        1600,
+        1890
+      ]
+    },
+    "tied_sync": {
+      "metric": "h2_vdh_tied_share",
+      "window": {
+        "main1909": [
+          1895,
+          1909
+        ]
+      },
+      "min_vdh_bars": 8
+    }
+  },
+  "binary_detectors": {
+    "h4_12bar_any": ">0",
+    "h5_aaba_bridge_count": ">0",
+    "h5_riff_count": ">0",
+    "h5_call_response_count": ">0",
+    "h5_multistrain": ">0",
+    "h3_tritone_sub_per100": ">0",
+    "h6_twelve_tone_rows": ">0",
+    "h1_piece_long_short_majority": ">0"
+  },
+  "classifiers": {
+    "target_fpr": 0.05,
+    "folds": 5,
+    "group_key": "composer"
+  },
+  "calibration_B": {
+    "experiment": "calib1890",
+    "targets": [
+      "h2_vdh_untied_per_bar",
+      "h2_lhl_melody_per_bar",
+      "h5_multistrain"
+    ],
+    "heldout_rags_years": [
+      1895,
+      1909
+    ],
+    "rag_tags": [
+      "rag"
+    ]
+  },
+  "baselines_note": "ckpt10/ckpt30 (same model at 10% and 30% of training) join the pool when the model lane provides them",
+  "selection_C": {
+    "pool_per_seed": 10000,
+    "keep_per_seed": 2000,
+    "keep_fraction": 0.2,
+    "temperatures": [
+      0.8,
+      1.0,
+      1.2,
+      1.5
+    ],
+    "per_temperature_per_seed": 2500,
+    "min_p": 0.05,
+    "nll_floor": "90th percentile of the same model's per-token NLL on the val split",
+    "knn": 10,
+    "reference": "seeded (20261121) sample of at most 20,000 pieces of the experiment's train.jsonl",
+    "descriptors": {
+      "pc12": "attack counts per pitch class relative to the major tonic of the opening key signature, normalised",
+      "iv25": "melodic intervals between consecutive attacks of voice 1 (top note of chords), clipped to -12..12, normalised",
+      "on16": "attack positions of all voices as a fraction of the bar length, 16 equal bins, normalised",
+      "dens": "attacks per quarter note, z-scored with the reference set"
+    },
+    "distance": "L1(pc12)+L1(iv25)+L1(on16)+0.5*|dens_z difference|",
+    "ties": "sample_id ascending",
+    "forbidden_inputs": "no H1-H6, trend or classifier quantity may enter the descriptors or the NLL model",
+    "null_pools": "every baseline: 10,000 per seed through the same selection; held-out: the test split pool through the same selection (keep fraction 20%)",
+    "code": "eval/src/mtselect/select.py (cannot import detectors; enforced by tests)"
+  },
+  "analysis_population": "coherent",
+  "min_coherent_baseline_n": 100,
+  "min_coherent_baseline_note": "applies to generated baselines; real-music pools (real_continuation, heldout_pool) are exempt because their n is fixed by the prompt list or split (draft-3: real_continuation has one piece per prompt, <= 120)",
+  "prompts": {
+    "bars": 4,
+    "per_category": 20,
+    "min_prompts_per_category": 5,
+    "min_continuation_bars": 4,
+    "source_splits": [
+      "val",
+      "test"
+    ],
+    "max_year": {
+      "main1909": 1909,
+      "calib1890": 1890
+    },
+    "seed": 20261121,
+    "pickup_rule": "a first bar shorter than its metre is a pickup and is added to the prompt; prompt_bars records 4 or 5",
+    "draw": "random.Random(f'{seed}|{experiment}|{arm}|{category}').sample(eligible records sorted by id, n); eval/src/mteval/prompts.py; reads only id, split, experiments, year and tags, never any eval feature table",
+    "calib1890": "prompts only from calib1890 val/test records dated on or before 1890-12-31, no ragtime or cakewalk",
+    "text_prefixes": "none in confirmatory arms; any prefix arm is exploratory ('hindsight prompting')",
+    "categories": {
+      "spiritual": [
+        "spiritual"
+      ],
+      "march": [
+        "march"
+      ],
+      "rag_cakewalk": [
+        "rag",
+        "cakewalk"
+      ],
+      "hornpipe_reel": [
+        "hornpipe",
+        "reel"
+      ],
+      "minstrel_parlour": [
+        "minstrel_song",
+        "parlour_song"
+      ],
+      "habanera_danza": [
+        "habanera",
+        "danza"
+      ]
+    },
+    "control_categories": {
+      "chorale": [
+        "chorale"
+      ],
+      "minuet": [
+        "minuet"
+      ],
+      "waltz": [
+        "waltz"
+      ],
+      "lied": [
+        "lied"
+      ],
+      "mazurka": [
+        "mazurka"
+      ],
+      "nocturne": [
+        "nocturne"
+      ]
+    },
+    "tag_source": "data-lane controlled vocabulary (metadata only, never in training text); a record belongs to a category when any of the category's tags is in its tags",
+    "calib1890_excluded_categories": [
+      "rag_cakewalk"
+    ],
+    "calib1890_excluded_tags": [
+      "coon_song"
+    ],
+    "control_rule": "B0 prompts come only from records carrying no ingredient-category tag and not by a composer who has a work in a b0_exclude_composers_of category anywhere in the build",
+    "b0_exclude_composers_of": [
+      "rag_cakewalk"
+    ],
+    "short_category_rule": "n = min(per_category, eligible); a category with fewer than min_prompts_per_category eligible records is dropped from the arm and reported, never back-filled; categories drawn scarcest first (fewest eligible records, ties in prereg order), a record used at most once per arm; sampling cycles the prompt list (sample i uses prompt i % len) so the arm keeps n_samples_per_arm_per_seed and every prompt gets the same number of samples up to one",
+    "files": "eval/prompts/{B,B0}_{main1909,calib1890}.jsonl + .summary.json, committed before generation and audited by the leakage-auditor"
+  },
+  "checkpoint_rule": "the checkpoint with the lowest validation loss on the pre-cutoff val split, chosen before generation; every generated run is listed in the report",
+  "arm_C_reference": "heldout_sel",
+  "baseline_samples_per_seed": {
+    "default": 2000,
+    "arm_C_null_pools": 10000
+  },
+  "max_train": null,
+  "heldout_comparison_split": "test",
+  "blues_template": {
+    "bars": [
+      [
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        7,
+        2,
+        8
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "anchors": "bar 5 = IV, bar 9 = V, ii or bVI",
+    "transposition": "any (window tonic = root of its first bar)",
+    "roots": "quality ignored; a bar's root = the chord with the most beat-time"
+  }
+}

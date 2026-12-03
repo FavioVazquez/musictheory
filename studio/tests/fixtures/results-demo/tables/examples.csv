@@ -1,0 +1,21 @@
+arm,list,label,rank,sample_id,run,path,cooccurrence_count
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",1,demo-A-t1.0-s0,../run-demo,../run-demo/samples/demo-A-t1.0-s0.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",2,A_00001,missing,missing/A_00001.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",3,A_00002,missing,missing/A_00002.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",4,A_00004,missing,missing/A_00004.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",5,demo-B-demo-prompt-t1.0-s0,../run-demo,../run-demo/samples/demo-B-demo-prompt-t1.0-s0.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",6,A_00006,missing,missing/A_00006.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",7,A_00007,missing,missing/A_00007.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",8,A_00009,missing,missing/A_00009.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",9,demo-C-t1.2-s3,../run-demo,../run-demo/samples/demo-C-t1.2-s3.abc,0
+A,first_by_id,"list (a), unselected: the first 10 by sample_id",10,A_00011,missing,missing/A_00011.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",1,demo-B-demo-prompt-t1.0-s0,../run-demo,../run-demo/samples/demo-B-demo-prompt-t1.0-s0.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",2,A_00001,missing,missing/A_00001.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",3,demo-A-t1.0-s0,../run-demo,../run-demo/samples/demo-A-t1.0-s0.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",4,A_00004,missing,missing/A_00004.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",5,A_00005,missing,missing/A_00005.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",6,demo-A-t1.0-s0,../run-demo,../run-demo/samples/demo-A-t1.0-s0.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",7,demo-B-demo-prompt-t1.0-s0,../run-demo,../run-demo/samples/demo-B-demo-prompt-t1.0-s0.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",8,A_00009,missing,missing/A_00009.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",9,A_00010,missing,missing/A_00010.abc,0
+A,top_cooccurrence,"list (b), chosen by detector score (hindsight): the top 10 by co-occurrence count; not typical output",10,A_00011,missing,missing/A_00011.abc,0

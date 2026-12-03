@@ -1,0 +1,17 @@
+# Frozen pre-registration files of the musictheory project (phase one, v2 and Experiment C).
+# Columns: sha256  git-blob-id  freeze-commit  path. Bytes are read from the freeze commit itself.
+# Phase one frozen at 8add256 (commit time 2026-11-22 00:25:19 UTC); v2 at 4f61394 (2026-11-23 16:44:30 UTC);
+# Experiment C at a208dc7 (2026-11-24 06:52:18 UTC).
+# Commit times are self-asserted by git; a public record of this file's sha256 proves existence only from its own date.
+4ce8c02de8969331a2cec77435ce46444a78fff7434c359d04fae21b3f9782e7  8a99ad02a907f6ecc9e807ee30d7aa0876cdaddd  8add256283c16b6c658fd3e16d08fe338c7c9bf8  docs/PREREGISTRATION.md
+27bc230e2595156018f7efde608165aec3caa000c9f387c828b6cbe857c686d6  db5f516a1d77de6e92ffe5140d4e5030774a9b02  8add256283c16b6c658fd3e16d08fe338c7c9bf8  docs/prereg.json
+0f92edc1e465d07ddb9ce67503441c87632053511e54befd6e40bd988f027286  1aa28476bbd85332ee4126e56790eb780fbe74f3  8add256283c16b6c658fd3e16d08fe338c7c9bf8  docs/FREEZE.md
+a8ab4d211fc63b1323a2a571b33c5dd199d585a397dc6ded9275a4b777204bae  45f9347a15c56c8c617d488c0e8f9540f464ba4c  4f61394efe6b0767b7ba1277faa47b5348a536c6  docs/v2/PREREGISTRATION.md
+dbae70004caad11dc94416ab882fc0a7fc3a6d9bdcff253cf651133451f465ba  f8f0d06dcbd44af59bfe671f75326b2908e23865  4f61394efe6b0767b7ba1277faa47b5348a536c6  docs/v2/prereg.json
+c48bc55a8477d4d56009df3facb42ce43a317b1bcbcc46344dd7102e9ffab1a7  011ac22bc7986f9662490cf0b3e07bde5d77cc9e  4f61394efe6b0767b7ba1277faa47b5348a536c6  docs/v2/power.json
+698c95405081238803e61e670c5fa7025f2ed5dd9e71b5e2496b722579fe277a  9746bf0c60660a17c271a0a24496ee895b5c9f51  4f61394efe6b0767b7ba1277faa47b5348a536c6  docs/v2/FREEZE.md
+e631adcbacb08fc33d4b5122234e4e57d2ce4ed90cb3265b3264550e2c9e793a  98ed79e098b5dbee82bef0e6097e8be69b8f00d0  4f61394efe6b0767b7ba1277faa47b5348a536c6  docs/v2/A4-RULE.md
+458fb4a9d5e328fcf6235451a448983b8bbbf67faba31c54f783c8176c33803b  447180332e823416035777bb2c5a8916820d3a73  4f61394efe6b0767b7ba1277faa47b5348a536c6  .claude/agents/music-judge.md
+53cd52bd502d56866e60315fb14aae2308aeb175bdb449f5e5ada1cea1cb0776  497d23e9fa08a6940a29751efaac98a6b7a60c29  a208dc79b9cd585b61ecccdf9a4b330d999edb8e  docs/expc/PREREGISTRATION.md
+76b46d7938961be0c6b9d9609708f817d264768c33aee7cc7f439716061d2162  593d63af7d448c2cf0de8139bd8bf4a8b0105d62  a208dc79b9cd585b61ecccdf9a4b330d999edb8e  docs/expc/prereg.json
+e6247520e26af07f2c6cb121d4e613df17300111c190d46862c06ea03b2c4d52  842b87488266bdc213fc6861af91bb9c635e03d6  a208dc79b9cd585b61ecccdf9a4b330d999edb8e  docs/expc/FREEZE.md

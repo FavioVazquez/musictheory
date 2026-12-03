@@ -1,0 +1,45 @@
+{
+ "val_docs": 4217,
+ "val_chars": 127868835,
+ "val_docs_measured": 1549,
+ "val_docs_too_short": 2668,
+ "method": "word 8-grams sampled 1/64 by blake2b (8 bytes, little-endian); containment in one train doc",
+ "ge0.5": {
+  "docs": 144,
+  "chars": 23320987,
+  "by_source": {
+   "hmd": 102,
+   "blbooks": 19,
+   "ia": 2,
+   "loc": 21
+  },
+  "chars_by_source": {
+   "blbooks": 8852775,
+   "hmd": 1466750,
+   "ia": 1240320,
+   "loc": 11761142
+  }
+ },
+ "ge0.8": {
+  "docs": 56,
+  "chars": 9255351,
+  "by_source": {
+   "hmd": 41,
+   "blbooks": 4,
+   "ia": 2,
+   "loc": 9
+  },
+  "chars_by_source": {
+   "blbooks": 1407529,
+   "hmd": 552491,
+   "ia": 1240320,
+   "loc": 6055011
+  }
+ },
+ "val_chars_by_source": {
+  "blbooks": 42801303,
+  "hmd": 27285440,
+  "ia": 2137616,
+  "loc": 55644476
+ }
+}

@@ -1,0 +1,10 @@
+pool,given,n,n_coherent,status,n_seed_101,n_seed_102,n_seed_103,n_seed_0,n_seed_1,n_seed_2
+ngram3_sel,True,89,88,excluded: fewer than 100 coherent pieces (section 9),31,29,29,,,
+ngram4_sel,True,129,121,in the comparison pool,46,42,41,,,
+ngram5_sel,True,99,89,excluded: fewer than 100 coherent pieces (section 9),42,24,33,,,
+shuffle_bars_sel,True,6000,3542,in the comparison pool,2000,2000,2000,,,
+shuffle_pitches_sel,True,3987,3197,in the comparison pool,1483,1336,1168,,,
+random_sel,True,0,0,excluded: fewer than 100 coherent pieces (section 9),,,,,,
+ckpt10_sel,True,2753,2589,in the comparison pool,,,,2000,419,334
+ckpt30_sel,True,6000,5211,in the comparison pool,,,,2000,2000,2000
+heldout_sel,True,351,276,reference (arm C is tested against it),117,117,117,,,

@@ -1,0 +1,1010 @@
+{
+ "id": "reading-4-keys",
+ "number": "R4",
+ "page": {
+  "title": "Sharps, flats <em>and keys</em>",
+  "kicker": "Reading music · Lesson 4",
+  "description": "Learn to read sharps, flats, naturals and key signatures by ear first, on Beethoven's Für Elise, Mozart's Eine kleine Nachtmusik and Chopin's Nocturne in E-flat.",
+  "promise": "Read the sharps, flats and naturals beside the notes, the key signature at the start of each line, and a pickup, and tell a major key from a minor one by its home note."
+ },
+ "tracks": [
+  {
+   "id": "elise",
+   "source": "rec-fur-elise-steppeler",
+   "title": "Für Elise (Bagatelle in A minor, WoO 59), the first section",
+   "performer": "Sebastian Steppeler (piano)",
+   "year": "2011",
+   "composer": "Ludwig van Beethoven",
+   "composed": "about 1810",
+   "lede": "Beethoven's piano piece, first printed in 1867, forty years after his death.[[henle-lvbwv,wiki-fur-elise]] Its first section, from the pickup to bar 24, in A minor with no key signature: sharps and naturals written beside the notes.[[mutopia-931]]",
+   "rec": "Sebastian Steppeler, piano, recorded 2011; Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0), via Wikimedia Commons (file Fur_Elise.ogg). This lesson plays the first section, from the pickup to bar 24, with its repeats.",
+   "score": {
+    "svg": "work/reading/fur-elise/index/score.svg",
+    "sync": "work/reading/fur-elise/sync.json",
+    "source": "score-elise-mutopia931",
+    "label": "Mutopia edition no. 931 (public domain), engraved for this course, synced to Sebastian Steppeler's recording note by note. Bar numbers as the engraving counts them: the pickup is not counted; the first ending of the first repeat is bar 8, the second ending bar 9."
+   },
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "The second note, D♯: a sharp stands in front of it, on the fourth line. The first note, E in the top space, has no sign.",
+     "ask": "Which note carries the sign?"
+    },
+    {
+     "t": 0.215,
+     "title": "A pickup: E, D♯",
+     "text": "Two sixteenth notes before the first bar line: E in the top space, D♯ on the fourth line with its sharp."
+    },
+    {
+     "t": 0.702,
+     "title": "D♯, then a plain D",
+     "text": "Bar 1 swings E, D♯, E, then drops to B, D, C. The D♯ needs its own sharp after the bar line; the later D has a natural.",
+     "ask": "Same D twice, or two different keys?"
+    },
+    {
+     "t": 3.593,
+     "title": "G♯ in both hands",
+     "text": "Bar 3: the right hand plays B, then E, G♯, B; the left hand plays E, E, G♯ below it. Each G♯ has its sharp."
+    },
+    {
+     "t": 10.646,
+     "title": "Home on A",
+     "text": "Bar 8, the first ending: a quarter note A, the home note. Then back to the start."
+    },
+    {
+     "t": 30.824,
+     "title": "Two D♯s, one sharp in the top staff",
+     "text": "Bar 15, top staff: D♯ twice, but a ♯ only before the first: it lasts until the bar line, so the second needs none. The lower staff (in treble clef here) has the left hand's own D♯, with its own sharp.",
+     "ask": "How many sharps can you see in the top staff?"
+    },
+    {
+     "t": 60.598,
+     "title": "Second ending",
+     "text": "Bar 24, the second ending: after the A, quick chords lead on towards the next section. The left hand brings B♭ twice: a flat on the first B♭; it still holds for the second."
+    }
+   ],
+   "start": 0.0,
+   "end": 62.343
+  },
+  {
+   "id": "k525",
+   "source": "score-mozart-ekn1",
+   "render": "work/classical-style/ekn-allegro",
+   "score_staves": [{"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Viola", "short": "Va."}, {"name": "Cello", "short": "Vc."}],
+   "title": "Eine kleine Nachtmusik, K. 525: I. Allegro",
+   "performer": "Our render: General MIDI strings",
+   "year": "render",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1787",
+   "rec": "Score played by computer: our render of the Mutopia Project edition no. 900 (from the score on IMSLP; typesetting placed in the public domain): studio renderer, General MIDI sounds (violins, viola, cello), one steady tempo of 140 quarter notes a minute, every note at one loudness (the score's dynamics are not played). The exposition repeat is played. For the render the four part files were joined into one file, the written-out trills of LilyPond's playback version were kept, and one two-voice bar was written as chords; no notes were changed (checked against the edition's own MIDI file).",
+   "score": {
+    "source": "score-mozart-ekn1",
+    "label": "Mutopia edition no. 900 (public domain), engraved by the studio. Bar numbers count the repeated exposition, so bar 56 here is bar 1 again."
+   },
+   "lede": "Mozart's serenade for strings of 1787, here its first movement, bars 5 to 8 above all: one sharp in the key signature, and a phrase that leans on F♯.[[kv-525,mutopia-900]]",
+   "features": [
+    "names",
+    "tap"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Look right after each clef: what sign is there, and on which line or space?"
+    },
+    {
+     "t": 6.857,
+     "title": "Four long notes",
+     "text": "From 0:06.9 the first violin's phrase holds four long notes: G at 0:07.3, F♯ at 0:09.0, G at 0:10.7, F♯ at 0:12.4."
+    },
+    {
+     "t": 9.0,
+     "title": "F♯ with no sharp beside it",
+     "text": "The F♯ at 0:09.0 sits on the top line with no ♯ in front: the key signature's sharp makes it F♯."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Play bars 5 to 8 (from 0:06.9) and tap each time the long, held F♯ begins.",
+    "targets": [
+     9000,
+     12429
+    ],
+    "tolerance_ms": 150,
+    "label": "Tap the long F♯s"
+   }
+  },
+  {
+   "id": "nocturne",
+   "source": "rec-nocturne-levy",
+   "loudness_exception": "peak-limited by its own climax (con forza, about 3:34); plain gain only (as director ruling F, 2026-11-26)",
+   "title": "Nocturne in E♭, Op. 9 No. 2",
+   "performer": "Frank Lévy, piano",
+   "year": "about 2014",
+   "composer": "Frédéric Chopin",
+   "composed": "1830–31",
+   "start": 0.0,
+   "end": null,
+   "rec": "Frank Lévy, piano. Recorded for Musopen's \"Set Chopin Free\" project (Kickstarter, 2013), about 2014; released into the public domain by Musopen (Wikimedia Commons), as the project promised under the CC0 dedication (Kickstarter; reported at the time by Libre Arts, September 2013). Complete; plain gain only.",
+   "score": {
+    "svg": "work/romantic-piano-and-song/nocturne/index/score.svg",
+    "sync": "work/romantic-piano-and-song/nocturne/sync.json",
+    "source": "score-nocturne-mutopia",
+    "label": "Chopin's score (engraving from the Mutopia Project, CC BY-SA 3.0), synced to Frank Lévy's recording note by note."
+   },
+   "lede": "Chopin composed his three Op. 9 nocturnes in 1830-31.[[imslp-chopin-op9]] This one sets three flats in its key signature, and starts with a pickup. Musopen released this recording into the public domain.[[ks-set-chopin-free,librearts-set-chopin-free,commons-nocturne-levy]]",
+   "features": [
+    "names",
+    "tap"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Look right after each clef: how many flats, and where?"
+    },
+    {
+     "t": 1.138,
+     "title": "A pickup on B♭",
+     "text": "The first note, at 0:01.1, is B♭, a pickup before the first ONE at 0:02.0. No flat sits beside it: the key signature makes it B♭."
+    },
+    {
+     "t": 7.256,
+     "title": "E♭",
+     "text": "At 0:07.3 the tune comes down to E♭, flat by the key signature, and at 0:08.6 a B♭ leads in again."
+    },
+    {
+     "t": 12.893,
+     "title": "B♭ high, then A♭",
+     "text": "At 0:12.9 a B♭ an octave higher, then A♭ at 0:14.4: the key signature's three flats, B, E and A, all in the first phrases."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Play the opening and tap each B♭ in the tune, up to 0:16.",
+    "targets": [
+     1138,
+     8551,
+     12893
+    ],
+    "tolerance_ms": 300,
+    "label": "Tap each B♭"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "elise-dsharp",
+   "title": "D♯ or plain D",
+   "block": "demo-elise-dsharp",
+   "changes": "the four D♯s of the tune (in the pickup, bar 1, bar 4 and bar 5) played as plain D; every other note, the tempo, the left hand and the loudness the same",
+   "pair": [
+    {
+     "name": "dsharp",
+     "label": "As written: D♯",
+     "tempo": 132,
+     "beats": 27,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       2,
+       0.5,
+       76,
+       72
+      ],
+      [
+       2.5,
+       0.5,
+       75,
+       72
+      ],
+      [
+       3,
+       0.5,
+       76,
+       72
+      ],
+      [
+       3.5,
+       0.5,
+       75,
+       72
+      ],
+      [
+       4,
+       0.5,
+       76,
+       72
+      ],
+      [
+       4.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       5.5,
+       0.5,
+       72,
+       72
+      ],
+      [
+       6,
+       1,
+       69,
+       72
+      ],
+      [
+       7.5,
+       0.5,
+       60,
+       72
+      ],
+      [
+       8,
+       0.5,
+       64,
+       72
+      ],
+      [
+       8.5,
+       0.5,
+       69,
+       72
+      ],
+      [
+       9,
+       1,
+       71,
+       72
+      ],
+      [
+       10.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       11,
+       0.5,
+       68,
+       72
+      ],
+      [
+       11.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       12,
+       1,
+       72,
+       72
+      ],
+      [
+       13.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       14,
+       0.5,
+       76,
+       72
+      ],
+      [
+       14.5,
+       0.5,
+       75,
+       72
+      ],
+      [
+       15,
+       0.5,
+       76,
+       72
+      ],
+      [
+       15.5,
+       0.5,
+       75,
+       72
+      ],
+      [
+       16,
+       0.5,
+       76,
+       72
+      ],
+      [
+       16.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       17,
+       0.5,
+       74,
+       72
+      ],
+      [
+       17.5,
+       0.5,
+       72,
+       72
+      ],
+      [
+       18,
+       1,
+       69,
+       72
+      ],
+      [
+       19.5,
+       0.5,
+       60,
+       72
+      ],
+      [
+       20,
+       0.5,
+       64,
+       72
+      ],
+      [
+       20.5,
+       0.5,
+       69,
+       72
+      ],
+      [
+       21,
+       1,
+       71,
+       72
+      ],
+      [
+       22.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       23,
+       0.5,
+       72,
+       72
+      ],
+      [
+       23.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       24,
+       2,
+       69,
+       72
+      ]
+     ],
+     "accomp": [
+      [
+       6,
+       2.75,
+       45,
+       56
+      ],
+      [
+       6.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       7,
+       1.75,
+       57,
+       56
+      ],
+      [
+       9,
+       2.75,
+       40,
+       56
+      ],
+      [
+       9.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       10,
+       1.75,
+       56,
+       56
+      ],
+      [
+       12,
+       2.75,
+       45,
+       56
+      ],
+      [
+       12.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       13,
+       1.75,
+       57,
+       56
+      ],
+      [
+       18,
+       2.75,
+       45,
+       56
+      ],
+      [
+       18.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       19,
+       1.75,
+       57,
+       56
+      ],
+      [
+       21,
+       2.75,
+       40,
+       56
+      ],
+      [
+       21.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       22,
+       1.75,
+       56,
+       56
+      ],
+      [
+       24,
+       0.5,
+       45,
+       56
+      ],
+      [
+       24.5,
+       0.5,
+       52,
+       56
+      ],
+      [
+       25,
+       0.5,
+       57,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "dnatural",
+     "label": "Changed: plain D",
+     "tempo": 132,
+     "beats": 27,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       2,
+       0.5,
+       76,
+       72
+      ],
+      [
+       2.5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       3,
+       0.5,
+       76,
+       72
+      ],
+      [
+       3.5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       4,
+       0.5,
+       76,
+       72
+      ],
+      [
+       4.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       5.5,
+       0.5,
+       72,
+       72
+      ],
+      [
+       6,
+       1,
+       69,
+       72
+      ],
+      [
+       7.5,
+       0.5,
+       60,
+       72
+      ],
+      [
+       8,
+       0.5,
+       64,
+       72
+      ],
+      [
+       8.5,
+       0.5,
+       69,
+       72
+      ],
+      [
+       9,
+       1,
+       71,
+       72
+      ],
+      [
+       10.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       11,
+       0.5,
+       68,
+       72
+      ],
+      [
+       11.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       12,
+       1,
+       72,
+       72
+      ],
+      [
+       13.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       14,
+       0.5,
+       76,
+       72
+      ],
+      [
+       14.5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       15,
+       0.5,
+       76,
+       72
+      ],
+      [
+       15.5,
+       0.5,
+       74,
+       72
+      ],
+      [
+       16,
+       0.5,
+       76,
+       72
+      ],
+      [
+       16.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       17,
+       0.5,
+       74,
+       72
+      ],
+      [
+       17.5,
+       0.5,
+       72,
+       72
+      ],
+      [
+       18,
+       1,
+       69,
+       72
+      ],
+      [
+       19.5,
+       0.5,
+       60,
+       72
+      ],
+      [
+       20,
+       0.5,
+       64,
+       72
+      ],
+      [
+       20.5,
+       0.5,
+       69,
+       72
+      ],
+      [
+       21,
+       1,
+       71,
+       72
+      ],
+      [
+       22.5,
+       0.5,
+       64,
+       72
+      ],
+      [
+       23,
+       0.5,
+       72,
+       72
+      ],
+      [
+       23.5,
+       0.5,
+       71,
+       72
+      ],
+      [
+       24,
+       2,
+       69,
+       72
+      ]
+     ],
+     "accomp": [
+      [
+       6,
+       2.75,
+       45,
+       56
+      ],
+      [
+       6.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       7,
+       1.75,
+       57,
+       56
+      ],
+      [
+       9,
+       2.75,
+       40,
+       56
+      ],
+      [
+       9.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       10,
+       1.75,
+       56,
+       56
+      ],
+      [
+       12,
+       2.75,
+       45,
+       56
+      ],
+      [
+       12.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       13,
+       1.75,
+       57,
+       56
+      ],
+      [
+       18,
+       2.75,
+       45,
+       56
+      ],
+      [
+       18.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       19,
+       1.75,
+       57,
+       56
+      ],
+      [
+       21,
+       2.75,
+       40,
+       56
+      ],
+      [
+       21.5,
+       2.25,
+       52,
+       56
+      ],
+      [
+       22,
+       1.75,
+       56,
+       56
+      ],
+      [
+       24,
+       0.5,
+       45,
+       56
+      ],
+      [
+       24.5,
+       0.5,
+       52,
+       56
+      ],
+      [
+       25,
+       0.5,
+       57,
+       56
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Why D♯ and not E♭",
+   "block": "deeper-spelling"
+  },
+  {
+   "title": "One key signature, two keys",
+   "block": "deeper-keys"
+  },
+  {
+   "title": "The order of the sharps and flats",
+   "block": "deeper-order"
+  },
+  {
+   "title": "The pickup and the short bar before the repeat",
+   "block": "deeper-pickup"
+  },
+  {
+   "title": "Who was Elise?",
+   "block": "deeper-title"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Sharp",
+   "html": "A sign (♯) before a note that raises it to the very next key up, often a black key: D♯ is the black key just above D."
+  },
+  {
+   "term": "Natural",
+   "html": "A sign (♮) before a note that cancels a sharp or flat, so the plain key is played again."
+  },
+  {
+   "term": "Accidental",
+   "html": "A sharp, flat or natural written just before a note; it also holds for later notes on the same line or space, on that staff, until the next bar line."
+  },
+  {
+   "term": "Upbeat (pickup)",
+   "html": "The light beat just before a downbeat. Notes played on it that lead into the ONE are called a pickup."
+  },
+  {
+   "term": "Key signature",
+   "html": "The sharps or flats written right after the clef at the start of every line; they apply to every note of that name, in every octave, until the key signature changes, and an accidental overrides them until the bar line."
+  },
+  {
+   "term": "Flat",
+   "html": "A sign (♭) before a note that lowers it to the very next key down, often a black key: B♭ is the black key just below B."
+  },
+  {
+   "term": "Key",
+   "html": "The set of notes a piece is built from, heard around one home note, the tonic; a key is major or minor."
+  },
+  {
+   "term": "Major and minor",
+   "html": "The two main kinds of chord and key in this music. Lowering the middle note of a major chord by a half step makes it minor; minor keys often lower other notes of the scale as well."
+  },
+  {
+   "term": "Half step",
+   "html": "The distance from one key to the very next, black or white (also called a semitone): E to F, or D to D♯. Two half steps make a whole step."
+  },
+  {
+   "term": "First and second endings",
+   "html": "Brackets marked 1 and 2 over the bars before and after a repeat sign: play the first ending the first time, then skip it and play the second ending the second time."
+  }
+ ],
+ "sources": [
+  {
+   "id": "mutopia-931",
+   "text": "The Mutopia Project, piece 931, Beethoven, \"Für Elise\" (\"Clavierstuck in A Minor\"), WoO 59, typeset by Stelios Samelis from Breitkopf & Härtel (1888); public domain (LilyPond source, 2015).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931"
+  },
+  {
+   "id": "henle-lvbwv",
+   "text": "Ludwig van Beethoven: Thematisch-bibliographisches Werkverzeichnis (G. Henle Verlag, 2014), vol. 2, WoO 59, pp. 145-146 (excerpt published by Henle): the lost autograph dated \"27. April\", probably 1810; first edition in Nohl's Neue Briefe Beethovens, 1867; the heading as Nohl reported it; sketches of 1808 and about 1810; the debate over \"Elise\".",
+   "url": "https://www.henle.de/download/KB_ausfuehrlich/2207_2_153-155.pdf"
+  },
+  {
+   "id": "wiki-fur-elise",
+   "text": "\"Für Elise\", Wikipedia (Bagatelle No. 25 in A minor, WoO 59; published by Ludwig Nohl in 1867, 40 years after Beethoven's death; the autograph lost; the identity of Elise unknown).",
+   "url": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
+  },
+  {
+   "id": "omt-halfsteps",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.5 “Half Steps, Whole Steps, and Accidentals”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+  },
+  {
+   "id": "omt-major",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.12 “Major Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.12%3A_Major_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "omt-minor",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.13 “Minor Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.13%3A_Minor_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "wiki-accidental",
+   "text": "\"Accidental (music)\", Wikipedia (an accidental applies to later notes on the same staff position for the rest of the measure; a bar line ends it except across a tie; courtesy accidentals).",
+   "url": "https://en.wikipedia.org/wiki/Accidental_(music)"
+  },
+  {
+   "id": "wiki-anacrusis",
+   "text": "\"Anacrusis\", Wikipedia (notes before the first downbeat; the first bar after an anacrusis is bar 1; the final bar, or the bar before a repeat sign, is shortened to match).",
+   "url": "https://en.wikipedia.org/wiki/Anacrusis"
+  },
+  {
+   "id": "puget-keysig",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom, \"Major Key Signatures\" (written with the clef at the beginning of each line of music; C major has no sharps or flats).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/MajorKeySignatures.html"
+  },
+  {
+   "id": "puget-minor-keysig",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom, \"Minor Key Signatures\" (relative major and minor share a key signature, e.g. E-flat major and C minor, three flats; the raised degrees of harmonic and melodic minor are written as accidentals).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/MinorKeySignatures.html"
+  },
+  {
+   "id": "wiki-keysig",
+   "text": "\"Key signature\", Wikipedia (each symbol applies to notes of that name in all octaves; each major key has a relative minor sharing its key signature; no sharps or flats: C major or A minor).",
+   "url": "https://en.wikipedia.org/wiki/Key_signature"
+  },
+  {
+   "id": "kv-525",
+   "text": "Mozarteum, Köchel catalogue online, KV 525, \"Eine kleine Nachtmusik\" (Vienna, 10 August 1787; five movements in Mozart's catalogue; first edition J. André, Offenbach, 1825-1827).",
+   "url": "https://kv.mozarteum.at/de/work/eine-kleine-nachtmusik-6049"
+  },
+  {
+   "id": "mutopia-900",
+   "text": "Mutopia Project no. 900, \"Eine kleine Nachtmusik (1st movement)\", KV 525, from the score on IMSLP; public domain.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=900"
+  },
+  {
+   "id": "imslp-chopin-op9",
+   "text": "IMSLP, \"Nocturnes, Op. 9 (Chopin, Frédéric)\" (composed 1830-31; published 1832-33; dedicated to Mme Camille (Marie) Pleyel).",
+   "url": "https://imslp.org/wiki/Nocturnes,_Op.9_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "mutopia-1590",
+   "text": "The Mutopia Project, piece 1590, Chopin, Nocturne Op. 9 No. 2, typeset by Renato Biolcati Rinaldi from G. Schirmer (1881), CC BY-SA 3.0.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590"
+  },
+  {
+   "id": "ks-set-chopin-free",
+   "text": "Musopen, \"Set Chopin Free\", Kickstarter project page, archived by the Wayback Machine on 29 October 2013 (recordings to be released under the CC0 public domain dedication).",
+   "url": "https://web.archive.org/web/20131029192535/http://www.kickstarter.com/projects/Musopen/set-chopin-free"
+  },
+  {
+   "id": "librearts-set-chopin-free",
+   "text": "Alexandre Prokoudine, \"Musopen aims to liberate Chopin's music, goes for Kickstarter\", Libre Arts, 12 September 2013 (Kickstarter campaign to record Chopin's music and release it under the Creative Commons Zero license, public domain).",
+   "url": "https://librearts.org/2013/09/museopen-aims-to-liberate-chopin-music/"
+  },
+  {
+   "id": "commons-nocturne-levy",
+   "text": "Wikimedia Commons, \"Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac\" (Set Chopin Free, about 2014; recording public domain, Musopen).",
+   "url": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac"
+  },
+  {
+   "id": "wiki-repeat",
+   "text": "\"Repeat sign\", Wikipedia (a double bar line with two dots: the passage between the signs is played again).",
+   "url": "https://en.wikipedia.org/wiki/Repeat_sign"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "by_split": {
+  "c_train": {
+   "rows": 3147,
+   "kern_rows": 3097,
+   "affected_rows": 22,
+   "affected_notes": 43221
+  },
+  "c_val": {
+   "rows": 83,
+   "kern_rows": 79,
+   "affected_rows": 5,
+   "affected_notes": 9599
+  },
+  "c_test": {
+   "rows": 141,
+   "kern_rows": 136,
+   "affected_rows": 2,
+   "affected_notes": 4656
+  },
+  "target": {
+   "rows": 212,
+   "kern_rows": 181,
+   "affected_rows": 0,
+   "affected_notes": 0
+  }
+ },
+ "by_interval": {
+  "c_train": {
+   "d-3c-5 (P4 down (G))": 8,
+   "d1c2 (M2 up (D))": 8,
+   "d7c12 (?)": 2,
+   "d-1c-2 (M2 down (B-flat))": 2,
+   "d4c7 (?)": 1,
+   "d-4c-7 (P5 down (F))": 1
+  },
+  "c_val": {
+   "d1c2 (M2 up (D))": 2,
+   "d-3c-5 (P4 down (G))": 1,
+   "d-1c-2 (M2 down (B-flat))": 1,
+   "d4c7 (?)": 1
+  },
+  "c_test": {
+   "d-1c-2 (M2 down (B-flat))": 2
+  },
+  "target": {}
+ },
+ "by_source": {
+  "c_train": {
+   "pl-wnifc/humdrum-polish-scores": 22
+  },
+  "c_val": {
+   "pl-wnifc/humdrum-polish-scores": 5
+  },
+  "c_test": {
+   "pl-wnifc/humdrum-polish-scores": 2
+  },
+  "target": {}
+ },
+ "examples": {
+  "c_train": [
+   "pl-wnifc__humdrum-polish-scores:pl-kk/kern/pl-kk--kk-i-15--018_gallus-iacobus--regnum-mundi",
+   "pl-wnifc__humdrum-polish-scores:pl-kk/kern/pl-kk--kk-i-756--002_gorczycki-grzegorz-gerwazy--sepulto-domino",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--225-a-vi-29--001-001_budinsky-frantisek-xaver--litania-kyrie",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--225-a-vi-29--001-002_budinsky-frantisek-xaver--litania-pater-de-caelis"
+  ],
+  "c_val": [
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--225-a-vi-29--001-008_budinsky-frantisek-xaver--litania-rosa-mystica",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--244-a-vii-4--001-002_boczkowski-kazimierz--christus-resurgens-ex-mortuis-christus-resurgens",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--275-a-vii-35--001-001_m-m--ave-regina-caelorum-symphonia",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--288-a-vii-48--001-006_lechleitner-ferdinand-simon--litania-de-b-v-mariae-regina-angelorum"
+  ],
+  "c_test": [
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--244-a-vii-4--001-001_boczkowski-kazimierz--christus-resurgens-ex-mortuis-sonata",
+   "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--245-a-vii-5_boczkowski-kazimierz--veni-sancte-spiritus-et-emitte"
+  ],
+  "target": []
+ },
+ "kern_rows": {},
+ "missing_raw": 0,
+ "by_composer": {
+  "c_train": {
+   "Lechleitner, Ferdinand Simon": 10,
+   "Budinsk\u00fd, Franti\u0161ek Xaver": 7,
+   "Gorczycki, Grzegorz Gerwazy": 2,
+   "Gallus, Iacobus": 1,
+   "Sieprawski, Pawe\u0142": 1,
+   "M.M.": 1
+  },
+  "c_val": {
+   "Lechleitner, Ferdinand Simon": 2,
+   "Budinsk\u00fd, Franti\u0161ek Xaver": 1,
+   "Boczkowski, Kazimierz": 1,
+   "M.M.": 1
+  },
+  "c_test": {
+   "Boczkowski, Kazimierz": 2
+  },
+  "target": {}
+ }
+}

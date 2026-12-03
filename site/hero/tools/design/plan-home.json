@@ -1,0 +1,486 @@
+{
+ "page": "home",
+ "url": "http://127.0.0.1:8963/index.html",
+ "source": "hero lane dist (built 2026-11-24 22:18, commit 039ca07 at 22:20)",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 4500,
+ "states": [
+  {
+   "id": "top"
+  },
+  {
+   "id": "at-1591",
+   "hash": "#at=1591",
+   "interact": false
+  },
+  {
+   "id": "at-1611",
+   "hash": "#at=1611",
+   "interact": false
+  },
+  {
+   "id": "at-1627",
+   "hash": "#at=1627",
+   "interact": false
+  },
+  {
+   "id": "at-1656",
+   "hash": "#at=1656",
+   "interact": false
+  },
+  {
+   "id": "at-1668",
+   "hash": "#at=1668",
+   "interact": false
+  },
+  {
+   "id": "at-1697",
+   "hash": "#at=1697",
+   "interact": false
+  },
+  {
+   "id": "at-1750",
+   "hash": "#at=1750",
+   "interact": false
+  },
+  {
+   "id": "at-1778",
+   "hash": "#at=1778",
+   "interact": false
+  },
+  {
+   "id": "at-1791",
+   "hash": "#at=1791",
+   "interact": false
+  },
+  {
+   "id": "at-1827",
+   "hash": "#at=1827",
+   "interact": true
+  },
+  {
+   "id": "at-1849",
+   "hash": "#at=1849",
+   "interact": false
+  },
+  {
+   "id": "at-1867",
+   "hash": "#at=1867",
+   "interact": false
+  },
+  {
+   "id": "at-1875",
+   "hash": "#at=1875",
+   "interact": false
+  },
+  {
+   "id": "at-1896",
+   "hash": "#at=1896",
+   "interact": false
+  },
+  {
+   "id": "at-1899",
+   "hash": "#at=1899",
+   "interact": false
+  },
+  {
+   "id": "at-1909",
+   "hash": "#at=1909",
+   "interact": false
+  },
+  {
+   "id": "sample-01",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote",
+     "after": 1200
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": true,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-02",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 1,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-03",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 2,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-04",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 3,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-05",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 4,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-06",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 5,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-07",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 6,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-08",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 7,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-09",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 8,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "sample-10",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*What the model wrote"
+    },
+    {
+     "click": "button.sp-next",
+     "n": 9,
+     "after": 5000
+    }
+   ],
+   "interact": false,
+   "inkRegions": {
+    "1440": {
+     "band": [
+      600,
+      300,
+      840,
+      225
+     ]
+    },
+    "390": {
+     "band": [
+      210,
+      300,
+      175,
+      180
+     ]
+    }
+   }
+  },
+  {
+   "id": "modern-1827",
+   "hash": "#at=1827",
+   "steps": [
+    {
+     "click": "button.modern-toggle"
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sky",
+   "hash": "#at=sky",
+   "canvas": {
+    "selector": "html",
+    "points": 30
+   }
+  },
+  {
+   "id": "sky-sound",
+   "hash": "#at=sky",
+   "steps": [
+    {
+     "click": "button",
+     "text": "Turn the sound on|Sound off",
+     "after": 800
+    }
+   ],
+   "canvas": {
+    "selector": "html",
+    "points": 30
+   }
+  },
+  {
+   "id": "doors",
+   "steps": [
+    {
+     "scrollTo": "#doors"
+    }
+   ]
+  },
+  {
+   "id": "pieces",
+   "steps": [
+    {
+     "scrollTo": "#pieces"
+    }
+   ]
+  },
+  {
+   "id": "pieces-end",
+   "steps": [
+    {
+     "scrollTo": "#pieceList"
+    },
+    {
+     "eval": "scrollBy(0, 900)"
+    }
+   ],
+   "interact": false
+  }
+ ]
+}

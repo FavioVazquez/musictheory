@@ -1,0 +1,6 @@
+# large or reproducible: raw downloads, caches, corpus payloads
+raw/
+work/
+build/**/*.jsonl
+build/**/*.parquet
+!build/*/works.parquet

@@ -1,0 +1,73 @@
+{
+ "counts_only": true,
+ "source": "build/v2/audit_logs/scores_v2.json log.split (policy:<name>:* counters), manifest sha256 9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b",
+ "scope": "new training-set works in v2 (6360 after dedup), before the test top-up; the top-up then moved 5 new works from train to test under the primary policy only",
+ "multi_split_components": {
+  "components": 9,
+  "works": 564,
+  "val_and_test_only_sent_to_test": 0,
+  "note": "new-only components linked to v1.4.2 works of two splits; all link to train and to val/test, so all their works are excluded (split integrity)"
+ },
+ "rows": [
+  {
+   "policy": "primary",
+   "build_policy_name": "amendment5",
+   "new_train": 5275,
+   "new_val": 241,
+   "new_test": 280,
+   "new_excluded": 564,
+   "cross_split_new_new_links": 0,
+   "cross_split_new_v142_links": 0,
+   "new_train_linked_to_v142_heldout": 0,
+   "new_heldout_linked_to_v142_train": 0
+  },
+  {
+   "policy": "c_as_heldout",
+   "build_policy_name": "new-components",
+   "new_train": 5275,
+   "new_val": 254,
+   "new_test": 831,
+   "new_excluded": 0,
+   "cross_split_new_new_links": 0,
+   "cross_split_new_v142_links": 816,
+   "new_train_linked_to_v142_heldout": 0,
+   "new_heldout_linked_to_v142_train": 815
+  },
+  {
+   "policy": "A_component_heldout",
+   "build_policy_name": "component-heldout",
+   "new_train": 4520,
+   "new_val": 246,
+   "new_test": 1594,
+   "new_excluded": 0,
+   "cross_split_new_new_links": 0,
+   "cross_split_new_v142_links": 19453,
+   "new_train_linked_to_v142_heldout": 0,
+   "new_heldout_linked_to_v142_train": 19447
+  },
+  {
+   "policy": "B_direct_heldout",
+   "build_policy_name": "direct-heldout",
+   "new_train": 5821,
+   "new_val": 247,
+   "new_test": 292,
+   "new_excluded": 0,
+   "cross_split_new_new_links": 103,
+   "cross_split_new_v142_links": 9,
+   "new_train_linked_to_v142_heldout": 0,
+   "new_heldout_linked_to_v142_train": 9
+  },
+  {
+   "policy": "C_seeded",
+   "build_policy_name": "seeded",
+   "new_train": 5841,
+   "new_val": 241,
+   "new_test": 278,
+   "new_excluded": 0,
+   "cross_split_new_new_links": 0,
+   "cross_split_new_v142_links": 39,
+   "new_train_linked_to_v142_heldout": 31,
+   "new_heldout_linked_to_v142_train": 8
+  }
+ ]
+}

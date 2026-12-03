@@ -1,0 +1,121 @@
+{
+ "source": "rec-spring-harrison",
+ "file": "assets/raw/upload.wikimedia.org/rec-spring-harrison.oga",
+ "sha256": "67ada06f97697196d67ce26c06e5c61700e7b79b0321b7f04571a4eb7435d4d3",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 0.052,
+   "near": 0.0,
+   "step_db": 13.8
+  },
+  {
+   "t": 1.126,
+   "near": 1.13,
+   "step_db": 20.2
+  },
+  {
+   "t": 1.503,
+   "near": 1.5,
+   "step_db": 5.6
+  },
+  {
+   "t": 8.825,
+   "near": 8.84,
+   "step_db": -2.1
+  },
+  {
+   "t": 8.83,
+   "near": 8.85,
+   "step_db": -2.0
+  },
+  {
+   "t": 16.041,
+   "near": 16.05,
+   "step_db": 13.0
+  },
+  {
+   "t": 25.381,
+   "near": 25.39,
+   "step_db": 4.3
+  },
+  {
+   "t": 33.258,
+   "near": 33.4,
+   "step_db": 2.0
+  },
+  {
+   "t": 47.797,
+   "near": 47.8,
+   "step_db": -0.8
+  },
+  {
+   "t": 70.833,
+   "near": 70.83,
+   "step_db": 19.9
+  },
+  {
+   "t": 78.425,
+   "near": 78.44,
+   "step_db": -1.3
+  },
+  {
+   "t": 103.567,
+   "near": 103.57,
+   "step_db": 7.9
+  },
+  {
+   "t": 111.077,
+   "near": 111.08,
+   "step_db": 2.8
+  },
+  {
+   "t": 122.591,
+   "near": 122.6,
+   "step_db": -5.3
+  },
+  {
+   "t": 138.421,
+   "near": 138.43,
+   "step_db": 8.6
+  },
+  {
+   "t": 146.031,
+   "near": 146.15,
+   "step_db": -4.2
+  },
+  {
+   "t": 164.837,
+   "near": 164.84,
+   "step_db": 11.2
+  },
+  {
+   "t": 177.57,
+   "near": 177.55,
+   "step_db": -4.9
+  },
+  {
+   "t": 190.535,
+   "near": 190.55,
+   "step_db": 4.9
+  },
+  {
+   "t": 192.614,
+   "near": 192.6,
+   "step_db": 5.3
+  },
+  {
+   "t": 192.611,
+   "near": 192.62,
+   "step_db": 5.3
+  },
+  {
+   "t": 215.051,
+   "near": 215.28,
+   "step_db": -0.9
+  }
+ ],
+ "events_from": "the re-time measurement on the new audio (work/quiet-discs/spring/retime.json, 2026-11-26), made from the music, not from the targets"
+}

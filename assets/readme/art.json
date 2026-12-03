@@ -1,0 +1,163 @@
+{
+ "note": "hero-*.svg draw the opening melody of these open pieces (the home page's line, the model's piece left out) and the star positions of the atlas (15,044 scores); the clef and key signature are SMuFL glyphs of Verovio's Leipzig font (SIL OFL 1.1, licence and notice in OFL-Leipzig.txt), taken from the first piece's engraving",
+ "hero": [
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-kk/kern/pl-kk--kk-i-15--018_gallus-iacobus--regnum-mundi",
+   "title": "Regnum mundi",
+   "composer": "Gallus, Iacobus",
+   "year": 1591,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-kc/kern/pl-kc--40102-iii-1-saf--001-022_zielenski-mikolaj--offertoria-totius-anni-in-festo-ascensionis-domini-ascendit-deus-in-iubilatione",
+   "title": "Ascendit Deus in iubilatione",
+   "composer": "Ziele\u0144ski, Miko\u0142aj",
+   "year": 1611,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:d-b/kern/d-b--slg-bohn-ms-mus-111--001-019_jarzebski-adam--canzoni-e-concerti-19-spandesa",
+   "title": "19. Spandesa",
+   "composer": "Jarz\u0119bski, Adam",
+   "year": 1627,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:f-pn/kern/f-pn--vm1-979--001-006_buchner-philipp-friedrich--sacrarum-cantionum-o-dulcissime",
+   "title": "O Dulcissime",
+   "composer": "Buchner, Philipp Friedrich",
+   "year": 1656,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:s-uu/kern/s-uu--instr-mus-i-hs-3-11_forster-kaspar--sonata-la-sidon",
+   "title": "Sonata La Sidon",
+   "composer": "F\u00f6rster, Kaspar",
+   "year": 1668,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--248-a-vii-8_szarzynski-stanislaw-sylwester--veni-sancte-spiritus",
+   "title": "Veni Sancte Spiritus",
+   "composer": "Szarzy\u0144ski, Stanis\u0142aw Sylwester",
+   "year": 1697,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "own/bwv269-aus-meines-herzens-grunde-breitkopf",
+   "title": "Aus meines Herzens Grunde",
+   "composer": "Bach, Johann Sebastian",
+   "year": 1750,
+   "licence": "CC BY 4.0 (our encoding, own/bwv269-aus-meines-herzens-grunde-breitkopf.krn); the music and the print are public domain",
+   "source": "musictheory/own: Breitkopf 371 Choralges\u00e4nge, No. 1",
+   "sourceUrl": "https://archive.org/details/bach-john-sebastian-371-vierstimmige-choral"
+  },
+  {
+   "id": "openscore-lieder:Arne,_Thomas/_/A_Favorite_Glee_(To_Soften_Care)/lc29161331",
+   "title": "A Favorite Glee",
+   "composer": "Thomas Arne",
+   "year": 1778,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder"
+  },
+  {
+   "id": "openscore-sq:Mozart,_Wolfgang_Amadeus/String_Quartet_No.14_in_G_major,_K.387_(Op._10,_No._1)/sq7103818",
+   "title": "String Quartet in G major, K. 387",
+   "composer": "Wolfgang Amadeus Mozart",
+   "year": 1791,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/StringQuartets",
+   "sourceUrl": "https://github.com/OpenScore/StringQuartets"
+  },
+  {
+   "id": "openscore-lieder:Beethoven,_Ludwig_van/6_Lieder,_Op.48/2_Die_Liebe_des_N#U00e4chsten/lc4946378",
+   "title": "Die Liebe des N\u00e4chsten (6 Lieder, Op.48, no. 2)",
+   "composer": "Ludwig van Beethoven",
+   "year": 1827,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder"
+  },
+  {
+   "id": "openscore-lieder:Chopin,_Fr#U00e9d#U00e9ric/Op.74/1_#U017byczenie/lc30707789",
+   "title": "\u017byczenie (Op.74, no. 1)",
+   "composer": "Fr\u00e9d\u00e9ric Chopin",
+   "year": 1849,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder"
+  },
+  {
+   "id": "slave-songs-1867:001",
+   "title": "Roll, Jordan, roll.",
+   "composer": "Anonymous / traditional",
+   "year": 1867,
+   "licence": "CC BY-SA 2.0+ (Marcus Brinkmann 2007 digital edition)",
+   "source": "brinkmann/slave-songs-1867",
+   "sourceUrl": null
+  },
+  {
+   "id": "openscore-lieder:Bizet,_Georges/20_M#U00e9lodies,_Op.21/01_Chanson_d#U2019avril/lc6877413",
+   "title": "Chanson d\u2019avril (20 M\u00e9lodies, Op.21, no. 01)",
+   "composer": "Georges Bizet",
+   "year": 1875,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder"
+  },
+  {
+   "id": "pl-wnifc__humdrum-polish-scores:pl-wtm/kern/pl-wtm--1891-fp-6305_moszkowski-moritz--laurin-marche",
+   "title": "Marche",
+   "composer": "Moszkowski, Moritz",
+   "year": 1896,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores"
+  },
+  {
+   "id": "pdmx:QmPofJKXBYyLeFkgBJGG5uDk1pKw2xkfZSnLi7mBGrCQay",
+   "title": "Maple Leaf Rag",
+   "composer": "Joplin, Scott",
+   "year": 1899,
+   "licence": "CC BY 4.0 (PDMX dataset; score marked public domain/CC0)",
+   "source": "pdmx-v9 (zenodo 15571083)",
+   "sourceUrl": "https://zenodo.org/records/15571083"
+  },
+  {
+   "id": "showcase/joplin-solace",
+   "title": "Solace",
+   "composer": "Joplin, Scott",
+   "year": 1909,
+   "licence": "Public domain (Mutopia)",
+   "source": "Mutopia Project no. 482, from the 1909 edition",
+   "sourceUrl": "https://www.mutopiaproject.org/"
+  }
+ ],
+ "files": {
+  "hero-light.svg": {
+   "licence": "CC BY-SA 4.0",
+   "derived_from": [
+    "slave-songs-1867:001"
+   ]
+  },
+  "hero-dark.svg": {
+   "licence": "CC BY-SA 4.0",
+   "derived_from": [
+    "slave-songs-1867:001"
+   ]
+  }
+ }
+}

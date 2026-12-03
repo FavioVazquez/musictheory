@@ -1,0 +1,23 @@
+{
+ "world": "1",
+ "name": "binding-marbled",
+ "file": "sgv/VM100_7RES_0002.jp2",
+ "crop": [
+  1900,
+  1400,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "paper",
+ "fine": 0.8,
+ "coarse": 20,
+ "strength": 3,
+ "delattice": true,
+ "sha256_raw": "09e95197fd7cb31ef84d2ed5eabfc9f81dd3b4426fac97ebc79746a06f5758b6",
+ "mean_srgb": [
+  0.2057,
+  0.183,
+  0.1362
+ ]
+}

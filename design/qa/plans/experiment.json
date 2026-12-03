@@ -1,0 +1,220 @@
+{
+ "page": "experiment",
+ "url": "http://127.0.0.1:8943/experiment/index.html",
+ "source": "studio 45d8428 public build (frozen)",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 3500,
+ "states": [
+  {
+   "id": "top"
+  },
+  {
+   "id": "wrote",
+   "hash": "#wrote"
+  },
+  {
+   "id": "sample-01",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": true
+  },
+  {
+   "id": "sample-02",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 1,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-03",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 2,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-04",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 3,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-05",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 4,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-06",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 5,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-07",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 6,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-08",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 7,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-09",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 8,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "sample-10",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "wait": 500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*Next sample\\b",
+     "n": 9,
+     "after": 2500
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "real-piece-2",
+   "hash": "#wrote",
+   "steps": [
+    {
+     "eval": "(()=>{const s=document.querySelector('select'); if(s&&s.options.length>1){s.selectedIndex=1; s.dispatchEvent(new Event('change',{bubbles:true}));}})()"
+    },
+    {
+     "scrollTo": "select"
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  }
+ ]
+}

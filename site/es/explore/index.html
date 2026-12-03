@@ -1,0 +1,1952 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t,s;try{t=localStorage.getItem('mt-theme');s=localStorage.getItem('studio-theme');if(s!==null){if(t!=='dark'&&t!=='light'&&(s==='dark'||s==='light')){t=s;localStorage.setItem('mt-theme',s)}localStorage.removeItem('studio-theme')}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}var r=document.documentElement;r.dataset.theme=t;r.dataset.mode=t;r.style.colorScheme=t})()</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>El mundo de 1909 · Explorar · musictheory</title>
+<link rel="preload" href="atlas-index.js" as="script">
+<style>@font-face{font-family:"Newsreader";src:url(assets/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(assets/newsreader-latin-opsz-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(assets/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(assets/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
+@font-face{font-family:"IM Fell English";src:url(assets/im-fell-english-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(assets/bodoni-moda-latin-opsz-normal.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Abril Fatface";src:url(assets/abril-fatface-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Federant";src:url(assets/federant-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+/* The world of 1909, the Explore door (design spec 3.1, section 5 "the sky", section 9 must-fixes). The landing is the
+   night sky at 100svh; the survey line is its horizon; a piece opens as a printed sheet lying on the night. Below the
+   sky (timeline, ingredients, about) the site paper. Vermilion is the model's ink: on this page only the site mark. */
+:root {
+  --sky-ground: oklch(16% 0.025 255); --sky-star: oklch(93% 0.035 85); --sky-contour: oklch(42% 0.035 240);
+  --sky-n1: oklch(62% 0.08 200); --sky-n2: oklch(64% 0.09 150); --sky-n3: oklch(70% 0.09 75); --sky-n4: oklch(74% 0.15 350);
+  --after: oklch(70% 0.15 33);
+  --font-display: "Newsreader", ui-serif, Georgia, serif; --font-body: "Newsreader", ui-serif, Georgia, serif;
+  --font-figure: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --pad: clamp(18px, 3.2vw, 48px);
+  --ink-1: var(--sky-star);
+  --ink-2: color-mix(in oklab, var(--sky-star) 84%, var(--sky-ground));
+  --ink-3: color-mix(in oklab, var(--sky-star) 76%, var(--sky-ground));
+  --hair: color-mix(in oklab, var(--sky-star) 30%, transparent);
+  --night-deep: oklch(12.5% 0.022 258); --land: oklch(13% 0.018 255);
+  --brass: oklch(76% 0.105 84); --brass-2: oklch(60% 0.09 78); --brass-hi: oklch(90% 0.07 90);
+  --paper: oklch(97% 0.005 250); --paper-2: oklch(94.5% 0.007 250); --p-ink: oklch(20% 0.02 260); --p-ink-2: oklch(36% 0.02 258);
+  --p-muted: oklch(47% 0.018 255); --p-rule: oklch(84% 0.01 250); --focus: oklch(74% 0.15 264);
+  --shadow-lift: 0 22px 40px -28px oklch(20% 0.02 160 / 0.5); --ease-out: cubic-bezier(.2, .7, .2, 1); --dur-long: 520ms;
+  color-scheme: dark;
+}
+[data-era="1"] { --era-paper: oklch(91% 0.03 82); --era-ink: oklch(19% 0.015 60); --era-accent: oklch(48% 0.15 25); --era-display: "EB Garamond", ui-serif, serif; }
+[data-era="2"] { --era-paper: oklch(93% 0.02 85); --era-ink: oklch(22% 0.02 50); --era-accent: oklch(22% 0.02 50); --era-display: "IM Fell English", ui-serif, serif; }
+[data-era="3"] { --era-paper: oklch(96% 0.008 90); --era-ink: oklch(17% 0.01 260); --era-accent: oklch(17% 0.01 260); --era-display: "Bodoni Moda", ui-serif, serif; }
+[data-era="4"] { --era-paper: oklch(90% 0.035 80); --era-ink: oklch(20% 0.02 50); --era-accent: oklch(45% 0.07 245); --era-display: "Abril Fatface", ui-serif, serif; }
+[data-era="5"] { --era-paper: oklch(91% 0.015 72); --era-ink: oklch(20% 0.02 160); --era-accent: oklch(36% 0.085 157); --era-display: "Federant", ui-serif, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--sky-ground); }
+body { margin: 0; color: var(--ink-1); background: var(--sky-ground); font-family: var(--font-body); font-size: 1.0625rem; line-height: 1.55; font-optical-sizing: auto; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; text-decoration-color: var(--hair); }
+a:hover { text-decoration-color: currentColor; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+p, h1, h2, h3 { margin: 0; text-wrap: pretty; }
+.mono { font-family: var(--font-figure); font-size: .8125rem; letter-spacing: .04em; line-height: 1.45; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: var(--pad); top: -60px; z-index: 60; background: var(--ink-1); color: var(--sky-ground); padding: 8px 14px; }
+.skip:focus { top: 12px; }
+.linkish { background: none; border: 0; padding: 0 0 1px; cursor: pointer; text-decoration: none; box-shadow: inset 0 -1px 0 var(--hair); }
+.linkish:hover, .linkish[aria-pressed="true"], .linkish[aria-current="true"] { box-shadow: inset 0 -1px 0 currentColor; }
+
+/* ---- shared chrome on the sky ---- */
+.bar { position: absolute; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: clamp(14px, 2vw, 26px) var(--pad); }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-size: 1.15rem; font-weight: 560; letter-spacing: -.01em; }
+.mark { width: 28px; height: 20px; }
+.mark path { stroke: currentColor; stroke-width: 1; fill: none; opacity: .55; }
+.mark .db { stroke: var(--after); stroke-width: 1.6; opacity: 1; }
+.doors-nav { display: flex; gap: clamp(14px, 2.4vw, 34px); font-size: 1.05rem; }
+.doors-nav a { text-decoration: none; padding: 6px 0; box-shadow: none; }
+.doors-nav a[aria-current="page"], .doors-nav a:hover { box-shadow: inset 0 -1px 0 currentColor; }
+.question { position: absolute; left: 50%; top: 50%; translate: -50% -50%; font-style: italic; color: var(--ink-2); white-space: nowrap; }
+.question.q-off { visibility: hidden; }  /* no room between the brand and the doors (atlas.js fitQuestion) */
+
+/* ---- the sky: one viewport ---- */
+.sky { position: relative; height: 100svh; min-height: 600px; overflow: hidden;
+  background: linear-gradient(to bottom, var(--night-deep) 0, var(--sky-ground) 60%, oklch(18.5% 0.026 252) 100%); }
+.sky canvas.stars { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+.sky svg.overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.overlay .lean-ring, .overlay .hover-ring, .overlay .open-ring { fill: none; stroke: var(--ink-1); stroke-width: .9; }
+.overlay .open-ring { stroke-width: 1.4; }
+.overlay .open-tick { stroke: var(--ink-1); stroke-width: 1.2; }
+.sky.list-on .leans, .sky.list-on svg.overlay, .sky.list-on .atlas-head { visibility: hidden; }
+.overlay .lean-leader { stroke: var(--ink-1); stroke-opacity: .5; stroke-width: .8; }
+.overlay .cent-lab { font-family: var(--font-display); font-size: 15px; fill: var(--ink-1); paint-order: stroke; stroke: var(--sky-ground); stroke-width: 4px; stroke-linejoin: round; }
+.lean { position: absolute; z-index: 4; margin: 0; display: grid; padding: 3px 7px 4px; white-space: nowrap; color: var(--ink-2); line-height: 1.42; background: color-mix(in oklab, var(--sky-ground) 84%, transparent); pointer-events: none; }
+.lean b { font-weight: 400; color: var(--ink-1); }
+.atlas-head { position: absolute; z-index: 5; left: var(--pad); top: calc(clamp(14px, 2vw, 26px) + 58px); max-width: min(540px, 44vw); }
+.subnav { margin-bottom: 14px; display: flex; gap: 20px; text-transform: uppercase; }
+.subnav { flex-wrap: wrap; row-gap: 6px; }  /* a tab that does not fit goes to the next row whole (Spanish at 1024 split "01 EL / MAPA") */
+.subnav a { text-decoration: none; color: var(--ink-3); padding-bottom: 3px; white-space: nowrap; }
+.subnav a:first-child { color: var(--ink-1); box-shadow: inset 0 -1px 0 currentColor; }
+.atlas-head h1 { font-family: var(--font-display); font-size: clamp(2.4rem, 3.4vw + 1rem, 4.5rem); font-variation-settings: "opsz" 72; font-weight: 380; line-height: 1; letter-spacing: -.02em; color: var(--ink-1); view-transition-name: door-explore; }
+.atlas-head .lede { margin-top: 14px; color: var(--ink-2); max-width: 28em; min-width: 28ch; line-height: 1.5; }
+.atlas-head .count { margin-top: 12px; color: var(--ink-1); }
+.atlas-head .count span { color: var(--ink-3); }
+.key { margin-top: 14px; display: grid; gap: 4px; color: var(--ink-2); line-height: 1.45; max-width: 52ch; }
+.exline { margin-top: 10px; color: var(--ink-2); font-style: italic; }
+.exline a { color: var(--ink-1); font-style: normal; white-space: nowrap; }
+.key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--ink-1); }
+.key li { display: inline-flex; align-items: center; gap: 7px; }
+.key i { display: inline-block; width: 18px; height: 6px; border: 1px solid currentColor; border-color: currentColor transparent transparent; border-radius: 50% 50% 0 0; }
+.key .n1 i { color: var(--sky-n1); } .key .n2 i { color: var(--sky-n2); } .key .n3 i { color: var(--sky-n3); } .key .n4 i { color: var(--sky-n4); }
+.tip { position: fixed; z-index: 80; pointer-events: none; max-width: 300px; padding: 6px 9px 7px; background: color-mix(in oklab, var(--sky-ground) 92%, transparent); box-shadow: 0 0 0 1px var(--hair); color: var(--ink-2); font-family: var(--font-figure); font-size: .78rem; line-height: 1.45; }
+.tip b { display: block; font-family: var(--font-body); font-size: .98rem; font-weight: 400; color: var(--ink-1); letter-spacing: 0; }
+
+/* ---- the survey line: the horizon ---- */
+.survey { position: absolute; z-index: 25; left: var(--pad); right: var(--pad); bottom: 22px; }  /* above the list and the card: the "More filters" panel opens over them */
+/* the dock (spec 3.9 item 4): one row; "More filters" opens a panel above it */
+.dock { display: flex; align-items: center; gap: 10px clamp(16px, 2vw, 28px); flex-wrap: wrap; border-top: 1px solid var(--hair); padding-top: 10px; }
+.dock .search { flex: 1 1 220px; max-width: 360px; }
+.dock .zoom { margin-left: auto; }
+.more { margin-bottom: 12px; padding: 14px 16px 12px; max-width: 1000px; background: var(--sky-ground); box-shadow: 0 0 0 1px var(--hair); }
+.more[hidden] { display: none; }
+.more-h { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.more .facet-words { margin-top: 6px; }
+.more-note { margin-top: 8px; font-size: .9375rem; color: var(--ink-2); }
+.more-btn .v { font-family: var(--font-figure); font-size: .8125rem; color: var(--ink-1); }
+.more-btn[aria-expanded="true"] { box-shadow: inset 0 -1px 0 currentColor; }
+.search-row { display: flex; align-items: baseline; gap: 8px 18px; flex-wrap: wrap; width: min(760px, 60vw); min-width: 300px; }
+.search { flex: 1 1 300px; position: relative; display: block; }
+.search input { width: 100%; font: inherit; font-size: 1.0625rem; font-style: italic; color: var(--ink-1); background: transparent; border: 0; padding: 4px 0 7px; border-radius: 0; }
+.search input::placeholder { color: var(--ink-3); opacity: 1; }
+.search::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--hair); }
+.results { color: var(--ink-1); white-space: nowrap; font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.ruler { position: relative; margin-top: 12px; height: 78px; touch-action: none; user-select: none; }
+.ruler svg { position: absolute; left: 0; top: 0; width: 100%; height: 60px; overflow: visible; }
+.ruler .bars rect { fill: var(--ink-1); fill-opacity: .42; }
+.ruler .bars rect.in { fill-opacity: 1; }
+.ruler .base { stroke: var(--ink-1); stroke-opacity: .5; stroke-width: 1; }
+.ruler .tk { stroke: var(--ink-1); stroke-opacity: .4; stroke-width: 1; }
+.ruler .tk.big { stroke-opacity: .7; }
+.ruler .light { fill: var(--ink-1); fill-opacity: .07; }
+.ruler .h-rule { stroke: var(--brass); stroke-width: 1.5; }
+.ruler .h-tab { fill: var(--brass); cursor: ew-resize; }
+.ruler .h-hit { fill: transparent; cursor: ew-resize; pointer-events: all; }
+.ruler .labels { position: absolute; left: 0; right: 0; top: 60px; height: 16px; color: var(--ink-2); }
+.ruler .labels span { position: absolute; transform: translateX(-50%); }
+.ruler .labels span.end { transform: translateX(-100%); }
+.range { display: flex; align-items: baseline; gap: 6px; flex-wrap: nowrap; }
+.range .yl { color: var(--ink-2); font-size: .9375rem; margin-right: 4px; }
+.range input { width: 4.4ch; font: inherit; color: var(--brass-hi); background: transparent; border: 0; padding: 0 0 2px; text-align: center; box-shadow: inset 0 -1px 0 color-mix(in oklab, var(--brass) 60%, transparent); border-radius: 0; -moz-appearance: textfield; }
+.range input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.more .what { color: var(--ink-2); font-size: .9375rem; }
+.more .what b { font-weight: 400; color: var(--ink-1); }
+.facets { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; margin-top: 6px; flex-wrap: wrap; }
+.facet-words { display: flex; gap: clamp(16px, 2.2vw, 30px); align-items: baseline; flex-wrap: wrap; }
+.facet { display: inline-flex; gap: 8px; align-items: baseline; background: none; border: 0; padding: 0 0 2px; cursor: pointer; color: var(--ink-1); font-size: 1.0625rem; }
+.facet .v { font-family: var(--font-figure); font-size: .8125rem; letter-spacing: .04em; color: var(--ink-3); }
+.facet[aria-pressed="true"], .facet.set { box-shadow: inset 0 -1px 0 currentColor; }
+.facet[aria-pressed="true"] .v, .facet.set .v { color: var(--ink-1); }
+.facet .dot { font-size: .85rem; position: relative; top: -.1em; }
+.facet[aria-pressed="false"] .dot { color: var(--ink-3); }
+.zoom { display: flex; gap: 24px; color: var(--ink-2); font-family: var(--font-figure); font-size: .8125rem; letter-spacing: .04em; }
+.zoom span { display: flex; gap: 18px; }
+.pop { position: absolute; z-index: 40; bottom: 40px; min-width: 260px; max-width: 360px; max-height: 46svh; overflow: auto; padding: 10px 12px; background: oklch(19% 0.026 255); box-shadow: 0 0 0 1px var(--hair), 0 -18px 30px -18px oklch(8% 0.02 255 / .9); }
+.pop[hidden] { display: none; }
+.pop button { display: flex; justify-content: space-between; gap: 14px; width: 100%; text-align: left; background: none; border: 0; padding: 4px 0; cursor: pointer; color: var(--ink-2); }
+.pop button[aria-pressed="true"] { color: var(--ink-1); box-shadow: inset 2px 0 0 var(--ink-1); padding-left: 8px; }
+.pop button small { font-family: var(--font-figure); font-size: .8125rem; color: var(--ink-3); }
+.pop .pop-h { display: flex; justify-content: space-between; color: var(--ink-3); margin-bottom: 6px; }
+
+/* ---- the list: a plain table on the sky ---- */
+.listview { position: absolute; z-index: 8; left: 0; right: 0; top: calc(clamp(14px, 2vw, 26px) + 58px); bottom: calc(var(--dock-h, 62px) + 22px + 14px); overflow: auto; padding: 0 var(--pad) 12px; background: var(--sky-ground); box-shadow: 0 1px 0 var(--hair); }
+.listview[hidden] { display: none; }
+.listview::after { content: ""; position: sticky; bottom: -12px; display: block; height: 32px; margin-top: -32px; background: linear-gradient(color-mix(in oklab, var(--sky-ground) 0%, transparent), var(--sky-ground)); pointer-events: none; }  /* the list scrolls: its foot fades into the night, opaque (QA SX3: a mask let the map through) */
+.sky.drawer-open .listview { padding-right: calc(var(--pad) + min(448px, 40vw) + 28px); }
+.listview .lv-h { position: sticky; top: 0; display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 6px 24px; padding: 10px 0 8px; color: var(--ink-3); background: var(--sky-ground); z-index: 1; }
+.listview .lv-h h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; color: var(--ink-1); white-space: nowrap; }
+.listview .lv-key { white-space: nowrap; text-align: right; font-size: .9375rem; }
+.listview .lv-note { font-size: .9375rem; color: var(--ink-2); }
+/* the Source column wraps in plain words, never cut (spec 3.9 item 6) */
+table.t td.src { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.35; }
+table.t { border-collapse: collapse; width: 100%; table-layout: fixed; }
+table.t th, table.t td { text-align: left; padding: 6px 12px 6px 0; border-bottom: 1px solid color-mix(in oklab, var(--sky-star) 14%, transparent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .95rem; }
+table.t th:nth-child(1) { width: 1.8em; } table.t th:nth-child(2) { width: 4.2em; } table.t th:nth-child(3) { width: 40%; } table.t th:nth-child(4) { width: 22%; }
+table.t tr.open td { color: var(--ink-1); background: color-mix(in oklab, var(--sky-star) 10%, transparent); box-shadow: inset 0 1px 0 var(--ink-1), inset 0 -1px 0 var(--ink-1); }
+table.t th { font-family: var(--font-figure); font-size: .8125rem; font-weight: 400; color: var(--ink-3); letter-spacing: .04em; }
+table.t td.pl { width: 1.4em; font-size: .8rem; }
+table.t td.yr { font-size: .95rem; font-variant-numeric: tabular-nums lining-nums; color: var(--ink-2); }
+table.t tr[data-i] { cursor: pointer; }
+table.t tr[data-i]:hover td, table.t tr[data-i]:focus td { color: var(--ink-1); background: color-mix(in oklab, var(--sky-star) 6%, transparent); }
+table.t tr.cannot td { color: var(--ink-3); }
+
+/* ---- the piece drawer: a printed sheet lying on the night ---- */
+.drawer { position: absolute; z-index: 20; right: var(--pad); top: calc(clamp(14px, 2vw, 26px) + 100px); bottom: 92px; width: min(448px, 40vw); display: flex; flex-direction: column; justify-content: flex-end; pointer-events: none; }
+.drawer.left { right: auto; left: var(--pad); }
+.sky.drawer-left .atlas-head > :not(.subnav) { visibility: hidden; }  /* the title steps aside for the card; the tab row stays */
+.drawer[hidden] { display: none; }
+.sheet { pointer-events: auto; position: relative; max-height: 100%; overflow: auto; padding: 16px 20px 16px; color: var(--era-ink); background: var(--era-paper); box-shadow: var(--shadow-lift), 0 0 0 .5px oklch(10% 0.02 255 / .6); border-radius: 1px; animation: rise var(--dur-long) var(--ease-out) both;
+  --ink-m: color-mix(in oklab, var(--era-ink) 66%, var(--era-paper)); --rule-p: color-mix(in oklab, var(--era-ink) 28%, transparent); --lift: oklch(98% 0.02 85); }
+@keyframes rise { from { transform: translateY(24px); opacity: 0; } }
+.card-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: var(--ink-m); }
+.card-top button { background: none; border: 0; padding: 0; cursor: pointer; color: var(--era-ink); box-shadow: inset 0 -1px 0 var(--rule-p); font: inherit; }
+.plate { position: relative; margin-top: 10px; padding: 12px 14px 10px; border: 1px solid color-mix(in oklab, var(--era-ink) 62%, transparent); outline: 1px solid color-mix(in oklab, var(--era-ink) 18%, transparent); outline-offset: 3px; }
+.plate-sub { font-style: italic; font-size: .9375rem; line-height: 1.2; color: var(--ink-m); }
+.plate-title { margin-top: 3px; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 1.6vw + .8rem, 2.1rem); line-height: 1.04; color: var(--era-ink); overflow-wrap: anywhere; }  /* no offset shadow: it read as a doubled title (QA X4) */
+.engr { margin-top: 8px; min-height: 64px; color: var(--era-ink); }
+.engr svg { display: block; width: 100%; height: auto; color: var(--era-ink); fill: var(--era-ink); }
+.engr .msg { font-size: .9375rem; color: var(--ink-m); padding: 18px 0; }
+.engr g.note.on, .engr g.note.on * { fill: var(--era-ink) !important; stroke: var(--era-ink); stroke-width: 22px; }  /* ink deepening in the light, no colour */
+.player { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.ring { display: inline-flex; align-items: center; gap: 10px; background: none; border: 0; padding: 0; cursor: pointer; color: var(--era-ink); font-size: 1rem; flex: none; }
+.ring svg { width: 40px; height: 40px; overflow: visible; }
+.ring circle { fill: none; stroke: currentColor; stroke-width: 1; }
+.ring .sw { stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.ring[disabled] { opacity: .5; cursor: progress; }
+.strip { flex: 1; min-width: 80px; height: 40px; display: block; }
+.strip .ln { stroke: var(--era-ink); stroke-opacity: .42; stroke-width: .6; }
+.strip .nh { fill: var(--era-ink); fill-opacity: .24; }
+.strip .nh.done { fill-opacity: .8; }
+.strip .nh.on { fill-opacity: 1; }
+.strip .lt { fill: var(--lift); }
+.time { margin-left: auto; color: var(--ink-m); white-space: nowrap; }
+.time b { font-weight: 400; color: var(--era-ink); }
+.form { display: flex; gap: 14px; align-items: flex-start; margin-top: 12px; }
+.form canvas { flex: none; display: block; }
+.form-note { color: var(--ink-m); line-height: 1.42; font-size: .9375rem; }
+.meta { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule-p); color: var(--era-ink); }
+.credit { margin-top: 4px; color: var(--ink-m); overflow-wrap: anywhere; }
+.credit a { text-decoration-color: var(--rule-p); }
+.sa-line { margin-top: 4px; color: var(--era-ink); }
+.sa-line a { text-decoration-color: var(--rule-p); }
+table.t .sa-cell { color: var(--ink-3); font-size: .9375rem; }
+.acts { margin-top: 12px; display: flex; gap: 22px; flex-wrap: wrap; }
+.acts button, .acts a { background: none; border: 0; padding: 0 0 1px; cursor: pointer; color: var(--era-ink); text-decoration: none; box-shadow: inset 0 -1px 0 var(--era-ink); font: inherit; }
+/* restricted: the opening as blind embossing, paper on paper; no Play */
+.plate.blind { border: 0; outline: 0; padding: 0; margin-top: 10px; }
+.plate.blind svg { display: block; width: 100%; height: auto; }
+.blind .hi { stroke: oklch(99.5% 0.004 90); fill: none; }
+.blind .lo { stroke: oklch(62% 0.012 80 / .7); fill: none; }
+.kept { margin-top: 10px; font-style: italic; font-size: 1rem; line-height: 1.35; color: var(--era-ink); }
+
+/* ---- below the sky: the site paper ---- */
+.paper { background: var(--paper); color: var(--p-ink); color-scheme: light; }
+/* the dark theme (design's theme spec, Explore decided 2026-11-30): the paper below the sky takes the site's night (studio's
+   night values); the sky is night in both themes; light is the page as it was */
+:root[data-theme="dark"] { --paper: #15100E; --paper-2: #1C1512; --p-ink: #F3EADD; --p-ink-2: #D6CABB; --p-muted: #A99A8B; --p-rule: #3D322B; }
+:root[data-theme="dark"] .paper { color-scheme: dark; }
+.paper a { text-decoration-color: color-mix(in oklab, var(--p-ink) 30%, transparent); }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+.chap { padding: clamp(56px, 8vw, 104px) 0 clamp(28px, 4vw, 48px); border-top: 1px solid var(--p-rule); }
+.chap-head { display: grid; grid-template-columns: minmax(0, 2fr) minmax(28ch, 3fr); gap: 28px 48px; align-items: end; margin-bottom: 28px; }
+.chap-head .k { font-family: var(--font-figure); font-size: .8125rem; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); }
+.chap-head .k, .card-top > span { text-wrap: balance; }  /* an eyebrow that wraps leaves no word alone on its last line */
+.chap-head h2 { font-family: var(--font-display); font-weight: 380; font-variation-settings: "opsz" 60; font-size: clamp(2rem, 2vw + 1rem, 3rem); line-height: 1.05; letter-spacing: -.015em; margin-top: 8px; }
+.chap-head p { color: var(--p-ink-2); max-width: 62ch; }
+.stage.tl canvas { width: 100%; display: block; }
+.ingr { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 36px 40px; }
+.card { min-width: 0; }
+.card .n { font-family: var(--font-figure); font-size: .8125rem; color: var(--p-muted); }
+.card h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; line-height: 1.12; margin: 6px 0 4px; }
+.card .sub { font-style: italic; color: var(--p-ink-2); }
+.card p { color: var(--p-ink-2); margin-top: 10px; font-size: 1rem; }
+.card .muted, .card .rule { font-size: .9375rem; color: var(--p-muted); margin-top: 10px; line-height: 1.5; }
+.card .src { font-family: var(--font-figure); font-size: .8125rem; color: var(--p-muted); margin-top: 10px; line-height: 1.5; }
+.lead { margin-top: 14px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; padding: 12px 14px; background: var(--era-paper); color: var(--era-ink); box-shadow: 0 1px 2px oklch(20% 0.02 60 / .14); text-align: left; border: 0; cursor: pointer; width: 100%; }
+.lead b { font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; line-height: 1.1; display: block; }
+.lead > span { min-width: 0; }  /* a long source path wraps instead of widening the page on the phone */
+.lead span span { display: block; overflow-wrap: anywhere; font-family: var(--font-figure); font-size: .8125rem; color: color-mix(in oklab, var(--era-ink) 66%, var(--era-paper)); margin-top: 3px; }
+.lead svg { width: 40px; height: 40px; } .lead circle { fill: none; stroke: currentColor; } .lead .sw { stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.picks { list-style: none; margin: 10px 0 0; padding: 0; }
+.picks button { display: grid; grid-template-columns: 1.2em 1fr; gap: 8px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--p-rule); padding: 6px 0; cursor: pointer; color: var(--p-ink); font-size: .95rem; }
+.picks button small { font-family: var(--font-figure); font-size: .8125rem; color: var(--p-muted); display: block; }
+.picks .cannot { color: var(--p-muted); }
+.acts-p { margin-top: 12px; display: flex; gap: 20px; flex-wrap: wrap; }
+.acts-p button { background: none; border: 0; padding: 0 0 1px; cursor: pointer; color: var(--p-ink); box-shadow: inset 0 -1px 0 currentColor; font: inherit; font-size: .95rem; }
+.about { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 32px 44px; }
+.about h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; margin-bottom: 8px; }
+.about li, .about p, .about dd { color: var(--p-ink-2); font-size: .98rem; }
+.about ul { padding-left: 1.1em; margin: 0; }
+.about dl { display: grid; grid-template-columns: minmax(min-content, max-content) 1fr; gap: 10px 14px; margin: 0; font-size: .9375rem; }  /* a long term wraps before a value would overflow */
+.about dt { color: var(--p-muted); font-family: var(--font-figure); font-size: .8125rem; line-height: 1.3; }  /* rows 10 px apart and a term's lines close: a wrapped term (ES "Código de los / descriptores") reads with its own row, not the next */ .about dd { margin: 0; overflow-wrap: anywhere; }
+.nw { white-space: nowrap; }  /* a build time stays one word on screen: it never splits at a hyphen */
+@media (max-width: 519px) { .about dl { grid-template-columns: minmax(0, 1fr); gap: 0; } .about dd { margin-bottom: 8px; } }  /* the term over its value: a full-width value column on the phone */
+.absent { margin-top: 28px; color: var(--p-ink-2); max-width: 70ch; }
+.foot { padding: 28px var(--pad) 40px; background: var(--land); color: var(--ink-2); font-size: .9375rem; }
+
+/* ---- phone and narrow screens ---- */
+@media (max-width: 760px) {
+  .question, .subnav { display: none; }
+  .exline { font-size: .9rem; }
+  .bar { padding: 14px var(--pad); }
+  .doors-nav { gap: 14px; font-size: .98rem; }
+  .atlas-head { top: 66px; right: var(--pad); max-width: none; }
+  .atlas-head h1 { font-size: 2.375rem; }
+  .atlas-head .lede { margin-top: 8px; font-size: .98rem; min-width: 0; }
+  .atlas-head .count { margin-top: 8px; font-size: .8125rem; }
+  .dock .search { flex-basis: 100%; max-width: none; }
+  .dock .zoom { margin-left: 0; }
+  .dock .zoom > span + span { display: none; }  /* pinch zooms on the phone */
+  .results { white-space: normal; }
+  .survey { bottom: 12px; }
+  .ruler { height: 66px; }
+  .ruler svg { height: 48px; }
+  .ruler .labels { top: 48px; font-size: .75rem; }
+  .facet { font-size: .98rem; }
+  .facet-words { gap: 14px; }
+  .zoom { gap: 16px; font-size: .8125rem; }
+  .lean { font-size: .75rem; white-space: normal; max-width: calc(100vw - 2 * var(--pad)); }
+  .listview { top: 60px; bottom: calc(var(--dock-h, 190px) + 12px + 12px); }
+  .listview .lv-key { text-align: left; }
+  .listview .lv-h { display: block; }
+  .listview .lv-h span { display: block; }
+  .drawer, .drawer.left { left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 72svh; z-index: 45; }
+  .sheet { padding: 12px var(--pad) 14px; display: flex; flex-direction: column; }
+  .sheet > * { order: 2; } .sheet > .card-top { order: 0; } .sheet > .player { order: 1; margin-top: 8px; }  /* the player is in view on open */
+  .plate-title { font-size: 1.6rem; }
+  .time { font-size: .75rem; letter-spacing: 0; }
+  .chap-head { grid-template-columns: 1fr; }
+  table.t td:nth-child(5), table.t th:nth-child(5) { display: none; }
+}
+@media (pointer: coarse) { .facet, .zoom .linkish { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; } .zoom span { gap: 10px; } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none; } * { transition: none !important; } }
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* the page's sound control (sound.js): mute and volume in the chrome; M toggles mute */
+.bar-r { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 30px); }
+@media (max-width: 760px) { .bar .brand > span { display: none; } .bar-r { gap: 14px; } }
+.bar-r > .mt-sound { margin-left: calc(24px - clamp(14px, 2.4vw, 30px)); }  /* the sound control: after the doors, 24 px from them in all (the bar gap included; spec 3.4, section 11) */
+@media (max-width: 760px) { .bar-r > .mt-sound { margin-left: 0; gap: 0; } }  /* the phone: beside the doors */
+/* the card's plain credit and its record (spec 3.9 items 1 and 3) */
+.sheet .meta, .sheet .credit p { font-size: .9375rem; line-height: 1.45; letter-spacing: 0; }
+.sheet .credit details { margin-top: 4px; }
+.sheet .credit summary { cursor: pointer; font-family: var(--font-figure); font-size: .8125rem; letter-spacing: .04em; color: var(--ink-m, currentColor); min-height: 28px; }
+.sheet .credit details p { margin-top: 4px; overflow-wrap: anywhere; }
+@media (pointer: coarse) { .sheet .credit summary { min-height: 44px; display: flex; align-items: center; } }
+/* a flex summary loses the browser's disclosure triangle (design's gate on 51828c3: at 390 "Source details" did not read as a control) */
+@media (pointer: coarse) { .sheet .credit summary::before { content: "\25B8"; width: 1em; flex: none; } .sheet .credit details[open] > summary::before { content: "\25BE"; } }
+/* spec 3.12: one title face on every card, the era as a small mark; a date that disagrees with its source explained */
+.era-mark { display: inline-grid; place-items: center; min-width: 22px; height: 18px; padding: 0 4px; margin-right: 8px; border: 1px solid currentColor; border-radius: 9px; font-family: var(--font-figure); font-style: normal; font-size: .75rem; letter-spacing: .04em; vertical-align: 1px; opacity: .8; }
+.sheet .date-why { margin-top: 4px; font-size: .9375rem; line-height: 1.45; color: var(--ink-m); }
+/* the seam from the night to the paper: 120 px, a staff rule across it, the double bar at its end */
+.seam { height: 120px; background: linear-gradient(to bottom, var(--sky-ground), var(--paper)); }
+.seam svg { display: block; width: calc(100% - 2 * var(--pad)); height: 40px; margin: 0 var(--pad); transform: translateY(40px); }
+.seam .st { stroke: color-mix(in oklab, var(--sky-star) 26%, transparent); stroke-width: 1; vector-effect: non-scaling-stroke; fill: none; }
+.seam .db { stroke: var(--color-after, oklch(56% 0.19 33)); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+#timeline.chap { border-top: 0; }
+/* one dock for the map and the timeline: at the window's foot, on its own night band over the paper */
+.survey { transition: transform var(--dur-short, .24s) var(--ease-out, ease-out), opacity var(--dur-short, .24s); }
+.survey.docked { position: fixed; left: 0; right: 0; bottom: 0; padding: 0 var(--pad) 0; }
+.survey.docked .dock { margin: 0 calc(-1 * var(--pad)); padding: 10px var(--pad) 14px; background: var(--sky-ground); box-shadow: 0 -1px 0 var(--hair); }  /* QA SX4: only the dock row is the night band; the More filters panel opens above it as its own sheet */
+.survey.docked .more { box-shadow: 0 0 0 1px color-mix(in oklab, var(--sky-star) 34%, transparent), 0 -14px 34px -14px oklch(8% 0.02 255 / .55); }
+.survey.away { position: fixed; left: var(--pad); right: var(--pad); bottom: 22px; transform: translateY(140%); opacity: 0; pointer-events: none; }
+/* the list view: the open card fills the top right (spec 3.12) */
+.sky.list-on .drawer { top: calc(clamp(14px, 2vw, 26px) + 58px); justify-content: flex-start; }
+/* W-WIDTH at 320 (director 2026-11-26: 320-wide phones are real; the doors and the sound control ran 2 px past the
+   edge): the doors a step smaller and closer, as on the Experiment landing */
+@media (max-width: 360px) { .doors-nav { font-size: .94rem; gap: 10px; } .bar-r { gap: 8px; } .bar .brand { margin-right: 10px; } }
+/* the language picker (web/langbar.js; design's picker spec 2026-11-28): "EN · ES" after the doors in the doors' size;
+   under 520 px the bar is [mark] [Menu] ... [the other code] [sound], every target 44 px, the doors in the Menu's sheet */
+.bar-r > .mt-lang-pick, .bar .mt-lang-other, .bar .mt-lang-menu-btn { font-size: 1.05rem; }
+@media (max-width: 760px) { .bar-r > .mt-lang-pick { font-size: .98rem; } }
+@media (max-width: 519px) {
+  .bar .brand { min-width: 44px; min-height: 44px; margin-right: 0; }
+  .bar > .mt-lang-menu { margin-left: 8px; margin-right: auto; }
+  .bar-r { gap: 8px; }
+  .bar .mt-lang-other, .bar .mt-lang-menu-btn { font-size: .98rem; }
+}
+
+/* the theme switch (design's kit, web/theme/mt-theme.css; spec 2026-11-30): the bar's last control, 8 px after the sound
+   control at every width (the bar's gap is clamp(14px, 2.4vw, 30px), 14 px to 760, 8 px to 519) */
+.bar-r > .mt-theme { margin-left: calc(8px - clamp(14px, 2.4vw, 30px)); }
+@media (max-width: 760px) { .bar-r > .mt-theme { margin-left: -6px; } }
+@media (max-width: 519px) { .bar-r > .mt-theme { margin-left: 0; } }
+
+/* mt-theme: the site's one theme switch (design spec 2026-11-30). Takes the bar's own ink (currentColor). */
+.mt-theme{appearance:none;-webkit-appearance:none;position:relative;flex:none;display:inline-grid;place-items:center;width:44px;height:44px;margin:0;padding:0;border:0;border-radius:50%;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mt-theme::before{content:"";position:absolute;inset:4px;border-radius:50%;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 32%,transparent);transition:background-color .15s,box-shadow .15s}
+.mt-theme:hover::before{background:color-mix(in srgb,currentColor 9%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 60%,transparent)}
+.mt-theme:focus{outline:none}
+.mt-theme:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+.mt-theme svg{grid-area:1/1;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mt-theme-sun,:root[data-theme="dark"] .mt-theme-moon{display:none}
+:root[data-theme="dark"] .mt-theme-sun{display:block}
+@media (prefers-reduced-motion:no-preference){.mt-theme svg{transition:transform .35s cubic-bezier(.16,1,.3,1)}.mt-theme:active svg{transform:rotate(-24deg) scale(.9)}}
+@media (forced-colors:active){.mt-theme::before{box-shadow:inset 0 0 0 1px ButtonText}.mt-theme svg{stroke:ButtonText}}</style>
+<link rel="alternate" hreflang="en" href="../../explore/index.html">
+<link rel="alternate" hreflang="es" href="index.html">
+<link rel="alternate" hreflang="x-default" href="../../explore/index.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+</head>
+<body>
+<template id="mt-theme-btn"><button class="mt-theme" type="button" data-mt-theme aria-pressed="false" aria-label="Tema oscuro" title="Tema oscuro"><svg class="mt-theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="mt-theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button></template><div id="app"><noscript>Este atlas necesita JavaScript.</noscript></div>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="atlas-index.js"></script>
+<script>window.__ATLAS_SHARED="../../explore/";
+/* MT_I18N (i18n/1): the strings a page's script shows, by key, in the page's language (owner, 2026-11-28: every
+   published page in English and Spanish). Shared by the studio pages and the studio modules a course page installs;
+   the first script to load defines it, the others reuse it.
+   - add(tables, lang): tables is {en: {key: text}, es: {...}}; a page's build writes the one language it is in and
+     names it, a bundle (the modules) carries both and lets the page decide;
+   - the page's language: window.MT_LANG if set, else <html lang> ("es" or "es-*" is Spanish, anything else English),
+     else the language add() was last told;
+   - t(key, {name: value}): the text with its {name} placeholders filled; a key with no text in the page's language
+     falls back to English and is logged (console.error), so a check can find it;
+   - tn(key, count, {name: value}): key.one or key.other by the language's plural rule for count;
+   - num(n): a number written the page's way (5,134 in English, 5.134 in Spanish). */
+(function () {
+  'use strict';
+  if (window.MT_I18N) return;
+  const tables = { en: {}, es: {} }, missing = new Set();
+  let told = null;
+  const lang = () => {
+    const l = String(window.MT_LANG || document.documentElement.getAttribute('lang') || told || 'en').toLowerCase();
+    return l === 'xx' ? 'xx' : l.startsWith('es') ? 'es' : 'en';
+  };
+  const add = (t, l) => { for (const [k, v] of Object.entries(t || {})) tables[k] = Object.assign(tables[k] || {}, v); if (l) told = l; };
+  const t = (key, vals) => {
+    const L = lang(), own = tables[L] || {};
+    let s = own[key];
+    if (s == null) {
+      if (!missing.has(L + ':' + key)) { missing.add(L + ':' + key); console.error('i18n: no ' + L + ' text for ' + key); }
+      s = tables.en[key];
+      if (s == null) s = key;
+    }
+    return vals ? s.replace(/\{(\w+)\}/g, (m, n) => (vals[n] != null ? String(vals[n]) : m)) : s;
+  };
+  // tn(key, count, vals): key.one or key.other by the page language's plural rule for count (Intl.PluralRules: in
+  // English and Spanish only 1 is 'one'); vals as for t(), with {n} the count unless given
+  const tn = (key, count, vals) => {
+    const L = lang() === 'es' ? 'es' : 'en', c = Number(count);
+    const one = typeof Intl !== 'undefined' && Intl.PluralRules ? new Intl.PluralRules(L).select(c) === 'one' : c === 1;
+    return t(key + (one ? '.one' : '.other'), Object.assign({ n: count }, vals || {}));
+  };
+  const num = (n, opts) => n == null ? '—' : Number(n).toLocaleString(lang() === 'es' ? 'es-ES' : 'en-US', opts);
+  window.MT_I18N = { add, t, tn, num, lang, missing };
+})();
+
+MT_I18N.add({"es":{"atlas.about.built":"Generado","atlas.about.century_lines":"Líneas de siglo: para cada siglo, un recuento suavizado de sus piezas sobre una cuadrícula de 64 por 64, trazado donde encierra cerca del 70 % de ellas. Notas sobre el mapa: el recuento de una etiqueta o de una fuente, y de sus piezas en un pequeño círculo alrededor de su punto más denso.","atlas.about.descriptor_code":"Código de los descriptores","atlas.about.descriptor_code_dirty":"eval {commit} (con cambios locales)","atlas.about.descriptor_code_value":"eval {commit}","atlas.about.descriptor_value":"mtselect.select.descriptors: pc12 | iv25 | on16 | dens (53 dimensiones)","atlas.about.descriptors":"Descriptores: {descriptor}, importados en modo de solo lectura del código de evaluación (los mismos descriptores que usa el brazo C para ordenar por novedad).","atlas.about.distance":"Distancia: {distance}.","atlas.about.distance_value":"L1 sobre pc12, iv25, on16 + 0,5 x |diferencia de z(dens)| (la distancia del brazo C)","atlas.about.kicker":"04 · Acerca de","atlas.about.lede":"Todo lo que hay en esta página se lee del archivo de entrenamiento de la versión de datos y se calcula con herramientas sin conocimiento previo. Nada de esto viene de un modelo entrenado, un detector, una tabla de rasgos ni un clasificador.","atlas.about.licence_count":"{cls}: {n}","atlas.about.licences":"Licencias","atlas.about.mapped":"En el mapa","atlas.about.mapped_value":"{n} ({unread} sin notas legibles)","atlas.about.method":"Método","atlas.about.never":"Lo que esta página nunca muestra","atlas.about.never_after_1909":"Ninguna pieza posterior a 1909: la fecha de corte de la versión de datos se aplica a cada estrella.","atlas.about.never_detectors":"Ni salidas de detectores, ni tablas de rasgos, ni puntuaciones de clasificadores: la disposición usa solo los descriptores de arriba.","atlas.about.never_generated":"Nada de música generada, ni nada que un modelo entrenado haya escrito o puntuado.","atlas.about.never_ranking":"Ninguna clasificación: las selecciones siguen una regla fija con semilla, y la lista se ordena por año, con las piezas que se pueden escuchar primero dentro de cada año (un dato de licencia, no un juicio).","atlas.about.projection":"Proyección: UMAP a dos dimensiones ({package}; {neighbours} vecinos, distancia mínima {min_dist}, {metric}, semilla {seed}). Solo la cercanía significa algo; los ejes no tienen unidades.","atlas.about.provenance":"Procedencia","atlas.about.public_scores":"Esta versión pública graba y hace sonar {kept} piezas abiertas y retiene {withheld}.","atlas.about.scores_sound":"Partituras: grabadas en el navegador con {engraver}. Sonido: piano {soundfont}, tecla por tecla, a partir de las notas que Verovio lee en cada partitura (leídas cuando se construye el sitio), velocidad {velocity}, sin reverberación.","atlas.about.sha256":"sha-256","atlas.about.soundfont_sha256":"sha-256 del SoundFont","atlas.about.title":"Cómo se hizo este mapa","atlas.about.training_file":"Archivo de entrenamiento","atlas.about.training_file_value":"{file} · {n} piezas de {experiment}","atlas.bar.doors_aria":"Puertas","atlas.bar.experiment":"Experimento","atlas.bar.explore":"Explorar","atlas.bar.listen":"Escuchar","atlas.bar.question":"{n} piezas, todas del 31 de diciembre de 1909 o antes","atlas.century.1500":"1500","atlas.century.1600":"1600","atlas.century.1700":"1700","atlas.century.1800":"1800","atlas.century.1900":"1900","atlas.cite.benory_1520s_project_scores":"Partituras de The 1520s Project (GitHub)","atlas.cite.brinkmann_slave_songs_1867":"Slave Songs of the United States, 1867, edición digital de Marcus Brinkmann, 2007","atlas.cite.ccarh_essen_folksong_collection":"Essen Folksong Collection (CCARH, GitHub)","atlas.cite.ddmal_flexible_harmonic_chorale_annotations":"Corales de Bach, anotaciones armónicas flexibles (DDMAL, GitHub)","atlas.cite.fosfrancesco_asap_dataset":"Conjunto de datos ASAP (GitHub)","atlas.cite.github":"{name} ({owner}, GitHub)","atlas.cite.music21":"{name} (corpus de music21)","atlas.cite.music21_corpus_airdsairs":"Aird’s Airs (corpus de music21)","atlas.cite.music21_corpus_oneills1850":"O’Neill’s 1850 melodies (corpus de music21)","atlas.cite.music21_corpus_ryansmammoth":"Ryan’s Mammoth Collection (corpus de music21)","atlas.cite.openscore_lieder":"Corpus OpenScore Lieder (GitHub)","atlas.cite.openscore_stringquartets":"Corpus de cuartetos de cuerda de OpenScore (GitHub)","atlas.cite.pdmx_v9_zenodo_15571083":"PDMX, versión 9 (registro de Zenodo 15571083)","atlas.cite.pl_wnifc_humdrum_chopin_first_editions":"Primeras ediciones de Chopin en Humdrum (pl-wnifc, GitHub)","atlas.cite.pl_wnifc_humdrum_polish_scores":"Partituras polacas en Humdrum (pl-wnifc, GitHub)","atlas.cite.seilsdataset_seilsdataset":"Conjunto de datos SEILS (GitHub)","atlas.cite.tassoinmusicproject_tasso_scores":"Partituras del Tasso in Music Project (GitHub)","atlas.cite.typeset_by":"edición tipográfica de {who} para el {project}","atlas.composer.anonymous":"Anónimo / tradicional","atlas.dated.collection":"la colección: {name}","atlas.dated.composer_death":"la muerte del compositor (un límite superior)","atlas.dated.essen_ballade":"el año en que se imprimió la melodía","atlas.dated.essen_source":"su fuente impresa: {name}","atlas.dated.fact_checked":"verificado el {date}","atlas.dated.first_edition":"el año de publicación de la primera edición","atlas.dated.first_edition_note":"el año de publicación de la primera edición ({note})","atlas.dated.first_pub":"su primera publicación","atlas.dated.odt":"la fecha de origen en la codificación","atlas.dated.pdt":"la fecha en la codificación","atlas.drawer.aria":"Pieza","atlas.drawer.close":"Cerrar","atlas.drawer.closed.gpl":"No se muestra la partitura (fuente GPL).","atlas.drawer.closed.source_error":"No se muestra la partitura: una parte de la codificación fuente está a una altura incorrecta.","atlas.drawer.date_why":"Fechada en {year} (consulta Detalles de la fuente); el {other} del nombre de la fuente no es la fecha de esta pieza.","atlas.drawer.dated_by":"fechada según {how}","atlas.drawer.engraved_here":"grabada por este sitio","atlas.drawer.engraved_with":"grabada en el navegador con {engraver}","atlas.drawer.kept_off":"Partitura excluida del sitio público: {why}","atlas.drawer.licence":"licencia: {licence}","atlas.drawer.not_engraved":"No se pudo grabar esta pieza, así que aquí no tiene botón Escuchar.","atlas.drawer.open_licence":"licencia abierta","atlas.drawer.restricted_licence":"licencia restringida","atlas.drawer.show_on_map":"Ver en el mapa","atlas.drawer.source_details":"Detalles de la fuente","atlas.engrave.engraving":"Grabando el comienzo…","atlas.engrave.failed":"No se pudo grabar aquí ({error}).","atlas.engrave.not_in_build":"El grabado no está en esta versión.","atlas.engrave.waiting":"El comienzo se graba aquí cuando haya cargado el grabador de partituras (unos 7 MB). El sonido no lo espera.","atlas.era.aria":"era {n}","atlas.era.title":"Era {n}","atlas.facet.all":"todas ({n})","atlas.facet.all_button":"Todas","atlas.facet.all_tags":"las {n} etiquetas","atlas.facet.chosen":"{n} elegidas","atlas.facet.region":"Región","atlas.facet.repertoire":"Repertorio","atlas.facet.source":"Fuente","atlas.filter.more_note":"{more} más en este filtro no se pueden escuchar aquí (por la licencia).","atlas.filter.more_note_engr":"{more} más en este filtro no se pueden escuchar aquí (por la licencia, o {n} sin grabar).","atlas.filter.results":"{n} de {total} en este filtro","atlas.foot":"El mundo de 1909 · versión de datos {build} · generado el {built} · solo para mostrar","atlas.form.note.one":"Forma, compás contra compás: esta pieza tiene {n} compás, así que no hay nada que comparar.","atlas.form.note.other":"Forma, compás contra compás: más oscuro donde dos de sus {n} compases comparten alturas y ritmo. Las repeticiones se ven como líneas; un retorno, como un bloque.","atlas.form.note_first":"Forma, compás contra compás: más oscuro donde dos de sus primeros {n} compases (de {total}) comparten alturas y ritmo. Las repeticiones se ven como líneas; un retorno, como un bloque.","atlas.head.count":"{n} piezas <span>·</span> {heard} se pueden escuchar","atlas.head.exline":"Nuestro modelo de lenguaje aprendió solo de piezas como estas y de textos de los mismos años; ¿podría inventar el jazz? <a href=\"../experiment/index.html\">→ Experimento</a>","atlas.head.lede":"Cada estrella es una pieza de la que aprendió el modelo, ubicada según lo que hacen sus notas: las estrellas cercanas comparten alturas, intervalos, ritmo y densidad, y la fecha no interviene. Cada línea punteada o discontinua contiene la mayoría de las piezas de un siglo.","atlas.head.title":"El mundo de 1909","atlas.heard.button":"Se puede escuchar","atlas.heard.off":"no","atlas.heard.on":"sí","atlas.ingredients.count.one":"{n} pieza en el corpus · {counts}","atlas.ingredients.count.other":"{n} piezas en el corpus · {counts}","atlas.ingredients.kicker":"03 · Ingredientes","atlas.ingredients.lede_fallback":"La carta del proyecto nombra los repertorios escritos de los que surgió el jazz temprano. Aquí está cada uno tal como lo contiene el corpus: cuántas piezas llevan su etiqueta, y algunas de ellas, elegidas por una regla fija con semilla.","atlas.ingredients.none":"Ninguna pieza del corpus lleva esta etiqueta.","atlas.ingredients.pick_no_play_aria":"{title} (sin botón Escuchar: {why})","atlas.ingredients.picks":"Selección: {rule}. Ningún rasgo, puntuación ni audición las eligió; la primera que se puede escuchar va delante.","atlas.ingredients.rule":"las primeras {k} según sha256(\"{seed}:<tag>:<id>\") dentro de las etiquetas {tags}","atlas.ingredients.show_on_map":"Ver en el mapa","atlas.ingredients.show_on_timeline":"Ver en la cronología","atlas.ingredients.sources":"Fuentes:","atlas.ingredients.title":"Lo que heredarían los músicos de jazz de 1910","atlas.key.note":"Cada línea de color contiene la mayoría de las piezas de un siglo. Las estrellas más cercanas suenan más parecidas.","atlas.kicker.key":"tonalidad {key}","atlas.kicker.voices.one":"{n} voz","atlas.kicker.voices.other":"{n} partes","atlas.lean.chorales":"{n} corales:","atlas.lean.chorales_by":"{n} corales, {b} de Bach:","atlas.lean.chorales_knot":"{k} en un mismo nudo, hallados solo por sus notas","atlas.lean.rags":"{n} rags:","atlas.lean.rags_by":"{n} rags, {b} de Joplin:","atlas.lean.rags_here":"{k} están aquí","atlas.lean.ryan":"{n} melodías de Ryan’s Mammoth (1883):","atlas.lean.ryan_here":"{k} forman esta isla","atlas.lean.tasso":"{n} madrigales sobre versos de Tasso:","atlas.lean.tasso_here":"{k} se reúnen aquí","atlas.licence.not_stated":"no indicada","atlas.licence.public_domain":"dominio público","atlas.licence_class.open":"abierto","atlas.licence_class.restricted":"restringido","atlas.licence_class.unclear":"sin confirmar","atlas.list.aria":"Lista de las piezas del filtro","atlas.list.col_composer":"Compositor","atlas.list.col_heard_aria":"Se puede escuchar","atlas.list.col_source":"Fuente","atlas.list.col_title":"Título","atlas.list.col_year":"Año","atlas.list.first_of":"las primeras {n} de {total}","atlas.list.key_heard":"se puede escuchar","atlas.list.key_no_play":"sin botón Escuchar aquí","atlas.list.note":"Por año; dentro de cada año, primero las piezas que se pueden escuchar","atlas.list.row_heard_aria":"se puede escuchar","atlas.list.row_heard_title":"Se puede escuchar","atlas.list.row_no_play_aria":"sin botón Escuchar: {why}","atlas.list.row_no_play_title":"Sin botón Escuchar: {why}","atlas.list.title":"Las piezas de este filtro","atlas.map.aria":"El mapa","atlas.map.canvas_aria":"Mapa de {n} piezas ubicadas según altura, intervalo, ritmo y densidad; los ejes no tienen unidades","atlas.meta.licence_rule.private":"clase de licencia de cada pieza según el license_class de la versión de datos (data/sources.yaml y las notas del propio archivo): open -> abierto; research_only, nc -> restringido; cualquier otro -> sin confirmar. Versión privada: todas las piezas grabadas y con sonido (no para redistribución).","atlas.meta.licence_rule.public":"clase de licencia de cada pieza según el license_class de la versión de datos (data/sources.yaml y las notas del propio archivo): open -> abierto; research_only, nc -> restringido; cualquier otro -> sin confirmar. Versión pública: partituras, texto y sonido solo para las piezas abiertas.","atlas.meta.verovio":"verovio {version} (herramienta JS, LGPL-3.0)","atlas.more.aria":"Más filtros","atlas.more.button":"Más filtros","atlas.more.close":"Cerrar","atlas.more.n_set":"{n} en uso","atlas.noplay.not_engraved":"no se pudo grabar","atlas.noplay.restricted":"licencia: restringida","atlas.noplay.unconfirmed":"licencia sin confirmar","atlas.page.noscript":"Este atlas necesita JavaScript.","atlas.page.title":"El mundo de 1909 · Explorar · musictheory","atlas.player.loading":"Cargando","atlas.player.no_sound":"Sin sonido en esta versión","atlas.player.play":"Escuchar","atlas.player.stop":"Detener","atlas.range.all":"Todos los años","atlas.range.decade":"La década de {decade}","atlas.range.from_aria":"Desde el año","atlas.range.span":"De {from} a {to}","atlas.range.summary":"{range}: <b>{n}</b> piezas, <b>{heard}</b> se pueden escuchar","atlas.range.to_aria":"Hasta el año","atlas.range.up_to":"Hasta {to}","atlas.range.years":"Años","atlas.region.austria":"Austria","atlas.region.britain":"Gran Bretaña","atlas.region.central_eastern_europe":"Europa central y oriental","atlas.region.europe_mixed":"Europa, varios países","atlas.region.france":"Francia","atlas.region.franco_flemish_italian":"Francoflamenco e italiano","atlas.region.german_lands":"Países de lengua alemana","atlas.region.ireland":"Irlanda","atlas.region.italy":"Italia","atlas.region.low_countries":"Países Bajos","atlas.region.mixed":"Varias procedencias","atlas.region.poland":"Polonia","atlas.region.scandinavia":"Escandinavia","atlas.region.scotland":"Escocia","atlas.region.switzerland":"Suiza","atlas.region.united_states":"Estados Unidos","atlas.sa.or_later":"{licence} o posterior","atlas.search.aria":"Buscar por título, compositor o año","atlas.search.placeholder":"Título, compositor o año","atlas.skip":"Saltar el mapa","atlas.subnav.about":"04 Acerca de","atlas.subnav.aria":"Secciones","atlas.subnav.ingredients":"03 Ingredientes","atlas.subnav.map":"01 El mapa","atlas.subnav.timeline":"02 Cronología","atlas.tag.cakewalk":"cakewalk","atlas.tag.chorale":"coral","atlas.tag.danza":"danza","atlas.tag.edition_unknown":"edición desconocida","atlas.tag.first_pub_unknown":"primera publicación desconocida","atlas.tag.habanera":"habanera","atlas.tag.hornpipe":"hornpipe","atlas.tag.lied":"lied","atlas.tag.march":"marcha","atlas.tag.mazurka":"mazurca","atlas.tag.minstrel_song":"canción de minstrel","atlas.tag.minuet":"minueto","atlas.tag.nocturne":"nocturno","atlas.tag.parlour_song":"canción de salón","atlas.tag.post_cutoff_edition":"edición posterior al corte","atlas.tag.rag":"rag","atlas.tag.reel":"reel","atlas.tag.spiritual":"espiritual","atlas.tag.title_genre_tag_rejected":"etiqueta de género por título rechazada","atlas.tag.us_popular_19c":"popular EE. UU. s. XIX","atlas.tag.waltz":"vals","atlas.timeline.canvas_aria":"Piezas por año: cada pieza como un grano, con recuentos por década y por etiqueta de repertorio","atlas.timeline.caption":"PIEZAS POR DÉCADA, POR ETIQUETA DE REPERTORIO (CADA FILA CON SU PROPIA ESCALA)","atlas.timeline.cutoff":"31 de diciembre de 1909","atlas.timeline.every_piece":"cada pieza","atlas.timeline.kicker":"02 · Cronología","atlas.timeline.lede":"Cada grano es una pieza en su año. El corpus no es una muestra pareja del pasado: unas pocas colecciones grandes (canciones populares alemanas, manuscritos polacos, libros de melodías irlandeses y escoceses) se amontonan en sus décadas. {n} piezas son anteriores a 1600; la línea discontinua marca 1600. Los filtros son los del mapa.","atlas.timeline.per_decade":"por década","atlas.timeline.title":"Cuatro siglos, de manera desigual","atlas.tip.heard":"se puede escuchar","atlas.tip.heard_first_click":"se puede escuchar: haz clic una vez en una estrella y luego pasa el cursor para escucharla","atlas.tip.no_play":"sin botón Escuchar ({why})","atlas.view.list":"Lista","atlas.view.map":"Mapa","atlas.why.gpl":"partitura no mostrada (fuente GPL)","atlas.why.nc":"licencia no comercial","atlas.why.open":"licencia abierta","atlas.why.research_only":"licencia solo para investigación","atlas.why.restricted_text":"el texto de la licencia la declara restringida","atlas.why.source_error":"partitura no mostrada: una parte de la codificación fuente está a una altura incorrecta","atlas.why.unconfirmed":"licencia sin confirmar","atlas.zoom.in":"Acercar","atlas.zoom.out":"Alejar","atlas.zoom.reset":"Restablecer","lang.code.en":"EN","lang.code.es":"ES","lang.menu":"Menú","lang.nav_aria":"Language · Idioma","lang.sheet_aria":"Menú","lang.to_other_aria":"English (inglés)","sound.mute.narrow_off_aria":"Sonido apagado: volumen y silencio","sound.mute.narrow_on_aria":"Sonido encendido: volumen y silencio","sound.mute.off_aria":"Sonido apagado, pulsa para encenderlo","sound.mute.off_title":"Sonido apagado (M)","sound.mute.on_aria":"Sonido encendido, pulsa para silenciar","sound.mute.on_title":"Sonido encendido (M)","sound.note.off":"Sonido apagado","sound.note.turn_on":"Encender","sound.settings.aria":"Ajustes de sonido","sound.sheet.aria":"Sonido","sound.sheet.mute":"Silenciar","sound.sheet.volume":"Volumen","sound.volume.aria":"Volumen","sound.volume.valuetext":"{pct} %","sound.volume.valuetext_muted":"{pct} %, silenciado"}}, "es");
+
+/* MTSound (sound/2): the page's one sound bus (director's sound rules, 2026-11-24; the control: design spec 3.4,
+   section 11). Shared by every player, demo and aid on a page (studio pages and studio modules alike; the first
+   script to load defines it, the others reuse it):
+   - level(): the volume (first play 0.7 of full, then the visitor's choice, kept in localStorage) times mute;
+   - mute with the control or the M key, kept for the tab's session only (sessionStorage): a mute from an earlier
+     visit never silences a later one (design QA X6, 2026-11-25); a player started while muted makes the control say
+     so ("Sound is off", with a button to turn it on); muted while the tab is hidden, restored on return only if sound
+     was on;
+     volume and mute changes ramp over 120 ms;
+   - claim(player | stopFn): one sound at a time: starting a player fades the others out;
+   - media (<audio>): play(au, {onsetMs, fadeIn}), pause(au), jumped(au): 0.5 s fade in on every start and jump (or
+     opts.fadeIn seconds), 0.15 s fade out on pause and stop; duck(au, k) scales one element (crossfades, solos);
+     playClip(src, t0, t1, opts), opts.fadeIn too: a clip that starts on a note's own onset (a tapped note) passes a
+     short one, so its attack is heard at full level (studio sound gate on course pub-cc81a3e, 2026-12-02: with 0.5 s
+     a tapped plate note sounded 3.5-11.6 dB below the same note in Play);
+   - Web Audio sources (decoded buffers, synths): context() is the page's AudioContext and output() a GainNode at the
+     bus level, behind a peak-only safety limiter; fadeIn(gain) and fadeOut(gain) give the same fades on any gain;
+   - control({narrow, labels}): the sound control for the shared chrome (a glyph, a slider that opens beside it, a sheet
+     on the phone); narrow: the media query at which it is one 44 px button opening the sheet (default '(max-width:380px)';
+     the home bar passes '(max-width:519px)'); labels: a host's own words by key (as in SOUND_TEXT below). Its words come
+     from the page's catalogue (MT_I18N) when there is one, else from SOUND_TEXT in the page's <html lang> (en, es).
+   - ask(button): a Play pressed while muted shows "Sound is off · Turn on" beside it and plays only once turned on
+     (resolves true; false if left muted); every [data-sm-play] / [data-mt-play] button goes through it on its own.
+   - a pause on its way always lands (a second pause or another owner's claim never puts it off); a press (pointerdown,
+     keydown, click) wakes the page's AudioContext in the capture phase, before any host's handler (Safari's rule).
+   Sound never starts here: players start on a user gesture. */
+(function () {
+'use strict';
+if (window.MTSound) return;
+// the control's words: from the page's catalogue (web/i18n.js and the page's table, on studio and course pages), else
+// from the two tables below (a page that copies sound.js alone, e.g. the home page: <html lang> "es…" picks Spanish),
+// and a host's own labels win over both (control({labels: {'mute.on_aria': ...}}), keys as below). The tables are the
+// catalogue's sound.* texts (src/studio/i18n/<lang>/sound.json; tests/test_sound_labels.py keeps them equal).
+const SOUND_TEXT = { en: {"mute.narrow_off_aria":"Sound off: volume and mute","mute.narrow_on_aria":"Sound on: volume and mute","mute.off_aria":"Sound off, press to turn on","mute.off_title":"Sound off (M)","mute.on_aria":"Sound on, press to mute","mute.on_title":"Sound on (M)","note.off":"Sound is off","note.turn_on":"Turn on","settings.aria":"Sound settings","sheet.aria":"Sound","sheet.mute":"Mute","sheet.volume":"Volume","volume.aria":"Volume","volume.valuetext":"{pct}%","volume.valuetext_muted":"{pct}%, muted"},
+  es: {"mute.narrow_off_aria":"Sonido apagado: volumen y silencio","mute.narrow_on_aria":"Sonido encendido: volumen y silencio","mute.off_aria":"Sonido apagado, pulsa para encenderlo","mute.off_title":"Sonido apagado (M)","mute.on_aria":"Sonido encendido, pulsa para silenciar","mute.on_title":"Sonido encendido (M)","note.off":"Sonido apagado","note.turn_on":"Encender","settings.aria":"Ajustes de sonido","sheet.aria":"Sonido","sheet.mute":"Silenciar","sheet.volume":"Volumen","volume.aria":"Volumen","volume.valuetext":"{pct} %","volume.valuetext_muted":"{pct} %, silenciado"} };
+const T = (k, v, labels) => {
+  const short = k.replace(/^sound\./, '');
+  let s = labels && labels[short] != null ? String(labels[short]) : null;
+  if (s == null && window.MT_I18N) return MT_I18N.t(k, v);
+  if (s == null) { const l = String(window.MT_LANG || document.documentElement.getAttribute('lang') || 'en').toLowerCase(); s = (SOUND_TEXT[l.startsWith('es') ? 'es' : 'en'] || SOUND_TEXT.en)[short]; }
+  if (s == null) s = SOUND_TEXT.en[short] || k;
+  return v ? s.replace(/\{(\w+)\}/g, (m, n) => (v[n] != null ? String(v[n]) : m)) : s;
+};
+const KV = 'mt-volume', KM = 'mt-muted';
+const store = k => { try { return k === KM ? sessionStorage : localStorage; } catch (e) { return null; } };  // mute: this session only
+const read = (k, d) => { try { const v = store(k).getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+const save = (k, v) => { try { store(k).setItem(k, JSON.stringify(v)); } catch (e) { /* private mode */ } };
+try { localStorage.removeItem(KM); } catch (e) { /* private mode */ }  // a mute an earlier version kept across visits
+let vol = Math.min(1, Math.max(0, +read(KV, 0.7))), muted = !!read(KM, false), hidden = document.hidden;
+if (!isFinite(vol)) vol = 0.7;
+const subs = new Set(), players = new Set(), controls = new Set();
+// an owner: {fadeOut()} or a plain stop function (wrapped once, so the same function is the same owner)
+const own = p => (typeof p === 'function' ? (p._mtP || (p._mtP = { fadeOut: p })) : p);
+const level = () => (muted || hidden ? 0 : vol);
+const notify = () => { for (const f of subs) { try { f(level()); } catch (e) { /* a gone player */ } } for (const c of controls) c._sync(); };
+const FADE_IN = 0.5, FADE_OUT = 0.15, SWITCH = 0.12;
+const S = {
+  version: 'sound/2', FADE_IN, FADE_OUT, SWITCH,
+  level, get volume() { return vol; }, get muted() { return muted; },
+  setVolume(v) { v = +v; if (!isFinite(v)) return; vol = Math.min(1, Math.max(0, v)); if (vol > 0 && muted) muted = false; save(KV, vol); save(KM, muted); notify(); },
+  setMuted(m) { muted = !!m; save(KM, muted); notify(); },
+  toggle() { S.setMuted(!muted); },
+  on(f) { subs.add(f); return () => subs.delete(f); },
+  // one sound at a time: a player registers {fadeOut()} (or a plain stop function) and claims the bus when it starts
+  claim(p) {
+    p = own(p);
+    if (muted) for (const c of controls) c._nudge();  // a player started while muted: the control says so
+    for (const o of players) if (o !== p) { try { o.fadeOut(); } catch (e) { /* gone */ } }
+    players.add(p); return p;
+  },
+  release(p) { players.delete(own(p)); },
+};
+
+// ---- the page's AudioContext and the bus output for Web Audio sources
+const AC = window.AudioContext || window.webkitAudioContext;
+let mctx = null, outG = null;
+S.context = () => { if (!mctx && AC) mctx = new AC(); return mctx; };
+S.output = () => {
+  if (outG) return outG;
+  const c = S.context(); if (!c) return null;
+  const lim = c.createDynamicsCompressor();  // a peak-only safety limiter: it never acts at the calibrated level
+  lim.threshold.value = -1; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.003; lim.release.value = 0.1;
+  outG = c.createGain(); outG.gain.value = level(); outG.connect(lim); lim.connect(c.destination);
+  subs.add(l => { const t = c.currentTime; outG.gain.cancelScheduledValues(t); outG.gain.setValueAtTime(outG.gain.value, t); outG.gain.linearRampToValueAtTime(l, t + SWITCH); });
+  return outG;
+};
+const paramRamp = (p, from, to, secs) => {
+  const c = S.context(), t = c.currentTime; p.cancelScheduledValues(t);
+  p.setValueAtTime(Math.max(0.0001, from == null ? p.value : from), t); p.linearRampToValueAtTime(Math.max(0.0001, to), t + secs);
+};
+// any GainNode (between a source and output()): fadeIn from silence to 1 (0.5 s; with onsetMs/startMs, until 0.5 s
+// past the onset), fadeOut to silence (0.15 s; resolves when done, so the caller can stop its source)
+S.fadeIn = (g, opts = {}) => {
+  const c = S.context(); if (c.state === 'suspended') c.resume();
+  const extra = opts.onsetMs != null && (opts.startMs || 0) < opts.onsetMs ? (opts.onsetMs - (opts.startMs || 0)) / 1000 : 0;
+  paramRamp(g.gain, 0, opts.to == null ? 1 : opts.to, FADE_IN + extra);
+};
+S.fadeOut = (g, opts = {}) => new Promise(res => { paramRamp(g.gain, null, 0, opts.secs || FADE_OUT); setTimeout(res, (opts.secs || FADE_OUT) * 1000 + 20); });
+
+// ---- media (an <audio> or Audio): fade in on every start and jump, fade out on pause and stop, at the bus level
+// times the element's duck (1 unless a crossfade or solo turned it down). Through a Web Audio gain on a served page
+// (iOS ignores media volume); the element's volume on a page from disk.
+const live = new Set();
+const lv = au => level() * (au._mtDuck == null ? 1 : au._mtDuck);
+function node(au) {
+  if (au._mtTried) return au._mtGain || null;
+  au._mtTried = true;
+  if (location.protocol === 'file:' || !AC) return null;
+  try { const c = S.context(), src = c.createMediaElementSource(au), g = c.createGain(); src.connect(g); g.connect(c.destination); au._mtGain = g; return g; } catch (e) { return null; }
+}
+function ramp(au, from, to, secs) {
+  const g = node(au);
+  if (g) { if (mctx.state === 'suspended') mctx.resume(); paramRamp(g.gain, from, to, secs); return; }
+  cancelAnimationFrame(au._mtRaf); const v0 = from == null ? au.volume : from, t0 = performance.now();
+  const step = () => { const k = Math.min(1, (performance.now() - t0) / (secs * 1000)); au.volume = Math.min(1, Math.max(0, v0 + (to - v0) * k)); if (k < 1) au._mtRaf = requestAnimationFrame(step); };
+  step();
+}
+// fade in from silence; with onsetMs (the record's first musical onset, after any surface noise) the fade lasts until
+// FADE_IN past it, so a band entering after hiss does not burst in
+// secs: the fade's length (default FADE_IN; at least 5 ms, so a fade of 0 still ramps)
+function fadeIn(au, onsetMs, secs) {
+  const t = (au.currentTime || 0) * 1000, extra = onsetMs != null && t < onsetMs ? (onsetMs - t) / 1000 : 0;
+  const f = typeof secs === 'number' && secs >= 0 ? Math.max(0.005, secs) : FADE_IN;
+  ramp(au, 0, lv(au), f + extra);
+}
+// opts.owner: the host's own stop object or function, so the host never claims a second time for the same sound
+// (a second claim with another owner would fade out the sound just started)
+S.play = (au, opts = {}) => {  // claim the bus (others fade out), then start with a fade
+  clearTimeout(au._mtPause); au._mtPause = 0;
+  if (opts.owner) au._mtOwner = own(opts.owner);
+  if (!au._mtOwner) au._mtOwner = { fadeOut: () => S.pause(au) };
+  S.claim(au._mtOwner); live.add(au);
+  fadeIn(au, opts.onsetMs, opts.fadeIn);
+  return au.play();
+};
+// a pause on its way lands: a second pause (or a claim by another owner) while it fades does not put it off (owner
+// report 2026-11-30: a host that claimed the bus on every frame held a guide at gain 0 with its clock running, and
+// Stop never landed); only a play cancels it
+S.pause = au => {
+  live.delete(au);
+  if (au.paused || au._mtPause) return;
+  ramp(au, null, 0, FADE_OUT); au._mtPause = setTimeout(() => { au._mtPause = 0; au.pause(); }, FADE_OUT * 1000 + 20);
+};
+S.jumped = (au, opts = {}) => { if (!au.paused) fadeIn(au, opts.onsetMs, opts.fadeIn); };  // after a seek or cue jump while playing
+S.duck = (au, k, secs = SWITCH) => { au._mtDuck = Math.min(1, Math.max(0, +k)); if (!au.paused) ramp(au, null, lv(au), secs); };
+// a span of a recording, through the bus: fades in at t0 (0.5 s, or opts.fadeIn s), fades out so it is silent at t1, then stops.
+// Returns {audio, stop(), done}; opts.onProgress(ms) while it plays, opts.onEnd() once it has stopped.
+const clips = new Map();
+S.playClip = (src, t0 = 0, t1 = null, opts = {}) => {
+  // a small pool of elements per recording: a second clip from the same record takes an idle element, so the one
+  // sounding still gets its 0.15 s fade out (course lane, sound-check S4)
+  let pool = clips.get(src);
+  if (!pool) { pool = []; clips.set(src, pool); if (clips.size > 12) clips.delete(clips.keys().next().value); }
+  let au = pool.find(a => a.paused);
+  if (!au) { au = new Audio(); au.preload = 'auto'; au.src = src; pool.push(au); if (pool.length > 3) { const k = pool.findIndex(a => a.paused && a !== au); if (k >= 0) pool.splice(k, 1); } }
+  for (const ps of clips.values()) for (const a of ps) if (a !== au && !a.paused) S.pause(a);
+  au._mtOwner = null;
+  let raf = 0, over = false, resolve; const done = new Promise(r => { resolve = r; });
+  const finish = () => { if (over) return; over = true; cancelAnimationFrame(raf); au.removeEventListener('pause', onPause); resolve(); opts.onEnd && opts.onEnd(); };
+  const onPause = () => finish();
+  const tick = () => {
+    const ms = au.currentTime * 1000; opts.onProgress && opts.onProgress(ms);
+    if (t1 != null && ms >= t1 - FADE_OUT * 1000) { S.pause(au); return; }
+    if (!au.paused) raf = requestAnimationFrame(tick);
+  };
+  au._mtOwner = opts.owner ? own(opts.owner) : { fadeOut: () => S.pause(au) };  // this call's owner
+  const go = () => { au.currentTime = Math.max(0, t0) / 1000; au.addEventListener('pause', onPause); S.play(au, { onsetMs: opts.onsetMs, fadeIn: opts.fadeIn }).then(() => { raf = requestAnimationFrame(tick); }).catch(finish); };
+  if (au.readyState >= 1) go(); else au.addEventListener('loadedmetadata', go, { once: true });
+  return { audio: au, done, owner: au._mtOwner, stop: () => { if (!au.paused) S.pause(au); else finish(); } };
+};
+subs.add(() => { for (const au of live) if (!au.paused) ramp(au, null, lv(au), SWITCH); });  // volume, mute, tab hidden
+// a press wakes the page's context (Safari resumes a suspended AudioContext only inside the press itself, not after an
+// await or a promise; desktop Chrome made it before any press suspended too): in the capture phase, before any host's
+// handler, so every Play (guides, the band, tap-along, practice, a host's own) finds it running
+const wake = () => { if (mctx && mctx.state === 'suspended') { try { mctx.resume(); } catch (e) { /* closed */ } } };
+for (const k of ['pointerdown', 'keydown', 'click', 'touchend']) document.addEventListener(k, wake, true);
+document.addEventListener('visibilitychange', () => { hidden = document.hidden; notify(); });
+document.addEventListener('keydown', e => {
+  if ((e.key === 'm' || e.key === 'M') && !e.metaKey && !e.ctrlKey && !e.altKey && !(e.target.closest && e.target.closest('input,textarea,select,[contenteditable]'))) { e.preventDefault(); S.toggle(); }
+});
+
+// ---- the control (design spec 3.4, section 11): a 20 px speaker glyph (three staff hairlines and a rounded bell) in
+// the bar's ink; a 96 px hairline slider opens to its left on hover or focus. Muted: one diagonal hairline, no sound
+// lines, the track at 40%. Phone: one 44 px button (a tap mutes); a long press or the chevron opens a sheet under the
+// bar with a 44 px slider and a Mute switch, closed by an outside tap or Escape. At 380 px and under (the course's
+// header at 320, design's gate 2026-11-28: the doors and the 70 px control ran 51 px past the screen) the chevron goes
+// and the one 44 px button opens the sheet (its Mute switch mutes); the M key mutes at every width.
+const NARROW_DEFAULT = '(max-width:380px)';  // a host may set its own: control({narrow: '(max-width:519px)'}) (home bar, design 53516e2)
+const GLYPH = '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">'
+  + '<path d="M2 8.3h3.6M2 10h3.6M2 11.7h3.6"/><path d="M5.6 7.6 10.2 4.6q.9-.5.9.5v9.8q0 1-.9.5L5.6 12.4z"/>'
+  + '<path class="on" d="M13.6 7.4q1.5 2.6 0 5.2"/><path class="on" d="M15.9 5.6q2.6 4.4 0 8.8"/><path class="off" d="M3.2 16.8 16.8 3.2"/></svg>';
+const CSS = `.mt-sound{position:relative;display:inline-flex;align-items:center;gap:6px;color:inherit;--mt-track:currentColor}
+.mt-sound *{box-sizing:border-box}
+.mt-sound-mute{display:inline-grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
+.mt-sound-mute svg .off{display:none}.mt-sound.is-muted .mt-sound-mute svg .off{display:inline}.mt-sound.is-muted .mt-sound-mute svg .on{display:none}
+.mt-sound-vol{-webkit-appearance:none;appearance:none;width:0;opacity:0;height:20px;margin:0;background:none;color:inherit;cursor:pointer;transition:width .12s ease-out,opacity .12s ease-out}
+.mt-sound:hover .mt-sound-vol,.mt-sound:focus-within .mt-sound-vol{width:96px;opacity:1}
+.mt-sound-vol::-webkit-slider-runnable-track{height:1px;background:currentColor}
+.mt-sound-vol::-moz-range-track{height:1px;background:currentColor}
+.mt-sound-vol::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;margin-top:-4.5px;border-radius:50%;border:1px solid currentColor;background:transparent}
+.mt-sound-vol::-moz-range-thumb{width:10px;height:10px;border-radius:50%;border:1px solid currentColor;background:transparent}
+.mt-sound.is-muted .mt-sound-vol::-webkit-slider-runnable-track{opacity:.4}.mt-sound.is-muted .mt-sound-vol::-moz-range-track{opacity:.4}
+.mt-sound-chev{display:none;width:20px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.mt-sound-chev svg{display:block;margin:auto}
+.mt-sound-sheet{position:absolute;top:calc(100% + 10px);right:0;z-index:60;width:min(300px,calc(100vw - 16px));padding:12px 14px;display:flex;flex-direction:column;gap:6px;
+  background:var(--paper,var(--bg,#FAF7F0));color:var(--ink,#1B1A17);box-shadow:var(--shadow-sheet,0 12px 32px -12px rgba(0,0,0,.35));border:1px solid var(--line,rgba(0,0,0,.12));font:400 .84rem var(--mono,ui-monospace,monospace)}
+.mt-sound-sheet[hidden]{display:none}
+.mt-sound .mt-sound-sheet input.mt-sound-vol{display:block;width:100%;opacity:1;height:44px;min-height:44px}
+.mt-sound-sw{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.mt-sound-sw i{position:relative;width:36px;height:18px;border:1px solid currentColor;border-radius:9px}
+.mt-sound-sw i::after{content:"";position:absolute;top:3px;left:3px;width:10px;height:10px;border-radius:50%;background:currentColor;transition:transform .12s}
+.mt-sound-sw[aria-checked="true"] i::after{transform:translateX(18px)}
+.mt-sound :focus-visible{outline:2px solid var(--focus,currentColor);outline-offset:2px}
+.mt-sound-note{position:absolute;top:calc(100% + 8px);right:0;z-index:61;display:flex;align-items:center;gap:10px;white-space:nowrap;padding:6px 6px 6px 12px;
+  background:var(--paper,var(--bg,#FAF7F0));color:var(--ink,#1B1A17);border:1px solid var(--line,rgba(0,0,0,.12));box-shadow:var(--shadow-sheet,0 12px 32px -12px rgba(0,0,0,.35));font:400 .84rem var(--mono,ui-monospace,monospace)}
+.mt-sound-note[hidden]{display:none}
+.mt-sound-ask{position:absolute;z-index:1000;display:flex;align-items:center;gap:10px;white-space:nowrap;padding:6px 6px 6px 12px;
+  background:var(--paper,var(--bg,#FAF7F0));color:var(--ink,#1B1A17);border:1px solid var(--line,rgba(0,0,0,.12));box-shadow:var(--shadow-sheet,0 12px 32px -12px rgba(0,0,0,.35));font:400 .84rem var(--mono,ui-monospace,monospace)}
+.mt-sound-ask button{min-height:32px;padding:0 10px;border:1px solid currentColor;border-radius:16px;background:none;color:inherit;font:inherit;cursor:pointer}
+@media (pointer:coarse){.mt-sound-ask button{min-height:44px}}
+.mt-sound-note button{min-height:32px;padding:0 10px;border:1px solid currentColor;border-radius:16px;background:none;color:inherit;font:inherit;cursor:pointer}
+@media (pointer:coarse){.mt-sound-note button{min-height:44px}}
+@media (max-width:760px),(pointer:coarse){.mt-sound-mute{width:44px;height:44px}.mt-sound>.mt-sound-vol{display:none}.mt-sound-chev{display:block}}
+.mt-sound.mt-sound-narrow{gap:0}.mt-sound.mt-sound-narrow .mt-sound-mute{width:44px;height:44px}.mt-sound.mt-sound-narrow>.mt-sound-vol{display:none}.mt-sound.mt-sound-narrow .mt-sound-chev{display:none}
+@media (prefers-reduced-motion:reduce){.mt-sound *{transition:none!important}}`;
+function style() {
+  if (document.getElementById('mt-sound-css')) return;
+  const st = document.createElement('style'); st.id = 'mt-sound-css'; st.textContent = CSS; (document.head || document.documentElement).append(st);
+}
+S.control = (opts = {}) => {
+  style();
+  const labels = opts.labels || null, TL = (k, v) => T(k, v, labels);
+  const NARROW = typeof matchMedia === 'function' ? matchMedia(opts.narrow || NARROW_DEFAULT) : null;  // one 44 px button at this width and under
+  const el = (tag, cls, attrs) => { const e = document.createElement(tag); if (cls) e.className = cls; for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, v); return e; };
+  const wrap = el('div', 'mt-sound');
+  const rng = () => { const r = el('input', 'mt-sound-vol', { type: 'range', min: '0', max: '1', step: '0.05', 'aria-label': TL('sound.volume.aria') }); r.addEventListener('input', () => S.setVolume(r.value)); return r; };
+  const r1 = rng(), btn = el('button', 'mt-sound-mute', { type: 'button' }); btn.innerHTML = GLYPH;
+  const chev = el('button', 'mt-sound-chev', { type: 'button', 'aria-label': TL('sound.settings.aria'), 'aria-expanded': 'false' });
+  chev.innerHTML = '<svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M1 1l4 4 4-4"/></svg>';
+  const sheet = el('div', 'mt-sound-sheet', { role: 'dialog', 'aria-label': TL('sound.sheet.aria') }); sheet.hidden = true;
+  const r2 = rng(), sw = el('button', 'mt-sound-sw', { type: 'button', role: 'switch' });
+  const swl = el('span'); swl.textContent = TL('sound.sheet.mute'); sw.append(swl, el('i', null, { 'aria-hidden': 'true' }));
+  sw.addEventListener('click', () => S.toggle());
+  const lab = el('span'); lab.textContent = TL('sound.sheet.volume');
+  sheet.append(lab, r2, sw);
+  const narrow = () => !!(NARROW && NARROW.matches);  // one button: a tap opens the sheet
+  const mark = () => wrap.classList.toggle('mt-sound-narrow', narrow());  // the narrow layout follows the same query
+  const open = on => { sheet.hidden = !on; chev.setAttribute('aria-expanded', String(on)); if (narrow()) btn.setAttribute('aria-expanded', String(on)); if (on) r2.focus(); };
+  let pressT = 0, longDone = false;
+  btn.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') return; longDone = false; clearTimeout(pressT); pressT = setTimeout(() => { longDone = true; open(true); }, 500); });
+  for (const k of ['pointerup', 'pointercancel', 'pointerleave']) btn.addEventListener(k, () => clearTimeout(pressT));
+  btn.addEventListener('contextmenu', e => { if (longDone) e.preventDefault(); });
+  btn.addEventListener('click', e => { if (longDone) { longDone = false; e.preventDefault(); return; } if (narrow()) open(sheet.hidden); else S.toggle(); });
+  chev.addEventListener('click', () => open(sheet.hidden));
+  document.addEventListener('pointerdown', e => { if (!sheet.hidden && !wrap.contains(e.target)) open(false); });
+  wrap.addEventListener('keydown', e => { if (e.key === 'Escape' && !sheet.hidden) { e.stopPropagation(); open(false); (narrow() ? btn : chev).focus(); } });
+  const note = el('div', 'mt-sound-note', { role: 'status' }); note.hidden = true;
+  const noteTxt = el('span'); noteTxt.textContent = TL('sound.note.off');
+  const noteBtn = el('button', null, { type: 'button' }); noteBtn.textContent = TL('sound.note.turn_on');
+  noteBtn.addEventListener('click', () => { S.setMuted(false); note.hidden = true; });
+  note.append(noteTxt, noteBtn);
+  let noteT = 0;
+  wrap._nudge = () => { note.hidden = false; clearTimeout(noteT); noteT = setTimeout(() => { note.hidden = true; }, 6000); };
+  wrap._sync = () => {
+    if (!muted) note.hidden = true;
+    wrap.classList.toggle('is-muted', muted);
+    if (narrow()) { btn.setAttribute('aria-label', muted ? TL('sound.mute.narrow_off_aria') : TL('sound.mute.narrow_on_aria')); btn.setAttribute('aria-haspopup', 'dialog'); btn.setAttribute('aria-expanded', String(!sheet.hidden)); }
+    else { btn.setAttribute('aria-label', muted ? TL('sound.mute.off_aria') : TL('sound.mute.on_aria')); btn.removeAttribute('aria-haspopup'); btn.removeAttribute('aria-expanded'); }
+    btn.title = muted ? TL('sound.mute.off_title') : TL('sound.mute.on_title');
+    const pct = Math.round(vol * 100), vt = muted ? TL('sound.volume.valuetext_muted', { pct }) : TL('sound.volume.valuetext', { pct });
+    for (const r of [r1, r2]) { r.value = String(vol); r.setAttribute('aria-valuetext', vt); }
+    sw.setAttribute('aria-checked', String(muted));
+  };
+  if (NARROW) { const re = () => { mark(); if (!narrow() && !sheet.hidden) open(false); wrap._sync(); }; NARROW.addEventListener ? NARROW.addEventListener('change', re) : NARROW.addListener(re); }
+  wrap.append(r1, btn, chev, sheet, note); mark(); wrap._sync(); controls.add(wrap);
+  return wrap;
+};
+// ---- ask (director via the course, 2026-11-29; the owner: the sound state "gets lost"): a Play pressed while the visitor
+// has muted the site never plays silently. Beside the button that was pressed, "Sound is off" with "Turn on": turning on
+// unmutes and the press goes through; Escape, a click elsewhere or 8 s leave it muted and nothing plays.
+// S.ask(button) -> Promise<bool>: true at once when sound is on, else when the visitor turns it on (a host's own Play:
+// `if (await MTSound.ask(btn)) play()`). The studio's players need no call: a press on a [data-sm-play] or [data-mt-play]
+// button that is not already playing (aria-pressed is not "true") goes through ask() first.
+let askEl = null, askDone = null;
+const askClose = ok => { if (!askEl) return; const el = askEl, done = askDone; askEl = askDone = null; el.remove(); done && done(ok); };
+S.ask = (button, opts = {}) => {
+  if (!muted) return Promise.resolve(true);
+  askClose(false);
+  style();
+  const labels = opts.labels || null, TL = (k, v) => T(k, v, labels);
+  const box = document.createElement('div'); box.className = 'mt-sound-ask'; box.setAttribute('role', 'alertdialog'); box.setAttribute('aria-live', 'assertive');
+  const t = document.createElement('span'); t.textContent = TL('sound.note.off'); t.id = 'mt-sound-ask-t' + Math.floor(Math.random() * 1e6); box.setAttribute('aria-labelledby', t.id);
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = TL('sound.note.turn_on');
+  box.append(t, b);
+  return new Promise(res => {
+    askEl = box; askDone = res;
+    b.addEventListener('click', e => { e.stopPropagation(); S.setMuted(false); askClose(true); if (button && button.focus) button.focus({ preventScroll: true }); });
+    box.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); askClose(false); if (button && button.focus) button.focus({ preventScroll: true }); } });
+    document.body.append(box);
+    const place = () => {  // under the button (above it when there is no room), inside the window
+      if (!box.isConnected) return;
+      const r = button && button.getBoundingClientRect ? button.getBoundingClientRect() : { left: innerWidth / 2, right: innerWidth / 2, top: innerHeight / 2, bottom: innerHeight / 2 };
+      const w = box.offsetWidth, hgt = box.offsetHeight, below = r.bottom + 8 + hgt <= innerHeight;
+      box.style.left = `${Math.round(scrollX + Math.min(Math.max(8, (r.left + r.right) / 2 - w / 2), innerWidth - w - 8))}px`;
+      box.style.top = `${Math.round(scrollY + (below ? r.bottom + 8 : r.top - 8 - hgt))}px`;
+    };
+    place(); requestAnimationFrame(place);
+    b.focus({ preventScroll: true });
+    const off = e => { if (askEl === box && !box.contains(e.target)) askClose(false); };
+    setTimeout(() => document.addEventListener('pointerdown', off, { capture: true }), 0);
+    const T8 = setTimeout(() => { if (askEl === box) askClose(false); }, 8000);
+    const unmuted = () => { if (askEl === box && !muted) askClose(true); };  // turned on another way (the bar, the M key)
+    subs.add(unmuted);
+    const stop = () => { document.removeEventListener('pointerdown', off, { capture: true }); clearTimeout(T8); subs.delete(unmuted); };
+    const was = askDone; askDone = ok => { stop(); was(ok); };
+  });
+};
+document.addEventListener('click', e => {
+  const btn = e.target && e.target.closest && e.target.closest('[data-sm-play],[data-mt-play]');
+  if (!btn || !muted || btn._mtAsk || btn.getAttribute('aria-pressed') === 'true' || btn.disabled) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  S.ask(btn).then(ok => { if (ok) { btn._mtAsk = true; try { btn.click(); } finally { btn._mtAsk = false; } } });
+}, true);
+window.MTSound = S;
+})();
+
+/* MTLang (lang/1): the language picker for the shared chrome (design's picker spec, 2026-11-28; director: under 520 px
+   the doors go into a Menu sheet in both languages; the choice is not stored and nothing redirects: the URL decides).
+   Needs MT_I18N (web/i18n.js and the page's `lang` table) and nothing else.
+   MTLang.bar({doors, sound, narrow, brand}) returns the elements for the bar's right group, to go after the doors and
+   before the sound control: [the inline picker, the one-code link] (with sound already in the bar, they are put before
+   it). With doors (the bar's <nav> of page links) it also makes a Menu (returned as .menu; with brand given and in the
+   bar it is placed right after the brand mark, else the host places it). Call it once the bar is built (the elements
+   given are in it); .update() re-applies the layout.
+   - at 520 px and up (the narrow query does not match): nav[aria-label="Language · Idioma"] with "EN · ES": the page's
+     own code aria-current="true" (weight 600, a 2 px underline at 0.5 opacity), the other a plain link
+     <a lang hreflang href>; the dot aria-hidden; each code box at least 44 x 44 by padding. The Menu and the one-code
+     link are hidden.
+   - under 520 px (narrow, default '(max-width:519px)'): the bar shows [Menu] ... [the other code] [sound]: the doors nav
+     moves into the Menu's sheet (one door per row, 44 px tall, the current one marked as the selected code is), with
+     the full picker as its last row; the one-code link names its target in both languages (lang.to_other_aria).
+     The sheet follows the sound sheet's pattern: anchored under the bar, Escape and an outside tap close it, focus
+     moves in on open and back to Menu on close.
+   The other language's href is the page's <link rel="alternate" hreflang="..">, with the current location.hash
+   (updated on hashchange and on click). A page without its twin's alternate link gets no picker (the Menu still holds
+   the doors). The narrow layout is a class (.mt-lang-narrow) set from the same media query, so CSS and behaviour agree.
+   Ink: the bar's (currentColor); focus: a 2 px outline in currentColor, offset 2 px. */
+(function () {
+'use strict';
+if (window.MTLang) return;
+const T = (k, v) => (window.MT_I18N ? MT_I18N.t(k, v) : k);
+const LANGS = ['en', 'es'];
+const CSS = `.mt-lang-pick{display:inline-flex;align-items:center;margin-inline:-10px;color:inherit;font:inherit;white-space:nowrap}
+.mt-lang-pick a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 10px;color:inherit;font-weight:400;text-decoration:none;box-sizing:border-box}
+.mt-lang-pick a:hover,.mt-lang-pick a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.mt-lang-pick a[aria-current="true"]{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent)}
+.mt-lang-pick .mt-lang-dot{flex:none}
+.mt-lang-pick.mt-lang-narrow{display:none}
+.mt-lang-other{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 6px;box-sizing:border-box;color:inherit;font:inherit;text-decoration:none;white-space:nowrap}
+.mt-lang-other.mt-lang-narrow{display:inline-flex}
+.mt-lang-other:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.mt-lang-menu{position:relative;display:none;align-items:center;color:inherit}
+.mt-lang-menu.mt-lang-narrow{display:inline-flex}
+.mt-lang-menu-btn{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0 10px;margin:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;white-space:nowrap}
+.mt-lang-menu-btn[aria-expanded="true"]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.mt-lang-sheet{position:absolute;top:calc(100% + 10px);left:0;z-index:60;width:min(300px,calc(100vw - 16px));padding:6px 14px;display:flex;flex-direction:column;box-sizing:border-box;
+  background:var(--paper,var(--bg,#FAF7F0));color:var(--ink,#1B1A17);box-shadow:var(--shadow-sheet,0 12px 32px -12px rgba(0,0,0,.35));border:1px solid var(--line,rgba(0,0,0,.12));font-size:1rem;text-align:left}
+.mt-lang-sheet[hidden]{display:none}
+.mt-lang-sheet .mt-lang-doors{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:0;font:inherit}
+.mt-lang-sheet .mt-lang-doors > a{display:flex;align-items:center;min-height:44px;padding:0 4px;margin:0;color:inherit;font:inherit;font-weight:400;text-decoration:none;box-shadow:none;border-radius:0;background:none;white-space:normal}
+.mt-lang-sheet .mt-lang-doors > a:hover,.mt-lang-sheet .mt-lang-doors > a:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.mt-lang-sheet .mt-lang-doors > a[aria-current="page"]{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em;text-decoration-color:color-mix(in srgb,currentColor 50%,transparent)}
+.mt-lang-sheet .mt-lang-doors > :not(a){display:none}
+.mt-lang-sheet .mt-lang-pick{display:flex;margin:0 0 0 -6px;border-top:1px solid var(--line,rgba(0,0,0,.12))}
+.mt-lang-pick a:focus-visible,.mt-lang-other:focus-visible,.mt-lang-menu-btn:focus-visible,.mt-lang-sheet a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+@media (forced-colors:active){.mt-lang-pick a[aria-current="true"],.mt-lang-sheet .mt-lang-doors > a[aria-current="page"]{text-decoration-color:currentColor}}`;
+function style() {
+  if (document.getElementById('mt-lang-css')) return;
+  const st = document.createElement('style'); st.id = 'mt-lang-css'; st.textContent = CSS; (document.head || document.documentElement).append(st);
+}
+const el = (tag, cls, attrs, text) => {
+  const e = document.createElement(tag); if (cls) e.className = cls;
+  for (const [k, v] of Object.entries(attrs || {})) if (v != null) e.setAttribute(k, v);
+  if (text != null) e.textContent = text; return e;
+};
+// the page's language (MT_I18N's: window.MT_LANG, else <html lang>); the pseudo-language reads as English here
+const here = () => { const l = window.MT_I18N ? MT_I18N.lang() : String(document.documentElement.getAttribute('lang') || 'en').toLowerCase(); return l.startsWith('es') ? 'es' : 'en'; };
+// a language's page: the head's alternate link (its href as written: relative to the page), with the current hash
+const alt = l => { const ln = document.querySelector(`link[rel~="alternate"][hreflang="${l}"]`); return ln ? ln.getAttribute('href') : null; };
+const withHash = href => href.split('#')[0] + (location.hash || '');
+const links = new Set();
+const relink = () => { for (const a of links) a.setAttribute('href', withHash(a._mtHref)); };
+window.addEventListener('hashchange', relink);
+function codeLink(l, cls, attrs) {
+  const a = el('a', cls, Object.assign({ lang: l, hreflang: l }, attrs || {}), T(`lang.code.${l}`));
+  a._mtHref = alt(l) || (l === here() ? location.pathname.split('/').pop() || './' : null);
+  if (a._mtHref == null) return null;
+  links.add(a); a.setAttribute('href', withHash(a._mtHref));
+  a.addEventListener('click', () => a.setAttribute('href', withHash(a._mtHref)), true);  // the hash at the moment of the click
+  return a;
+}
+// "EN · ES": the page's own code selected, the other a link (null when the page has no twin)
+function picker() {
+  const cur = here();
+  if (!LANGS.some(l => l !== cur && alt(l))) return null;
+  const nav = el('nav', 'mt-lang-pick', { 'aria-label': T('lang.nav_aria') });
+  LANGS.forEach((l, i) => {
+    if (i) nav.append(el('span', 'mt-lang-dot', { 'aria-hidden': 'true' }, '·'));
+    const a = codeLink(l, null, l === cur ? { 'aria-current': 'true' } : null);
+    if (a) nav.append(a); else nav.append(el('span', null, { lang: l }, T(`lang.code.${l}`)));
+  });
+  return nav;
+}
+const MQ_DEFAULT = '(max-width:519px)';
+const bar = (opts = {}) => {
+  style();
+  const cur = here(), other = LANGS.find(l => l !== cur);
+  const MQ = typeof matchMedia === 'function' ? matchMedia(opts.narrow || MQ_DEFAULT) : null;
+  const narrow = () => !!(MQ && MQ.matches);
+  const inline = picker();
+  const one = inline ? codeLink(other, 'mt-lang-other', { 'aria-label': T('lang.to_other_aria') }) : null;
+  const out = [inline, one].filter(Boolean);
+  out.menu = null;
+  const doors = opts.doors || null;
+  let wrap = null, btn = null, sheet = null, slot = null;
+  if (doors) {
+    wrap = el('div', 'mt-lang-menu');
+    btn = el('button', 'mt-lang-menu-btn', { type: 'button', 'aria-haspopup': 'dialog', 'aria-expanded': 'false' }, T('lang.menu'));
+    sheet = el('div', 'mt-lang-sheet', { role: 'dialog', 'aria-label': T('lang.sheet_aria') }); sheet.hidden = true;
+    const sheetPick = picker();
+    if (sheetPick) sheet.append(sheetPick);
+    wrap.append(btn, sheet);
+    slot = document.createComment('mt-lang doors');
+    const isOpen = () => !sheet.hidden;
+    const place = () => {  // keep the sheet on the screen: it opens from the Menu's left edge, shifted left if it would run past
+      sheet.style.left = '0px';
+      const r = sheet.getBoundingClientRect(), vw = document.documentElement.clientWidth || innerWidth;
+      if (r.right > vw - 8) sheet.style.left = `${Math.round(vw - 8 - r.right)}px`;
+    };
+    const open = on => {
+      sheet.hidden = !on; btn.setAttribute('aria-expanded', String(on));
+      if (on) { place(); const f = sheet.querySelector('a[href],button'); if (f) f.focus(); }
+    };
+    const close = () => { if (!isOpen()) return; const back = sheet.contains(document.activeElement); open(false); if (back) btn.focus(); };
+    btn.addEventListener('click', () => open(!isOpen()));
+    document.addEventListener('pointerdown', e => { if (isOpen() && !wrap.contains(e.target)) close(); });
+    wrap.addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen()) { e.stopPropagation(); open(false); btn.focus(); } });
+    wrap.addEventListener('focusout', e => { if (isOpen() && e.relatedTarget && !wrap.contains(e.relatedTarget)) open(false); });
+    sheet.addEventListener('click', e => { if (e.target.closest('a[href]')) open(false); });  // a door or a hash link: the sheet closes
+    out.menu = wrap;
+    if (opts.brand && opts.brand.parentNode) opts.brand.after(wrap);
+  }
+  if (opts.sound && opts.sound.parentNode) opts.sound.before(...out);  // the right group: after the doors, before the sound control
+  const mark = () => {
+    const n = narrow();
+    for (const e of [inline, one, wrap]) if (e) e.classList.toggle('mt-lang-narrow', n);
+    if (doors) {
+      if (n && doors.parentNode !== sheet) {  // the doors into the sheet, before its picker row
+        doors.replaceWith(slot); doors.classList.add('mt-lang-doors'); sheet.insertBefore(doors, sheet.firstChild);
+      } else if (!n && doors.parentNode === sheet) {
+        sheet.hidden = true; btn.setAttribute('aria-expanded', 'false');
+        doors.classList.remove('mt-lang-doors'); slot.replaceWith(doors);
+      }
+    }
+  };
+  // the doors move once they are in the document (the host builds the bar first, then appends it)
+  const ready = () => { if (!doors || doors.parentNode || !narrow()) mark(); else requestAnimationFrame(ready); };
+  if (doors && !doors.parentNode) requestAnimationFrame(ready); else mark();
+  if (MQ) { const re = () => mark(); MQ.addEventListener ? MQ.addEventListener('change', re) : MQ.addListener(re); }
+  out.update = mark;
+  return out;
+};
+window.MTLang = { version: 'lang/1', bar, picker };
+})();
+
+/* mt-theme: the site's one theme switch (design spec 2026-11-30). Load once per page, after the bar (or defer).
+   Stored choice in localStorage 'mt-theme' wins; with nothing stored the page follows prefers-color-scheme, live.
+   Sets data-theme (studio, home) and data-mode (course) on <html>, keeps every [data-mt-theme] button's aria-pressed
+   true in dark, and fires a 'mt-theme' event on document (detail: 'light' | 'dark') for canvases that redraw. */
+(function () {
+  if (window.MTTheme) return;
+  var root = document.documentElement, KEY = 'mt-theme', mq = matchMedia('(prefers-color-scheme: dark)');
+  function stored() { try { var t = localStorage.getItem(KEY); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } }
+  function sync() { var on = String(root.dataset.theme === 'dark'); document.querySelectorAll('[data-mt-theme]').forEach(function (b) { b.setAttribute('aria-pressed', on); }); }
+  function apply(t) {
+    var was = root.dataset.theme; root.dataset.theme = t; root.dataset.mode = t; root.style.colorScheme = t; sync();
+    if (was !== t) document.dispatchEvent(new CustomEvent('mt-theme', { detail: t }));
+  }
+  function set(t) { try { localStorage.setItem(KEY, t); } catch (e) {} apply(t); }
+  apply(stored() || root.dataset.theme || (mq.matches ? 'dark' : 'light'));
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest && e.target.closest('[data-mt-theme]'); if (!b) return;
+    set(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  });
+  if (mq.addEventListener) mq.addEventListener('change', function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); });
+  addEventListener('storage', function (e) { if (e.key === KEY && (e.newValue === 'dark' || e.newValue === 'light')) apply(e.newValue); });
+  addEventListener('pageshow', function (e) { if (e.persisted) apply(stored() || (mq.matches ? 'dark' : 'light')); });   // Back/Forward from the bfcache
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
+  window.MTTheme = { get: function () { return root.dataset.theme; }, set: set, sync: sync };
+})();
+/* The world of 1909: an atlas of the main1909 training corpus, the Explore door (design spec 3.1, section 5). Display
+   only: every position, count and pick comes from the build (`studio atlas`); the page computes no feature and ranks
+   nothing (the century contours and the lean-in counts are counts of the build's own columns). It starts from
+   atlas-index.js (gzip+base64 columns) and fetches a piece's details, notes and score when it is opened; a star's
+   hover sound comes from the incipit shards. A page given the whole atlas-data.js (window.__ATLAS) works the same. */
+(async () => {
+'use strict';
+const T = (k, v) => MT_I18N.t(k, v);  // the page's words (web/i18n.js and the page's table load first)
+async function gunzipB64(b64) {
+  const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  return JSON.parse(await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+}
+// the language-neutral files (score, text, notes and incipit shards, Verovio, piano samples) live beside the English page;
+// a translated page sets window.__ATLAS_SHARED (e.g. "../../explore/") to load them from there. Details and the index
+// are localized and stay beside the page. Unset (English): nothing changes.
+const SHARED = window.__ATLAS_SHARED || '';
+const IX = window.__ATLAS_INDEX;
+const A = IX ? { points: await gunzipB64(IX.core), meta: IX.meta, text: IX.text } : (window.__ATLAS || { points: { n: 0 }, meta: {}, text: {} });
+const P = A.points, M = A.meta, TX = A.text || {}, N = P.n;
+const app = document.getElementById('app'), tip = document.getElementById('tip');
+
+// ---------- helpers
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'class') e.className = v; else if (k === 'html') e.innerHTML = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return e;
+}
+const SVGNS = 'http://www.w3.org/2000/svg';
+const sv = (tag, attrs, ...kids) => { const e = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs || {})) if (v != null) e.setAttribute(k, v); for (const k of kids) if (k) e.append(k); return e; };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fmt = n => MT_I18N.num(n);  // '—' for none
+const fmtT = ms => { const s = Math.max(0, Math.floor((ms || 0) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const cssv = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RING = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19.5"/><path class="sw" d="M13 18.5v3"/><path class="sw" d="M16.5 14v12"/><path class="sw" d="M20 11v18"/><path class="sw" d="M23.5 15.5v9"/><path class="sw" d="M27 18v4"/></svg>';
+const RING_STOP = '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19.5"/><rect x="14.5" y="14.5" width="11" height="11" fill="currentColor"/></svg>';
+
+// ---------- derived columns
+const tagName = P.tag_names || [], tagLab = new Map(tagName.map((t, i) => [t, (P.tag_labels || [])[i]])), procTags = new Set((P.process_tags || []).map(t => tagName.indexOf(t)));
+const repTags = tagName.map((_, i) => i).filter(i => !procTags.has(i));
+const yearsAll = P.year.filter(y => y != null);
+const YMIN = Math.min(...yearsAll), R0 = 1500, R1 = 1910;
+const lower = { title: P.title.map(t => String(t).toLowerCase()), comp: (P.composers || []).map(c => String(c).toLowerCase()) };
+const TAGLAB = t => tagLab.get(t) ?? String(t).replace(/_/g, ' ');  // a tag's name in the page's language (the build's tag_labels)
+const LIC = i => (P.lic_names || [])[(P.lic || [])[i]] || 'unclear';
+const withheld = i => !!M.public && LIC(i) !== 'open';
+const PLAY = P.play ? (i => P.play[i] === 1) : (i => !withheld(i));
+let nPlay = 0; for (let i = 0; i < N; i++) nPlay += PLAY(i) ? 1 : 0;
+const WHY = i => (P.lic_whys || [])[(P.lic_why || [])[i]];
+const WHYC = i => (P.lic_why_codes || [])[(P.lic_why || [])[i]];  // the reason's code (atlas.py WHY_TEXT)
+// share-alike: a render of a CC BY-SA encoding carries "CC BY-SA <version>" and its credit wherever it is shown or played
+const SA = i => { const j = (P.sa || [])[i]; return j != null && j >= 0 ? (P.sa_labels || [])[j] : null; };
+// a licence's name and an arrow are one token on screen: "CC BY-SA 2.0" never breaks at a space or its hyphen, nor "->"
+// at its hyphen (no-break spaces and word joiners; design's hunt on 6315f84: Spanish at 320 "CC / BY-SA 2.0 o posterior",
+// the licences note "nc - / > restringido")
+const joinTok = s => String(s).replace(/CC BY-SA (\d(?:\.\d)?)/g, 'CC\u00a0BY-\u2060SA\u00a0$1').replace(/ -> /g, '\u00a0-\u2060> ');
+const saText = i => { const x = SA(i); return x ? `${joinTok(x.label)}\u00a0· ${x.credit || ''}` : ''; };
+const saLine = i => { const x = SA(i); return x ? h('p', { class: 'sa-line mono' }, h('a', { href: x.url, target: '_blank', rel: 'noopener' }, joinTok(x.label)), `\u00a0· ${x.credit || ''}`) : null; };
+// a piece closed for a stated reason (a GPL encoding; a part at the wrong pitch in the source encoding, director
+// 2026-11-27): the point stays, the reason is said in the plate's place
+const CLOSEDW = i => WHYC(i) === 'gpl' || WHYC(i) === 'source_error';
+const closedLine = i => T(`atlas.drawer.closed.${WHYC(i)}`);
+const noPlayWhy = i => withheld(i) ? (CLOSEDW(i) ? WHY(i) : LIC(i) === 'restricted' ? T('atlas.noplay.restricted') : T('atlas.noplay.unconfirmed')) : T('atlas.noplay.not_engraved');
+const YEAR_SRC = v => {  // how the build dated a piece, in plain words
+  const s = String(v || '');
+  if (s === 'composer_death_upper_bound') return T('atlas.dated.composer_death');
+  if (s === '!!!PDT') return T('atlas.dated.pdt');
+  if (s === '!!!ODT') return T('atlas.dated.odt');
+  if (s === 'first_pub') return T('atlas.dated.first_pub');
+  if (s.startsWith('collection:')) return T('atlas.dated.collection', { name: s.slice(11).trim() });
+  if (s.startsWith('essen_source:')) return T('atlas.dated.essen_source', { name: s.slice(13).replace(/^\s*[A-Z0-9]+\s*\((.*)\)\s*$/, '$1') });
+  if (s.startsWith('essen_ballade_comment')) return T('atlas.dated.essen_ballade');
+  if (s.startsWith('curated:')) {  // the project's own curated dates: their words in the page's language, an edition's name kept
+    const c = s.slice(8).trim(), m = /^publication year of the first edition(?: \((.+)\))?$/.exec(c);
+    if (!m) return c;
+    const fc = m[1] && /^fact-checked (\d{4}-\d{2}-\d{2})$/.exec(m[1]);
+    return m[1] ? T('atlas.dated.first_edition_note', { note: fc ? T('atlas.dated.fact_checked', { date: fc[1] }) : m[1] }) : T('atlas.dated.first_edition');
+  }
+  return s.replace(/_/g, ' ');
+};
+const CITE = i => (P.source_cites || [])[P.source[i]] || P.sources[P.source[i]];
+const ROMAN = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const eraMark = y => h('span', { class: 'era-mark', title: T('atlas.era.title', { n: ROMAN[ERA(y)] }), 'aria-label': T('atlas.era.aria', { n: ROMAN[ERA(y)] }) }, ROMAN[ERA(y)]);  // the era as a small mark (spec 3.12)
+// a licence's short name as people say it ("CC BY 4.0", "CC0", "public domain"); a source without its codes in brackets
+const shortLic = t => { const s = String(t || ''), g = /(?<![A-Za-z])GPL(?:[- ]?v?\d(?:\.\d)?\+?)?/.exec(s); if (g) return g[0];  // "GPL-3.0", "GPL v2+": a closed point's licence (director 2026-11-27)
+  const m = /\b(CC0(?: 1\.0)?|CC BY(?:-(?:NC|SA|ND))*(?: \d\.\d)?|public domain)\b/i.exec(s); return m ? (/^public/i.test(m[1]) ? T('atlas.licence.public_domain') : m[1].toUpperCase().replace(/^CC0 1\.0$/, 'CC0')) : ''; };
+const plainSrc = t => String(t || '').replace(/\s*\([^)]*\)/g, '').replace(/\s*!{2,}[A-Z]+\s*/g, ' ').trim();
+const GROUP = y => y == null ? -1 : y < 1600 ? 0 : y < 1700 ? 1 : y < 1800 ? 2 : y < 1900 ? 3 : 4;
+const GROUP_NAMES = [1500, 1600, 1700, 1800, 1900].map(c => T(`atlas.century.${c}`));
+// each century's outline in star ink at full strength, told apart by its dash (spec 3.9 item 5), labelled on the map
+const GROUP_DASH = [[1.5, 3.5], [6, 4], [14, 5], [], [10, 4, 2, 4]];
+const ERA = y => y == null ? 5 : y < 1650 ? 1 : y < 1760 ? 2 : y < 1825 ? 3 : y < 1885 ? 4 : 5;
+const catNames = { tag: tagName, region: P.regions || [], source: P.sources || [] };
+const catCounts = { region: new Array(catNames.region.length).fill(0), source: new Array(catNames.source.length).fill(0), tag: new Array(tagName.length).fill(0) };
+for (let i = 0; i < N; i++) { catCounts.region[P.region[i]]++; catCounts.source[P.source[i]]++; for (const t of P.tags[i]) catCounts.tag[t]++; }
+
+// ---------- state and the filter
+const S = { y0: YMIN, y1: 1909, q: '', sets: { tag: null, region: null, source: null }, heard: true, view: 'map' };
+const pass = new Uint8Array(N);
+function applyFilter() {
+  const q = S.q.trim().toLowerCase(); let n = 0, all = 0, allPlay = 0, noEngr = 0;
+  for (let i = 0; i < N; i++) {
+    const y = P.year[i];
+    let ok = y != null && y >= S.y0 && y <= S.y1;
+    if (ok && q) ok = lower.title[i].includes(q) || lower.comp[P.composer[i]].includes(q);
+    if (ok && S.sets.tag) ok = P.tags[i].some(t => S.sets.tag.has(t));
+    if (ok && S.sets.region) ok = S.sets.region.has(P.region[i]);
+    if (ok && S.sets.source) ok = S.sets.source.has(P.source[i]);
+    if (ok) { all++; if (PLAY(i)) allPlay++; else if (!withheld(i)) noEngr++; }
+    if (ok && S.heard) ok = PLAY(i);
+    pass[i] = ok ? 1 : 0; n += ok;
+  }
+  S.nPass = n; S.nAll = all; S.nAllPlay = allPlay; S.nNoEngr = noEngr;
+}
+// "1880s", "1880-1889" or "1880" in the search field set the years (the survey line's handles follow)
+function readQuery(v) {
+  const t = v.trim();
+  let m = /^(1\d{2})0s$/.exec(t);
+  if (m) return { y0: +m[1] * 10, y1: +m[1] * 10 + 9 };
+  m = /^(1\d{3})\s*[-–]\s*(1\d{3})$/.exec(t);
+  if (m) return { y0: Math.min(+m[1], +m[2]), y1: Math.max(+m[1], +m[2]) };
+  m = /^(1\d{3})$/.exec(t);
+  if (m) return { y0: +m[1], y1: +m[1] };
+  return null;
+}
+
+// ---------- shards (scores, text, details, notes, incipits): scripts that call back with gzip+base64 JSON
+const kinds = ['mei', 'abc', 'detail', 'notes', 'incipit'];
+const shardCache = {}, shardWait = {}, shardRes = {};
+for (const k of kinds) { shardCache[k] = new Map(); shardWait[k] = new Map(); shardRes[k] = new Map(); }
+function loadScript(src, low) { return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; if (low) s.fetchPriority = 'low'; s.onload = res; s.onerror = () => rej(new Error('could not load ' + src)); document.head.append(s); }); }
+const onShard = kind => (k, b64) => gunzipB64(b64).then(o => { shardCache[kind].set(k, o); const r = shardRes[kind].get(k); if (r) r(o); });
+window.__atlasMei = onShard('mei'); window.__atlasAbc = onShard('abc'); window.__atlasDetail = onShard('detail');
+window.__atlasNotes = onShard('notes'); window.__atlasIncipit = onShard('incipit');
+function getShard(kind, n) {
+  const C = shardCache[kind]; if (C.has(n)) return Promise.resolve(C.get(n));
+  const W = shardWait[kind]; if (W.has(n)) return W.get(n);
+  const p = new Promise((res, rej) => { shardRes[kind].set(n, res); loadScript(`${kind === 'detail' ? '' : SHARED}${kind}/${n}.js`).catch(e => { W.delete(n); rej(e); }); });
+  W.set(n, p); return p;
+}
+const inRanges = (R, i) => { let lo = 0, hi = (R || []).length - 1; while (lo <= hi) { const m = (lo + hi) >> 1; if (i < R[m][0]) hi = m - 1; else if (i > R[m][1]) lo = m + 1; else return m; } return -1; };
+const NM = M.notes || {};
+const DSZ = M.detail_shard_size || 1000, detailDone = new Set();
+function detail(i) {
+  if (!IX) return Promise.resolve();
+  const k = Math.floor(i / DSZ);
+  if (detailDone.has(k)) return Promise.resolve();
+  return getShard('detail', k).then(o => {
+    if (detailDone.has(k)) return;
+    for (const [c, v] of Object.entries(o)) { if (!P[c]) P[c] = new Array(N); for (let j = 0; j < v.length; j++) P[c][k * DSZ + j] = v[j]; }
+    detailDone.add(k);
+  });
+}
+const unflat = flat => { const out = []; let t = 0; for (let j = 0; j + 2 < flat.length; j += 3) { t += flat[j]; out.push([t, t + flat[j + 1], flat[j + 2]]); } return out; };
+const unbars = b => { const out = []; let t = 0; for (const d of b || []) { t += d; out.push(t); } return out; };
+async function notesOf(i) {  // [[on, off, pitch]] in ms, and the bar onsets
+  const k = inRanges(NM.ranges, i); if (k < 0) return null;
+  const r = (await getShard('notes', k))[String(i)]; if (!r) return null;
+  return { notes: unflat(r.n || r), bars: unbars(r.b) };
+}
+async function incipitOf(i) {
+  if (!NM.incipit_shard || !PLAY(i)) return null;
+  try { const f = (await getShard('incipit', Math.floor(i / NM.incipit_shard)))[String(i)]; return f ? unflat(f) : null; } catch (e) { return null; }
+}
+
+// ---------- Verovio (engraving only; sound no longer waits for it), fetched at idle once the page is usable
+let vrv = null, vrvLoading = null;
+function verovio(low) {
+  if (vrv) return Promise.resolve(vrv);
+  if (vrvLoading) return vrvLoading;
+  vrvLoading = loadScript(SHARED + 'vendor/verovio-toolkit-wasm.js', low).then(() => new Promise(res => {
+    const done = () => { vrv = new window.verovio.toolkit(); res(vrv); };
+    if (window.verovio.module.calledRun) done(); else window.verovio.module.onRuntimeInitialized = done;
+  }));
+  vrvLoading.catch(() => { vrvLoading = null; });
+  return vrvLoading;
+}
+
+// ---------- sound: the panel SoundFont's piano, one sample per key (mp3 files in a public build)
+let ctx = null, master = null; const sampleBuf = new Map(), sampleWait = new Map();
+const SM = M.samples || {};
+// the live piano's level: a master calibrated at build time to the site's loudness target (-23 LUFS, director's sound
+// rules), times the page's sound bus (volume, mute, hidden tab); a peak-only limiter as a safety, never a compressor
+const SND = window.MTSound;
+const CAL = (SM.calib && SM.calib.master) || 0.5;
+function audio() {
+  if (!ctx) {
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const lim = ctx.createDynamicsCompressor(); lim.threshold.value = -1; lim.knee.value = 0; lim.ratio.value = 20; lim.attack.value = 0.003; lim.release.value = 0.1;
+    master = ctx.createGain(); master.gain.value = CAL * SND.level(); master.connect(lim); lim.connect(ctx.destination);
+    SND.on(l => master.gain.setTargetAtTime(CAL * l, ctx.currentTime, 0.03));
+  }
+  if (ctx.state === 'suspended') ctx.resume();
+  return ctx;
+}
+window.__atlasSample = (m, b64) => { const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0)).buffer; ctx.decodeAudioData(bin).then(buf => { sampleBuf.set(m, buf); const w = sampleWait.get(m); if (w) w(buf); }); };
+function sample(m) {
+  m = clamp(m, SM.lo || 21, SM.hi || 108);
+  if (sampleBuf.has(m)) return Promise.resolve(sampleBuf.get(m));
+  if (!sampleWait.has(m + 1000)) {
+    const prog = SM.program || 0;
+    sampleWait.set(m + 1000, SM.format === 'mp3'
+      ? fetch(`${SHARED}samples/${prog}/${m}.mp3`).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b)).then(buf => { sampleBuf.set(m, buf); return buf; })
+      : SM.format === 'mp3js' ? loadScript(`${SHARED}samples/${prog}/${m}.js`).then(() => { const url = (window.__studioSamples || {})[`${prog}/${m}`]; return ctx.decodeAudioData(Uint8Array.from(atob(url.split(',')[1]), c => c.charCodeAt(0)).buffer); }).then(buf => { sampleBuf.set(m, buf); return buf; })
+      : SM.format === 'wav' ? fetch(`${SHARED}samples/${m}.wav`).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b)).then(buf => { sampleBuf.set(m, buf); return buf; })
+      : new Promise(res => { sampleWait.set(m, res); loadScript(`${SHARED}samples/${m}.js`); }));
+  }
+  return sampleWait.get(m + 1000);
+}
+// one voice at a time on the page: the drawer's Play, or a star's hover
+const play = { on: false, notes: [], from: 0, t0: 0, sched: 0, timer: 0, srcs: [], until: Infinity, gain: 0.3, onEnd: null, onTick: null, raf: 0, voice: null };
+const atlasSnd = { fadeOut: () => stopSound() };  // one sound at a time across the page
+function stopSound() {  // fades out over 0.15 s, then the voices stop
+  play.on = false; clearInterval(play.timer); cancelAnimationFrame(play.raf);
+  const srcs = play.srcs, v = play.voice; play.srcs = []; play.voice = null;
+  if (v && ctx) { const t = ctx.currentTime; v.gain.cancelScheduledValues(t); v.gain.setValueAtTime(Math.max(0.0001, v.gain.value), t); v.gain.linearRampToValueAtTime(0.0001, t + SND.FADE_OUT); }
+  setTimeout(() => { for (const s of srcs) { try { s.stop(); } catch (e) { /* done */ } } }, SND.FADE_OUT * 1000 + 30);
+  SND.release(atlasSnd);
+  const f = play.onEnd; play.onEnd = null; play.onTick = null; if (f) f();
+}
+async function startSound(notes, { from = 0, until = Infinity, gain = 0.3, onTick = null, onEnd = null } = {}) {
+  stopSound();
+  audio();
+  const want = notes.filter(n => n[1] > from && n[0] < until);
+  await Promise.all([...new Set(want.slice(0, 400).map(n => n[2]))].map(sample));
+  Object.assign(play, { on: true, notes: want, from, until, gain, onTick, onEnd, sched: 0, t0: ctx.currentTime + 0.08 });
+  SND.claim(atlasSnd);
+  play.voice = ctx.createGain(); play.voice.connect(master);  // every start fades in over 0.5 s
+  play.voice.gain.setValueAtTime(0.0001, ctx.currentTime); play.voice.gain.linearRampToValueAtTime(1, play.t0 + SND.FADE_IN);
+  const end = Math.min(until, want.length ? Math.max(...want.map(n => n[1])) : 0);
+  const key = p => clamp(p, SM.lo || 21, SM.hi || 108);
+  const schedule = () => {
+    const horizon = (ctx.currentTime - play.t0) * 1000 + from + 1500;
+    while (play.sched < play.notes.length && play.notes[play.sched][0] <= horizon) {
+      const n = play.notes[play.sched++];
+      const go = () => {
+        const buf = sampleBuf.get(key(n[2])); if (!buf || !play.on) return;
+        const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = buf; s.connect(g); g.connect(play.voice || master);
+        const a = Math.max(ctx.currentTime, play.t0 + Math.max(0, n[0] - from) / 1000), b = Math.max(a + 0.06, play.t0 + (Math.min(n[1], until) - from) / 1000);
+        g.gain.setValueAtTime(play.gain, a); g.gain.setTargetAtTime(0, b, 0.07);
+        s.start(a); s.stop(b + 0.6); play.srcs.push(s);
+        s.onended = () => { const k = play.srcs.indexOf(s); if (k >= 0) play.srcs.splice(k, 1); };
+      };
+      if (sampleBuf.has(key(n[2]))) go(); else sample(n[2]).then(go);
+    }
+  };
+  schedule(); play.timer = setInterval(schedule, 200);
+  const tick = () => {
+    if (!play.on) return;
+    const now = (ctx.currentTime - play.t0) * 1000 + from;
+    if (play.onTick) play.onTick(now);
+    if (now > end + 700) { stopSound(); return; }
+    play.raf = requestAnimationFrame(tick);
+  };
+  play.raf = requestAnimationFrame(tick);
+}
+
+// ---------- the sky: stars (canvas), century contours, lean-in marks (SVG overlay)
+const sky = h('section', { class: 'sky', id: 'map', 'aria-label': T('atlas.map.aria') });
+const cv = h('canvas', { class: 'stars', role: 'img', 'aria-label': T('atlas.map.canvas_aria', { n: fmt(N) }) });
+const ov = sv('svg', { class: 'overlay', 'aria-hidden': 'true' });
+const leanBox = h('div', { class: 'leans', 'aria-hidden': 'true' });
+sky.append(cv, ov, leanBox);
+const view = { W: 0, H: 0, dpr: 1, k: 1, tx: 0, ty: 0, hover: -1, focus: -1 };
+const fit = { x0: 0, y0: 0, sx: 1, sy: 1 };
+function layoutFit(keep) {  // the largest cloud that keeps stars 32 px clear of the header and the survey line (spec 3.1 §9)
+  const W = view.W, sr = sky.getBoundingClientRect(), gap = 32;
+  const rect = sel => { const e = sky.querySelector(sel); if (!e || !e.offsetParent) return null; const r = e.getBoundingClientRect(); return { l: r.left - sr.left, t: r.top - sr.top, r: r.right - sr.left, b: r.bottom - sr.top }; };
+  const hd = rect('.atlas-head') || { l: 0, t: 0, r: 0, b: 90 }, sv_ = rect('.survey') || { t: view.H - 200 };
+  const top = 76, bottom = sv_.t - gap, x0 = W * 0.05, x1 = W * 0.93;
+  const zone = { l: hd.l - gap, t: hd.t - gap, r: hd.r + gap, b: hd.b + gap };
+  const step = Math.max(1, Math.floor(N / 3000));  // a sample of the stars is enough to test a placement
+  const intrude = (c, z = zone) => { let n = 0; for (let i = 0; i < N; i += step) { const x = P.x[i] * c.sx + c.x0, y = (1 - P.y[i]) * c.sy + c.y0; if (x > z.l && x < z.r && y > z.t && y < z.b) n++; } return n * step; };
+  // a century outline over the header's own box rejects a cloud too (the stars may clear it while an outline crosses the
+  // text: 320 x 700, "→ Experiment"); the outlines are in map units, y down
+  const crosses = c => { for (const k of contours) for (const sg of k.segs) for (const j of [0, 2]) { const x = sg[j] * c.sx + c.x0, y = sg[j + 1] * c.sy + c.y0; if (x > hd.l && x < hd.r && y > hd.t && y < hd.b) return true; } return false; };
+  // kept while it clears the header's own box (the 32 px margin is for choosing a cloud, not for moving a drawn one)
+  if (keep && fit.sx > 1 && intrude(fit, hd) <= 3 && !crosses(fit)) return false;
+  const cands = [];
+  for (const f of [1, 0.92, 0.84, 0.76, 0.72, 0.68, 0.64]) for (const dx of [1, 0.5, 0]) {  // full width, then smaller, anchored right
+    const w = (x1 - x0) * f, h = (bottom - top) * f;
+    cands.push({ x0: x0 + (x1 - x0 - w) * dx, sx: w, y0: top + (bottom - top - h), sy: h, scaled: true });
+  }
+  cands.push({ x0, sx: x1 - x0, y0: hd.b + gap, sy: bottom - hd.b - gap });               // under the header
+  if (W >= 760) cands.push({ x0: hd.r + gap, sx: x1 - hd.r - gap, y0: top, sy: bottom - top });  // beside it
+  const ok = cands.filter(c => c.sx > 100 && c.sy > 80 && intrude(c) <= 3 && !crosses(c)), area = c => c.sx * c.sy;
+  // a short phone (320 x 640, 360 x 640: the header takes most of the screen) has no cloud clear of the header, and the
+  // largest scaled one was drawn over the intro text (design's gate on 955eff3). The sky grows instead, so the map gets
+  // a band of its own under the header, the dock below it; on the next fit (the canvas resizes) the band is taken.
+  // A window resize clears it (see the listener below), so a taller or turned screen fits afresh.
+  if (!ok.length && W < 760) { const need = 240 - (bottom - hd.b - gap); if (need > 0) sky.style.minHeight = `${Math.ceil(view.H + need)}px`; }
+  const most = cs => cs.reduce((a, c) => area(c) > area(a) ? c : a);
+  let best = most(ok.length ? ok : cands.slice(-2));
+  // a scaled cloud keeps the map's shape (under or beside the header stretches it): the largest scaled one is taken
+  // when it is nearly as large, so a taller header (the Spanish lede runs a line longer) does not reshape the map and
+  // move every cluster, note and label (design's gate on d9b2a59); the scales under 0.76 are there for that
+  const sc = ok.filter(c => c.scaled);
+  if (!best.scaled && sc.length && area(most(sc)) >= 0.85 * area(best)) best = most(sc);
+  Object.assign(fit, { x0: best.x0, y0: best.y0, sx: best.sx, sy: best.sy });
+}
+const SX = i => (P.x[i] * fit.sx + fit.x0) * view.k + view.tx, SY = i => ((1 - P.y[i]) * fit.sy + fit.y0) * view.k + view.ty;
+const nx = x => ((x - view.tx) / view.k - fit.x0) / fit.sx, ny = y => 1 - ((y - view.ty) / view.k - fit.y0) / fit.sy;
+const G = 96, grid = Array.from({ length: G * G }, () => []);
+for (let i = 0; i < N; i++) grid[Math.min(G - 1, Math.floor(P.x[i] * G)) * G + Math.min(G - 1, Math.floor(P.y[i] * G))].push(i);
+let sprites = new Map();
+function sprite(color, r, alpha) {
+  const dpr = view.dpr, key = `${color}|${r}|${alpha}|${dpr}`;
+  let s = sprites.get(key); if (s) return s;
+  const R = Math.ceil((r + 1) * dpr), c = document.createElement('canvas'); c.width = c.height = 2 * R;
+  const g = c.getContext('2d'); g.globalAlpha = alpha; g.fillStyle = color; g.beginPath(); g.arc(R, R, r * dpr, 0, Math.PI * 2); g.fill();
+  s = { c, R }; sprites.set(key, s); return s;
+}
+// century contours: per group a 64 x 64 count, lightly smoothed; the line encloses about 70% of the group's pieces
+const contours = (() => {
+  const g = 72, mg = 4, inner = g - 2 * mg, out = [], w = [1, 4, 6, 4, 1];
+  const cell = v => Math.min(g - 1, Math.floor(mg + v * inner));
+  for (let k = 0; k < GROUP_NAMES.length; k++) {
+    const d = new Float32Array(g * g); let n = 0;
+    for (let i = 0; i < N; i++) if (GROUP(P.year[i]) === k) { d[cell(1 - P.y[i]) * g + cell(P.x[i])]++; n++; }
+    if (!n) continue;
+    const tmp = new Float32Array(g * g), s = new Float32Array(g * g);
+    for (let r = 0; r < g; r++) for (let c = 0; c < g; c++) { let a = 0; for (let j = -2; j <= 2; j++) { const cc = c + j; if (cc >= 0 && cc < g) a += d[r * g + cc] * w[j + 2]; } tmp[r * g + c] = a / 16; }
+    for (let r = 0; r < g; r++) for (let c = 0; c < g; c++) { let a = 0; for (let j = -2; j <= 2; j++) { const rr = r + j; if (rr >= 0 && rr < g) a += tmp[rr * g + c] * w[j + 2]; } s[r * g + c] = a / 16; }
+    const vals = Array.from(s).sort((a, b) => b - a), tot = vals.reduce((a, b) => a + b, 0);
+    let acc = 0, level = 0; for (const v of vals) { acc += v; level = v; if (acc >= tot * 0.7) break; }
+    const segs = [], val = (r, c) => s[r * g + c], lerp = (a, b) => (level - a) / ((b - a) || 1e-9);
+    for (let r = 0; r < g - 1; r++) for (let c = 0; c < g - 1; c++) {  // marching squares, map coordinates (x right, y down)
+      const a = val(r, c), b = val(r, c + 1), cc = val(r + 1, c + 1), dd = val(r + 1, c);
+      const idx = (a > level) | ((b > level) << 1) | ((cc > level) << 2) | ((dd > level) << 3);
+      if (idx === 0 || idx === 15) continue;
+      const top = [(c + lerp(a, b)) / g, r / g], right = [(c + 1) / g, (r + lerp(b, cc)) / g], bot = [(c + lerp(dd, cc)) / g, (r + 1) / g], left = [c / g, (r + lerp(a, dd)) / g];
+      const L = { 1: [left, top], 2: [top, right], 3: [left, right], 4: [right, bot], 5: [left, top, right, bot], 6: [top, bot], 7: [left, bot], 8: [left, bot], 9: [top, bot], 10: [left, bot, top, right], 11: [right, bot], 12: [left, right], 13: [top, right], 14: [left, top] }[idx];
+      const un = v => ((v + 0.5 / g) * g - mg) / inner;  // back to map coordinates
+      for (let j = 0; j < L.length; j += 2) segs.push([un(L[j][0]), un(L[j][1]), un(L[j + 1][0]), un(L[j + 1][1])]);
+    }
+    out.push({ k, n, segs });
+  }
+  return out;
+})();
+function draw() {
+  const g = cv.getContext('2d'), { W, H, dpr, k } = view;
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  const ink = cssv('--sky-star') || '#f3ead8', labs = [], segPts = [];
+  g.lineWidth = 1.15; g.lineJoin = 'round'; g.lineCap = 'round';
+  for (const c of contours) {
+    g.strokeStyle = ink; g.globalAlpha = 0.92; g.setLineDash(GROUP_DASH[c.k] || []); g.beginPath();
+    let top = null; const cp = [];
+    for (const s of c.segs) {
+      const x0 = (s[0] * fit.sx + fit.x0) * k + view.tx, y0 = (s[1] * fit.sy + fit.y0) * k + view.ty;
+      const x1 = (s[2] * fit.sx + fit.x0) * k + view.tx, y1 = (s[3] * fit.sy + fit.y0) * k + view.ty;
+      g.moveTo(x0, y0); g.lineTo(x1, y1); segPts.push([x0, y0], [(x0 + x1) / 2, (y0 + y1) / 2]); cp.push([x0, y0]);
+      if (!top || y0 < top[1]) top = [x0, y0];
+    }
+    g.stroke();
+    if (top) labs.push({ k: c.k, x: top[0], y: top[1], pts: cp });
+  }
+  g.setLineDash([]); g.globalAlpha = 1;
+  labs.sort((a, b) => a.y - b.y);
+  view.centLabs = labs; view.segPts = segPts;  // labels drawn in the overlay after the lean-in notes; the outline points steer the notes
+  g.textAlign = 'start'; g.textBaseline = 'alphabetic'; g.lineWidth = 1;
+  const star = cssv('--sky-star') || '#f3ead8', r = clamp(1.05 * Math.sqrt(k), 1, 4.2);
+  const sp = [sprite(star, r * 0.9, 0.1), sprite(star, r, 0.42), sprite(star, r * 1.08, 0.95)];
+  const groups = [[], [], []];
+  for (let i = 0; i < N; i++) {
+    const x = SX(i), y = SY(i); if (x < -6 || y < -6 || x > W + 6 || y > H + 6) continue;
+    groups[pass[i] ? (PLAY(i) ? 2 : 1) : 0].push(i);
+  }
+  sp.forEach((s, j) => { const R = s.R / dpr; for (const i of groups[j]) g.drawImage(s.c, SX(i) - R, SY(i) - R, 2 * R, 2 * R); });
+  drawOverlay();
+}
+function nearest(mx, my) {
+  const dx = nx(mx), dy = ny(my), rr = 10 / (Math.min(fit.sx, fit.sy) * view.k);
+  const c0 = Math.floor((dx - rr) * G), c1 = Math.floor((dx + rr) * G), r0 = Math.floor((dy - rr) * G), r1 = Math.floor((dy + rr) * G);
+  let best = -1, bd = 12 * 12;
+  for (let a = Math.max(0, c0); a <= Math.min(G - 1, c1); a++) for (let b = Math.max(0, r0); b <= Math.min(G - 1, r1); b++)
+    for (const i of grid[a * G + b]) { if (!pass[i]) continue; const d = (SX(i) - mx) ** 2 + (SY(i) - my) ** 2; if (d < bd) { bd = d; best = i; } }
+  return best;
+}
+// lean in: at most four sampling marks on real clusters, each a ring on one star and a note on a patch of night
+const LEAN = (() => {
+  const tagI = t => tagName.indexOf(t), compI = re => (P.composers || []).findIndex(c => re.test(c)), srcI = s => (P.sources || []).indexOf(s);
+  const defs = [
+    { sel: i => P.tags[i].includes(tagI('chorale')), by: compI(/^Bach, Johann Sebastian/), say: (n, b, k) => [b ? T('atlas.lean.chorales_by', { n: fmt(n), b: fmt(b) }) : T('atlas.lean.chorales', { n: fmt(n) }), T('atlas.lean.chorales_knot', { k: fmt(k) })] },
+    { sel: i => P.source[i] === srcI('TassoInMusicProject/tasso-scores'), say: (n, b, k) => [T('atlas.lean.tasso', { n: fmt(n) }), T('atlas.lean.tasso_here', { k: fmt(k) })] },
+    { sel: i => P.source[i] === srcI('music21-corpus/ryansMammoth'), say: (n, b, k) => [T('atlas.lean.ryan', { n: fmt(n) }), T('atlas.lean.ryan_here', { k: fmt(k) })] },
+    { sel: i => P.tags[i].includes(tagI('rag')), by: compI(/^Joplin/), say: (n, b, k) => [b ? T('atlas.lean.rags_by', { n: fmt(n), b: fmt(b) }) : T('atlas.lean.rags', { n: fmt(n) }), T('atlas.lean.rags_here', { k: fmt(k) })] },
+  ];
+  const out = [];
+  for (const d of defs) {
+    const mem = []; for (let i = 0; i < N; i++) if (d.sel(i)) mem.push(i);
+    if (mem.length < 8) continue;
+    const g = 40, cnt = new Map();
+    for (const i of mem) { const key = Math.floor(P.x[i] * g) * g + Math.floor(P.y[i] * g); cnt.set(key, (cnt.get(key) || 0) + 1); }
+    const best = [...cnt.entries()].sort((a, b) => b[1] - a[1])[0][0], bx = (Math.floor(best / g) + 0.5) / g, by = (best % g + 0.5) / g;
+    const near = mem.filter(i => Math.hypot(P.x[i] - bx, P.y[i] - by) < 0.045);
+    const cx = near.reduce((a, i) => a + P.x[i], 0) / near.length, cy = near.reduce((a, i) => a + P.y[i], 0) / near.length;
+    const star = near.reduce((b, i) => Math.hypot(P.x[i] - cx, P.y[i] - cy) < Math.hypot(P.x[b] - cx, P.y[b] - cy) ? i : b, near[0]);
+    const nb = d.by != null && d.by >= 0 ? mem.filter(i => P.composer[i] === d.by).length : 0;
+    out.push({ star, lines: d.say(mem.length, nb, near.length) });
+  }
+  return out;
+})();
+const zones = () => [...document.querySelectorAll('.atlas-head, .survey, .key, .bar, .drawer:not([hidden]) .sheet, .listview:not([hidden])')].map(e => e.getBoundingClientRect());
+const leanNote = (L, style) => h('p', { class: 'lean mono', style }, h('b', null, L.lines[0]), L.lines[1]);
+// a note's own size, set as the page sets it (the Spanish notes are wider than the English; design's gate on d9b2a59:
+// a leader drawn to a fixed 280 px box ended 78 px short of a narrower note, and a wider one could cover what it missed)
+function leanSize(L) { const p = leanNote(L, 'left:0;top:0;visibility:hidden'); leanBox.append(p); const r = p.getBoundingClientRect(); p.remove(); return { w: Math.ceil(r.width), h: Math.ceil(r.height) }; }
+function drawOverlay() {
+  const { W, H } = view; ov.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const kids = [], notes = [], phone = W < 760;
+  const sr = sky.getBoundingClientRect(), Z = zones().map(r => ({ l: r.left - sr.left - 32, t: r.top - sr.top - 32, r: r.right - sr.left + 32, b: r.bottom - sr.top + 32 }));
+  const hit = b => Z.some(z => !(b.r < z.l || b.l > z.r || b.b < z.t || b.t > z.b));
+  if (S.view === 'map' && !phone) {
+    // each note beside its star if there is night there; else in the empty band of the left column, under the header
+    const hd = sky.querySelector('.atlas-head').getBoundingClientRect(), padL = hd.left - sr.left, slots = [];
+    for (let k = 0; k < 4; k++) slots.push({ bx: padL, by: hd.bottom - sr.top + 48 + k * 64, slot: true });
+    // the placements are kept while the view and the panels stay put (the overlay redraws on every hover)
+    const key = [view.k.toFixed(4), Math.round(view.tx), Math.round(view.ty), W, H, ...Z.map(z => `${Math.round(z.l)},${Math.round(z.t)},${Math.round(z.r)},${Math.round(z.b)}`)].join('|');
+    if (!view.leanCache || view.leanCache.key !== key) view.leanCache = { key, picks: new Map() };
+    for (const [li, L] of LEAN.slice(0, 4).entries()) {
+      const x = SX(L.star), y = SY(L.star); if (x < 0 || y < 0 || x > W || y > H) continue;
+      if (hit({ l: x - 10, t: y - 10, r: x + 10, b: y + 10 })) continue;
+      // in clear space on a leader line (spec 3.12): every candidate spot around the cluster is scored by the stars and
+      // the century outlines it would cover, and by its distance; a spot over a panel is never taken, nor one too busy.
+      // The patch kept clear is the note's own size (measured), at least the 280 x 40 the spots were laid out for
+      const pts = view.segPts || [];
+      const busy = b => { let n = 0; for (let i = 0; i < N; i += 2) { const sx = SX(i), sy = SY(i); if (sx >= b.l && sx <= b.r && sy >= b.t && sy <= b.b) n += 2; }
+        let m = 0; for (const q of pts) if (q[0] >= b.l - 4 && q[0] <= b.r + 4 && q[1] >= b.t - 4 && q[1] <= b.b + 4) m++; return n + m * 30; };
+      let c = null;
+      if (view.leanCache.picks.has(li)) c = view.leanCache.picks.get(li); else {
+        // the best spot for a w x hb patch, if one is clear enough (else the note is left out rather than set over the stars)
+        const pick = (cands, w, hb) => { let q0 = null, best = Infinity; for (const q of cands) {
+          if (q.bx + 7 < padL || q.bx + w > W - 4 || q.by < 70 || q.by + hb > H - 4) continue;  // a note's text never in the page's left margin (its box pads it 7 px; ES 1280's Bach note's text sat at x 13)
+          const bx = { l: q.bx, t: q.by, r: q.bx + w, b: q.by + hb }; if (hit(bx)) continue;
+          const sc = busy(bx) + q.d * 0.08; if (sc < best) { best = sc; q0 = q; }
+        } return best <= 60 ? q0 : null; };
+        const near = w => { const out = [];
+          for (const dx of [44, 90, 150, 220]) for (const side of [1, -1]) for (const dy of [-80, -20, 34, -140, 96])
+            out.push({ bx: side > 0 ? x + dx : x - dx - w, by: y + dy, d: Math.hypot(dx, dy) });
+          for (const sl of slots) { const d = Math.hypot(sl.bx + w / 2 - x, sl.by + 20 - y); if (d < 300) out.push({ ...sl, d }); }
+          return out; };
+        const sz = leanSize(L), w = Math.max(280, sz.w), hb = Math.max(40, sz.h);
+        c = pick(near(w), w, hb);
+        // which notes show is decided on the 280 x 40 spot, as before; a note longer than that (the Spanish ones, and some
+        // English) that finds no room at its own size beside the cluster goes further out on a longer leader
+        if (!c && (w > 280 || hb > 40) && pick(near(280), 280, 40)) {
+          const far = [];
+          for (const dx of [-w / 2, 0, 44, 150, 300, 420]) for (const side of [1, -1]) for (const dy of [-hb - 160, -hb - 100, -hb - 40, -hb / 2, 34, 96, 160, 240])
+            far.push({ bx: dx < 0 ? x + dx : side > 0 ? x + dx : x - dx - w, by: y + dy, d: Math.hypot(Math.max(dx, 0), dy) });
+          c = pick(far, w, hb);
+        }
+        if (c) c = { ...c, nw: sz.w, nh: sz.h };
+      }
+      view.leanCache.picks.set(li, c);
+      if (!c) continue;
+      // kept clear of later notes and labels: the note's own box and 4 px, at least the 280 x 40 spot and 8 px (as before)
+      Z.push({ l: c.bx - 8, t: c.by - 8, r: Math.max(c.bx + 288, c.bx + c.nw + 4), b: Math.max(c.by + 48, c.by + c.nh + 4) });
+      // the leader runs from the ring to the note's own edge: its near side at the spots' mid-height, or, for a note set
+      // straight above or below the star, its near top or bottom
+      const over = c.bx <= x && c.bx + c.nw >= x, below = c.by > y;
+      const [x0, y0, x1, y1] = over ? [x, y + (below ? 11 : -11), x, below ? c.by : c.by + c.nh]
+        : c.bx > x ? [x + 11, y, c.bx, c.by + Math.min(20, c.nh / 2)] : [x - 11, y, c.bx + c.nw, c.by + Math.min(20, c.nh / 2)];
+      kids.push(sv('circle', { class: 'lean-ring', cx: x, cy: y, r: 9 }), sv('path', { class: 'lean-leader', d: `M${x0} ${y0} L${x1} ${y1}` }));
+      notes.push(leanNote(L, `left:${c.bx}px;top:${c.by}px;${c.bx + c.nw < x && !c.slot ? 'text-align:right;' : ''}`));
+    }
+  }
+  if (view.hover >= 0) kids.push(sv('circle', { class: 'hover-ring', cx: SX(view.hover), cy: SY(view.hover), r: 6 }));
+  if (view.focus >= 0) {  // the open piece: a ring with four ticks, as the spec's sampling mark
+    const x = SX(view.focus), y = SY(view.focus);
+    kids.push(sv('circle', { class: 'open-ring', cx: x, cy: y, r: 8 }));
+    for (const [dx, dy] of [[0, -1], [0, 1], [-1, 0], [1, 0]]) kids.push(sv('path', { class: 'open-tick', d: `M${x + dx * 11} ${y + dy * 11}L${x + dx * 17} ${y + dy * 17}` }));
+  }
+  // each century outline's label, on its own line at the outline's top: beside it where a note, a panel or another label is there
+  if (S.view === 'map') {
+    const placed = [], mg = document.createElement('canvas').getContext('2d'); mg.font = `15px ${cssv('--font-display') || 'serif'}`;
+    for (const L of view.centLabs || []) {
+      // the label's own width (a name in any language), never under the 46 px it had
+      const w = Math.max(46, Math.ceil(mg.measureText(GROUP_NAMES[L.k]).width) + 6), hh = 18;
+      const spots = [[L.x, L.y - 6], [L.x + 40, L.y - 6], [L.x - 40, L.y - 6], [L.x, L.y + 22], [L.x + 60, L.y + 14], [L.x - 60, L.y + 14]];
+      // else the highest free place on the outline itself (a label is the map's key, so it is never left out for want of
+      // room at the top: design's gate on 6315f84, the Spanish map's top-right cluster ran into the bar's 32 px at 1024
+      // and 1920 x 900 and lost its "1800" and "1900")
+      const along = (L.pts || []).slice().sort((a, b) => a[1] - b[1]), st = Math.max(1, Math.floor(along.length / 48));
+      for (let j = 0; j < along.length; j += st) spots.push([along[j][0], along[j][1] - 6], [along[j][0], along[j][1] + 22]);
+      const sp = spots.find(([x, y]) => { const b = { l: x - w / 2, t: y - hh, r: x + w / 2, b: y }; return x > 30 && x < W - 30 && y > 30 && y < H - 8 && !hit(b) && !placed.some(q => !(b.r < q.l || b.l > q.r || b.b < q.t || b.t > q.b)); });
+      if (!sp) continue;
+      placed.push({ l: sp[0] - w / 2 - 6, t: sp[1] - hh - 4, r: sp[0] + w / 2 + 6, b: sp[1] + 4 });
+      const t = sv('text', { class: 'cent-lab', x: sp[0], y: sp[1], 'text-anchor': 'middle' }); t.textContent = GROUP_NAMES[L.k]; kids.push(t);
+    }
+  }
+  ov.replaceChildren(...kids); leanBox.replaceChildren(...notes);
+}
+function resize() {
+  const r = cv.getBoundingClientRect(); view.dpr = window.devicePixelRatio || 1; view.W = r.width; view.H = r.height;
+  cv.width = Math.round(view.W * view.dpr); cv.height = Math.round(view.H * view.dpr); sprites = new Map(); layoutFit(); draw();
+}
+function zoomBy(f, cx = view.W / 2, cy = view.H / 2) { const nk = clamp(view.k * f, 0.8, 40); view.tx = cx - (cx - view.tx) * nk / view.k; view.ty = cy - (cy - view.ty) * nk / view.k; view.k = nk; draw(); }
+function focusStar(i) { view.focus = i; const nk = Math.max(view.k, 3); view.k = nk; view.tx = view.W * 0.4 - (P.x[i] * fit.sx + fit.x0) * nk; view.ty = view.H * 0.45 - ((1 - P.y[i]) * fit.sy + fit.y0) * nk; draw(); }
+// pointer: drag to pan, wheel or pinch to zoom, hover to see (and, after a first click, hear), click to open and play
+let drag = null, moved = false, hoverTimer = 0, hoverSound = -1; const touches = new Map();
+cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); touches.set(e.pointerId, [e.offsetX, e.offsetY]); drag = { x: e.offsetX, y: e.offsetY, tx: view.tx, ty: view.ty, d: null }; moved = false; audio(); });
+cv.addEventListener('pointermove', e => {
+  if (touches.has(e.pointerId)) touches.set(e.pointerId, [e.offsetX, e.offsetY]);
+  if (drag && touches.size === 2) {
+    const [a, b] = [...touches.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), cx = (a[0] + b[0]) / 2, cy = (a[1] + b[1]) / 2;
+    if (!drag.d) drag.d = { d, k: view.k, tx: view.tx, ty: view.ty, cx, cy };
+    const nk = clamp(drag.d.k * d / drag.d.d, 0.8, 40); view.tx = cx - (drag.d.cx - drag.d.tx) * nk / drag.d.k; view.ty = cy - (drag.d.cy - drag.d.ty) * nk / drag.d.k; view.k = nk; moved = true; draw(); return;
+  }
+  if (drag) { const ddx = e.offsetX - drag.x, ddy = e.offsetY - drag.y; if (Math.abs(ddx) + Math.abs(ddy) > 3) moved = true; if (moved) { view.tx = drag.tx + ddx; view.ty = drag.ty + ddy; tip.hidden = true; draw(); return; } }
+  const i = nearest(e.offsetX, e.offsetY);
+  if (i !== view.hover) {
+    view.hover = i; drawOverlay(); clearTimeout(hoverTimer);
+    if (hoverSound >= 0 && openIdx < 0) { stopSound(); hoverSound = -1; }
+    if (i >= 0 && e.pointerType === 'mouse' && ctx && ctx.state === 'running' && PLAY(i) && openIdx < 0)
+      hoverTimer = setTimeout(() => incipitOf(i).then(n => { if (n && view.hover === i && openIdx < 0) { hoverSound = i; startSound(n, { until: 4000, gain: 0.22 }); } }), 160);
+  }
+  showTip(i, e.clientX, e.clientY); cv.style.cursor = i >= 0 ? 'pointer' : 'grab';
+});
+const up = e => { touches.delete(e.pointerId); if (drag && !moved && touches.size === 0) { const i = nearest(e.offsetX, e.offsetY); if (i >= 0) openPiece(i, { play: true }); } if (touches.size === 0) drag = null; };
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('pointerleave', () => { view.hover = -1; tip.hidden = true; clearTimeout(hoverTimer); if (hoverSound >= 0 && openIdx < 0) { stopSound(); hoverSound = -1; } drawOverlay(); });
+cv.addEventListener('wheel', e => { e.preventDefault(); zoomBy(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); }, { passive: false });
+function showTip(i, x, y) {
+  if (i < 0) { tip.hidden = true; return; }
+  const snd = PLAY(i) ? `● ${ctx && ctx.state === 'running' ? T('atlas.tip.heard') : T('atlas.tip.heard_first_click')}` : `○ ${T('atlas.tip.no_play', { why: noPlayWhy(i) })}`;
+  tip.innerHTML = `<b>${esc(P.title[i])}</b>${esc(P.composers[P.composer[i]])} · ${P.year[i] ?? '—'}<br>${esc(P.sources[P.source[i]])} · ${esc(P.regions[P.region[i]])}<br>${snd}${SA(i) ? `<br>${esc(saText(i))}` : ''}`;
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  tip.style.left = `${clamp(x + 14, 8, innerWidth - r.width - 8)}px`; tip.style.top = `${y + 16 + r.height > innerHeight ? y - r.height - 12 : y + 16}px`;
+}
+
+// ---------- chrome, header, key
+const markSvg = '<svg class="mark" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 4h28M0 8h28M0 12h28M0 16h28"/><path class="db" d="M20 1v18M23 1v18"/></svg>';
+// the bar: [mark] [doors] [EN · ES] [sound]; under 520 px [mark] [Menu] ... [the other code] [sound], the doors in the
+// Menu's sheet (web/langbar.js, design's picker spec 2026-11-28), every target 44 px
+const brandEl = h('a', { class: 'brand', href: '../index.html', html: `${markSvg}<span>musictheory</span>` });
+const doorsNav = h('nav', { class: 'doors-nav', 'aria-label': T('atlas.bar.doors_aria') }, h('a', { href: '../listen/index.html' }, T('atlas.bar.listen')), h('a', { href: 'index.html', 'aria-current': 'page' }, T('atlas.bar.explore')), h('a', { href: '../experiment/index.html' }, T('atlas.bar.experiment')));
+// the theme switch, the bar's last control (design's kit, web/theme/; spec 2026-11-30), from <template id="mt-theme-btn">
+const themeEl = (tp => { if (!tp) return null; const b = tp.content.firstElementChild.cloneNode(true); b.setAttribute('aria-pressed', String(document.documentElement.dataset.theme === 'dark')); return b; })(document.getElementById('mt-theme-btn'));
+const sndEl = SND.control({ narrow: '(max-width:519px)' });
+const bar = h('header', { class: 'bar' }, brandEl,
+  h('p', { class: 'question' }, T('atlas.bar.question', { n: fmt(N) })),
+  h('div', { class: 'bar-r' }, doorsNav, sndEl, themeEl));
+if (window.MTLang) MTLang.bar({ brand: brandEl, doors: doorsNav, sound: sndEl, narrow: '(max-width:519px)' });
+queueMicrotask(() => { if (window.MTTheme) MTTheme.sync(); });  // once the bar is in the page
+const head = h('div', { class: 'atlas-head' },
+  h('nav', { class: 'subnav mono', 'aria-label': T('atlas.subnav.aria') }, h('a', { href: '#map' }, T('atlas.subnav.map')), h('a', { href: '#timeline' }, T('atlas.subnav.timeline')), h('a', { href: '#ingredients' }, T('atlas.subnav.ingredients')), h('a', { href: '#about' }, T('atlas.subnav.about'))),
+  h('h1', null, T('atlas.head.title')),
+  h('p', { class: 'lede' }, T('atlas.head.lede')),
+  h('p', { class: 'count mono', html: T('atlas.head.count', { n: fmt(N), heard: fmt(nPlay) }) }),
+  h('p', { class: 'exline', html: T('atlas.head.exline') }));
+const key = h('div', { class: 'key mono' },
+  h('ul', null, ...GROUP_NAMES.map((n, k) => h('li', { class: `n${k + 1}` }, h('i'), n))),
+  h('span', null, T('atlas.key.note')));
+sky.append(bar, head);
+// the bar's centred line ("15,044 pieces, all on or before 31 December 1909") between the brand and the doors: centred on
+// the page while it clears both by 32 px, else centred in the room between them, else not shown (design's gate on
+// 6315f84: at 1024 and 1280 it ran under "Listen Explore", "Escuchar Explorar"; the count is in the header below)
+const qEl = bar.querySelector('.question'), barR = bar.querySelector('.bar-r');
+function fitQuestion() {
+  qEl.classList.remove('q-off'); qEl.style.left = '';
+  if (!qEl.getClientRects().length) return;  // not shown under 760 px
+  const b = bar.getBoundingClientRect(), a = brandEl.getBoundingClientRect(), z = barR.getBoundingClientRect(), q = qEl.getBoundingClientRect(), gap = 32;
+  if (q.left >= a.right + gap && q.right <= z.left - gap) return;
+  if (q.width <= z.left - a.right - 2 * gap) { qEl.style.left = `${(a.right + z.left) / 2 - b.left}px`; return; }
+  qEl.classList.add('q-off');
+}
+{ const ro = new ResizeObserver(fitQuestion); ro.observe(bar); ro.observe(barR); }
+if (document.fonts) document.fonts.ready.then(fitQuestion);
+
+// ---------- the survey line: search, the year ruler with brass handles, the facets, the views
+const qIn = h('input', { type: 'search', placeholder: T('atlas.search.placeholder'), 'aria-label': T('atlas.search.aria') });
+const results = h('p', { class: 'results', 'aria-live': 'polite' });
+const yIn0 = h('input', { type: 'number', inputmode: 'numeric', min: YMIN, max: 1909, 'aria-label': T('atlas.range.from_aria') });
+const yIn1 = h('input', { type: 'number', inputmode: 'numeric', min: YMIN, max: 1909, 'aria-label': T('atlas.range.to_aria') });
+const what = h('span', { class: 'what' });
+const rangeBox = h('div', { class: 'range' }, h('span', { class: 'yl' }, T('atlas.range.years')), yIn0, h('span', { 'aria-hidden': 'true' }, '–'), yIn1);
+const moreNote = h('p', { class: 'more-note' });
+const rulerSvg = sv('svg', { 'aria-hidden': 'true', preserveAspectRatio: 'none' });
+const labels = h('div', { class: 'labels mono', 'aria-hidden': 'true' });
+const ruler = h('div', { class: 'ruler' }, rulerSvg, labels);
+const perYear = new Map(); for (let i = 0; i < N; i++) { const y = P.year[i]; if (y == null) continue; const yy = Math.max(R0, y); perYear.set(yy, (perYear.get(yy) || 0) + 1); }
+const yMax = Math.max(...perYear.values());
+const XR = (y, W) => (clamp(y, R0, R1) - R0) / (R1 - R0) * W;
+function drawRuler() {
+  const W = ruler.clientWidth || 800, Hh = rulerSvg.clientHeight || 60, base = Hh - 6, hm = base - 8;
+  rulerSvg.setAttribute('viewBox', `0 0 ${W} ${Hh}`);
+  const lo = Math.max(R0, S.y0), hi = S.y1 + 1, kids = [];
+  kids.push(sv('rect', { class: 'light', x: XR(lo, W), y: 0, width: Math.max(1, XR(hi, W) - XR(lo, W)), height: base }));
+  const g = sv('g', { class: 'bars' }), bw = Math.max(1, W / (R1 - R0) - 0.6);
+  for (const [y, n] of perYear) { const hgt = Math.max(1, Math.sqrt(n / yMax) * hm); g.append(sv('rect', { class: (y >= lo && y < hi) || (y === R0 && S.y0 < R0) ? 'in' : null, x: XR(y, W), y: base - hgt, width: bw, height: hgt })); }
+  kids.push(g, sv('path', { class: 'base', d: `M0 ${base + 0.5}H${W}` }));
+  for (let y = R0; y <= 1900; y += 10) kids.push(sv('path', { class: 'tk' + (y % 50 === 0 ? ' big' : ''), d: `M${XR(y, W)} ${base}V${base + (y % 50 === 0 ? 6 : 3)}` }));
+  for (const [y, which] of [[lo, 0], [hi, 1]]) {
+    const x = XR(y, W);
+    kids.push(sv('path', { class: 'h-rule', d: `M${x} 0V${base}` }), sv('rect', { class: 'h-tab', x: x - 3.5, y: base - 4, width: 7, height: 12, rx: 1 }),
+      sv('rect', { class: 'h-hit', 'data-h': which, x: x - 10, y: 0, width: 20, height: Hh }));
+  }
+  rulerSvg.replaceChildren(...kids);
+  labels.replaceChildren(...[1500, 1550, 1600, 1650, 1700, 1750, 1800, 1850].filter(y => W > 520 || y % 100 === 0).map(y => h('span', { style: `left:${XR(y, W) / W * 100}%` }, y)), h('span', { class: 'end', style: 'left:100%' }, '1909'));
+  yIn0.value = S.y0 <= YMIN ? YMIN : S.y0; yIn1.value = S.y1;
+  const span = S.y1 - S.y0 + 1, dec = span === 10 && S.y0 % 10 === 0;
+  const lab = (S.y0 <= YMIN && S.y1 >= 1909) ? T('atlas.range.all') : dec ? T('atlas.range.decade', { decade: S.y0 }) : span === 1 ? String(S.y0) : S.y0 <= YMIN ? T('atlas.range.up_to', { to: S.y1 }) : T('atlas.range.span', { from: S.y0, to: S.y1 });
+  what.innerHTML = T('atlas.range.summary', { range: lab, n: fmt(S.nAll), heard: fmt(S.nAllPlay) });
+}
+let rdrag = null;
+ruler.addEventListener('pointerdown', e => {
+  if (e.target.closest('input')) return;
+  const r = ruler.getBoundingClientRect(), W = r.width, x = e.clientX - r.left;
+  const d0 = Math.abs(x - XR(Math.max(R0, S.y0), W)), d1 = Math.abs(x - XR(S.y1 + 1, W));
+  rdrag = { which: e.target.dataset && e.target.dataset.h != null ? +e.target.dataset.h : (d0 <= d1 ? 0 : 1) };
+  ruler.setPointerCapture(e.pointerId); moveHandle(Math.round(R0 + x / W * (R1 - R0)));
+});
+ruler.addEventListener('pointermove', e => { if (!rdrag) return; const r = ruler.getBoundingClientRect(); moveHandle(Math.round(R0 + (e.clientX - r.left) / r.width * (R1 - R0))); });
+ruler.addEventListener('pointerup', () => { rdrag = null; });
+function moveHandle(yr) {
+  if (rdrag.which === 0) S.y0 = yr <= R0 ? YMIN : clamp(yr, R0, S.y1);
+  else S.y1 = clamp(yr - 1, Math.max(R0, S.y0), 1909);
+  redraw();
+}
+const onYear = () => { const a = +yIn0.value, b = +yIn1.value; S.y0 = a && a > YMIN ? clamp(a, YMIN, 1909) : YMIN; S.y1 = clamp(b || 1909, Math.max(S.y0, YMIN), 1909); redraw(); };
+let yt = 0; const onYearSoon = () => { clearTimeout(yt); yt = setTimeout(onYear, 450); };
+yIn0.addEventListener('change', onYear); yIn1.addEventListener('change', onYear);
+yIn0.addEventListener('input', onYearSoon); yIn1.addEventListener('input', onYearSoon);
+let qt = 0;
+qIn.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { const yr = readQuery(qIn.value); if (yr) { S.y0 = yr.y0; S.y1 = yr.y1; S.q = ''; } else S.q = qIn.value; redraw(); }, 160); });
+// facets: Repertoire, Region, Source (popovers of values with counts), and "Can be heard" (on by default)
+const pops = {};
+let survey = null;
+function facetButton(dim, label) {
+  const btn = h('button', { class: 'facet', type: 'button', 'aria-haspopup': 'true', 'aria-expanded': 'false' });
+  const idx = dim === 'tag' ? repTags.slice().sort((a, b) => catCounts.tag[b] - catCounts.tag[a]) : catNames[dim].map((_, i) => i).sort((a, b) => catCounts[dim][b] - catCounts[dim][a]);
+  const pop = h('div', { class: 'pop', hidden: true, role: 'group', 'aria-label': label });
+  const fill = () => pop.replaceChildren(h('div', { class: 'pop-h mono' }, h('span', null, label), h('button', { type: 'button', class: 'linkish', style: 'width:auto', onclick: () => { S.sets[dim] = null; redraw(); } }, T('atlas.facet.all_button'))),
+    ...idx.map(i => h('button', { type: 'button', 'aria-pressed': String(!!(S.sets[dim] && S.sets[dim].has(i))), onclick: () => { const s = S.sets[dim] || new Set(); if (s.has(i)) s.delete(i); else s.add(i); S.sets[dim] = s.size ? s : null; redraw(); } },
+      h('span', null, dim === 'tag' ? TAGLAB(catNames[dim][i]) : catNames[dim][i]), h('small', null, fmt(catCounts[dim][i])))));
+  btn.addEventListener('click', ev => {
+    ev.stopPropagation(); const open = pop.hidden;
+    for (const p of Object.values(pops)) { p.pop.hidden = true; p.btn.setAttribute('aria-expanded', 'false'); }
+    if (open) { fill(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); const r = btn.getBoundingClientRect(), sr = survey.getBoundingClientRect(); pop.style.left = `${r.left - sr.left}px`; pop.style.bottom = `${sr.bottom - r.top + 6}px`; }  // above its button
+  });
+  pops[dim] = { btn, pop, fill };
+  return btn;
+}
+const facetTag = facetButton('tag', T('atlas.facet.repertoire')), facetRegion = facetButton('region', T('atlas.facet.region')), facetSource = facetButton('source', T('atlas.facet.source'));
+document.addEventListener('click', e => { if (!e.target.closest('.pop')) for (const p of Object.values(pops)) { p.pop.hidden = true; p.btn.setAttribute('aria-expanded', 'false'); } if (!e.target.closest('.survey') && !morePanel.hidden) setMore(false); });
+const heardBtn = h('button', { class: 'facet', type: 'button', 'aria-pressed': 'true', onclick: () => { S.heard = !S.heard; redraw(); } });
+const viewMap = h('button', { class: 'linkish', type: 'button', 'aria-pressed': 'true', onclick: () => setView('map') }, T('atlas.view.map'));
+const viewList = h('button', { class: 'linkish', type: 'button', 'aria-pressed': 'false', onclick: () => setView('list') }, T('atlas.view.list'));
+const zoomWords = h('span', null, h('button', { class: 'linkish', type: 'button', onclick: () => zoomBy(1.5) }, T('atlas.zoom.in')), h('button', { class: 'linkish', type: 'button', onclick: () => zoomBy(1 / 1.5) }, T('atlas.zoom.out')),
+  h('button', { class: 'linkish', type: 'button', onclick: () => { view.k = 1; view.tx = 0; view.ty = 0; draw(); } }, T('atlas.zoom.reset')));
+// the dock (spec 3.9 item 4): one row (search, years, "Can be heard", the count, Map or List); repertoire, region,
+// source and the year ruler behind "More filters", a panel that opens above the row; one dock in both views
+const moreBtn = h('button', { class: 'facet more-btn', type: 'button', 'aria-expanded': 'false', onclick: ev => { ev.stopPropagation(); setMore(morePanel.hidden); } });
+const morePanel = h('div', { class: 'more', hidden: true, role: 'group', 'aria-label': T('atlas.more.aria') },
+  h('div', { class: 'more-h' }, what, h('button', { type: 'button', class: 'linkish', onclick: () => setMore(false) }, T('atlas.more.close'))), ruler,
+  h('div', { class: 'facet-words' }, facetTag, facetRegion, facetSource), moreNote);
+function setMore(on) { morePanel.hidden = !on; moreBtn.setAttribute('aria-expanded', String(on)); if (on) drawRuler(); else for (const q of Object.values(pops)) { q.pop.hidden = true; q.btn.setAttribute('aria-expanded', 'false'); } }
+survey = h('div', { class: 'survey' }, morePanel,
+  h('div', { class: 'dock' }, h('label', { class: 'search' }, qIn), rangeBox, heardBtn, moreBtn, results,
+    h('div', { class: 'zoom' }, h('span', null, viewMap, viewList), zoomWords)),
+  ...Object.values(pops).map(p => p.pop));
+sky.append(survey);
+{ const dockEl = survey.querySelector('.dock');  // the list ends above the dock row, however many rows it wraps to (B1)
+  new ResizeObserver(() => sky.style.setProperty('--dock-h', `${Math.ceil(dockEl.getBoundingClientRect().height)}px`)).observe(dockEl); }
+function renderFacets() {
+  const label = (dim, word, all) => { const s = S.sets[dim]; pops[dim].btn.classList.toggle('set', !!s); pops[dim].btn.replaceChildren(word, ' ', h('span', { class: 'v' }, s ? (s.size === 1 ? (dim === 'tag' ? TAGLAB(catNames[dim][[...s][0]]) : catNames[dim][[...s][0]]) : T('atlas.facet.chosen', { n: s.size })) : all)); if (!pops[dim].pop.hidden) pops[dim].fill(); };
+  label('tag', T('atlas.facet.repertoire'), T('atlas.facet.all_tags', { n: repTags.length })); label('region', T('atlas.facet.region'), T('atlas.facet.all', { n: catNames.region.length })); label('source', T('atlas.facet.source'), T('atlas.facet.all', { n: catNames.source.length }));
+  heardBtn.setAttribute('aria-pressed', String(S.heard));
+  heardBtn.replaceChildren(h('span', { class: 'dot', 'aria-hidden': 'true' }, S.heard ? '●' : '○'), T('atlas.heard.button'), ' ', h('span', { class: 'v' }, S.heard ? T('atlas.heard.on') : T('atlas.heard.off')));
+  const more = S.heard ? S.nAll - S.nPass : 0;
+  results.textContent = T('atlas.filter.results', { n: fmt(S.nPass), total: fmt(N) });
+  moreNote.textContent = more ? (S.nNoEngr ? T('atlas.filter.more_note_engr', { more: fmt(more), n: fmt(S.nNoEngr) }) : T('atlas.filter.more_note', { more: fmt(more) })) : '';
+  const nSet = ['tag', 'region', 'source'].filter(d => S.sets[d]).length + ((S.y0 > YMIN || S.y1 < 1909) ? 1 : 0);
+  moreBtn.replaceChildren(T('atlas.more.button'), nSet ? h('span', { class: 'v' }, ` · ${T('atlas.more.n_set', { n: nSet })}`) : '');
+}
+
+// ---------- the list: a plain table on the sky (● or ○, year, title, composer, source), by year, playable first
+const LIST_MAX = 400, listNote = h('span'), listBody = h('tbody');
+const listView = h('div', { class: 'listview', hidden: true, role: 'region', 'aria-label': T('atlas.list.aria') },
+  h('div', { class: 'lv-h' }, h('h2', null, T('atlas.list.title')), h('p', { class: 'lv-note' }, T('atlas.list.note'), listNote), h('p', { class: 'lv-key' }, `● ${T('atlas.list.key_heard')}`, h('br'), `○ ${T('atlas.list.key_no_play')}`)),
+  h('table', { class: 't' }, h('thead', null, h('tr', null, h('th', { 'aria-label': T('atlas.list.col_heard_aria') }, '●'), ...['year', 'title', 'composer', 'source'].map(t => h('th', null, T(`atlas.list.col_${t}`))))), listBody));
+sky.append(listView);
+function renderList() {
+  if (S.view !== 'list') return;
+  const all = []; for (let i = 0; i < N; i++) if (pass[i]) all.push(i);
+  all.sort((a, b) => (P.year[a] ?? 0) - (P.year[b] ?? 0) || (PLAY(b) ? 1 : 0) - (PLAY(a) ? 1 : 0) || a - b);
+  const rows = all.slice(0, LIST_MAX);
+  listNote.textContent = all.length > LIST_MAX ? ` · ${T('atlas.list.first_of', { n: fmt(LIST_MAX), total: fmt(all.length) })}` : ` · ${fmt(all.length)}`;
+  listBody.replaceChildren(...rows.map(i => h('tr', { 'data-i': i, tabindex: 0, class: (PLAY(i) ? 'can' : 'cannot') + (i === openIdx ? ' open' : ''), 'aria-current': i === openIdx ? 'true' : null, onclick: () => openPiece(i, { play: true }), onkeydown: e => { if (e.key === 'Enter') openPiece(i, { play: true }); } },
+    h('td', { class: 'pl' }, h('span', { role: 'img', 'aria-label': PLAY(i) ? T('atlas.list.row_heard_aria') : T('atlas.list.row_no_play_aria', { why: noPlayWhy(i) }), title: PLAY(i) ? T('atlas.list.row_heard_title') : T('atlas.list.row_no_play_title', { why: noPlayWhy(i) }) }, PLAY(i) ? '●' : '○')),
+    h('td', { class: 'yr' }, P.year[i] ?? '—'), h('td', { title: P.title[i] }, P.title[i]), h('td', { title: P.composers[P.composer[i]] }, P.composers[P.composer[i]]), h('td', { class: 'src', title: CITE(i) + (SA(i) ? ` · ${saText(i)}` : '') }, plainSrc(CITE(i)), SA(i) ? h('span', { class: 'sa-cell' }, ` · ${saText(i)}`) : null))));
+}
+function setView(v) { S.view = v; sky.classList.toggle('list-on', v === 'list'); viewMap.setAttribute('aria-pressed', String(v === 'map')); viewList.setAttribute('aria-pressed', String(v === 'list')); listView.hidden = v !== 'list'; renderList(); drawOverlay(); }
+
+// ---------- the piece drawer: a printed sheet on the night, on its era's paper; it docks away from its star
+const drawer = h('aside', { class: 'drawer', hidden: true, 'aria-label': T('atlas.drawer.aria') });
+sky.append(drawer);
+let openIdx = -1, openTok = 0;
+// QA X3: on the phone the sheet covers the lower part of the sky; the chosen star moves into the band above it
+function frameOnPhone(i) {
+  if (innerWidth >= 760 || S.view !== 'map') return;
+  requestAnimationFrame(() => {
+    const sh = drawer.querySelector('.sheet'); if (!sh || openIdx !== i) return;
+    const top = sh.getBoundingClientRect().top - cv.getBoundingClientRect().top, bar = 64;
+    if (top < bar + 40) return;
+    view.k = Math.max(view.k, 2);
+    view.tx += view.W / 2 - SX(i); view.ty += bar + (top - bar) * 0.5 - SY(i); draw();
+  });
+}
+function closePiece() { stopSound(); drawer.hidden = true; sky.classList.remove('drawer-open', 'drawer-left'); openIdx = -1; view.focus = -1; drawOverlay(); renderList(); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && openIdx >= 0) closePiece(); });
+function srcLink(i, label) { const u = (P.source_urls || [])[P.source[i]]; return u ? h('a', { href: u, target: '_blank', rel: 'noopener' }, label || P.sources[P.source[i]]) : null; }
+function kicker(i) {
+  const tg = P.tags[i].filter(t => !procTags.has(t)).map(t => TAGLAB(tagName[t])).slice(0, 1);
+  const v = P.voices && P.voices[i] ? T(P.voices[i] > 1 ? 'atlas.kicker.voices.other' : 'atlas.kicker.voices.one', { n: P.voices[i] }) : null;
+  const k = P.keys && P.key && P.key[i] != null && P.keys[P.key[i]] !== '?' ? T('atlas.kicker.key', { key: P.keys[P.key[i]] }) : null;
+  const m = P.metres && P.metre && P.metre[i] != null && P.metres[P.metre[i]] !== '?' ? P.metres[P.metre[i]] : null;
+  return [...tg, v, k, m].filter(Boolean).join(' · ').toUpperCase();
+}
+const strip = () => sv('svg', { class: 'strip', viewBox: '0 0 200 40', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+function drawStrip(el, notes, t) {  // the player in miniature: five lines, 6 s of notes, the light a third in
+  const W = 200, Hh = 40, win = 6000, t0 = t - win / 3, X = ms => (ms - t0) / win * W, kids = [];
+  for (let k = 0; k < 5; k++) kids.push(sv('path', { class: 'ln', d: `M0 ${10 + k * 5}H${W}` }));
+  if (notes && notes.length) {
+    if (el._mid == null) { const ps = notes.map(n => n[2]).sort((a, b) => a - b); el._mid = ps[Math.floor(ps.length / 2)]; }
+    for (const n of notes) { if (n[1] < t0 || n[0] > t0 + win) continue; kids.push(sv('ellipse', { class: 'nh' + (n[0] <= t && n[1] > t ? ' on' : n[1] <= t ? ' done' : ''), cx: X(n[0]) + 2, cy: clamp(20 - (n[2] - el._mid) * 0.9, 3, 37), rx: 2.3, ry: 1.6 })); }
+  }
+  kids.push(sv('rect', { class: 'lt', x: W / 3 - 1, y: 0, width: 2, height: Hh }));
+  el.replaceChildren(...kids);
+}
+function fingerprint(notes, bars, canvas, ink) {  // bar against bar: darker where two bars share pitches and rhythm
+  const B = Math.min(48, bars.length), vec = [];
+  for (let b = 0; b < B; b++) {
+    const a = bars[b], z = b + 1 < bars.length ? bars[b + 1] : a + 2000, v = new Float32Array(28);
+    for (const n of notes) { if (n[0] < a || n[0] >= z) continue; v[n[2] % 12] += 1; v[12 + Math.min(15, Math.floor((n[0] - a) / Math.max(1, z - a) * 16))] += 1; }
+    let s = 0; for (const x of v) s += x * x; s = Math.sqrt(s) || 1; for (let j = 0; j < 28; j++) v[j] /= s; vec.push(v);
+  }
+  const W = 168, cell = W / Math.max(1, B), Hh = W / 2 + 4, dpr = window.devicePixelRatio || 1;
+  canvas.width = W * dpr; canvas.height = Hh * dpr; canvas.style.width = `${W}px`; canvas.style.height = `${Hh}px`;
+  const g = canvas.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.fillStyle = ink;
+  for (let a = 0; a < B; a++) for (let b = a + 1; b < B; b++) {
+    let s = 0; for (let j = 0; j < 28; j++) s += vec[a][j] * vec[b][j];
+    if (s < 0.35) continue;
+    g.globalAlpha = clamp((s - 0.35) / 0.65, 0, 1) * 0.9;
+    const cx = (a + b + 1) / 2 * cell, cy = Hh - 2 - (b - a) / 2 * cell;  // the bars along the base, their distance up
+    g.beginPath(); g.moveTo(cx, cy - cell / 2); g.lineTo(cx + cell / 2, cy); g.lineTo(cx, cy + cell / 2); g.lineTo(cx - cell / 2, cy); g.fill();
+  }
+  g.globalAlpha = 0.55; g.fillRect(0, Hh - 1.5, W, 0.7);
+  return B;
+}
+async function openPiece(i, { play: andPlay = false } = {}) {
+  stopSound(); hoverSound = -1; openIdx = i; const tok = ++openTok;
+  try { await detail(i); } catch (e) { /* opens without its details */ }
+  if (openTok !== tok) return;
+  view.focus = i; tip.hidden = true; renderList();
+  const onLeft = S.view === 'map' && SX(i) > sky.getBoundingClientRect().width * 0.55;
+  drawer.classList.toggle('left', onLeft); sky.classList.add('drawer-open'); sky.classList.toggle('drawer-left', onLeft);  // the title steps aside
+  const y = P.year[i], era = ERA(y), wh = withheld(i), canPlay = PLAY(i);
+  const lic = (P.licenses || [])[(P.license || [])[i]] || '';
+  const comp = P.composers[P.composer[i]];
+  const close = h('button', { type: 'button', onclick: closePiece }, T('atlas.drawer.close'));
+  const showMap = h('button', { type: 'button', onclick: () => { setView('map'); focusStar(i); } }, T('atlas.drawer.show_on_map'));
+  // a withheld piece's reason is said once, by the line in the plate's place (design's gate on 51828c3: the GPL drawer
+  // printed "score not shown (GPL source)" there and again here)
+  const meta = h('p', { class: 'meta' }, [comp, y ?? '—', ...(wh ? [] : [LIC(i) === 'open' ? T('atlas.drawer.open_licence') : T(`atlas.licence_class.${LIC(i)}`)])].join(' · '));
+  const ys = P.year_sources && P.year_source && P.year_source[i] != null ? YEAR_SRC(P.year_sources[P.year_source[i]]) : '';
+  // the card's credit in plain words; the full record (source link, licence text, dating, engraver) behind a disclosure
+  const plain = [shortLic(lic) || (LIC(i) === 'open' ? T('atlas.drawer.open_licence') : (WHY(i) || T('atlas.drawer.restricted_licence'))), plainSrc(CITE(i)), canPlay ? T('atlas.drawer.engraved_here') : null].filter(Boolean).join(' · ');
+  // a year in the source's name that is not the piece's date gets one line (spec 3.12: "1903" beside "1850 melodies")
+  const other = y != null ? (String(CITE(i) || '').match(/\b1[4-9]\d\d\b/g) || []).find(n => +n !== y) : null;
+  const credit = h('div', { class: 'credit' }, h('p', null, plain), other ? h('p', { class: 'date-why' }, T('atlas.drawer.date_why', { year: y, other })) : null,
+    h('details', { class: 'srcd' }, h('summary', null, T('atlas.drawer.source_details')),
+      h('p', null, srcLink(i, CITE(i)) || CITE(i), lic ? ` · ${T('atlas.drawer.licence', { licence: lic })}` : '', ys ? ` · ${T('atlas.drawer.dated_by', { how: ys })}` : '', canPlay ? ` · ${T('atlas.drawer.engraved_with', { engraver: String(M.verovio || 'Verovio').split(' (')[0] })}` : '')));
+  if (!canPlay) {
+    const blind = sv('svg', { viewBox: '0 0 400 70', 'aria-hidden': 'true' });
+    for (let k = 0; k < 5; k++) blind.append(sv('path', { class: 'lo', d: `M8 ${16 + k * 9}H392` }), sv('path', { class: 'hi', d: `M8 ${17 + k * 9}H392` }));
+    for (const x of [110, 210, 300, 392]) blind.append(sv('path', { class: 'lo', d: `M${x} 16V52` }), sv('path', { class: 'hi', d: `M${x + 1} 16V52` }));
+    drawer.replaceChildren(h('div', { class: 'sheet', 'data-era': String(era), role: 'dialog', 'aria-label': P.title[i] },
+      h('div', { class: 'card-top mono' }, h('span', null, `○ ${kicker(i)}`), close),
+      h('p', { class: 'plate-sub' }, eraMark(y), comp), h('h3', { class: 'plate-title' }, P.title[i]),
+      h('div', { class: 'plate blind' }, blind),
+      h('p', { class: 'kept' }, wh ? (CLOSEDW(i) ? closedLine(i) : T('atlas.drawer.kept_off', { why: WHY(i) || T('atlas.drawer.restricted_licence') })) : T('atlas.drawer.not_engraved')),
+      meta, saLine(i), credit, h('div', { class: 'acts mono' }, showMap)));
+    drawer.hidden = false; drawOverlay(); frameOnPhone(i); return;
+  }
+  const engr = h('div', { class: 'engr' }, h('p', { class: 'msg' }, vrv ? T('atlas.engrave.engraving') : T('atlas.engrave.waiting')));
+  const ring = h('button', { class: 'ring', type: 'button', disabled: true, html: RING + `<span>${T('atlas.player.loading')}</span>` });
+  const st = strip(), time = h('span', { class: 'time mono' }, '0:00');
+  const fpCanvas = h('canvas', { 'aria-hidden': 'true' }), fpNote = h('p', { class: 'form-note' }), fpBox = h('div', { class: 'form', hidden: true }, fpCanvas, fpNote);
+  const sheet = h('div', { class: 'sheet', 'data-era': String(era), role: 'dialog', 'aria-label': P.title[i] },
+    h('div', { class: 'card-top mono' }, h('span', null, kicker(i)), close),
+    h('div', { class: 'plate' }, h('p', { class: 'plate-sub' }, eraMark(y), `${comp}${y ? `, ${y}` : ''}`), h('h3', { class: 'plate-title' }, P.title[i]), engr),
+    h('div', { class: 'player' }, ring, st, time), fpBox, meta, saLine(i), credit,
+    h('div', { class: 'acts mono' }, showMap));
+  drawer.replaceChildren(sheet); drawer.hidden = false; drawOverlay(); frameOnPhone(i);
+  const nb = await notesOf(i).catch(() => null);
+  if (openTok !== tok) return;
+  if (!nb || !nb.notes.length) { ring.querySelector('span').textContent = T('atlas.player.no_sound'); return; }
+  const dur = Math.max(...nb.notes.map(n => n[1]));
+  time.innerHTML = `<b>0:00</b> / ${fmtT(dur)}`; drawStrip(st, nb.notes, 0);
+  if (nb.bars.length >= 4) {
+    const B = fingerprint(nb.notes, nb.bars, fpCanvas, getComputedStyle(sheet).color);
+    fpNote.textContent = B < nb.bars.length ? T('atlas.form.note_first', { n: B, total: nb.bars.length }) : MT_I18N.tn('atlas.form.note', B);
+    fpBox.hidden = false;
+  }
+  let lit = [], tm = [];
+  const lightNotes = t => {
+    for (const e of lit) e.classList.remove('on'); lit = [];
+    for (const n of tm) if (n.on <= t && n.off > t) { const el = engr.querySelector(`[id="${n.id}"]`); if (el) { el.classList.add('on'); lit.push(el); } }
+  };
+  const setRing = on => { ring.innerHTML = (on ? RING_STOP : RING) + `<span>${on ? T('atlas.player.stop') : T('atlas.player.play')}</span>`; };
+  const go = () => {
+    if (play.on) { stopSound(); return; }
+    setRing(true);
+    startSound(nb.notes, { gain: 0.3, onTick: t => { time.innerHTML = `<b>${fmtT(t)}</b> / ${fmtT(dur)}`; drawStrip(st, nb.notes, t); lightNotes(t); }, onEnd: () => { setRing(false); for (const e of lit) e.classList.remove('on'); lit = []; } });
+  };
+  ring.disabled = false; setRing(false); ring.onclick = go;
+  if (andPlay) go();
+  // the opening, engraved when Verovio is there; its notes light up as they sound
+  try {
+    const sk = inRanges(M.mei_ranges, i);
+    const [tk, shard] = await Promise.all([verovio(), sk >= 0 ? getShard('mei', sk) : Promise.resolve({})]);
+    if (openTok !== tok) return;
+    const mei = shard[String(i)]; if (!mei) { engr.replaceChildren(h('p', { class: 'msg' }, T('atlas.engrave.not_in_build'))); return; }
+    const w = Math.max(300, engr.clientWidth || 380);
+    tk.setOptions({ pageWidth: Math.round(w * 100 / 30), scale: 30, adjustPageHeight: true, pageHeight: 60000, breaks: 'auto', header: 'none', footer: 'none', svgViewBox: true, pageMarginLeft: 20, pageMarginRight: 20, pageMarginTop: 10, pageMarginBottom: 10 });
+    tk.loadData(mei);
+    try { tk.select({ measureRange: '1-4' }); tk.redoLayout(); } catch (e) { /* older toolkit: the first page */ }
+    engr.innerHTML = tk.renderToSVG(1);
+    const on = new Map(), off = new Map();
+    for (const e of tk.renderToTimemap({ includeMeasures: false, includeRests: false })) { for (const id of e.on || []) on.set(id, e.tstamp); for (const id of e.off || []) off.set(id, e.tstamp); }
+    tm = [...on.entries()].map(([id, t]) => ({ id, on: t, off: off.get(id) ?? t + 400 }));
+  } catch (e) { if (openTok === tok) engr.replaceChildren(h('p', { class: 'msg' }, T('atlas.engrave.failed', { error: e.message }))); }
+}
+
+// ---------- below the sky: timeline, ingredients, about (the site paper)
+function chap(id, kickerText, title, lede, ...body) {
+  return h('section', { class: 'chap', id }, h('div', { class: 'wrap' },
+    h('header', { class: 'chap-head' }, h('div', null, h('div', { class: 'k' }, kickerText), h('h2', null, title)), lede ? h('p', null, lede) : null), ...body));
+}
+const tlCanvas = h('canvas', { role: 'img', 'aria-label': T('atlas.timeline.canvas_aria') });
+function drawTimeline() {
+  // narrow (the phone): labels sit above their bands and rows, the chart takes the full width, and the year axis steps
+  // so its labels never touch (B2); the caption has its own band that no grid or 1909 line crosses (X1)
+  const W = tlCanvas.clientWidth || 1000, narrow = W < 560, L0 = narrow ? 0 : 150, Rr = narrow ? 10 : 22, DUST = narrow ? 120 : 150, BARS = 120,
+    ROW = narrow ? 36 : 24, GAP = 30, Y0 = Math.floor(YMIN / 10) * 10, Y1 = 1910, LABH = narrow ? 18 : 0;
+  const tags = repTags.filter(t => catCounts.tag[t] >= 2).sort((a, b) => catCounts.tag[b] - catCounts.tag[a]).slice(0, 16);
+  const dpr = window.devicePixelRatio || 1, g = tlCanvas.getContext('2d');
+  g.font = `12px ${cssv('--font-figure')}`;
+  // the label column: as wide as the page's longest label (design's gate on d9b2a59: the Spanish tag names, "popular EE. UU.
+  // s. XIX 25", ran across the 1500 line from a 150 px column), never under 150 (English as it was), at most 30% of the width
+  const tagLab = t => `${TAGLAB(tagName[t])}  ${fmt(catCounts.tag[t])}`;
+  const L = narrow ? 0 : Math.min(Math.round(W * 0.3), Math.max(L0, Math.ceil(Math.max(...[T('atlas.timeline.every_piece'), T('atlas.timeline.per_decade'), ...tags.map(tagLab)].map(x => g.measureText(x).width)) + 20)));
+  const words = T('atlas.timeline.caption').split(' '), capLines = [];
+  for (const w of words) { const last = capLines[capLines.length - 1]; if (last != null && g.measureText(`${last} ${w}`).width <= W - L - Rr) capLines[capLines.length - 1] = `${last} ${w}`; else capLines.push(w); }
+  const yDust = 30 + LABH, yBars = yDust + DUST + GAP + LABH, capTop = yBars + BARS + 16, capBot = capTop + capLines.length * 16 + 6, yTags = capBot + 4,
+    H = yTags + tags.length * ROW + 40;
+  tlCanvas.width = W * dpr; tlCanvas.height = H * dpr; tlCanvas.style.height = `${H}px`;
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  const ink = cssv('--p-ink'), muted = cssv('--p-muted'), rule = cssv('--p-rule'), X = y => L + (y - Y0) / (Y1 - Y0) * (W - L - Rr);
+  g.font = `12px ${cssv('--font-figure')}`; g.textBaseline = 'middle';
+  // every label is set last, on a paper knockout: no grid, 1600 or 1909 line runs through a word
+  const texts = [], text = (s, x, y, align, color) => texts.push([s, x, y, align, color]);
+  const vline = (x, top, bot) => { g.beginPath(); g.moveTo(x, top); g.lineTo(x, capTop - 4); g.moveTo(x, capBot); g.lineTo(x, bot); g.stroke(); };  // never through the caption
+  const pxYear = (W - L - Rr) / (Y1 - Y0), labW = g.measureText('1900').width + 14;
+  const step = [50, 100, 200].find(s => s * pxYear >= labW) || 200;
+  for (let y = Math.ceil(Y0 / 50) * 50; y <= 1900; y += 50) {
+    g.strokeStyle = rule; vline(X(y), yDust - 8, H - 26);
+    if (y % step === 0 && X(1910) - X(y) >= labW * 0.75) text(String(y), X(y), H - 12, 'center', muted);
+  }
+  const lab = (t, y, top) => { if (narrow) text(t, 0, top - 10, 'left', muted); else text(t, L - 14, y, 'right', muted); };
+  lab(T('atlas.timeline.every_piece'), yDust + DUST / 2, yDust - 8);
+  const decades = []; for (let d = Y0; d < Y1; d += 10) decades.push(d);
+  const tot = decades.map(() => 0), sel = decades.map(() => 0);
+  g.fillStyle = ink;
+  for (let i = 0; i < N; i++) {
+    const y = P.year[i]; if (y == null) continue;
+    const jx = (Math.imul(i + 1, 2654435761) >>> 0) / 4294967296, jy = (Math.imul(i + 7, 2246822507) >>> 0) / 4294967296;
+    g.globalAlpha = pass[i] ? 0.7 : 0.08; g.fillRect(X(y + jx), yDust + jy * DUST, 1.4, 1.4);
+    const d = Math.floor((y - Y0) / 10); if (d >= 0 && d < decades.length) { tot[d]++; sel[d] += pass[i]; }
+  }
+  g.globalAlpha = 1; lab(T('atlas.timeline.per_decade'), yBars + BARS / 2, yBars);
+  const mx = Math.max(...tot, 1), bw = Math.max(1, X(Y0 + 10) - X(Y0) - (narrow ? 1 : 2));
+  decades.forEach((d, j) => { const x = X(d) + (narrow ? 0.5 : 1); g.fillStyle = rule; g.fillRect(x, yBars + BARS - tot[j] / mx * BARS, bw, tot[j] / mx * BARS); g.fillStyle = ink; g.fillRect(x, yBars + BARS - sel[j] / mx * BARS, bw, sel[j] / mx * BARS); });
+  capLines.forEach((s, k) => text(s, L, capTop + 8 + k * 16, 'left', muted));
+  tags.forEach((t, k) => {
+    const y = yTags + k * ROW, cnt = decades.map(() => 0);
+    for (let i = 0; i < N; i++) if (P.tags[i].includes(t) && P.year[i] != null) { const d = Math.floor((P.year[i] - Y0) / 10); if (d >= 0 && d < decades.length) cnt[d]++; }
+    const m = Math.max(...cnt, 1), rowH = narrow ? ROW - 16 : ROW - 6; g.fillStyle = ink;
+    if (narrow) text(tagLab(t), 0, y + 7, 'left', ink); else text(tagLab(t), L - 14, y + ROW / 2, 'right', ink);
+    cnt.forEach((v, j) => { if (v) { const hh = Math.max(2, v / m * rowH); g.fillRect(X(decades[j]) + (narrow ? 0.5 : 1), y + ROW - 3 - hh, bw, hh); } });
+  });
+  g.setLineDash([4, 4]); g.strokeStyle = muted; vline(X(1600), yDust - 8, H - 26); g.setLineDash([]);
+  g.strokeStyle = cssv('--after'); g.lineWidth = 1; vline(X(1910) - 4, 8 + LABH, H - 26); g.lineWidth = 2.5; vline(X(1910), 8 + LABH, H - 26); g.lineWidth = 1;
+  text(T('atlas.timeline.cutoff'), X(1910) - 10, 14, 'right', ink);
+  const paperC = cssv('--paper') || '#f4f5f8', qa = [];
+  for (const [s, x, y, align, color] of texts) {
+    const w = g.measureText(s).width, x0 = clamp(align === 'right' ? x - w : align === 'center' ? x - w / 2 : x, 0, W - w);  // inside the canvas (the phone's "1500" was half off)
+    g.fillStyle = paperC; g.fillRect(x0 - 3, y - 8, w + 6, 16);
+    g.fillStyle = color; g.textAlign = 'left'; g.fillText(s, x0, y);
+    qa.push({ s, l: x0, r: x0 + w, t: y - 7, b: y + 7, knock: true });
+  }
+  tlCanvas._qa = { labels: qa, lines: [], W };  // what tools/qa-regress.mjs checks (B2, X1)
+}
+const cTl = chap('timeline', T('atlas.timeline.kicker'), T('atlas.timeline.title'),
+  T('atlas.timeline.lede', { n: fmt(P.year.filter(y => y != null && y < 1600).length) }),
+  h('div', { class: 'stage tl' }, tlCanvas));
+function setTags(names) { const ids = names.map(t => tagName.indexOf(t)).filter(i => i >= 0); S.sets.tag = ids.length ? new Set(ids) : null; redraw(); }
+const ING = M.ingredients || [];
+const toSky = () => sky.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth' });
+const cards = ING.map(ing => {
+  const tx = (TX.ingredients || {})[ing.key] || {};
+  const picks = ing.picks || [], lead = picks.find(PLAY);
+  const counts = Object.entries(ing.counts || {}).map(([t, v]) => `${fmt(v)} ${TAGLAB(t)}`).join(' · ');
+  return h('article', { class: 'card' },
+    h('div', { class: 'n' }, T(ing.n === 1 ? 'atlas.ingredients.count.one' : 'atlas.ingredients.count.other', { n: fmt(ing.n), counts })),
+    h('h3', null, tx.title || ing.title), tx.subtitle ? h('div', { class: 'sub' }, tx.subtitle) : null,
+    ...(tx.paragraphs || []).map(p => h('p', { html: p })), tx.note ? h('p', { class: 'muted', html: tx.note }) : null,
+    lead != null ? h('button', { class: 'lead', type: 'button', 'data-era': String(ERA(P.year[lead])), onclick: () => { toSky(); openPiece(lead, { play: true }); }, html: RING },
+      h('span', null, h('b', null, P.title[lead]), h('span', null, `${P.composers[P.composer[lead]]} · ${P.year[lead] ?? '—'} · ${P.sources[P.source[lead]]}`), SA(lead) ? h('span', null, saText(lead)) : null)) : null,
+    picks.length ? h('ul', { class: 'picks' }, ...picks.filter(i => i !== lead).map(i => h('li', null, h('button', { type: 'button', class: PLAY(i) ? '' : 'cannot', onclick: () => { toSky(); openPiece(i, { play: true }); }, 'aria-label': PLAY(i) ? null : T('atlas.ingredients.pick_no_play_aria', { title: P.title[i], why: noPlayWhy(i) }) },
+      h('span', { 'aria-hidden': 'true' }, PLAY(i) ? '●' : '○'), h('span', null, P.title[i], h('small', null, `${P.composers[P.composer[i]]} · ${P.year[i] ?? '—'}${SA(i) ? ` · ${saText(i)}` : ''}`)))))) : h('p', { class: 'muted' }, T('atlas.ingredients.none')),
+    h('div', { class: 'rule' }, T('atlas.ingredients.picks', { rule: ing.rule })),
+    (tx.sources || []).length ? h('div', { class: 'src' }, `${T('atlas.ingredients.sources')} `, ...tx.sources.flatMap((s, j) => [j ? ' · ' : '', h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title)])) : null,
+    h('div', { class: 'acts-p' }, h('button', { type: 'button', onclick: () => { setTags(ing.tags); setView('map'); toSky(); } }, T('atlas.ingredients.show_on_map')), h('button', { type: 'button', onclick: () => { setTags(ing.tags); document.getElementById('timeline').scrollIntoView(); } }, T('atlas.ingredients.show_on_timeline'))));
+});
+const cIng = chap('ingredients', T('atlas.ingredients.kicker'), T('atlas.ingredients.title'),
+  TX.ingredients_lede || T('atlas.ingredients.lede_fallback'),
+  h('div', { class: 'ingr' }, ...cards), TX.absent ? h('div', { class: 'absent', html: TX.absent }) : null);
+const D = M.descriptors || {}, U = M.umap || {};
+const cAbout = chap('about', T('atlas.about.kicker'), T('atlas.about.title'),
+  T('atlas.about.lede'),
+  h('div', { class: 'about' },
+    h('div', null, h('h3', null, T('atlas.about.method')), h('ul', null,
+      // a formula is not broken at its operators (design's hunt on 6315f84: "pc12 | iv25 / | on16", "|z(dens) / difference|"):
+      // no-break spaces, and word joiners around a bar (a line may break after "|" even before a no-break space)
+      h('li', null, T('atlas.about.descriptors', { descriptor: String(D.descriptor || '—').replace(/ \| /g, '\u00a0\u2060|\u2060\u00a0') })),
+      h('li', null, T('atlas.about.distance', { distance: String(D.distance || '—').replace(/\|([^|]{1,40})\|/g, (m, x) => `|\u2060${x.replace(/ /g, '\u00a0')}\u2060|`) })),
+      h('li', null, T('atlas.about.projection', { package: U.package || 'umap-learn', neighbours: U.n_neighbors, min_dist: typeof U.min_dist === 'number' ? MT_I18N.num(U.min_dist, { maximumFractionDigits: 6, useGrouping: false }) : U.min_dist, metric: U.metric, seed: U.random_state })),
+      h('li', null, T('atlas.about.century_lines')),
+      h('li', null, T('atlas.about.scores_sound', { engraver: M.verovio || 'Verovio', soundfont: SM.soundfont || '—', velocity: SM.velocity ?? '—' })))),
+    h('div', null, h('h3', null, T('atlas.about.provenance')), h('dl', null,
+      h('dt', null, T('atlas.about.training_file')), h('dd', null, T('atlas.about.training_file_value', { file: (M.train || '').split('/').slice(-3).join('/'), n: fmt(M.n_pieces), experiment: M.experiment })),
+      h('dt', null, T('atlas.about.sha256')), h('dd', null, M.train_sha256 || '—'),
+      h('dt', null, T('atlas.about.mapped')), h('dd', null, T('atlas.about.mapped_value', { n: fmt(M.n_mapped), unread: fmt(M.not_mapped_n ?? (M.not_mapped || []).length) })),
+      h('dt', null, T('atlas.about.descriptor_code')), h('dd', null, T(D.clean === false ? 'atlas.about.descriptor_code_dirty' : 'atlas.about.descriptor_code_value', { commit: String(D.commit || '—').slice(0, 12) })),
+      h('dt', null, T('atlas.about.soundfont_sha256')), h('dd', null, SM.soundfont_sha256 || '—'), h('dt', null, T('atlas.about.built')), h('dd', null, h('span', { class: 'nw' }, M.built || '—')))),
+    h('div', null, h('h3', null, T('atlas.about.licences')), h('p', null, joinTok(M.licence_rule || '')), h('ul', null, ...Object.entries(M.licence_counts || {}).map(([k, v]) => h('li', null, T('atlas.about.licence_count', { cls: T(`atlas.licence_class.${k}`), n: fmt(v) })))),
+      M.public_scores ? h('p', null, T('atlas.about.public_scores', { kept: fmt(M.public_scores.kept), withheld: fmt(M.public_scores.dropped_not_open) })) : null),
+    h('div', null, h('h3', null, T('atlas.about.never')), h('ul', null, h('li', null, T('atlas.about.never_generated')), h('li', null, T('atlas.about.never_detectors')),
+      h('li', null, T('atlas.about.never_after_1909')), h('li', null, T('atlas.about.never_ranking'))))));
+const paper = h('div', { class: 'paper' }, cTl, cIng, cAbout);
+// the build time on one line (design's gate on d9b2a59: "2026-11-" / "28T09:51:18Z"), the sentence around it wraps as it will
+const foot = h('footer', { class: 'foot' }, ...T('atlas.foot', { build: (M.train || '').split('/').slice(-2, -1)[0] || '', built: '\u0001' }).split('\u0001')
+  .flatMap((part, j) => j ? [h('span', { class: 'nw' }, M.built || ''), part] : [part]));
+
+// ---------- mount
+const redraw = () => { applyFilter(); draw(); drawRuler(); renderFacets(); renderList(); drawTimeline(); };
+const seam = h('div', { class: 'seam', 'aria-hidden': 'true', html: '<svg viewBox="0 0 1000 40" preserveAspectRatio="none"><path class="st" d="M0 4H1000M0 12H1000M0 20H1000M0 28H1000M0 36H1000"/><path class="db" d="M985 0V40M991 0V40"/></svg>' });
+app.replaceChildren(h('a', { class: 'skip', href: '#timeline' }, T('atlas.skip')), sky, seam, paper, foot);
+// one dock for the map and the timeline (spec 3.12: the filter bar is not repeated): it stays at the foot of the window
+// while either is in view, on its own night band once the map has scrolled away, and steps out after the timeline
+(() => {
+  const tl = document.getElementById('timeline');
+  const place = () => {
+    if (innerWidth < 760) { survey.classList.remove('docked', 'away'); return; }  // the phone: the dock stays in the sky, where the thumb finds it
+    const sb = sky.getBoundingClientRect().bottom, vh = innerHeight, tb = tl ? tl.getBoundingClientRect().bottom : 0;
+    const overPaper = sb < vh - 40, away = overPaper && tb < vh * 0.55;
+    survey.classList.toggle('docked', overPaper && !away); survey.classList.toggle('away', away);
+  };
+  addEventListener('scroll', () => requestAnimationFrame(place), { passive: true }); addEventListener('resize', place); place();
+})();
+applyFilter();
+addEventListener('resize', () => { sky.style.minHeight = ''; });  // a new screen size fits afresh (layoutFit grows the sky again if it must)
+new ResizeObserver(() => { resize(); drawRuler(); }).observe(cv);
+// the header's size too: the fit was taken before the fonts were in, with a shorter header, and kept (at 320 x 700 an
+// outline then crossed "→ Experiment"); when the header changes size the fit is taken again if the cloud no longer clears it
+{ let hw = 0, hh = 0; new ResizeObserver(([e]) => { const { width, height } = e.contentRect; if (width === hw && height === hh) return; const first = !hw; hw = width; hh = height; if (!first && layoutFit(true) !== false) draw(); }).observe(head); }
+new ResizeObserver(() => drawTimeline()).observe(tlCanvas);
+document.addEventListener('mt-theme', () => drawTimeline());  // the paper's ink and rules change with the theme (MTTheme)
+// a 2D canvas Chrome restores blank after GPU memory pressure (contextrestored, design QA E6 and X5): redraw the map and
+// the timeline from their data; the same when the tab is shown again
+{ const again = () => { resize(); drawRuler(); drawTimeline(); };
+  document.addEventListener('contextrestored', again, true);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) again(); }); }
+resize(); drawRuler(); renderFacets(); drawTimeline();
+// the notes are placed at their own size: once the fonts are in, measured and placed again
+if (document.fonts) document.fonts.ready.then(() => { view.leanCache = null; drawOverlay(); });
+// the score engraver at low priority once the reader acts (not when the visitor saves data or is on 2G)
+const cn = navigator.connection || {};
+// not before the reader acts (page weight, director 2026-11-27: no recording or wasm in a first load; the 7.3 MB engraver
+// made the atlas's first load 2.9 MB gzipped): the first press, key, wheel or touch starts it at low priority
+if (!(cn.saveData || /2g/.test(cn.effectiveType || ''))) {
+  const go = () => { for (const k of ACTS) removeEventListener(k, go, true); verovio(true).catch(() => {}); }, ACTS = ['pointerdown', 'keydown', 'wheel', 'touchstart'];
+  for (const k of ACTS) addEventListener(k, go, { capture: true, passive: true });
+}
+// B3: #timeline, #ingredients and #about are built after the data loads, so the browser's own jump on load found
+// nothing; jump once they exist, and again after the fonts settle the layout (unless the reader has scrolled since)
+(() => {
+  const target = () => { const id = decodeURIComponent(location.hash.slice(1)); const el = id && document.getElementById(id); return el && paper.contains(el) ? el : null; };
+  let user = false;  // the reader's own wheel, touch, key or click ends it (scroll anchoring moves scrollY too, so not scrollY)
+  for (const k of ['wheel', 'touchstart', 'keydown', 'pointerdown']) addEventListener(k, () => { user = true; }, { once: true, passive: true });
+  const jump = () => { const el = target(); if (!el || user) return; if (Math.abs(el.getBoundingClientRect().top) > 1) el.scrollIntoView({ block: 'start' }); };
+  if (target()) {  // and keep it there while the page above it settles (fonts, the timeline's height), for 4 s
+    requestAnimationFrame(jump); if (document.fonts) document.fonts.ready.then(() => requestAnimationFrame(jump));
+    const ro = new ResizeObserver(() => requestAnimationFrame(jump)); ro.observe(paper); ro.observe(sky); setTimeout(() => ro.disconnect(), 4000);
+  }
+})();
+window.__atlasDebug = { S, openPiece, setTags, redraw, setView, PLAY, focusStar, focusXY: () => { const r = cv.getBoundingClientRect(); return view.focus >= 0 ? [r.left + SX(view.focus), r.top + SY(view.focus)] : null; } };
+})();
+</script>
+</body>
+</html>

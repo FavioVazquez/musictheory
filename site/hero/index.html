@@ -1,0 +1,148 @@
+<!doctype html>
+<!-- written by tools/i18n-html.mjs from src/page.html and src/i18n/en.json: do not edit -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t,s;try{t=localStorage.getItem('mt-theme');s=localStorage.getItem('studio-theme');if(s!==null){if(t!=='dark'&&t!=='light'&&(s==='dark'||s==='light')){t=s;localStorage.setItem('mt-theme',s)}localStorage.removeItem('studio-theme')}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}var r=document.documentElement;r.dataset.theme=t;r.dataset.mode=t;r.style.colorScheme=t})()</script>
+<!-- the site's icons (design spec 2026-11-30-spec-favicon.md, files design/critique/favicon/), right after the theme's head -->
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<title data-i18n="meta.title">musictheory: could a language model trained only on music and writing from before 1910 invent jazz?</title>
+<meta name="description" data-i18n-attr="content:meta.description" content="A language model trained from scratch on music written before 1910, and nothing after. Follow four hundred years of music on one engraved line, then hear what the model wrote.">
+<meta name="theme-color" content="#efe6d2">
+<link rel="alternate" hreflang="en" href="./" vite-ignore>
+<link rel="alternate" hreflang="es" href="./es/" vite-ignore>
+<link rel="alternate" hreflang="x-default" href="./" vite-ignore>
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:title" content="musictheory: could a language model trained only on music and writing from before 1910 invent jazz?">
+<meta property="og:description" content="A language model trained from scratch on music written before 1910, and nothing after. Follow four hundred years of music on one engraved line, then hear what the model wrote.">
+<link rel="preload" href="./fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./data/line.json" as="fetch" crossorigin>
+<link rel="preload" href="./data/line/0.json" as="fetch" crossorigin>
+<script>
+  // tier and motion are decided before first paint, so nothing jumps
+  (() => {
+    const d = document.documentElement; d.classList.add('js');
+    const q = new URLSearchParams(location.search).get('tier');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // cheap test here (creating a context before first paint costs time); a failed context falls back to 2D later
+    // the full WebGL experience on every device with a hardware GPU; only with no hardware GPU at all (a software
+    // rasteriser such as SwiftShader or llvmpipe, or a context refused for a major performance caveat) the 2D tier,
+    // which keeps the engravings, paper, light, sound and the scroll story (owner, 2026-11-24)
+    let gl = 'WebGL2RenderingContext' in window;
+    if (gl && !q) try {
+      const c = document.createElement('canvas'), x = c.getContext('webgl2', { failIfMajorPerformanceCaveat: true });
+      if (!x) gl = false;
+      else { const e = x.getExtension('WEBGL_debug_renderer_info'), r = e ? String(x.getParameter(e.UNMASKED_RENDERER_WEBGL)) : '';
+        if (/swiftshader|llvmpipe|softpipe|software|basic render/i.test(r)) gl = false;
+        d.dataset.gpu = r.slice(0, 80); x.getExtension('WEBGL_lose_context')?.loseContext(); }
+    } catch (err) { gl = false; }
+    d.dataset.tier = q || (reduce ? 'static' : gl ? 'gl' : '2d');
+    if (new URLSearchParams(location.search).has('mask')) d.classList.add('mask');
+  })();
+</script>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<a class="skip" href="#pieces" data-i18n="a11y.skip_to_pieces">Skip to the list of pieces</a>
+
+<header class="bar">
+  <a class="brand" href="#top" data-i18n-attr="aria-label:a11y.brand" aria-label="musictheory, back to the start of the line">
+    <svg class="mark" viewBox="0 0 28 20" aria-hidden="true"><path d="M1 4H27M1 8H27M1 12H27M1 16H27" class="mark-staff"/><path d="M19 1V19M21.5 1V19" class="mark-bar"/></svg>
+    <span data-i18n="nav.brand">musictheory</span>
+  </a>
+  <p class="question" id="question" aria-hidden="true" data-i18n="hero.question">Could a language model trained only on music and writing from before 1910 invent jazz?</p>
+  <nav class="doors-nav" data-i18n-attr="aria-label:a11y.doors_nav" aria-label="The three parts of the site">
+    <a href="./listen/" data-door="listen" data-i18n="nav.listen">Listen</a>
+    <a href="./explore/" data-door="explore" data-i18n="nav.explore">Explore</a>
+    <a href="./experiment/" data-door="experiment" data-i18n="nav.experiment">Experiment</a>
+  </nav>
+  <!-- the language picker (design spec 2026-11-28-spec-language-picker.md): "EN · ES" inline at 520 px and wider; under
+       520 the doors move into the Menu sheet and the bar keeps one 44 px code for the other language -->
+  <nav class="lang-nav lang-bar" aria-label="Language · Idioma"><a class="lang-code lang-cur" data-lang="en" lang="en" hreflang="en" href="./" aria-current="true">EN</a><span class="lang-dot" aria-hidden="true">·</span><a class="lang-code" data-lang="es" lang="es" hreflang="es" href="./es/">ES</a></nav>
+  <button class="menu-btn" id="menuBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menuSheet" data-i18n="nav.menu">Menu</button>
+  <a class="lang-one" data-lang="es" lang="es" hreflang="es" href="./es/" aria-label="Español (Spanish)">ES</a>
+  <div class="menu-sheet" id="menuSheet" role="dialog" data-i18n-attr="aria-label:nav.menu_sheet_aria" aria-label="The three parts of the site" hidden>
+    <a href="./listen/" data-door="listen" data-i18n="nav.listen">Listen</a>
+    <a href="./explore/" data-door="explore" data-i18n="nav.explore">Explore</a>
+    <a href="./experiment/" data-door="experiment" data-i18n="nav.experiment">Experiment</a>
+    <nav class="lang-nav lang-sheet" aria-label="Language · Idioma"><a class="lang-code lang-cur" data-lang="en" lang="en" hreflang="en" href="./" aria-current="true">EN</a><span class="lang-dot" aria-hidden="true">·</span><a class="lang-code" data-lang="es" lang="es" hreflang="es" href="./es/">ES</a></nav>
+  </div>
+  <!-- the site's one theme switch (design spec 2026-11-30-spec-theme-switch.md, kit design/critique/theme-switch/, in
+       src/theme/ byte for byte): the last control in the bar; the sound control goes in before it (main.js) -->
+  <button class="mt-theme" type="button" data-mt-theme aria-pressed="false" aria-label="Dark theme" title="Dark theme (the scores keep their paper)" aria-describedby="mt-theme-note"><svg class="mt-theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="mt-theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button><span class="mt-theme-note" id="mt-theme-note">The scores keep their paper in both themes.</span>
+</header>
+
+<main id="top">
+  <section class="journey" id="journey" data-i18n-attr="aria-label:a11y.journey" aria-label="Four hundred years of music on one line">
+    <div class="stage" id="stage">
+      <canvas class="gl" id="gl" aria-hidden="true"></canvas>
+      <div class="dom-line" id="domline" aria-hidden="true"></div>
+
+      <p class="orient" aria-hidden="true" data-i18n="hero.orient">What the model could learn from, 1591 to 1909</p>
+      <div class="intro" id="intro">
+        <p class="eyebrow" data-i18n="hero.eyebrow">musictheory · an experiment in music and AI</p>
+        <h1 data-i18n="hero.h1">Could a language model trained only on music and writing from <span class="nowrap">before 1910</span> invent jazz?</h1>
+        <p class="lede" data-i18n="hero.lede">We trained a model from scratch on four hundred years of music, all of it written by 31 December 1909, and nothing after. This page is a journey through what it learned from, and then what it wrote.</p>
+        <div class="intro-act">
+          <button class="intro-sound" id="introSound" type="button"><svg class="isd-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 7.5h3l4.5-3.5v12L6 12.5H3z"/><path class="isd-w" d="M13.5 7.2a4 4 0 0 1 0 5.6"/><path class="isd-w" d="M15.8 4.9a7.2 7.2 0 0 1 0 10.2"/></svg><span data-i18n="hero.intro_sound">Turn the sound on and let the music carry you</span></button>
+          <p class="intro-scroll"><span class="is-arrow" aria-hidden="true">&darr;</span><span data-i18n="hero.scroll">Scroll to travel from 1591 to 1909</span></p>
+        </div>
+        <p class="intro-doors" data-i18n="hero.intro_doors">Or go straight in: <a href="./listen/">Listen</a> · <a href="./explore/">Explore</a> · <a href="./experiment/">Experiment</a></p>
+      </div>
+
+      <div class="now" id="now" aria-live="polite">
+        <p class="year" id="year" data-i18n-attr="aria-label:a11y.year" aria-label="Year">1591</p>
+        <p class="what"><span class="title" id="title">Regnum mundi</span><span class="who" id="who">Iacobus Gallus</span><span class="when" id="when" data-i18n-data="dateNote">by 1591, the year he died</span></p>
+      </div>
+
+      <div class="sound-wrap">
+        <button class="sound" id="sound" type="button" aria-pressed="false">
+          <span class="sound-ring" aria-hidden="true"><svg class="waves" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18"/><path class="sw sw1" d="M13 20h2"/><path class="sw sw2" d="M17 14v12"/><path class="sw sw3" d="M21 11v18"/><path class="sw sw4" d="M25 15v10"/><path class="sw sw5" d="M28.5 18v4"/></svg><svg class="crank" viewBox="0 0 40 40"><circle class="cr-hub" cx="20" cy="20" r="17"/><g class="cr-arm"><path d="M20 20L31.5 11.5"/><circle cx="31.5" cy="11.5" r="3.4"/><circle cx="20" cy="20" r="2.6"/></g></svg></span>
+          <span class="sound-label"><span class="l1" id="soundL1" data-i18n="sound.l1_off">Turn the sound on</span><span class="l2" id="soundL2" data-i18n="sound.l2_off">and let the music carry you</span></span>
+        </button>
+      </div>
+
+      <button class="modern-toggle" id="modern" type="button" aria-pressed="false"><span class="mt-box" aria-hidden="true"></span><span data-i18n="hero.modern_toggle">Read in modern notation</span></button>
+      <p class="bar-label" id="barLabel" aria-hidden="true"><span data-i18n="line.bar_date">31 December 1909</span></p>
+      <nav class="ribbon" data-i18n-attr="aria-label:a11y.ribbon_nav" aria-label="Jump along the line, 1591 to 1909 and after">
+        <div class="ribbon-track" aria-hidden="true"><div class="ribbon-fill" id="ribbonFill"></div><div class="ribbon-dot" id="ribbonDot"></div><div class="ribbon-bar"></div><div class="ribbon-after"></div></div>
+        <ol id="ribbon"></ol>
+      </nav>
+      <p class="hint" id="hint" aria-hidden="true" data-i18n="hero.key_hint"><kbd>&larr;</kbd><kbd>&rarr;</kbd> piece by piece</p>
+    </div>
+  </section>
+
+  <section class="doors" id="doors" aria-labelledby="doors-h">
+    <h2 id="doors-h" class="doors-h" data-i18n="doors.heading">Three ways in</h2>
+    <a class="door" href="./listen/" data-door="listen"><span class="door-k" data-i18n="nav.listen">Listen</span><span class="door-d" data-i18n="doors.listen">A listening course through the music the model learned from, one stretch of the line at a time.</span></a>
+    <a class="door" href="./explore/" data-door="explore"><span class="door-k" data-i18n="nav.explore">Explore</span><span class="door-d" data-i18n="doors.explore">All 15,044 scores, placed by what their notes do. Search them, follow a composer; 5,118 of them can be heard.</span></a>
+    <a class="door" href="./experiment/" data-door="experiment"><span class="door-k" data-i18n="nav.experiment">Experiment</span><span class="door-d" data-i18n="doors.experiment">The model, the cutoff, the rules we froze before looking, and what it wrote.</span></a>
+  </section>
+
+  <section class="sequel" id="sequel" aria-labelledby="sequel-h">
+    <p class="eyebrow" data-i18n="sequel.eyebrow">Where the line stops</p>
+    <h2 id="sequel-h" data-i18n="sequel.heading">The line runs to 31 December 1909, and stops at a red double bar.</h2>
+    <p data-i18n="sequel.body">After it, the same line in a second ink: music our model wrote, knowing nothing later. Then the line pulls back into the sky of all 15,044 scores, and three doors lead in.</p>
+    <p class="sequel-model" id="sequelModel" data-i18n="sequel.model">Research output: the line plays the first ten coherent pieces our first model wrote, unselected (the pre-registered list). <a href="./experiment/">Hear them and how they compare</a>.</p>
+  </section>
+
+
+  <section class="pieces" id="pieces" aria-labelledby="pieces-h">
+    <h2 id="pieces-h" data-i18n="pieces.heading">The pieces on the line</h2>
+    <p class="pieces-note" data-i18n="pieces.note">Every piece here is an open-licence encoding from the training corpus. Each plays its opening bars, on sampled instruments in this browser.</p>
+    <ol class="piece-list" id="pieceList"></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p data-i18n="footer.credits">Scores: <a href="https://github.com/pl-wnifc/humdrum-polish-scores">Polish music in Humdrum</a> (CC BY 4.0); a Bach chorale in our own typesetting of the 1871 Breitkopf &amp; Härtel edition (CC BY 4.0); songs and a quartet from OpenScore's Lieder and String Quartets corpora (CC0); "Roll, Jordan, roll" from Marcus Brinkmann's edition of Slave Songs of the United States (CC BY-SA 2.0+); Maple Leaf Rag from PDMX (CC BY 4.0); Solace from the Mutopia Project (public domain); engraved with Verovio. Instruments: VSCO 2 Community Edition (CC0; organ sampled by Simon Dalzell of Ivy Audio) and the Salamander Grand Piano by Alexander Holm (CC BY 3.0). Type: Newsreader, IBM Plex Mono, EB Garamond, IM Fell English, Bodoni Moda, Abril Fatface, Federant and Bigelow Rules (SIL OFL). Generative art made with the author's own tools.</p>
+</footer>
+<noscript><p class="noscript" data-i18n="footer.noscript">The line needs JavaScript to play. The list of pieces above still names every piece on it.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

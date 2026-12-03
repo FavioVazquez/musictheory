@@ -1,0 +1,8 @@
+/* Blind-gate DOM mask for our frames. From 2026-11-24 (director ruling, after the 118d835 gate), the mask is symmetric
+   with the references' masks: brand, nav (the three door links) and the top-line question, which is our identifying
+   line as a logo is theirs. Content text stays legible on both sides: piece titles, composers, dates, plate labels,
+   the orient line, the intro headline and the door cards in the page.
+   Reason: asymmetric masking penalised our composition and missed our identifying line.
+   Until 118d835 the mask was:
+   .brand span,.brand .mark,.doors-nav a,.orient,.what>span,.sys-label,.sys-label *{...same rule...} */
+.brand span,.brand .mark,.doors-nav a,.question{color:transparent!important;stroke:transparent!important;text-shadow:none!important;background:rgba(128,128,128,.45)!important;border-radius:2px}

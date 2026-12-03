@@ -1,0 +1,634 @@
+{
+ "eligible": 1640,
+ "run": 1640,
+ "pieces": {
+  "compile failed (no event log)": 125,
+  "events logged, exit != 0 (excluded: did not compile)": 221,
+  "exit != 0 by code": {
+   "1": 217,
+   "-11": 2,
+   "-6": 2
+  },
+  "exit != 0 that would otherwise pass": 200,
+  "compiled (exit 0, event log)": 1294,
+  "no notes in event log": 0,
+  "all movements failed": 45,
+  "partial": 4,
+  "pass": 1245,
+  "admitted (pass or partial)": 1249
+ },
+ "movements_of_compiled": {
+  "total": 1614,
+  "laid out": 1587,
+  "musicxml read": 1587,
+  "gate 1 pass": 1586,
+  "canonical ABC": 1570,
+  "gate 2 pass": 1570,
+  "gate 3 pass (admitted)": 1565
+ },
+ "movement_exclusion_reasons": {
+  "layout refused: overlapping notes": 15,
+  "layout refused: tuplet note across a barline": 6,
+  "gate 3: tuplet of 10 or more notes": 5,
+  "layout refused: chord tones of different lengths at 9/2": 2,
+  "canon: non-dyadic written duration 14/3": 2,
+  "canon: 44 voices > 32": 2,
+  "canon: non-dyadic written duration 8/3": 2,
+  "canon: non-dyadic written duration 13/3": 1,
+  "canon: non-dyadic written duration 8/7": 1,
+  "canon: non-dyadic written duration 17/3": 1,
+  "canon: non-dyadic written duration 1/3": 1,
+  "canon: non-dyadic written duration 2/5": 1,
+  "canon: non-dyadic written duration 5/3": 1,
+  "canon: non-dyadic written duration 2/3": 1,
+  "layout refused: chord tones of different lengths at 147/4": 1,
+  "layout refused: divisions 2282280 too fine": 1,
+  "canon: non-dyadic written duration 10/3": 1,
+  "gate 1: pitch-duration totals differ between LilyPond log and MusicXML": 1,
+  "canon: non-dyadic written duration 6/5": 1,
+  "canon: non-dyadic written duration 47/3": 1,
+  "layout refused: divisions 251160 too fine": 1,
+  "layout refused: chord tones of different lengths at 405/8": 1
+ },
+ "grace_notes_dropped_admitted_pieces": 4669,
+ "notes_admitted": 1044701,
+ "v142_exact_fingerprint_dups": {
+  "pieces": 42,
+  "movements": 42
+ },
+ "by_dating_decade": {
+  "1500s": {
+   "eligible": 1,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0006,
+   "notes": 408
+  },
+  "1520s": {
+   "eligible": 2,
+   "admitted": 0,
+   "share_of_admitted": 0.0,
+   "share_of_eligible": 0.0012,
+   "notes": 0
+  },
+  "1530s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 233
+  },
+  "1550s": {
+   "eligible": 4,
+   "admitted": 3,
+   "share_of_admitted": 0.0024,
+   "share_of_eligible": 0.0024,
+   "notes": 3657
+  },
+  "1560s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 56
+  },
+  "1570s": {
+   "eligible": 1,
+   "admitted": 0,
+   "share_of_admitted": 0.0,
+   "share_of_eligible": 0.0006,
+   "notes": 0
+  },
+  "1580s": {
+   "eligible": 31,
+   "admitted": 31,
+   "share_of_admitted": 0.0248,
+   "share_of_eligible": 0.0189,
+   "notes": 13879
+  },
+  "1590s": {
+   "eligible": 5,
+   "admitted": 4,
+   "share_of_admitted": 0.0032,
+   "share_of_eligible": 0.003,
+   "notes": 2155
+  },
+  "1600s": {
+   "eligible": 10,
+   "admitted": 10,
+   "share_of_admitted": 0.008,
+   "share_of_eligible": 0.0061,
+   "notes": 3743
+  },
+  "1610s": {
+   "eligible": 7,
+   "admitted": 4,
+   "share_of_admitted": 0.0032,
+   "share_of_eligible": 0.0043,
+   "notes": 3226
+  },
+  "1620s": {
+   "eligible": 7,
+   "admitted": 6,
+   "share_of_admitted": 0.0048,
+   "share_of_eligible": 0.0043,
+   "notes": 5527
+  },
+  "1630s": {
+   "eligible": 22,
+   "admitted": 20,
+   "share_of_admitted": 0.016,
+   "share_of_eligible": 0.0134,
+   "notes": 15568
+  },
+  "1640s": {
+   "eligible": 7,
+   "admitted": 6,
+   "share_of_admitted": 0.0048,
+   "share_of_eligible": 0.0043,
+   "notes": 10766
+  },
+  "1650s": {
+   "eligible": 8,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.0049,
+   "notes": 4284
+  },
+  "1660s": {
+   "eligible": 9,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0055,
+   "notes": 455
+  },
+  "1670s": {
+   "eligible": 4,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0024,
+   "notes": 690
+  },
+  "1680s": {
+   "eligible": 10,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.0061,
+   "notes": 16439
+  },
+  "1690s": {
+   "eligible": 6,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.0037,
+   "notes": 5027
+  },
+  "1700s": {
+   "eligible": 19,
+   "admitted": 15,
+   "share_of_admitted": 0.012,
+   "share_of_eligible": 0.0116,
+   "notes": 15022
+  },
+  "1710s": {
+   "eligible": 35,
+   "admitted": 23,
+   "share_of_admitted": 0.0184,
+   "share_of_eligible": 0.0213,
+   "notes": 16361
+  },
+  "1720s": {
+   "eligible": 73,
+   "admitted": 61,
+   "share_of_admitted": 0.0488,
+   "share_of_eligible": 0.0445,
+   "notes": 49021
+  },
+  "1730s": {
+   "eligible": 43,
+   "admitted": 29,
+   "share_of_admitted": 0.0232,
+   "share_of_eligible": 0.0262,
+   "notes": 43726
+  },
+  "1740s": {
+   "eligible": 58,
+   "admitted": 48,
+   "share_of_admitted": 0.0384,
+   "share_of_eligible": 0.0354,
+   "notes": 36925
+  },
+  "1750s": {
+   "eligible": 302,
+   "admitted": 255,
+   "share_of_admitted": 0.2042,
+   "share_of_eligible": 0.1841,
+   "notes": 229090
+  },
+  "1760s": {
+   "eligible": 24,
+   "admitted": 17,
+   "share_of_admitted": 0.0136,
+   "share_of_eligible": 0.0146,
+   "notes": 18806
+  },
+  "1770s": {
+   "eligible": 12,
+   "admitted": 10,
+   "share_of_admitted": 0.008,
+   "share_of_eligible": 0.0073,
+   "notes": 14093
+  },
+  "1780s": {
+   "eligible": 47,
+   "admitted": 30,
+   "share_of_admitted": 0.024,
+   "share_of_eligible": 0.0287,
+   "notes": 30051
+  },
+  "1790s": {
+   "eligible": 46,
+   "admitted": 27,
+   "share_of_admitted": 0.0216,
+   "share_of_eligible": 0.028,
+   "notes": 49314
+  },
+  "1800s": {
+   "eligible": 36,
+   "admitted": 24,
+   "share_of_admitted": 0.0192,
+   "share_of_eligible": 0.022,
+   "notes": 51889
+  },
+  "1810s": {
+   "eligible": 54,
+   "admitted": 29,
+   "share_of_admitted": 0.0232,
+   "share_of_eligible": 0.0329,
+   "notes": 53295
+  },
+  "1820s": {
+   "eligible": 169,
+   "admitted": 138,
+   "share_of_admitted": 0.1105,
+   "share_of_eligible": 0.103,
+   "notes": 131981
+  },
+  "1830s": {
+   "eligible": 132,
+   "admitted": 101,
+   "share_of_admitted": 0.0809,
+   "share_of_eligible": 0.0805,
+   "notes": 57512
+  },
+  "1840s": {
+   "eligible": 95,
+   "admitted": 80,
+   "share_of_admitted": 0.0641,
+   "share_of_eligible": 0.0579,
+   "notes": 41727
+  },
+  "1850s": {
+   "eligible": 141,
+   "admitted": 95,
+   "share_of_admitted": 0.0761,
+   "share_of_eligible": 0.086,
+   "notes": 36185
+  },
+  "1860s": {
+   "eligible": 31,
+   "admitted": 18,
+   "share_of_admitted": 0.0144,
+   "share_of_eligible": 0.0189,
+   "notes": 10374
+  },
+  "1870s": {
+   "eligible": 112,
+   "admitted": 94,
+   "share_of_admitted": 0.0753,
+   "share_of_eligible": 0.0683,
+   "notes": 33278
+  },
+  "1880s": {
+   "eligible": 55,
+   "admitted": 40,
+   "share_of_admitted": 0.032,
+   "share_of_eligible": 0.0335,
+   "notes": 30980
+  },
+  "1890s": {
+   "eligible": 18,
+   "admitted": 11,
+   "share_of_admitted": 0.0088,
+   "share_of_eligible": 0.011,
+   "notes": 8958
+  }
+ },
+ "by_composer_death_decade": {
+  "1520s": {
+   "eligible": 1,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0006,
+   "notes": 408
+  },
+  "1540s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 233
+  },
+  "1550s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 3111
+  },
+  "1560s": {
+   "eligible": 1,
+   "admitted": 0,
+   "share_of_admitted": 0.0,
+   "share_of_eligible": 0.0006,
+   "notes": 0
+  },
+  "1580s": {
+   "eligible": 2,
+   "admitted": 2,
+   "share_of_admitted": 0.0016,
+   "share_of_eligible": 0.0012,
+   "notes": 498
+  },
+  "1590s": {
+   "eligible": 4,
+   "admitted": 4,
+   "share_of_admitted": 0.0032,
+   "share_of_eligible": 0.0024,
+   "notes": 2391
+  },
+  "1600s": {
+   "eligible": 30,
+   "admitted": 30,
+   "share_of_admitted": 0.024,
+   "share_of_eligible": 0.0183,
+   "notes": 14196
+  },
+  "1610s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 632
+  },
+  "1620s": {
+   "eligible": 5,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.003,
+   "notes": 2859
+  },
+  "1630s": {
+   "eligible": 29,
+   "admitted": 26,
+   "share_of_admitted": 0.0208,
+   "share_of_eligible": 0.0177,
+   "notes": 18168
+  },
+  "1640s": {
+   "eligible": 12,
+   "admitted": 11,
+   "share_of_admitted": 0.0088,
+   "share_of_eligible": 0.0073,
+   "notes": 13486
+  },
+  "1650s": {
+   "eligible": 3,
+   "admitted": 3,
+   "share_of_admitted": 0.0024,
+   "share_of_eligible": 0.0018,
+   "notes": 2813
+  },
+  "1660s": {
+   "eligible": 8,
+   "admitted": 2,
+   "share_of_admitted": 0.0016,
+   "share_of_eligible": 0.0049,
+   "notes": 1720
+  },
+  "1670s": {
+   "eligible": 7,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.0043,
+   "notes": 6278
+  },
+  "1680s": {
+   "eligible": 15,
+   "admitted": 5,
+   "share_of_admitted": 0.004,
+   "share_of_eligible": 0.0091,
+   "notes": 5023
+  },
+  "1690s": {
+   "eligible": 4,
+   "admitted": 3,
+   "share_of_admitted": 0.0024,
+   "share_of_eligible": 0.0024,
+   "notes": 2196
+  },
+  "1700s": {
+   "eligible": 16,
+   "admitted": 12,
+   "share_of_admitted": 0.0096,
+   "share_of_eligible": 0.0098,
+   "notes": 21995
+  },
+  "1710s": {
+   "eligible": 2,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0012,
+   "notes": 362
+  },
+  "1720s": {
+   "eligible": 6,
+   "admitted": 4,
+   "share_of_admitted": 0.0032,
+   "share_of_eligible": 0.0037,
+   "notes": 1897
+  },
+  "1730s": {
+   "eligible": 17,
+   "admitted": 9,
+   "share_of_admitted": 0.0072,
+   "share_of_eligible": 0.0104,
+   "notes": 13786
+  },
+  "1740s": {
+   "eligible": 15,
+   "admitted": 10,
+   "share_of_admitted": 0.008,
+   "share_of_eligible": 0.0091,
+   "notes": 15510
+  },
+  "1750s": {
+   "eligible": 461,
+   "admitted": 386,
+   "share_of_admitted": 0.309,
+   "share_of_eligible": 0.2811,
+   "notes": 330989
+  },
+  "1760s": {
+   "eligible": 20,
+   "admitted": 13,
+   "share_of_admitted": 0.0104,
+   "share_of_eligible": 0.0122,
+   "notes": 18793
+  },
+  "1770s": {
+   "eligible": 8,
+   "admitted": 7,
+   "share_of_admitted": 0.0056,
+   "share_of_eligible": 0.0049,
+   "notes": 7642
+  },
+  "1780s": {
+   "eligible": 8,
+   "admitted": 7,
+   "share_of_admitted": 0.0056,
+   "share_of_eligible": 0.0049,
+   "notes": 15365
+  },
+  "1790s": {
+   "eligible": 79,
+   "admitted": 51,
+   "share_of_admitted": 0.0408,
+   "share_of_eligible": 0.0482,
+   "notes": 52216
+  },
+  "1800s": {
+   "eligible": 15,
+   "admitted": 11,
+   "share_of_admitted": 0.0088,
+   "share_of_eligible": 0.0091,
+   "notes": 9537
+  },
+  "1810s": {
+   "eligible": 11,
+   "admitted": 3,
+   "share_of_admitted": 0.0024,
+   "share_of_eligible": 0.0067,
+   "notes": 15960
+  },
+  "1820s": {
+   "eligible": 231,
+   "admitted": 174,
+   "share_of_admitted": 0.1393,
+   "share_of_eligible": 0.1409,
+   "notes": 205502
+  },
+  "1830s": {
+   "eligible": 88,
+   "admitted": 83,
+   "share_of_admitted": 0.0665,
+   "share_of_eligible": 0.0537,
+   "notes": 40910
+  },
+  "1840s": {
+   "eligible": 131,
+   "admitted": 94,
+   "share_of_admitted": 0.0753,
+   "share_of_eligible": 0.0799,
+   "notes": 88450
+  },
+  "1850s": {
+   "eligible": 152,
+   "admitted": 111,
+   "share_of_admitted": 0.0889,
+   "share_of_eligible": 0.0927,
+   "notes": 48023
+  },
+  "1860s": {
+   "eligible": 20,
+   "admitted": 11,
+   "share_of_admitted": 0.0088,
+   "share_of_eligible": 0.0122,
+   "notes": 5535
+  },
+  "1870s": {
+   "eligible": 104,
+   "admitted": 86,
+   "share_of_admitted": 0.0689,
+   "share_of_eligible": 0.0634,
+   "notes": 24147
+  },
+  "1880s": {
+   "eligible": 27,
+   "admitted": 19,
+   "share_of_admitted": 0.0152,
+   "share_of_eligible": 0.0165,
+   "notes": 14209
+  },
+  "1890s": {
+   "eligible": 22,
+   "admitted": 17,
+   "share_of_admitted": 0.0136,
+   "share_of_eligible": 0.0134,
+   "notes": 9861
+  },
+  "1900s": {
+   "eligible": 23,
+   "admitted": 11,
+   "share_of_admitted": 0.0088,
+   "share_of_eligible": 0.014,
+   "notes": 8302
+  },
+  "1910s": {
+   "eligible": 12,
+   "admitted": 2,
+   "share_of_admitted": 0.0016,
+   "share_of_eligible": 0.0073,
+   "notes": 571
+  },
+  "1920s": {
+   "eligible": 16,
+   "admitted": 14,
+   "share_of_admitted": 0.0112,
+   "share_of_eligible": 0.0098,
+   "notes": 11571
+  },
+  "1930s": {
+   "eligible": 3,
+   "admitted": 0,
+   "share_of_admitted": 0.0,
+   "share_of_eligible": 0.0018,
+   "notes": 0
+  },
+  "1940s": {
+   "eligible": 1,
+   "admitted": 1,
+   "share_of_admitted": 0.0008,
+   "share_of_eligible": 0.0006,
+   "notes": 1837
+  },
+  "unknown": {
+   "eligible": 25,
+   "admitted": 12,
+   "share_of_admitted": 0.0096,
+   "share_of_eligible": 0.0152,
+   "notes": 7719
+  }
+ },
+ "by_census_basis": {
+  "eligible (composer death <=1894)": {
+   "eligible": 808,
+   "admitted": 649
+  },
+  "eligible (composition date <=1894)": {
+   "eligible": 832,
+   "admitted": 600
+  }
+ },
+ "date_field_widening_note": "a `date` field with c./ca./? is widened by 10 years at build (exclusion only); among eligible pieces only TarregaF/claro-de-luna ('c.1885', composer d. 1909) moves past 1894 and is excluded at build"
+}

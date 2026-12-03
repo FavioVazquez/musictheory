@@ -1,0 +1,2397 @@
+{
+ "id": "opera-orchestra-nations",
+ "number": 7,
+ "page": {
+  "outcomes": ["hear a chord that will not settle", "recognise a short phrase each time it comes back", "hear one tune grow as more instruments join in"],
+  "title": "Opera, the orchestra and <em>the nations</em>",
+  "span": [
+   1850,
+   1890
+  ],
+  "kicker": "1850–1890",
+  "description": "Listen to opera and the orchestra, 1850 to 1890: one tune sung by a tenor and a soprano in Verdi's La traviata, the chord that will not settle in Wagner's Tristan und Isolde, Bizet's habanera, Smetana's river Vltava, a village dance, and Grieg's Mountain King growing from soft to loud, with five modern recordings.",
+  "promise": "Hear one tune in two voices, a chord that will not settle, a theme that comes back, the habanera rhythm, a river told in music, a village dance in the concert hall, and one tune dressed in many colours.",
+  "hero": {
+   "img": "on-bayreuth-plan",
+   "alt": "Ink ground plan of a theatre: curved rows of seats widening like a fan, columns along the side walls, a curved space at the front and the word Bühne (stage) at the bottom",
+   "caption": "The auditorium of Wagner's festival theatre at Bayreuth, a design drawing by Carl Runkwitz, 1876 (Wikimedia Commons, public domain).[[commons-bayreuth-plan]] Look at the rows of seats widening like a fan towards the back, with no side boxes, and the curved space in front of the stage: the orchestra played there, in a pit sunk under the stage and hidden from the audience.[[bayreuth-history,bayreuth-pit]]"
+  },
+  "stats": [
+   [
+    5,
+    "guided tracks, all modern recordings"
+   ],
+   [
+    17,
+    "instruments and voices to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1853,
+    "label": "La traviata",
+    "pos": 7.5
+   },
+   {
+    "year": 1859,
+    "label": "Origin of Species",
+    "pos": 22.5
+   },
+   {
+    "year": 1865,
+    "label": "Tristan und Isolde",
+    "pos": 37.5
+   },
+   {
+    "year": 1869,
+    "label": "Romeo and Juliet",
+    "pos": 47.5
+   },
+   {
+    "year": 1871,
+    "label": "Aida in Cairo",
+    "pos": 52.5
+   },
+   {
+    "year": 1874,
+    "label": "Vltava; Impressionists",
+    "pos": 60.0
+   },
+   {
+    "year": 1876,
+    "label": "Bayreuth; Peer Gynt",
+    "pos": 65.0
+   },
+   {
+    "year": 1880,
+    "label": "In the Steppes",
+    "pos": 75.0
+   },
+   {
+    "year": 1883,
+    "label": "Wagner dies",
+    "pos": 82.5
+   },
+   {
+    "year": 1885,
+    "label": "Brahms's Fourth",
+    "pos": 87.5
+   }
+  ],
+  "story_heading": "Six scenes, forty years",
+  "listen_heading": "Five pieces, 1853–1876",
+  "ideas_heading": "A chord, where it goes, and a rhythm",
+  "ideas_intro": "Two short pieces written for the course, each played twice with exactly one thing changed: listen for what is different. Their chord and rhythm are heard in scenes 2 and 4; the third piece, silence or the home chord after the climb, sits in scene 2.",
+  "band_heading": "Play an orchestra of about 1880, with two opera voices",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Following Wagner's opening, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Giuseppe Verdi, Richard Wagner, Georges Bizet, Bedřich Smetana and Edvard Grieg",
+ "roundel": {
+  "img": "on-verdi-boldini",
+  "alt": "Pastel portrait of an old man with a grey beard in a tall black top hat and a white scarf striped with blue",
+  "caption": "Giuseppe Verdi, a pastel by Giovanni Boldini, Paris, 1886"
+ },
+ "play_label": "Play the Brindisi",
+ "tracks": [
+  {
+   "id": "brindisi",
+   "source": "rec-brindisi-alexe",
+   "title": "La traviata, Act 1: Brindisi, \"Libiamo ne' lieti calici\"",
+   "performer": "Diana Alexe (soprano), George Vîrban (tenor), Cosmina Stancu (mezzo-soprano), Orchestra of the Princess Margareta of Romania Foundation, Tiberiu Soare",
+   "year": "2014",
+   "composer": "Giuseppe Verdi",
+   "composed": "1853",
+   "start": 0.0,
+   "end": null,
+   "lede": "Verdi's La traviata was first performed at La Fenice in Venice on 6 March 1853.[[lafenice-traviata]] In this drinking song from Act 1, Alfredo sings the tune, Violetta answers with the same tune, and then everyone joins in.[[operaphila-brindisi]] Romanian Radio recorded this concert at the Romanian Athenaeum in 2014 and published it under a Creative Commons licence.[[eu-brindisi]]",
+   "rec": "Diana Alexe (soprano), George Vîrban (tenor), Cosmina Stancu (mezzo-soprano), Orchestra of the Princess Margareta of Romania Foundation, conductor Tiberiu Soare; Royal Concert, Romanian Athenaeum, Bucharest, 25 October 2014 (live). Romanian Radio (Societatea Română de Radiodifuziune), DVD-FM-1001. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Complete, with the applause; plain gain only.",
+   "sections": [
+    {
+     "k": "x",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 20.4,
+     "short": "orch"
+    },
+    {
+     "k": "A",
+     "label": "Verse 1: the tenor",
+     "t0": 20.4,
+     "t1": 59.6,
+     "short": "tenor"
+    },
+    {
+     "k": "x",
+     "label": "Everyone joins",
+     "t0": 59.6,
+     "t1": 68.4,
+     "short": "all"
+    },
+    {
+     "k": "A",
+     "label": "Verse 2: the soprano, an octave higher",
+     "t0": 68.4,
+     "t1": 107.5,
+     "short": "soprano"
+    },
+    {
+     "k": "x",
+     "label": "Everyone again",
+     "t0": 107.5,
+     "t1": 124.3,
+     "short": "all"
+    },
+    {
+     "k": "B",
+     "label": "Turns: soprano and tenor",
+     "t0": 124.3,
+     "t1": 140.2,
+     "short": "turns"
+    },
+    {
+     "k": "x",
+     "label": "Together, then everyone",
+     "t0": 140.2,
+     "t1": 167.4,
+     "short": "end"
+    },
+    {
+     "k": "x",
+     "label": "Applause",
+     "t0": 167.4,
+     "t1": 186.96,
+     "short": "clap"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Two voices sing the same tune. Which one sings it higher? And when they trade short phrases near the end, who starts?"
+    },
+    {
+     "t": 20.4,
+     "title": "The first voice",
+     "text": "From 0:20.4 a man's voice sings the tune, around the D above middle C, over a light accompaniment. Each phrase lasts about 8.8 seconds; the second starts at 0:29.2.",
+     "ask": "High voice or low voice?"
+    },
+    {
+     "t": 59.6,
+     "title": "Everyone joins",
+     "text": "At 0:59.6 the orchestra and the other voices come in loud, over a low B-flat."
+    },
+    {
+     "t": 68.4,
+     "title": "The second voice",
+     "text": "At 1:08.4 a woman's voice takes the same tune an octave higher, at the same speed: her second phrase starts 8.8 seconds later, at 1:17.2.",
+     "ask": "Same tune, or a new one?"
+    },
+    {
+     "t": 107.5,
+     "title": "Everyone again",
+     "text": "At 1:47.5 the full ensemble returns, as after the first verse."
+    },
+    {
+     "t": 124.9,
+     "title": "Turns",
+     "text": "From 2:04.9 the two singers trade short phrases: the soprano, the tenor at 2:08.7, the soprano at 2:12.3, the tenor at 2:16.1.",
+     "ask": "Who sings first in the turns?"
+    },
+    {
+     "t": 140.3,
+     "title": "Together",
+     "text": "At 2:20.3 high and low voices sound together; from 2:26.5 the whole ensemble drives to the end."
+    },
+    {
+     "t": 167.4,
+     "title": "Applause",
+     "text": "The music ends at 2:47.4 and the audience applauds."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "In the turns near the end, tap each time the singer changes.",
+    "targets": [
+     128700,
+     132300,
+     136100
+    ],
+    "tolerance_ms": 600,
+    "label": "Tap each change of singer"
+   }
+  },
+  {
+   "id": "tristan",
+   "source": "rec-tristan-mandeal",
+   "title": "Tristan und Isolde: Prelude (the first three minutes)",
+   "performer": "Romanian Youth Orchestra, Cristian Mandeal",
+   "year": "2010",
+   "composer": "Richard Wagner",
+   "composed": "premiered 1865",
+   "start": 0.0,
+   "end": 183.0,
+   "lede": "Tristan und Isolde was first performed in Munich on 10 June 1865, conducted by Hans von Bülow.[[wiener-tristan,bso-tristan]] Its opening chord, F, B, D sharp and G sharp, has been called a chord \"to which there is no obvious closure\".[[cm-tristan]] Romanian Radio recorded this concert at the Casino in Sinaia in 2010 and published it under a Creative Commons licence.[[eu-tristan]]",
+   "rec": "Romanian Youth Orchestra, conductor Cristian Mandeal; Casino Sinaia, 19 August 2010 (live). Romanian Radio (Societatea Română de Radiodifuziune), DVD-FM-110. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Excerpt: the first 3:03 of the Prelude; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First time: the cellos rise into the chord",
+     "t0": 0.0,
+     "t1": 28.0,
+     "short": "1st"
+    },
+    {
+     "k": "A",
+     "label": "Second time, higher",
+     "t0": 28.0,
+     "t1": 53.8,
+     "short": "2nd"
+    },
+    {
+     "k": "A",
+     "label": "Third time, higher again",
+     "t0": 53.8,
+     "t1": 82.8,
+     "short": "3rd"
+    },
+    {
+     "k": "x",
+     "label": "Echoes and silences",
+     "t0": 82.8,
+     "t1": 111.3,
+     "short": "echoes"
+    },
+    {
+     "k": "B",
+     "label": "The orchestra flows on",
+     "t0": 111.3,
+     "t1": 183.0,
+     "short": "flows"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many times does the opening phrase start? Does any of them come to rest?"
+    },
+    {
+     "t": 1.0,
+     "title": "The cellos",
+     "text": "At 0:01 the cellos play one quiet note, A, leap up to F at 0:03.4, and sink to E at 0:08.8."
+    },
+    {
+     "t": 10.8,
+     "title": "The chord",
+     "text": "At 0:10.8 the chord sounds: F, B, D sharp and G sharp. Our name for it: the Tristan chord.",
+     "ask": "Finished, or waiting?"
+    },
+    {
+     "t": 14.6,
+     "title": "The climb",
+     "text": "From 0:14.6 the top line creeps up by half steps, G sharp, A, A sharp, B, onto a new chord at 0:17.3, which fades into silence by 0:22."
+    },
+    {
+     "t": 28.2,
+     "title": "Second time",
+     "text": "At 0:28 the cellos start again, three half steps higher. The chord comes at 0:38.3, and silence from 0:50."
+    },
+    {
+     "t": 54.0,
+     "title": "Third time",
+     "text": "At 0:54 once more, higher again. The chord comes at 1:07.5, and silence from 1:19.",
+     "ask": "Higher or lower than the second time?"
+    },
+    {
+     "t": 82.8,
+     "title": "Echoes",
+     "text": "From 1:23 short high fragments, near silence at 1:34 to 1:38, a short rise at 1:38, a pause, and a swelling from 1:44.5."
+    },
+    {
+     "t": 111.3,
+     "title": "The orchestra flows",
+     "text": "At 1:51.3 low instruments come in loud for the first time. From here the music never stops: it swells and sinks to the end of the excerpt at 3:03."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the chord sounds, after the cellos' rising phrase.",
+    "targets": [
+     10830,
+     38270,
+     67480
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap the chord"
+   }
+  },
+  {
+   "id": "habanera",
+   "source": "rec-habanera-donose",
+   "title": "Carmen, Act 1: Habanera, \"L'amour est un oiseau rebelle\"",
+   "performer": "Ruxandra Donose (mezzo-soprano), Romanian National Radio Orchestra and Radio Academic Choir, Tiberiu Soare",
+   "year": "2014",
+   "composer": "Georges Bizet",
+   "composed": "1875",
+   "start": 0.0,
+   "end": null,
+   "lede": "Carmen was first performed at the Opéra-Comique in Paris on 3 March 1875; Bizet based the Habanera's tune on \"El Arreglito\", a song by Sebastián Iradier published in the early 1860s.[[oc-carmen]] The bass keeps one rhythm under Carmen's falling line. Romanian Radio made this studio recording in 2014 and published it under a Creative Commons licence.[[eu-habanera]]",
+   "rec": "Ruxandra Donose (mezzo-soprano), Romanian National Radio Orchestra and Radio Academic Choir (choir conductor Dan Mihai Goia), conductor Tiberiu Soare; Radio Studio T4, Bucharest, 14-18 April 2014 (studio). Romanian Radio (Societatea Română de Radiodifuziune), producer, DVD-FM-896. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Complete; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "The bass alone",
+     "t0": 0.0,
+     "t1": 7.3,
+     "short": "bass"
+    },
+    {
+     "k": "A",
+     "label": "Verse 1: the falling line, in minor",
+     "t0": 7.3,
+     "t1": 53.0,
+     "short": "verse"
+    },
+    {
+     "k": "x",
+     "label": "High calls",
+     "t0": 53.0,
+     "t1": 58.3,
+     "short": "calls"
+    },
+    {
+     "k": "B",
+     "label": "Refrain, in major",
+     "t0": 58.3,
+     "t1": 99.9,
+     "short": "refrain"
+    },
+    {
+     "k": "B",
+     "label": "Refrain again",
+     "t0": 99.9,
+     "t1": 142.0,
+     "short": "refrain"
+    },
+    {
+     "k": "i",
+     "label": "The bass alone again",
+     "t0": 142.0,
+     "t1": 148.5,
+     "short": "bass"
+    },
+    {
+     "k": "A",
+     "label": "Verse 2",
+     "t0": 148.5,
+     "t1": 195.0,
+     "short": "verse"
+    },
+    {
+     "k": "x",
+     "label": "High calls",
+     "t0": 195.0,
+     "t1": 200.5,
+     "short": "calls"
+    },
+    {
+     "k": "B",
+     "label": "Refrain, in major",
+     "t0": 200.5,
+     "t1": 245.4,
+     "short": "refrain"
+    },
+    {
+     "k": "B",
+     "label": "Refrain again, to the end",
+     "t0": 245.4,
+     "t1": 293.04,
+     "short": "refrain"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "What rhythm does the bass repeat in every bar? When the voice comes in, does her line climb or fall?"
+    },
+    {
+     "t": 0.8,
+     "title": "The bass alone",
+     "text": "From 0:00.8 the low strings play D, A, F, A in every bar: a long note, a short one, then two even notes. The bars start at 0:00.8, 0:02.8, 0:04.7 and 0:06.6.",
+     "ask": "Can you tap the long note?"
+    },
+    {
+     "t": 7.3,
+     "title": "Carmen enters",
+     "text": "At 0:07.3 the mezzo-soprano starts high and slides down by half steps, about ten of them in eight seconds. Her line starts high again at 0:16, 0:24.4 and 0:33.",
+     "ask": "Does her line climb or fall?"
+    },
+    {
+     "t": 53.0,
+     "title": "High calls",
+     "text": "At 0:53 she holds a high E: the loudest moment so far."
+    },
+    {
+     "t": 58.3,
+     "title": "Refrain, in major",
+     "text": "At 0:58.3 the music turns from minor to major for the refrain. The bass keeps its rhythm."
+    },
+    {
+     "t": 99.9,
+     "title": "Refrain again",
+     "text": "At 1:39.9 the refrain is sung again, and it builds to the loudest music of the first half, from 2:15."
+    },
+    {
+     "t": 142.0,
+     "title": "The bass alone again",
+     "text": "At 2:22 the bass plays alone again, in its habanera rhythm, before the second verse begins at 2:28.5.",
+     "ask": "Same rhythm as at the start?"
+    },
+    {
+     "t": 195.0,
+     "title": "High calls again",
+     "text": "At 3:15 the high calls return, and at 3:20.5 the refrain in major."
+    },
+    {
+     "t": 287.4,
+     "title": "The end",
+     "text": "The last chord comes at 4:47.4."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Before the voice comes in, tap the bass's long note in each bar.",
+    "targets": [
+     820,
+     2760,
+     4670,
+     6580
+    ],
+    "tolerance_ms": 400,
+    "label": "Tap the long note"
+   }
+  },
+  {
+   "id": "vltava",
+   "source": "rec-vltava-musopen",
+   "title": "Má vlast: No. 2, Vltava (The Moldau)",
+   "performer": "Czech National Symphony Orchestra",
+   "year": "2012",
+   "composer": "Bedřich Smetana",
+   "composed": "1874",
+   "start": 0.0,
+   "end": null,
+   "lede": "Smetana wrote Vltava between 20 November and 8 December 1874, weeks after he had completely lost his hearing; it was first played in Prague on 4 April 1875.[[imslp-vltava,bso-moldau]] It follows the river from two springs past a hunt, a village wedding, a moonlit night and the St John's Rapids.[[bso-moldau]] Musopen released the recording into the public domain.[[ia-musopen]]",
+   "rec": "Czech National Symphony Orchestra, recorded for Musopen (Kickstarter sessions), released by Musopen in 2012; Public Domain Mark 1.0 (Internet Archive item MusopenCollectionAsFlac). Complete; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Two springs",
+     "t0": 0.0,
+     "t1": 61.8,
+     "short": "springs"
+    },
+    {
+     "k": "A",
+     "label": "The river's tune",
+     "t0": 61.8,
+     "t1": 167.6,
+     "short": "river"
+    },
+    {
+     "k": "x",
+     "label": "Forest hunt",
+     "t0": 167.6,
+     "t1": 228.4,
+     "short": "hunt"
+    },
+    {
+     "k": "C",
+     "label": "Village wedding",
+     "t0": 228.4,
+     "t1": 320.5,
+     "short": "wedding"
+    },
+    {
+     "k": "x",
+     "label": "Moonlight",
+     "t0": 320.5,
+     "t1": 474.0,
+     "short": "moon"
+    },
+    {
+     "k": "x",
+     "label": "The river gathers",
+     "t0": 474.0,
+     "t1": 498.4,
+     "short": "gathers"
+    },
+    {
+     "k": "A",
+     "label": "The river's tune again",
+     "t0": 498.4,
+     "t1": 547.1,
+     "short": "river"
+    },
+    {
+     "k": "x",
+     "label": "St John's Rapids",
+     "t0": 547.1,
+     "t1": 621.0,
+     "short": "rapids"
+    },
+    {
+     "k": "A",
+     "label": "The river, broad, in major",
+     "t0": 621.0,
+     "t1": 770.86,
+     "short": "major"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "The piece opens with high rippling woodwinds and no low instruments until about 0:36. Listen for the river's tune: after the night scene, does it come back?"
+    },
+    {
+     "t": 61.8,
+     "title": "The river's tune",
+     "text": "At 1:01.8 a long tune in a minor key enters over the ripples.",
+     "ask": "Rippling, or flowing?"
+    },
+    {
+     "t": 167.6,
+     "title": "The hunt",
+     "text": "At 2:47.7 the orchestra bursts in loud: the low notes jump by 20 decibels, with hunting calls."
+    },
+    {
+     "t": 228.4,
+     "title": "The wedding",
+     "text": "From 3:48.4 a dance with a steady beat, about 152 beats a minute.",
+     "ask": "Twos or threes?"
+    },
+    {
+     "t": 320.5,
+     "title": "Moonlight",
+     "text": "From 5:20 the music turns quiet and slow, 15 to 25 decibels softer than the hunt, for more than two minutes."
+    },
+    {
+     "t": 474.0,
+     "title": "The river gathers",
+     "text": "From 7:54 the music swells for about twelve seconds, from soft to very loud."
+    },
+    {
+     "t": 498.4,
+     "title": "The tune again",
+     "text": "At 8:18.4 the river's tune is back, measured as the same pattern of notes as at 1:02.",
+     "ask": "The same tune as before?"
+    },
+    {
+     "t": 547.1,
+     "title": "The rapids",
+     "text": "At 9:07.1 the loudest music of the whole piece begins, and lasts more than a minute."
+    },
+    {
+     "t": 627.0,
+     "title": "In major",
+     "text": "From 10:27 the river sweeps on in a major key, loud and broad."
+    },
+    {
+     "t": 765.4,
+     "title": "Two last chords",
+     "text": "After a long fade, two loud chords at 12:45.4 and 12:47.2."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "At the very end, after the long fade, tap the two last chords.",
+    "targets": [
+     765380,
+     767250
+    ],
+    "tolerance_ms": 500,
+    "label": "Tap the last two chords"
+   }
+  },
+  {
+   "id": "mountain-king",
+   "score_kind": "piano",
+   "source": "rec-mountain-king-musopen",
+   "title": "Peer Gynt Suite No. 1, Op. 46: IV. In the Hall of the Mountain King",
+   "performer": "Czech National Symphony Orchestra",
+   "year": "2012",
+   "composer": "Edvard Grieg",
+   "composed": "premiered 1876",
+   "start": 0.0,
+   "end": null,
+   "score": {
+    "svg": "work/opera-orchestra-nations/mountain-king/index/score.svg",
+    "sync": "work/opera-orchestra-nations/mountain-king/sync.json",
+    "source": "score-mountain-king-mutopia",
+    "label": "Mutopia edition no. 1888 (public domain): a piano version, The University Society, 1918, engraved by the studio."
+   },
+   "lede": "Ibsen's play Peer Gynt was first performed in Christiania (now Oslo) on 24 February 1876, with music Grieg wrote at Ibsen's request.[[uio-peergynt,sceneweb-peergynt]] This number later became the last of Grieg's Peer Gynt Suite No. 1.[[imslp-peergynt]] One short tune goes round and round, faster, louder and higher. Musopen released the recording into the public domain; the synced score is a piano version.[[ia-musopen,mutopia-1888]]",
+   "rec": "Czech National Symphony Orchestra, recorded for Musopen (Kickstarter sessions), released by Musopen in 2012; Public Domain Mark 1.0 (Internet Archive item MusopenCollectionAsFlac). Complete; plain gain only. Score: Mutopia Project no. 1888 (Mutopia-2013/12/07-1888), a piano version from The University Society (1918), placed in the public domain by the typesetter.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "A held note",
+     "t0": 0.0,
+     "t1": 4.2,
+     "short": "held"
+    },
+    {
+     "k": "A",
+     "label": "The tune, low and quiet",
+     "t0": 4.2,
+     "t1": 39.9,
+     "short": "low"
+    },
+    {
+     "k": "A",
+     "label": "The tune again",
+     "t0": 40.22,
+     "t1": 58.64,
+     "short": "again"
+    },
+    {
+     "k": "A",
+     "label": "Higher, faster, louder",
+     "t0": 58.64,
+     "t1": 102.02,
+     "short": "growing"
+    },
+    {
+     "k": "A",
+     "label": "The whole orchestra",
+     "t0": 102.02,
+     "t1": 147.0,
+     "short": "all"
+    },
+    {
+     "k": "x",
+     "label": "One low note grows, then the last crash",
+     "t0": 147.0,
+     "t1": 154.09,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "What stays the same from start to finish, and what changes?"
+    },
+    {
+     "t": 4.2,
+     "title": "The tune, low",
+     "text": "After a held note, at 0:04.2 low instruments start a short tune, quietly.",
+     "ask": "Loud or soft?"
+    },
+    {
+     "t": 40.22,
+     "title": "Back to its first notes",
+     "text": "At 0:40.2 the tune starts again on the notes it began with."
+    },
+    {
+     "t": 58.64,
+     "title": "Higher",
+     "text": "At 0:58.6 the sound gets brighter: higher instruments take part."
+    },
+    {
+     "t": 72.0,
+     "title": "Faster",
+     "text": "Around 1:12 the beat is near 123 a minute; at the start it was about 108."
+    },
+    {
+     "t": 102.02,
+     "title": "The whole orchestra",
+     "text": "At 1:42.0 the whole orchestra plays the tune, about 26 decibels louder than at the start, and faster again, near 157 beats a minute.",
+     "ask": "How much has changed since the start?"
+    },
+    {
+     "t": 147.0,
+     "title": "One low note grows",
+     "text": "At 2:27 one low note starts very softly, repeated fast, and grows louder into the last crash at 2:29.5."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "The tune keeps coming back bigger. Tap each new stage: the tune back on its first notes, then higher instruments, then the whole orchestra.",
+    "targets": [
+     40220,
+     58640,
+     102020
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap each new stage"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "tristan-chord",
+   "title": "A plain chord or the Tristan chord, under one top note",
+   "block": "idea-chord",
+   "pair": [
+    {
+     "name": "chord-plain",
+     "label": "A plain major chord under G sharp",
+     "tempo": 60,
+     "beats": 4,
+     "beat_group": 4,
+     "program": 68,
+     "melody": [
+      [
+       0,
+       4,
+       68,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       52,
+       72
+      ],
+      [
+       0,
+       4,
+       59,
+       72
+      ],
+      [
+       0,
+       4,
+       64,
+       72
+      ]
+     ]
+    },
+    {
+     "name": "chord-tristan",
+     "label": "The Tristan chord under G sharp",
+     "tempo": 60,
+     "beats": 4,
+     "beat_group": 4,
+     "program": 68,
+     "melody": [
+      [
+       0,
+       4,
+       68,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       53,
+       72
+      ],
+      [
+       0,
+       4,
+       59,
+       72
+      ],
+      [
+       0,
+       4,
+       63,
+       72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "next-chord",
+   "title": "Silence, or the home chord, after the climb",
+   "block": "idea-next",
+   "pair": [
+    {
+     "name": "next-wagner",
+     "label": "Wagner: the climb, then silence",
+     "tempo": 60,
+     "beats": 10,
+     "beat_group": 2,
+     "program": 68,
+     "melody": [
+      [
+       0,
+       2,
+       68,
+       80
+      ],
+      [
+       2,
+       0.5,
+       69,
+       80
+      ],
+      [
+       2.5,
+       0.5,
+       70,
+       80
+      ],
+      [
+       3,
+       3,
+       71,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       53,
+       72
+      ],
+      [
+       0,
+       3,
+       59,
+       72
+      ],
+      [
+       0,
+       3,
+       63,
+       72
+      ],
+      [
+       3,
+       3,
+       52,
+       72
+      ],
+      [
+       3,
+       3,
+       62,
+       72
+      ],
+      [
+       3,
+       3,
+       68,
+       72
+      ]
+     ]
+    },
+    {
+     "name": "next-expected",
+     "label": "Expected: the climb, then the home chord",
+     "tempo": 60,
+     "beats": 10,
+     "beat_group": 2,
+     "program": 68,
+     "melody": [
+      [
+       0,
+       2,
+       68,
+       80
+      ],
+      [
+       2,
+       0.5,
+       69,
+       80
+      ],
+      [
+       2.5,
+       0.5,
+       70,
+       80
+      ],
+      [
+       3,
+       3,
+       71,
+       84
+      ],
+      [
+       6,
+       4,
+       69,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       53,
+       72
+      ],
+      [
+       0,
+       3,
+       59,
+       72
+      ],
+      [
+       0,
+       3,
+       63,
+       72
+      ],
+      [
+       3,
+       3,
+       52,
+       72
+      ],
+      [
+       3,
+       3,
+       62,
+       72
+      ],
+      [
+       3,
+       3,
+       68,
+       72
+      ],
+      [
+       6,
+       4,
+       45,
+       72
+      ],
+      [
+       6,
+       4,
+       57,
+       72
+      ],
+      [
+       6,
+       4,
+       60,
+       72
+      ],
+      [
+       6,
+       4,
+       64,
+       72
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habanera-bass",
+   "title": "Even notes or the habanera rhythm",
+   "block": "idea-habanera",
+   "pair": [
+    {
+     "name": "bass-straight",
+     "label": "Four even notes a bar",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 42,
+     "melody": [
+      [
+       0,
+       0.5,
+       50,
+       84
+      ],
+      [
+       0.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       1,
+       0.5,
+       53,
+       76
+      ],
+      [
+       1.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       2,
+       0.5,
+       50,
+       84
+      ],
+      [
+       2.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       3,
+       0.5,
+       53,
+       76
+      ],
+      [
+       3.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       4,
+       0.5,
+       50,
+       84
+      ],
+      [
+       4.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       5,
+       0.5,
+       53,
+       76
+      ],
+      [
+       5.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       6,
+       0.5,
+       50,
+       84
+      ],
+      [
+       6.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       7,
+       0.5,
+       53,
+       76
+      ],
+      [
+       7.5,
+       0.5,
+       57,
+       76
+      ]
+     ]
+    },
+    {
+     "name": "bass-habanera",
+     "label": "The habanera rhythm: long, short, even, even",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 42,
+     "melody": [
+      [
+       0,
+       0.75,
+       50,
+       84
+      ],
+      [
+       0.75,
+       0.25,
+       57,
+       76
+      ],
+      [
+       1,
+       0.5,
+       53,
+       76
+      ],
+      [
+       1.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       2,
+       0.75,
+       50,
+       84
+      ],
+      [
+       2.75,
+       0.25,
+       57,
+       76
+      ],
+      [
+       3,
+       0.5,
+       53,
+       76
+      ],
+      [
+       3.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       4,
+       0.75,
+       50,
+       84
+      ],
+      [
+       4.75,
+       0.25,
+       57,
+       76
+      ],
+      [
+       5,
+       0.5,
+       53,
+       76
+      ],
+      [
+       5.5,
+       0.5,
+       57,
+       76
+      ],
+      [
+       6,
+       0.75,
+       50,
+       84
+      ],
+      [
+       6.75,
+       0.25,
+       57,
+       76
+      ],
+      [
+       7,
+       0.5,
+       53,
+       76
+      ],
+      [
+       7.5,
+       0.5,
+       57,
+       76
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "home", "leaning", "leaning", "leaning", "leaning", "home", "home", "new_home", "new_home", "leaning", "leaning", "new_home", "new_home", "leaning", "new_home"],
+  "title": "An orchestra of about 1880, with two opera voices",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Rests in the minor half; in the major half it trembles on a high note of each chord, very fast and soft (bars 9-16).",
+    "more": "The highest of the violin family; its lowest string is the G below middle C.[[vsl-violin]] In Vltava the violins carry the river's tune.",
+    "img": "cs-violin",
+    "img_alt": "A violin seen from the front",
+    "real": {
+     "source": "rec-lark-musopen",
+     "start": 10.8,
+     "end": 28.0,
+     "label": "Musopen String Quartet, 2012: Haydn, \"The Lark\" quartet, opening"
+    }
+   },
+   {
+    "id": "viola",
+    "name": "Viola",
+    "family": "strings",
+    "gm_program": 41,
+    "group": "Strings",
+    "range": [
+     48,
+     93
+    ],
+    "range_text": "C3 to A6",
+    "range_cite": "vsl-viola",
+    "role": "Holds a soft A under the minor half, then pulses on the chord's middle note in the major half.",
+    "more": "A little larger and lower than the violin; its lowest string is the C below middle C.[[vsl-viola]]",
+    "img": "cs-viola",
+    "img_alt": "A viola seen from the front"
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Strings",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Plays the habanera bass in every bar: a long note, a short one, then two even notes, as in Carmen (scene 4).",
+    "more": "Held between the knees and played with a bow; its lowest string is the C two octaves below middle C.[[vsl-cello]] Wagner's Tristan opens with the cellos alone (scene 2).",
+    "img": "cs-cello",
+    "img_alt": "An eighteenth-century Austrian cello seen from the front"
+   },
+   {
+    "id": "bass",
+    "name": "Double bass",
+    "family": "strings",
+    "gm_program": 43,
+    "group": "Strings",
+    "range": [
+     28,
+     67
+    ],
+    "range_text": "E1 to G4 on the four-string bass, down to B0 on a five-string (sounding)",
+    "range_cite": "vsl-double-bass",
+    "written": "Written an octave higher than it sounds",
+    "role": "The root of each chord (the note that names it) on the downbeat, under the cello's habanera rhythm.",
+    "more": "The lowest of the strings; it sounds an octave lower than written.[[vsl-double-bass]] Its lowest notes are best on headphones."
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Woodwinds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7",
+    "range_cite": "vsl-flute",
+    "role": "Doubles the soprano an octave higher in the last four bars.",
+    "more": "Blown across a hole, with no reed.[[vsl-flute]] Vltava opens with flutes rippling, the first spring, soon joined by clarinets.[[libretexts-smetana]]",
+    "img": "card-flute",
+    "img_alt": "Colour lithograph of a woman playing the flute, 1888 cigarette card",
+    "real": {
+     "source": "rec-vltava-musopen",
+     "start": 2.0,
+     "end": 18.0,
+     "label": "Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, the springs"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Woodwinds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6",
+    "range_cite": "vsl-oboe",
+    "role": "Holds a soft A above middle C through the major half.",
+    "more": "A double reed.[[vsl-oboe]]",
+    "img": "card-oboe",
+    "img_alt": "Colour lithograph of a woman playing the oboe, 1888 cigarette card"
+   },
+   {
+    "id": "coranglais",
+    "name": "Cor anglais (English horn)",
+    "family": "woodwind",
+    "gm_program": 69,
+    "group": "Woodwinds",
+    "range": [
+     52,
+     81
+    ],
+    "range_text": "E3 to A5 (sounding)",
+    "range_cite": "vsl-english-horn",
+    "written": "Sounds a fifth lower than written",
+    "role": "Plays the tune of the minor half (bars 1-8) over the habanera bass.",
+    "more": "Neither English nor a horn: a larger, lower oboe with a bulb-shaped bell, sounding a fifth below its written notes. Early in the nineteenth century the Paris oboist Gustave Vogt inspired Rossini and Berlioz to write parts for it.[[vsl-english-horn]] Tchaikovsky gave the love theme of his Romeo and Juliet to the cor anglais.[[bso-romeo,timbre-romeo]] No recording of it in this chapter is confirmed yet, so there is no real excerpt.",
+    "img": "on-cor-anglais",
+    "img_alt": "A long dark wooden instrument with silver keys, angled near the top at a metal joint and a round bulb-shaped bell"
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Woodwinds",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "D3 to B♭6",
+    "range_cite": "vsl-clarinet",
+    "role": "Holds soft middle notes under the cor anglais in the minor half.",
+    "more": "A single reed on a cylindrical tube.[[vsl-clarinet]]",
+    "img": "card-clarinet",
+    "img_alt": "Colour lithograph of a woman playing the clarinet, 1888 cigarette card"
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Woodwinds",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5",
+    "range_cite": "vsl-bassoon",
+    "role": "Doubles the bass an octave higher on the downbeats of the major half.",
+    "more": "The bass of the woodwinds, a double reed.[[vsl-bassoon]]",
+    "img": "card-bassoon",
+    "img_alt": "Colour lithograph of a woman playing the bassoon, 1888 cigarette card"
+   },
+   {
+    "id": "horn",
+    "name": "Horn (valved)",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Brass",
+    "range": [
+     35,
+     77
+    ],
+    "range_text": "B1 to F5 (sounding, horn in F)",
+    "range_cite": "vsl-horn",
+    "written": "Horn in F: written a fifth higher than it sounds",
+    "role": "Plays a line in the major half with a C sharp in it, a note outside the series a valveless horn in D plays cleanly.",
+    "more": "Valves, patented by Heinrich Stölzel and Friedrich Blühmel in 1818, let the horn play every half step; at first orchestras mixed valve horns with natural horns.[[vsl-horn]] Chapter 5's horns had no valves. Wagner also had a new instrument built for the Ring, the Wagner tuba, played by horn players.[[rc-ring]]",
+    "img": "on-vienna-horn",
+    "img_alt": "A coiled brass horn with a wide bell and a cluster of three valves with extra loops of tubing",
+    "real": {
+     "source": "rec-vltava-musopen",
+     "start": 166.0,
+     "end": 182.0,
+     "label": "Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, the hunt"
+    }
+   },
+   {
+    "id": "trumpet",
+    "name": "Trumpet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Brass",
+    "range": [
+     54,
+     84
+    ],
+    "range_text": "F♯3 to C6 (trumpet in C)",
+    "range_cite": "vsl-trumpet",
+    "role": "A call of three notes into the last bar.",
+    "more": "The brightest brass voice; with valves it plays every half step in its range.[[vsl-trumpet]]",
+    "img": "htl-valve-trumpet",
+    "img_alt": "A silver-plated valve trumpet with three piston valves and a set of loose crooks"
+   },
+   {
+    "id": "trombone",
+    "name": "Trombone",
+    "family": "brass",
+    "gm_program": 57,
+    "group": "Brass",
+    "range": [
+     40,
+     77
+    ],
+    "range_text": "About E2 to F5 (tenor trombone)",
+    "range_cite": "vsl-trombone",
+    "role": "Holds the chords, root and fifth, on each downbeat of the major half.",
+    "more": "A slide instead of valves lets it glide between notes.[[vsl-trombone]]",
+    "img": "card-trombone",
+    "img_alt": "Colour lithograph of a woman playing a trombone, 1888 cigarette card"
+   },
+   {
+    "id": "tuba",
+    "name": "Tuba",
+    "family": "brass",
+    "gm_program": 58,
+    "group": "Brass",
+    "range": [
+     26,
+     67
+    ],
+    "range_text": "About D1 to G4",
+    "range_cite": "vsl-tuba",
+    "role": "Enters in bar 5 and holds the root of each chord on the downbeat, to the end.",
+    "more": "The bass of the brass, patented in 1835.[[vsl-tuba]] Its lowest notes are best on headphones. The excerpt is the start of \"Bydło\" from Pictures at an Exhibition: Mussorgsky, 1874, for piano; orchestrated by Ravel in 1922. The solo is high in the tuba's range, and giving it to the tuba was Ravel's choice: Mussorgsky wrote the piece for piano.[[bso-pictures]]",
+    "img": "card-tuba",
+    "img_alt": "Colour lithograph of a woman playing a tuba, 1888 cigarette card",
+    "real": {
+     "source": "rec-bydlo-mandeal",
+     "start": 708.0,
+     "end": 724.0,
+     "label": "Romanian Youth Orchestra, Cristian Mandeal, 2011: \"Bydło\" (Mussorgsky, 1874, for piano; orchestrated by Ravel in 1922)"
+    }
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Percussion and harp",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "C2 to C♯4 (a set)",
+    "range_cite": "vsl-timpani",
+    "role": "Tuned to D and A: two strokes, a roll on A, and the last D.",
+    "more": "Kettledrums tuned to definite pitches.[[vsl-timpani]]",
+    "img": "card-kettledrum",
+    "img_alt": "Colour lithograph of a kettledrum player, 1888 cigarette card"
+   },
+   {
+    "id": "harp",
+    "name": "Harp",
+    "family": "plucked",
+    "gm_program": 46,
+    "group": "Percussion and harp",
+    "range": [
+     23,
+     102
+    ],
+    "range_text": "About C♭1 to G♭7",
+    "range_cite": "wiki-pedal-harp",
+    "role": "Plucks each chord upward, low to high, on the second beat of every bar.",
+    "more": "The concert harp's pedals turn small discs that pinch the strings to raise their pitch; Sébastien Érard first patented this double-action system in 1801 and 1802, and perfected it in 1810.[[wiki-pedal-harp,wiki-erard]] The excerpt is a fantasy on Vltava's themes for harp alone.",
+    "real": {
+     "source": "rec-vltava-harp-roncea",
+     "start": 10.0,
+     "end": 26.0,
+     "label": "Ion Ivan Roncea, harp, 2013: fantasy on themes from Smetana's Vltava"
+    }
+   },
+   {
+    "id": "tenor",
+    "name": "Tenor",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "Voices",
+    "range": [
+     46,
+     72
+    ],
+    "range_text": "About B♭2 to C5 in opera",
+    "range_cite": "wiki-tenor",
+    "role": "Sings a four-bar phrase in the major half (bars 9-12), ending on E.",
+    "more": "The highest usual men's voice.[[wiki-tenor]] In the excerpt George Vîrban sings Alfredo's verse of Verdi's Brindisi (scene 1).",
+    "real": {
+     "source": "rec-brindisi-alexe",
+     "start": 20.0,
+     "end": 36.0,
+     "label": "George Vîrban, tenor, 2014: Verdi, La traviata, Brindisi"
+    }
+   },
+   {
+    "id": "soprano",
+    "name": "Soprano",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "Voices",
+    "range": [
+     60,
+     84
+    ],
+    "range_text": "About C4 to C6 in opera",
+    "range_cite": "wiki-soprano",
+    "role": "Sings the tenor's phrase an octave higher (bars 13-16) and closes it on D.",
+    "more": "The highest singing voice.[[wiki-soprano]] In the excerpt Diana Alexe sings Violetta's verse, the same tune as the tenor's an octave higher (scene 1).",
+    "real": {
+     "source": "rec-brindisi-alexe",
+     "start": 68.0,
+     "end": 84.0,
+     "label": "Diana Alexe, soprano, 2014: Verdi, La traviata, Brindisi"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full orchestra and voices",
+    "parts": [
+     "violin",
+     "viola",
+     "cello",
+     "bass",
+     "flute",
+     "oboe",
+     "coranglais",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "trumpet",
+     "trombone",
+     "tuba",
+     "timpani",
+     "harp",
+     "tenor",
+     "soprano"
+    ]
+   },
+   {
+    "label": "The habanera bass",
+    "parts": [
+     "cello",
+     "bass",
+     "harp"
+    ]
+   },
+   {
+    "label": "Strings",
+    "parts": [
+     "violin",
+     "viola",
+     "cello",
+     "bass"
+    ]
+   },
+   {
+    "label": "Woodwinds, with the cor anglais",
+    "parts": [
+     "flute",
+     "oboe",
+     "coranglais",
+     "clarinet",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "Brass, with valved horn and tuba",
+    "parts": [
+     "horn",
+     "trumpet",
+     "trombone",
+     "tuba"
+    ]
+   },
+   {
+    "label": "Two voices, an octave apart",
+    "parts": [
+     "tenor",
+     "soprano",
+     "harp",
+     "cello"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1853,
+   "title": "La traviata",
+   "text": "Verdi's opera is first performed at La Fenice in Venice on 6 March.[[lafenice-traviata]]"
+  },
+  {
+   "year": 1865,
+   "title": "Tristan und Isolde",
+   "text": "Wagner's opera is first performed in Munich on 10 June, conducted by Hans von Bülow; its opening chord becomes known as the Tristan chord.[[wiener-tristan,cm-tristan]]"
+  },
+  {
+   "year": 1871,
+   "title": "Aida in Cairo",
+   "text": "Verdi's Aida is first performed at the opera house in Cairo on 24 December.[[roh-aida]]"
+  },
+  {
+   "year": 1874,
+   "title": "A river in music",
+   "text": "Smetana, by now completely deaf, writes Vltava, the second of the six symphonic poems of Má vlast.[[imslp-vltava,bso-moldau,nm-mavlast]]"
+  },
+  {
+   "year": 1875,
+   "title": "Carmen",
+   "text": "Bizet's Carmen opens at the Opéra-Comique in Paris on 3 March, with its Habanera; Bizet dies on 3 June.[[oc-carmen]]"
+  },
+  {
+   "year": 1876,
+   "title": "Bayreuth and the Ring",
+   "text": "The first Bayreuth Festival opens on 13 August with the first complete performances of Wagner's Ring cycle, its orchestra hidden in a pit under the stage.[[bayreuth-history,rc-ring,bayreuth-pit]]"
+  },
+  {
+   "year": 1877,
+   "title": "Sound written down",
+   "text": "In New Jersey Thomas Edison's tinfoil phonograph records and plays back \"Mary Had a Little Lamb\" on 6 December; chapter 11's records grow from it.[[asme-phonograph,nps-edison]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The Tristan chord, note by note",
+   "block": "deeper-tristan"
+  },
+  {
+   "title": "The habanera rhythm, counted",
+   "block": "deeper-habanera"
+  },
+  {
+   "title": "A map of Vltava",
+   "block": "deeper-vltava"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "La traviata (complete)",
+   "who": "Giuseppe Verdi",
+   "year": "1853",
+   "note": "The whole opera: after the Brindisi, Violetta's great scene ends Act 1.",
+   "hear": "brindisi 124.5-139.0",
+   "hear_label": "the Brindisi's turns"
+  },
+  {
+   "work": "Aida",
+   "who": "Giuseppe Verdi",
+   "year": "1871",
+   "note": "First performed at the Cairo opera house on 24 December 1871: Verdi's grandest stage."
+  },
+  {
+   "work": "Tristan und Isolde (Prelude and Liebestod)",
+   "who": "Richard Wagner",
+   "year": "1865",
+   "note": "The whole prelude, then Isolde's last scene, where the music finally comes to rest.",
+   "hear": "tristan 4.8-19.8",
+   "hear_label": "the opening"
+  },
+  {
+   "work": "The Ring of the Nibelung",
+   "who": "Richard Wagner",
+   "year": "1876",
+   "note": "Four evenings built from themes tied to characters and things: the leitmotif at full length."
+  },
+  {
+   "work": "Carmen (complete)",
+   "who": "Georges Bizet",
+   "year": "1875",
+   "note": "Hear the Habanera in its place in Act 1, then the rest of the opera.",
+   "hear": "habanera 0.5-7.3",
+   "hear_label": "the habanera bass"
+  },
+  {
+   "work": "Má vlast (complete)",
+   "who": "Bedřich Smetana",
+   "year": "1874–79",
+   "note": "All six symphonic poems; Vltava is the second.",
+   "hear": "vltava 60-74",
+   "hear_label": "the river's tune"
+  },
+  {
+   "work": "Pictures at an Exhibition",
+   "who": "Modest Mussorgsky",
+   "year": "1874",
+   "note": "Written for piano; hear it on the piano first, then in Ravel's orchestration of 1922, and compare who plays each line."
+  },
+  {
+   "work": "Peer Gynt Suite No. 1",
+   "who": "Edvard Grieg",
+   "year": "1874-75 (suite 1888)",
+   "note": "Morning Mood, Åse's Death, Anitra's Dance and the Mountain King.",
+   "hear": "mountain-king 102-114",
+   "hear_label": "the whole orchestra"
+  },
+  {
+   "work": "Slavonic Dances, Op. 46",
+   "who": "Antonín Dvořák",
+   "year": "1878",
+   "note": "Czech dances for the concert hall, first for piano duet, then for orchestra; No. 1 is a furiant."
+  },
+  {
+   "work": "Symphony No. 4, finale",
+   "who": "Johannes Brahms",
+   "year": "1885",
+   "note": "Thirty variations over an eight-bar pattern taken from Bach, like the ground bass of chapter 2, grown into a symphony."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1874",
+   "title": "An exhibition of pictures, an exhibition of impressions",
+   "block": "bridge-1874"
+  },
+  {
+   "kicker": "Bridge · 1877",
+   "title": "A ballet in Moscow, a voice on tinfoil",
+   "block": "bridge-1877"
+  }
+ ],
+ "meanwhile_from": 1850,
+ "meanwhile_to": 1890,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Books and theatre"
+  },
+  {
+   "id": "invention",
+   "label": "Science and invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "traviata",
+   "lane": "music",
+   "year": 1853,
+   "title": "<em>La traviata</em>",
+   "text": "Verdi's opera is first performed at La Fenice in Venice on 6 March.[[lafenice-traviata]]",
+   "img": "mw-traviata",
+   "alt": "Poster for the first performance of Verdi's La traviata, Venice, 1853",
+   "hear": "brindisi 20.2-34.2",
+   "hear_label": "hear its drinking song",
+   "bridge": false
+  },
+  {
+   "id": "darwin",
+   "lane": "literature",
+   "year": 1859,
+   "title": "<em>On the Origin of Species</em>",
+   "text": "Charles Darwin's book is published in London by John Murray; it went on sale to the trade on 22 November.[[darwin-publisher,darwin-origin]]",
+   "img": "mw-darwin",
+   "alt": "Title page of the first edition of Darwin's On the Origin of Species, 1859",
+   "bridge": false
+  },
+  {
+   "id": "tristan",
+   "lane": "music",
+   "year": 1865,
+   "title": "<em>Tristan und Isolde</em>",
+   "text": "Wagner's opera is first performed in Munich on 10 June.[[wiener-tristan]]",
+   "img": "mw-tristan",
+   "alt": "Photograph of the first Tristan and Isolde, the singers Ludwig and Malvina Schnorr von Carolsfeld, Munich, 1865",
+   "hear": "tristan 0.6-15.6",
+   "hear_label": "hear its opening",
+   "bridge": false
+  },
+  {
+   "id": "romeo",
+   "lane": "music",
+   "year": 1869,
+   "title": "<em>Romeo and Juliet</em>",
+   "text": "Tchaikovsky composes his Romeo and Juliet overture in October and November, and revises it in 1870 and 1880.[[bso-romeo,tchaik-romeo]]",
+   "when": "1869–80",
+   "bridge": false
+  },
+  {
+   "id": "aida",
+   "lane": "music",
+   "year": 1871,
+   "title": "<em>Aida</em>",
+   "text": "Verdi's Aida is first performed at the opera house in Cairo on 24 December.[[roh-aida]]",
+   "img": "mw-aida",
+   "alt": "Auguste Mariette's costume sketch for the Cairo premiere of Aida",
+   "bridge": false
+  },
+  {
+   "id": "hartmann",
+   "lane": "painting",
+   "year": 1874,
+   "title": "A memorial exhibition",
+   "text": "In St Petersburg, a memorial exhibition of the paintings and drawings of the architect and artist Viktor Hartmann gives Mussorgsky the idea for Pictures at an Exhibition, for piano.[[bso-pictures,henle-pictures]] Ilya Repin painted Mussorgsky in March 1881.[[commons-repin]]",
+   "img": "on-mussorgsky-repin",
+   "alt": "Portrait of a man with untidy hair and a reddened face, in a grey-green dressing gown with crimson lapels",
+   "bridge": true
+  },
+  {
+   "id": "impression",
+   "lane": "painting",
+   "year": 1874,
+   "title": "<em>Impression, Sunrise</em>",
+   "text": "From 15 April, Claude Monet's painting of 1872 hangs in the first Impressionist exhibition, in the photographer Nadar's former studio in Paris; a critic's mockery gives the movement its name.[[marmottan-impression,culture-impressionists]]",
+   "img": "mw-monet-impression",
+   "alt": "An orange sun and its broken reflection on blue-grey water, small dark rowing boats, masts and chimneys in mist",
+   "bridge": true
+  },
+  {
+   "id": "vltava",
+   "lane": "music",
+   "year": 1874,
+   "title": "<em>Vltava</em>",
+   "text": "Smetana, by now completely deaf, writes Vltava in less than three weeks.[[imslp-vltava,bso-moldau]]",
+   "img": "on-smetana",
+   "fit": "tall",
+   "alt": "Drawing of a bearded man in round wire spectacles and a jacket with braided loops",
+   "bridge": false
+  },
+  {
+   "id": "carmen",
+   "lane": "music",
+   "year": 1875,
+   "title": "<em>Carmen</em>",
+   "text": "Bizet's Carmen opens at the Opéra-Comique on 3 March. Bizet dies on 3 June.[[oc-carmen]]",
+   "img": "mw-carmen",
+   "alt": "Célestine Galli-Marié, who created the role of Carmen, in costume",
+   "hear": "habanera 6.0-18.0",
+   "hear_label": "hear the Habanera",
+   "bridge": false
+  },
+  {
+   "id": "peergynt",
+   "lane": "literature",
+   "year": 1876,
+   "title": "<em>Peer Gynt</em> on stage",
+   "text": "Ibsen's play is first performed at the Christiania Theater on 24 February, with Grieg's music.[[uio-peergynt,sceneweb-peergynt]]",
+   "img": "mw-peergynt",
+   "alt": "Actors in the first performance of Peer Gynt at the Christiania Theatre, 1876",
+   "bridge": false
+  },
+  {
+   "id": "bayreuth",
+   "lane": "music",
+   "year": 1876,
+   "title": "Bayreuth",
+   "text": "The first Bayreuth Festival opens on 13 August with Wagner's Ring.[[bayreuth-history,rc-ring]]",
+   "img": "mw-bayreuth",
+   "alt": "A performance of Das Rheingold at Bayreuth, 1876",
+   "bridge": false
+  },
+  {
+   "id": "swanlake",
+   "lane": "music",
+   "year": 1877,
+   "title": "<em>Swan Lake</em>",
+   "text": "Tchaikovsky's ballet is first performed at the Bolshoi Theatre in Moscow on 20 February (4 March in the Western calendar).[[tchaik-swanlake]]",
+   "bridge": true
+  },
+  {
+   "id": "phonograph",
+   "lane": "invention",
+   "year": 1877,
+   "title": "The phonograph",
+   "text": "On 6 December Thomas Edison records \"Mary Had a Little Lamb\" on a tinfoil cylinder and plays it back.[[asme-phonograph,nps-edison]] He was photographed beside the machine in about 1878.[[commons-edison]]",
+   "img": "htl-edison-phonograph",
+   "alt": "Thomas Edison seated beside his early tinfoil phonograph",
+   "bridge": true
+  },
+  {
+   "id": "patent",
+   "lane": "invention",
+   "year": 1878,
+   "title": "A patent for sound",
+   "text": "Edison's US patent 200,521 for the phonograph is granted on 19 February.[[patent-phonograph]]",
+   "bridge": false
+  },
+  {
+   "id": "slavonic",
+   "lane": "music",
+   "year": 1878,
+   "title": "Slavonic Dances",
+   "text": "At the publisher Simrock's request, after the success of Brahms's Hungarian Dances, Dvořák writes his first set of Slavonic Dances, for piano duet and then for orchestra.[[dvorak-slavonic,dvorak-slavonic-piano]]",
+   "bridge": false
+  },
+  {
+   "id": "steppes",
+   "lane": "music",
+   "year": 1880,
+   "title": "<em>In the Steppes of Central Asia</em>",
+   "text": "Alexander Borodin writes a short orchestral picture for a series of tableaux vivants.[[hb-steppes]]",
+   "img": "mw-steppes",
+   "alt": "Ilya Repin's portrait of Alexander Borodin",
+   "bridge": false
+  },
+  {
+   "id": "wagner-death",
+   "lane": "music",
+   "year": 1883,
+   "title": "Wagner dies",
+   "text": "Richard Wagner dies on 13 February.[[bso-wagner]]",
+   "bridge": false
+  },
+  {
+   "id": "brahms4",
+   "lane": "music",
+   "year": 1885,
+   "title": "Brahms's Fourth",
+   "text": "Brahms's Symphony No. 4 is first performed in Meiningen on 25 October; its finale is thirty variations on a theme from Bach.[[bso-brahms4,cleveland-brahms4]]",
+   "img": "on-brahms-1889",
+   "alt": "Photograph of an old man with a long white beard over a large soft bow tie",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Soprano",
+   "html": "The highest singing voice, from about middle C up to the C two octaves above, or higher, in opera.[[wiki-soprano]]"
+  },
+  {
+   "term": "Tenor",
+   "html": "The highest usual men's singing voice; in opera from about the second B-flat below middle C to the C above it.[[wiki-tenor]]"
+  },
+  {
+   "term": "Mezzo-soprano",
+   "html": "Italian for \"half soprano\": the women's voice between soprano and contralto, from about the A below middle C to the A two octaves above.[[wiki-mezzo]]"
+  },
+  {
+   "term": "Chromatic harmony",
+   "html": "Harmony that uses chords with notes from outside the key, often reached by half steps; in Wagner it keeps the music leaning onward."
+  },
+  {
+   "term": "Leitmotif",
+   "html": "A short musical theme tied to a character, place or idea, which comes back when that character, place or idea returns."
+  },
+  {
+   "term": "Habanera",
+   "html": "A Cuban dance and song in a slow two, named after Havana, over a bass rhythm of a long note, a short one and two even notes.[[cod-habanera,wiki-habanera]]"
+  },
+  {
+   "term": "Symphonic poem",
+   "html": "A piece for orchestra, usually in one continuous movement, that tells or paints something outside music: a poem, a story, a landscape.[[columbia-symphonic-poem,wiki-symphonic-poem]]"
+  },
+  {
+   "term": "Polka",
+   "html": "A dance in a quick two that began in Bohemia in the nineteenth century, and the music for it.[[cod-polka,wiki-polka]]"
+  },
+  {
+   "term": "Orchestration",
+   "html": "Choosing which instruments of the orchestra play which notes, and how: the colouring of music for orchestra."
+  },
+  {
+   "term": "Motif",
+   "html": "A short, recognisable group of notes, a rhythm and a shape, that a composer repeats and changes to build a longer piece.[[lilypond-motive]]"
+  },
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Crescendo",
+   "html": "Italian for \"growing\": a gradual increase in loudness, from soft to loud.[[wiki-dynamics]]"
+  },
+  {
+   "term": "Timbre",
+   "html": "Tone colour: what makes a horn and a trumpet sound different on the same note."
+  },
+  {
+   "term": "Half step",
+   "html": "The smallest step between two notes in this music: from one key of a keyboard to the very next, black or white.[[omt-halfsteps]]"
+  }
+ ],
+ "sources": [
+  {
+   "id": "lafenice-traviata",
+   "text": "Teatro La Fenice, La traviata (first performed 6 March 1853, Teatro La Fenice, Venice).",
+   "url": "https://teatrolafenice.it/en/?p=17022"
+  },
+  {
+   "id": "roh-aida",
+   "text": "Royal Opera House Collections, Aida (first performed 24 December 1871, Opera House, Cairo).",
+   "url": "https://rohcollections.org.uk/work.aspx?work=551"
+  },
+  {
+   "id": "wiener-tristan",
+   "text": "Wiener Symphoniker, \"Tristan and Isolde, music drama in three acts, WWV 90\" (first performed 10 June 1865, Königliches Hof- und Nationaltheater, Munich, conducted by Hans von Bülow).",
+   "url": "https://www.wienersymphoniker.at/en/opus/tristan-and-isolde-music-drama-three-acts-wwv-90"
+  },
+  {
+   "id": "bso-tristan",
+   "text": "Boston Symphony Orchestra, \"Wagner: Prelude and Liebestod from Tristan und Isolde\" (first performance 10 June 1865, Munich, Hans von Bülow; unresolved dissonance and intense chromaticism).",
+   "url": "https://www.bso.org/works/wagner-prelude-and-liebestod-from-tristan-und-isolde"
+  },
+  {
+   "id": "cm-tristan",
+   "text": "classical-music.com, \"The Tristan chord explained\" (F, B, D sharp, G sharp; \"a chord to which there is no obvious closure, least of all in the opening Prelude\"; resolution reached only in the last act, in Isolde's Liebestod).",
+   "url": "https://www.classical-music.com/features/articles/tristan-chord-explained/"
+  },
+  {
+   "id": "bayreuth-history",
+   "text": "Bayreuther Festspiele, History (the first festival opened on 13 August 1876; the orchestra sunk under the stage).",
+   "url": "https://www.bayreuther-festspiele.de/en/about/history/"
+  },
+  {
+   "id": "bayreuth-pit",
+   "text": "Bayreuth Tourismus, \"The Festival Opera House\" (the hidden orchestra pit).",
+   "url": "https://www.bayreuth-tourismus.de/en/the-festival-opera-house/"
+  },
+  {
+   "id": "rc-ring",
+   "text": "Research Catalogue, exposition on the Wagner tuba (the Ring's first complete performances, 13, 14, 16 and 17 August 1876; the Wagner tuba made for the Ring).",
+   "url": "https://researchcatalogue.net/view/2379015/2394410"
+  },
+  {
+   "id": "dwds-leitmotiv",
+   "text": "DWDS (Digitales Wörterbuch der deutschen Sprache), \"Leitmotiv\" (used by F. W. Jähns for Weber, 1871, and by Hans von Wolzogen for Wagner, 1876).",
+   "url": "https://www.dwds.de/wb/Leitmotiv"
+  },
+  {
+   "id": "wiki-leitmotif",
+   "text": "Wikipedia, \"Leitmotif\" (Wagner spoke only of \"so-called\" leitmotifs) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Leitmotif"
+  },
+  {
+   "id": "oc-carmen",
+   "text": "Opéra-Comique, Carmen programme, 2023 (PDF): first performance 3 March 1875; the Habanera after Iradier's \"El Arreglito\" (published 1862); Bizet died 3 June 1875.",
+   "url": "https://www.opera-comique.com/sites/default/files/2023-04/2023_Programme_Carmen_Web.pdf"
+  },
+  {
+   "id": "nm-mavlast",
+   "text": "National Museum (Czech Museum of Music), \"My Country\" (Má vlast, 1874-79).",
+   "url": "http://www.nm.cz/en/czech-museum-of-music/my-country"
+  },
+  {
+   "id": "imslp-vltava",
+   "text": "IMSLP, \"Vltava, JB 1:112/2 (Smetana, Bedřich)\" (composed 20 November-8 December 1874; first performed 4 April 1875, Žofín, Prague).",
+   "url": "https://imslp.org/wiki/Vltava%2C_JB_1:112%2F2_(Smetana%2C_Bed%C5%99ich)"
+  },
+  {
+   "id": "bso-moldau",
+   "text": "Boston Symphony Orchestra, \"Smetana: Vyšehrad and The Moldau from Má vlast\" (the programme: two sources, hunting horns, a village wedding, moonlight and nymphs, St John's Rapids, Vyšehrad; written 20 November-10 December 1874 after he had completely lost his hearing in October; first performed 4 April 1875, Prague; the symphonic poem after Liszt).",
+   "url": "https://www.bso.org/works/smetana-vysehrad-moldau-ma-vlast"
+  },
+  {
+   "id": "hb-moldau",
+   "text": "Hollywood Bowl / LA Phil, \"The Moldau\" (programme note: the peasants' wedding, the nymphs in the silver moonlight, the Rapids of St John).",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/4162/the-moldau"
+  },
+  {
+   "id": "dvorak-slavonic",
+   "text": "Antonín Dvořák (Dvořák Society website), \"Slavonic Dances, series 1\" (Simrock's request after Brahms's Hungarian Dances; Nos. 1 and 8 furiants; orchestral version April-22 August 1878).",
+   "url": "https://www.antonin-dvorak.cz/en/work/slavonic-dances-series-1/"
+  },
+  {
+   "id": "dvorak-slavonic-piano",
+   "text": "Antonín Dvořák (Dvořák Society website), \"Slavonic Dances 1 for piano\" (piano duet version, 18 March-7 May 1878).",
+   "url": "https://www.antonin-dvorak.cz/en/work/slavonic-dances-1-for-piano/"
+  },
+  {
+   "id": "bso-brahms4",
+   "text": "Boston Symphony Orchestra, \"Brahms: Symphony No. 4\" (first performed 25 October 1885, Meiningen; finale, thirty variations on a theme from Bach).",
+   "url": "https://www.bso.org/works/symphony-no-4-brahms"
+  },
+  {
+   "id": "cleveland-brahms4",
+   "text": "The Cleveland Orchestra, \"Brahms: Symphony No. 4\" (the theme from Bach's cantata Nach dir, Herr, verlanget mich; eight bars heard thirty times).",
+   "url": "https://www.clevelandorchestra.com/works/brahms-symphony-no-4"
+  },
+  {
+   "id": "uio-peergynt",
+   "text": "University of Oslo, Centre for Ibsen Studies, \"Peer Gynt\" (first performed 24 February 1876, Christiania Theater).",
+   "url": "https://hf.uio.no/is/english/services/virtual-ibsen-centre/on-ibsen-s-work/pg"
+  },
+  {
+   "id": "sceneweb-peergynt",
+   "text": "Sceneweb, Peer Gynt, Christiania Theater 1876 (music by Grieg at Ibsen's request).",
+   "url": "https://sceneweb.no/en/production/44020/Peer_Gynt"
+  },
+  {
+   "id": "imslp-peergynt",
+   "text": "IMSLP, \"Peer Gynt Suite No. 1, Op. 46 (Grieg, Edvard)\" (Morning Mood, Åse's Death, Anitra's Dance, In the Hall of the Mountain King).",
+   "url": "https://imslp.org/wiki/Peer_Gynt_Suite_No.1,_Op.46_(Grieg,_Edvard)"
+  },
+  {
+   "id": "snl-grieg",
+   "text": "Store norske leksikon, \"Edvard Grieg\" (born 15 June 1843, died 4 September 1907, Bergen).",
+   "url": "https://snl.no/Edvard_Grieg"
+  },
+  {
+   "id": "bso-pictures",
+   "text": "Boston Symphony Orchestra, \"Pictures at an Exhibition\" (the Hartmann memorial exhibition, 1874; Bydło, an ox-drawn wagon; composed for piano; Ravel's orchestration).",
+   "url": "https://www.bso.org/works/pictures-at-an-exhibition"
+  },
+  {
+   "id": "henle-pictures",
+   "text": "G. Henle Verlag, Mussorgsky, Pictures at an Exhibition, preface (PDF): the exhibition of 1874; published 1886 by Bessel.",
+   "url": "https://www.henle.de/media/2b/89/f0/1690886055/0477-1690886055-sync.pdf"
+  },
+  {
+   "id": "tchaik-swanlake",
+   "text": "Tchaikovsky Research, \"Swan Lake\" (first performed 20 February / 4 March 1877, Bolshoi Theatre, Moscow).",
+   "url": "https://en.tchaikovsky-research.net/pages/Swan_Lake"
+  },
+  {
+   "id": "tchaik-romeo",
+   "text": "Tchaikovsky Research, \"Romeo and Juliet\" (1869; revised 1870 and 1880).",
+   "url": "https://en.tchaikovsky-research.net/pages/Romeo_and_Juliet"
+  },
+  {
+   "id": "timbre-romeo",
+   "text": "Timbre and Orchestration Resource (McGill), Tchaikovsky, Romeo and Juliet (the love theme in the English horn and muted violas).",
+   "url": "https://timbreandorchestration.org/learn-about-orchestration/scores-and-recordings/tchaikovsky/romeo-and-juliet"
+  },
+  {
+   "id": "bso-romeo",
+   "text": "Boston Symphony Orchestra, \"Romeo and Juliet, Overture-Fantasy after Shakespeare\" (composed October-November 1869; the love theme on the English horn).",
+   "url": "https://www.bso.org/works/romeo-and-juliet-overture-fantasy-after-shakespeare"
+  },
+  {
+   "id": "hb-steppes",
+   "text": "Hollywood Bowl / LA Phil, \"In the Steppes of Central Asia\" (composed 1880 for tableaux vivants) (weak: the page names the wrong tsar).",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/5184/in-the-steppes-of-central-asia"
+  },
+  {
+   "id": "culture-impressionists",
+   "text": "French Ministry of Culture, \"1874, first exhibition\" (15 April-15 May 1874, 35 boulevard des Capucines, Nadar's former studio; \"impressionniste\" coined in mockery).",
+   "url": "https://www.culture.gouv.fr/fr/Thematiques/Musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-huit-expositions-impressionnistes-1874-1886/1874-Premiere-exposition"
+  },
+  {
+   "id": "marmottan-impression",
+   "text": "Musée Marmottan Monet, Impression, soleil levant, 1872, inv. 4014 (shown at Nadar's in 1874).",
+   "url": "https://marmottan.fr/en/notice/4014"
+  },
+  {
+   "id": "darwin-publisher",
+   "text": "Darwin Correspondence Project, \"Charles Darwin and his publisher\" (Origin published by John Murray; sold to the trade on 22 November 1859).",
+   "url": "https://darwinproject.ac.uk/charles-darwin-and-his-publisher"
+  },
+  {
+   "id": "darwin-origin",
+   "text": "Darwin Correspondence Project, \"Origin\" (the trade sale of 22 November 1859; 1,250 copies printed).",
+   "url": "https://darwinproject.ac.uk/letters/darwins-works-letters/origin"
+  },
+  {
+   "id": "nps-edison",
+   "text": "National Park Service, Thomas Edison National Historical Park, \"The Origins of Sound Recording: Thomas Edison\" (the tinfoil phonograph sketched in late November 1877).",
+   "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+  },
+  {
+   "id": "asme-phonograph",
+   "text": "ASME, Landmark 68, Edison Experimental Recording Phonograph (6 December 1877, \"Mary Had a Little Lamb\" on tinfoil).",
+   "url": "https://www.asme.org/about-asme/engineering-history/landmarks/68-Edison-Experimental-Recording-Phonograph"
+  },
+  {
+   "id": "patent-phonograph",
+   "text": "US patent 200,521, T. A. Edison, \"Improvement in phonograph or speaking machines\" (filed 24 December 1877, granted 19 February 1878).",
+   "url": "https://patents.google.com/patent/US200521A/en"
+  },
+  {
+   "id": "bso-wagner",
+   "text": "Boston Symphony Orchestra, profile, Richard Wagner (22 May 1813-13 February 1883).",
+   "url": "https://www.bso.org/profiles/richard-wagner"
+  },
+  {
+   "id": "bso-verdi",
+   "text": "Boston Symphony Orchestra, profile, Giuseppe Verdi (10 October 1813-27 January 1901).",
+   "url": "https://www.bso.org/profiles/giuseppe-verdi"
+  },
+  {
+   "id": "operaphila-brindisi",
+   "text": "Opera Philadelphia, \"La traviata: the Brindisi chorus\" (Act 1: Alfredo, then Violetta, then chorus and soloists together).",
+   "url": "https://operaphila.org/community/dress-rehearsal-program/la-traviata/the-brindisi-chorus"
+  },
+  {
+   "id": "vsl-english-horn",
+   "text": "Vienna Symphonic Library Academy, \"English horn\" (range E3-A5 (B5); sounds a fifth lower than written; Gustave Vogt, Rossini and Berlioz).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/english-horn"
+  },
+  {
+   "id": "vsl-horn",
+   "text": "Vienna Symphonic Library Academy, \"Horn in F\" (range B1-F5 sounding; written a fifth higher; Stölzel's valved horn 1814, patent with Blühmel 1818; valve horns at first used with natural horns).",
+   "url": "https://www.vsl.co.at/academy/brass/horn-f"
+  },
+  {
+   "id": "wiki-tenor",
+   "text": "Wikipedia, \"Tenor\" (between countertenor and baritone; in opera about B♭2 to C5) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Tenor"
+  },
+  {
+   "id": "wiki-soprano",
+   "text": "Wikipedia, \"Soprano\" (the highest voice type; about C4 to A5 in choral music, to C6 or higher in opera) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Soprano"
+  },
+  {
+   "id": "wiki-mezzo",
+   "text": "Wikipedia, \"Mezzo-soprano\" (\"half soprano\", between soprano and contralto, A3-A5; Carmen a mezzo-soprano role) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Mezzo-soprano"
+  },
+  {
+   "id": "wiki-pedal-harp",
+   "text": "Wikipedia, \"Pedal harp\" (range C♭1 to G♭7; Érard's double-action patents of 1801 and 1802; discs that pinch the strings) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Pedal_harp"
+  },
+  {
+   "id": "wiki-erard",
+   "text": "Wikipedia, \"Sébastien Érard\" (the double-action harp perfected and patented in the summer of 1810, patent no. 3332) (weak).",
+   "url": "https://en.wikipedia.org/wiki/S%C3%A9bastien_%C3%89rard"
+  },
+  {
+   "id": "cod-habanera",
+   "text": "The Concise Oxford Dictionary of Music, \"habanera\", via Encyclopedia.com (a slow Cuban song and dance, named after Havana, in simple duple time and dotted rhythm).",
+   "url": "https://www.encyclopedia.com/literature-and-arts/performing-arts/music-history/habanera"
+  },
+  {
+   "id": "cod-polka",
+   "text": "The Concise Oxford Dictionary of Music, \"polka\", via Encyclopedia.com (a Bohemian round dance of the early nineteenth century, in quick duple time).",
+   "url": "https://www.encyclopedia.com/literature-and-arts/performing-arts/dance/polka"
+  },
+  {
+   "id": "columbia-symphonic-poem",
+   "text": "The Columbia Encyclopedia, 6th ed., \"symphonic poem\", via Encyclopedia.com (a type of orchestral composition created by Liszt, also called tone poem).",
+   "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/symphonic-poem"
+  },
+  {
+   "id": "wiki-habanera",
+   "text": "Wikipedia, \"Habanera (music)\" (now redirects to \"Contradanza\") (contradanza criolla; 2/4; the habanera rhythm as a bass ostinato; Bizet's habanera from Yradier's \"El Arreglito\") (weak).",
+   "url": "https://en.wikipedia.org/wiki/Habanera_(music)"
+  },
+  {
+   "id": "wiki-polka",
+   "text": "Wikipedia, \"Polka\" (a dance in 2/4 from nineteenth-century Bohemia) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Polka"
+  },
+  {
+   "id": "wiki-symphonic-poem",
+   "text": "Wikipedia, \"Symphonic poem\" (orchestral music, usually in one movement, evoking a poem, story, painting or landscape; Liszt's term \"Symphonische Dichtung\"; Smetana's Má vlast) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Symphonic_poem"
+  },
+  {
+   "id": "libretexts-smetana",
+   "text": "Clark, Heflin, Kluball and Kramer, Understanding Music: Past and Present, \"Music of Bedřich Smetana\" (LibreTexts, CC BY-SA 4.0): flutes, then clarinets, for the springs; horns and trumpets for the hunt; a polka for the wedding; muted strings and harp for the moonlight.",
+   "url": "https://human.libretexts.org/Courses/Sauk_Valley_Community_College/Book%3A_Understanding_Music_-_Past_and_Present_(Clark_et_al.)/06%3A_Nineteenth-Century_Music_and_Romanticism/6.11%3A_Music_of_Bedrich_Smetana"
+  },
+  {
+   "id": "ia-musopen",
+   "text": "Internet Archive, \"MusopenCollectionAsFlac\" (the Musopen Kickstarter recordings, released to the public domain; Public Domain Mark 1.0; Smetana, Vltava; Grieg, Peer Gynt).",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac"
+  },
+  {
+   "id": "lilypond-motive",
+   "text": "LilyPond Music Glossary, \"motive\" (the briefest intelligible and self-contained fragment of a musical theme).",
+   "url": "https://lilypond.org/doc/v2.27/Documentation/music-glossary/motive"
+  },
+  {
+   "id": "wiki-dynamics",
+   "text": "\"Dynamics (music)\", Wikipedia (crescendo: \"increasing\", literally \"growing\").",
+   "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+   "id": "omt-halfsteps",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.5 “Half Steps, Whole Steps, and Accidentals”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range G3-A7).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-viola",
+   "text": "Vienna Symphonic Library Academy, \"Viola\" (range C3 to A6).",
+   "url": "https://www.vsl.co.at/academy/strings/viola"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-double-bass",
+   "text": "Vienna Symphonic Library Academy, \"Double bass\" (four strings tuned E1, A1, D2, G2; the five-string instrument reaches down to B0; range B0 to G4; written an octave higher than it sounds).",
+   "url": "https://www.vsl.co.at/en/academy/strings/double-bass"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-trumpet",
+   "text": "Vienna Symphonic Library Academy, \"Trumpet in C\" (range F♯3-C6).",
+   "url": "https://www.vsl.co.at/academy/brass/trumpet-c"
+  },
+  {
+   "id": "vsl-trombone",
+   "text": "Vienna Symphonic Library Academy, \"Tenor trombone\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/tenor-trombone"
+  },
+  {
+   "id": "vsl-tuba",
+   "text": "Vienna Symphonic Library Academy, \"Bass tuba\" (range D1-G4; patented 1835).",
+   "url": "https://www.vsl.co.at/academy/brass/bass-tuba"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "eu-brindisi",
+   "text": "Europeana, Romanian Radio record: Verdi, La traviata, Brindisi, Diana Alexe, Cosmina Stancu, George Vîrban, conductor Tiberiu Soare, Romanian Athenaeum, 25 October 2014, DVD-FM-1001 (rights: CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_a6e1c7de_b30a_472c_9103_68e5e993705a"
+  },
+  {
+   "id": "eu-tristan",
+   "text": "Europeana, Romanian Radio record: Wagner, Tristan und Isolde, Prelude and Liebestod, Romanian Youth Orchestra, conductor Cristian Mandeal, Casino Sinaia, 19 August 2010, DVD-FM-110 (rights: CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_f734134d_fa3b_42e5_b378_cba78d1fe7ec"
+  },
+  {
+   "id": "eu-habanera",
+   "text": "Europeana, Romanian Radio record: Bizet, Carmen, Habanera, Ruxandra Donose, Romanian National Radio Orchestra, conductor Tiberiu Soare, Studio T4, 14-18 April 2014, DVD-FM-896 (rights: CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_7681a9ee_fa3c_4e80_92f1_bb642d381497"
+  },
+  {
+   "id": "mutopia-1888",
+   "text": "Mutopia Project, \"In the Hall of the Mountain King\" (Grieg), no. 1888: a piano version, The University Society 1918; public domain.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888"
+  },
+  {
+   "id": "commons-bayreuth-plan",
+   "text": "Wikimedia Commons, \"Zuschauerraum des Bayreuther Festspielhauses.jpg\" (Carl Runkwitz, design drawing, 1876; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Zuschauerraum_des_Bayreuther_Festspielhauses.jpg"
+  },
+  {
+   "id": "commons-repin",
+   "text": "Wikimedia Commons, Ilya Repin, Portrait of the composer M. P. Mussorgsky, 1881 (Tretyakov Gallery; Google Art Project; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "commons-edison",
+   "text": "Wikimedia Commons, \"Edison and phonograph edit2.jpg\" (Levin C. Handy, Brady-Handy Collection, Library of Congress, about 1878; public domain; chapter 0's image).",
+   "url": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg"
+  }
+ ]
+}

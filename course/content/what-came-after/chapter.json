@@ -1,0 +1,2448 @@
+{
+ "id": "what-came-after",
+ "number": 13,
+ "page": {
+  "outcomes": ["hear pairs of quick notes swing long-short instead of even", "count the clave's strokes, grouped three, three, two", "hear short patterns repeat and change only slowly"],
+  "title": "What came <em>after</em>",
+  "span": [
+   1925,
+   2000
+  ],
+  "kicker": "After 1925",
+  "description": "A listening course chapter: what grew from ragtime, the blues, the habanera and the concert hall after 1925 (swing, bebop, Latin American dance music, gospel, rock and roll, soul, funk, hip hop, minimalism, film and electronic music), with links to legitimate listening.",
+  "promise": "Hear the ingredients of the later styles (swing, the clave, call and response, the twelve-bar blues, the break) in records you already know, and read what the music after 1925 made of them.",
+  "hero": {
+   "img": "gottlieb-52nd-street",
+   "alt": "52nd Street, New York, at night in 1948: neon signs for Jimmy Ryan's, the Onyx, the Famous Door and the Three Deuces above a wet street lined with parked cars",
+   "caption": "52nd Street, New York, about May 1948: Jimmy Ryan's, the Onyx, the Famous Door and the Three Deuces, with Erroll Garner, J. C. Heard and Oscar Pettiford on its marquee. Photograph by William P. Gottlieb, Library of Congress (public domain).[[commons-52nd]] Look at the neon club names on both sides of the wet street, and at the marquee on the right with three players' names under the Three Deuces sign."
+  },
+  "stats": [
+   [
+    8,
+    "scenes"
+   ],
+   [
+    75,
+    "years"
+   ],
+   [
+    6,
+    "turning points"
+   ],
+   [
+    25,
+    "moments in the arts"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1927,
+    "label": "sound film",
+    "pos": 2.7
+   },
+   {
+    "year": 1935,
+    "label": "the swing era",
+    "pos": 13.3
+   },
+   {
+    "year": 1945,
+    "label": "bebop on record",
+    "pos": 26.7
+   },
+   {
+    "year": 1948,
+    "label": "the LP",
+    "pos": 30.7
+   },
+   {
+    "year": 1954,
+    "label": "rock and roll",
+    "pos": 38.7
+   },
+   {
+    "year": 1958,
+    "label": "bossa nova",
+    "pos": 44.0
+   },
+   {
+    "year": 1959,
+    "label": "Kind of Blue",
+    "pos": 45.3
+   },
+   {
+    "year": 1964,
+    "label": "In C",
+    "pos": 52.0
+   },
+   {
+    "year": 1967,
+    "label": "\"Respect\"",
+    "pos": 56.0
+   },
+   {
+    "year": 1973,
+    "label": "Kool Herc's party",
+    "pos": 64.0
+   },
+   {
+    "year": 1979,
+    "label": "hip hop on record",
+    "pos": 72.0
+   },
+   {
+    "year": 1982,
+    "label": "the compact disc",
+    "pos": 76.0
+   },
+   {
+    "year": 1991,
+    "label": "the World Wide Web",
+    "pos": 88.0
+   }
+  ],
+  "story_heading": "Eight scenes, seventy-five years",
+  "ideas_heading": "A lilt and a clave",
+  "ideas_intro": "Two short demos written for this course, each the same music played twice with one thing changed: the swing of scene 1 and the clave of scene 3.",
+  "meanwhile_heading": "The same years, elsewhere",
+  "works_heading": "What to hear next, and where",
+  "cover_hear": "ch:blues-and-jazz-age/st-louis 4.34-18.46",
+  "cover_hear_label": "Play the blues of 1925 this chapter starts from"
+ },
+ "tracks": [],
+ "demos": [
+  {
+   "id": "swing",
+   "title": "Straight and swung",
+   "block": "idea-swing",
+   "pair": [
+    {
+     "name": "straight8",
+     "label": "Straight eighths",
+     "tempo": 126,
+     "beats": 17,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.475,
+       67,
+       88
+      ],
+      [
+       0.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       1,
+       0.475,
+       72,
+       88
+      ],
+      [
+       1.5,
+       0.475,
+       74,
+       72
+      ],
+      [
+       2,
+       0.475,
+       72,
+       88
+      ],
+      [
+       2.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       3,
+       0.95,
+       72,
+       88
+      ],
+      [
+       4,
+       0.475,
+       67,
+       88
+      ],
+      [
+       4.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       5,
+       0.475,
+       72,
+       88
+      ],
+      [
+       5.5,
+       0.475,
+       74,
+       72
+      ],
+      [
+       6,
+       0.475,
+       72,
+       88
+      ],
+      [
+       6.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       7,
+       0.95,
+       72,
+       88
+      ],
+      [
+       8,
+       0.475,
+       67,
+       88
+      ],
+      [
+       8.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       9,
+       0.475,
+       72,
+       88
+      ],
+      [
+       9.5,
+       0.475,
+       74,
+       72
+      ],
+      [
+       10,
+       0.475,
+       72,
+       88
+      ],
+      [
+       10.5,
+       0.475,
+       69,
+       72
+      ],
+      [
+       11,
+       0.95,
+       72,
+       88
+      ],
+      [
+       12,
+       0.475,
+       74,
+       88
+      ],
+      [
+       12.5,
+       0.475,
+       72,
+       72
+      ],
+      [
+       13,
+       0.475,
+       69,
+       88
+      ],
+      [
+       13.5,
+       0.475,
+       67,
+       72
+      ],
+      [
+       14,
+       1.9,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.9,
+       36,
+       76
+      ],
+      [
+       1,
+       0.9,
+       40,
+       76
+      ],
+      [
+       1,
+       0.3,
+       52,
+       54
+      ],
+      [
+       1,
+       0.3,
+       55,
+       54
+      ],
+      [
+       1,
+       0.3,
+       58,
+       54
+      ],
+      [
+       2,
+       0.9,
+       43,
+       76
+      ],
+      [
+       3,
+       0.9,
+       45,
+       76
+      ],
+      [
+       3,
+       0.3,
+       52,
+       54
+      ],
+      [
+       3,
+       0.3,
+       55,
+       54
+      ],
+      [
+       3,
+       0.3,
+       58,
+       54
+      ],
+      [
+       4,
+       0.9,
+       46,
+       76
+      ],
+      [
+       5,
+       0.9,
+       45,
+       76
+      ],
+      [
+       5,
+       0.3,
+       52,
+       54
+      ],
+      [
+       5,
+       0.3,
+       55,
+       54
+      ],
+      [
+       5,
+       0.3,
+       58,
+       54
+      ],
+      [
+       6,
+       0.9,
+       43,
+       76
+      ],
+      [
+       7,
+       0.9,
+       40,
+       76
+      ],
+      [
+       7,
+       0.3,
+       52,
+       54
+      ],
+      [
+       7,
+       0.3,
+       55,
+       54
+      ],
+      [
+       7,
+       0.3,
+       58,
+       54
+      ],
+      [
+       8,
+       0.9,
+       36,
+       76
+      ],
+      [
+       9,
+       0.9,
+       40,
+       76
+      ],
+      [
+       9,
+       0.3,
+       52,
+       54
+      ],
+      [
+       9,
+       0.3,
+       55,
+       54
+      ],
+      [
+       9,
+       0.3,
+       58,
+       54
+      ],
+      [
+       10,
+       0.9,
+       43,
+       76
+      ],
+      [
+       11,
+       0.9,
+       45,
+       76
+      ],
+      [
+       11,
+       0.3,
+       52,
+       54
+      ],
+      [
+       11,
+       0.3,
+       55,
+       54
+      ],
+      [
+       11,
+       0.3,
+       58,
+       54
+      ],
+      [
+       12,
+       0.9,
+       43,
+       76
+      ],
+      [
+       13,
+       0.9,
+       41,
+       76
+      ],
+      [
+       13,
+       0.3,
+       52,
+       54
+      ],
+      [
+       13,
+       0.3,
+       55,
+       54
+      ],
+      [
+       13,
+       0.3,
+       58,
+       54
+      ],
+      [
+       14,
+       0.9,
+       40,
+       76
+      ],
+      [
+       15,
+       0.9,
+       38,
+       76
+      ],
+      [
+       15,
+       0.3,
+       52,
+       54
+      ],
+      [
+       15,
+       0.3,
+       55,
+       54
+      ],
+      [
+       15,
+       0.3,
+       58,
+       54
+      ],
+      [
+       16,
+       1,
+       36,
+       76
+      ],
+      [
+       16,
+       1,
+       48,
+       60
+      ],
+      [
+       16,
+       1,
+       52,
+       60
+      ],
+      [
+       16,
+       1,
+       55,
+       60
+      ],
+      [
+       16,
+       1,
+       58,
+       60
+      ]
+     ]
+    },
+    {
+     "name": "swung8",
+     "label": "Swung eighths",
+     "tempo": 126,
+     "beats": 17,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.6333,
+       67,
+       88
+      ],
+      [
+       0.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       1,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       1.6667,
+       0.3167,
+       74,
+       72
+      ],
+      [
+       2,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       2.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       3,
+       0.95,
+       72,
+       88
+      ],
+      [
+       4,
+       0.6333,
+       67,
+       88
+      ],
+      [
+       4.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       5,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       5.6667,
+       0.3167,
+       74,
+       72
+      ],
+      [
+       6,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       6.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       7,
+       0.95,
+       72,
+       88
+      ],
+      [
+       8,
+       0.6333,
+       67,
+       88
+      ],
+      [
+       8.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       9,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       9.6667,
+       0.3167,
+       74,
+       72
+      ],
+      [
+       10,
+       0.6333,
+       72,
+       88
+      ],
+      [
+       10.6667,
+       0.3167,
+       69,
+       72
+      ],
+      [
+       11,
+       0.95,
+       72,
+       88
+      ],
+      [
+       12,
+       0.6333,
+       74,
+       88
+      ],
+      [
+       12.6667,
+       0.3167,
+       72,
+       72
+      ],
+      [
+       13,
+       0.6333,
+       69,
+       88
+      ],
+      [
+       13.6667,
+       0.3167,
+       67,
+       72
+      ],
+      [
+       14,
+       1.9,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.9,
+       36,
+       76
+      ],
+      [
+       1,
+       0.9,
+       40,
+       76
+      ],
+      [
+       1,
+       0.3,
+       52,
+       54
+      ],
+      [
+       1,
+       0.3,
+       55,
+       54
+      ],
+      [
+       1,
+       0.3,
+       58,
+       54
+      ],
+      [
+       2,
+       0.9,
+       43,
+       76
+      ],
+      [
+       3,
+       0.9,
+       45,
+       76
+      ],
+      [
+       3,
+       0.3,
+       52,
+       54
+      ],
+      [
+       3,
+       0.3,
+       55,
+       54
+      ],
+      [
+       3,
+       0.3,
+       58,
+       54
+      ],
+      [
+       4,
+       0.9,
+       46,
+       76
+      ],
+      [
+       5,
+       0.9,
+       45,
+       76
+      ],
+      [
+       5,
+       0.3,
+       52,
+       54
+      ],
+      [
+       5,
+       0.3,
+       55,
+       54
+      ],
+      [
+       5,
+       0.3,
+       58,
+       54
+      ],
+      [
+       6,
+       0.9,
+       43,
+       76
+      ],
+      [
+       7,
+       0.9,
+       40,
+       76
+      ],
+      [
+       7,
+       0.3,
+       52,
+       54
+      ],
+      [
+       7,
+       0.3,
+       55,
+       54
+      ],
+      [
+       7,
+       0.3,
+       58,
+       54
+      ],
+      [
+       8,
+       0.9,
+       36,
+       76
+      ],
+      [
+       9,
+       0.9,
+       40,
+       76
+      ],
+      [
+       9,
+       0.3,
+       52,
+       54
+      ],
+      [
+       9,
+       0.3,
+       55,
+       54
+      ],
+      [
+       9,
+       0.3,
+       58,
+       54
+      ],
+      [
+       10,
+       0.9,
+       43,
+       76
+      ],
+      [
+       11,
+       0.9,
+       45,
+       76
+      ],
+      [
+       11,
+       0.3,
+       52,
+       54
+      ],
+      [
+       11,
+       0.3,
+       55,
+       54
+      ],
+      [
+       11,
+       0.3,
+       58,
+       54
+      ],
+      [
+       12,
+       0.9,
+       43,
+       76
+      ],
+      [
+       13,
+       0.9,
+       41,
+       76
+      ],
+      [
+       13,
+       0.3,
+       52,
+       54
+      ],
+      [
+       13,
+       0.3,
+       55,
+       54
+      ],
+      [
+       13,
+       0.3,
+       58,
+       54
+      ],
+      [
+       14,
+       0.9,
+       40,
+       76
+      ],
+      [
+       15,
+       0.9,
+       38,
+       76
+      ],
+      [
+       15,
+       0.3,
+       52,
+       54
+      ],
+      [
+       15,
+       0.3,
+       55,
+       54
+      ],
+      [
+       15,
+       0.3,
+       58,
+       54
+      ],
+      [
+       16,
+       1,
+       36,
+       76
+      ],
+      [
+       16,
+       1,
+       48,
+       60
+      ],
+      [
+       16,
+       1,
+       52,
+       60
+      ],
+      [
+       16,
+       1,
+       55,
+       60
+      ],
+      [
+       16,
+       1,
+       58,
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clave",
+   "title": "On the beat and the clave",
+   "block": "idea-clave",
+   "pair": [
+    {
+     "name": "onbeat",
+     "label": "Strokes on the beat",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       0.25,
+       75,
+       100
+      ],
+      [
+       1,
+       0.25,
+       75,
+       100
+      ],
+      [
+       2,
+       0.25,
+       75,
+       100
+      ],
+      [
+       5,
+       0.25,
+       75,
+       100
+      ],
+      [
+       6,
+       0.25,
+       75,
+       100
+      ],
+      [
+       8,
+       0.25,
+       75,
+       100
+      ],
+      [
+       9,
+       0.25,
+       75,
+       100
+      ],
+      [
+       10,
+       0.25,
+       75,
+       100
+      ],
+      [
+       13,
+       0.25,
+       75,
+       100
+      ],
+      [
+       14,
+       0.25,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.25,
+       42,
+       56
+      ],
+      [
+       1,
+       0.25,
+       42,
+       56
+      ],
+      [
+       2,
+       0.25,
+       42,
+       56
+      ],
+      [
+       3,
+       0.25,
+       42,
+       56
+      ],
+      [
+       4,
+       0.25,
+       42,
+       56
+      ],
+      [
+       5,
+       0.25,
+       42,
+       56
+      ],
+      [
+       6,
+       0.25,
+       42,
+       56
+      ],
+      [
+       7,
+       0.25,
+       42,
+       56
+      ],
+      [
+       8,
+       0.25,
+       42,
+       56
+      ],
+      [
+       9,
+       0.25,
+       42,
+       56
+      ],
+      [
+       10,
+       0.25,
+       42,
+       56
+      ],
+      [
+       11,
+       0.25,
+       42,
+       56
+      ],
+      [
+       12,
+       0.25,
+       42,
+       56
+      ],
+      [
+       13,
+       0.25,
+       42,
+       56
+      ],
+      [
+       14,
+       0.25,
+       42,
+       56
+      ],
+      [
+       15,
+       0.25,
+       42,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "clave",
+     "label": "The 3-2 clave",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       0.25,
+       75,
+       100
+      ],
+      [
+       1.5,
+       0.25,
+       75,
+       100
+      ],
+      [
+       3,
+       0.25,
+       75,
+       100
+      ],
+      [
+       5,
+       0.25,
+       75,
+       100
+      ],
+      [
+       6,
+       0.25,
+       75,
+       100
+      ],
+      [
+       8,
+       0.25,
+       75,
+       100
+      ],
+      [
+       9.5,
+       0.25,
+       75,
+       100
+      ],
+      [
+       11,
+       0.25,
+       75,
+       100
+      ],
+      [
+       13,
+       0.25,
+       75,
+       100
+      ],
+      [
+       14,
+       0.25,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.25,
+       42,
+       56
+      ],
+      [
+       1,
+       0.25,
+       42,
+       56
+      ],
+      [
+       2,
+       0.25,
+       42,
+       56
+      ],
+      [
+       3,
+       0.25,
+       42,
+       56
+      ],
+      [
+       4,
+       0.25,
+       42,
+       56
+      ],
+      [
+       5,
+       0.25,
+       42,
+       56
+      ],
+      [
+       6,
+       0.25,
+       42,
+       56
+      ],
+      [
+       7,
+       0.25,
+       42,
+       56
+      ],
+      [
+       8,
+       0.25,
+       42,
+       56
+      ],
+      [
+       9,
+       0.25,
+       42,
+       56
+      ],
+      [
+       10,
+       0.25,
+       42,
+       56
+      ],
+      [
+       11,
+       0.25,
+       42,
+       56
+      ],
+      [
+       12,
+       0.25,
+       42,
+       56
+      ],
+      [
+       13,
+       0.25,
+       42,
+       56
+      ],
+      [
+       14,
+       0.25,
+       42,
+       56
+      ],
+      [
+       15,
+       0.25,
+       42,
+       56
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "turning_points": [
+  {
+   "year": 1927,
+   "title": "Sound film",
+   "text": "<em>The Jazz Singer</em> opens in New York on 6 October, with synchronised songs and some spoken lines played from discs (Vitaphone).[[ufl-vitaphone]]"
+  },
+  {
+   "year": 1935,
+   "title": "The swing era's big night",
+   "text": "On 21 August Benny Goodman's band plays the Palomar Ballroom in Los Angeles, a night often taken as the start of the swing era.[[pbs-jazz-palomar]]"
+  },
+  {
+   "year": 1945,
+   "title": "Bebop on record",
+   "text": "On 26 November Charlie Parker leads his first session for Savoy and records \"Ko Ko\", on the chords of \"Cherokee\".[[loc-koko]]"
+  },
+  {
+   "year": 1948,
+   "title": "The long-playing record",
+   "text": "In June Columbia brings out the 33⅓ rpm long-playing record.[[loc-lp]]"
+  },
+  {
+   "year": 1954,
+   "title": "Rock and roll",
+   "text": "Bill Haley and His Comets record \"Rock Around the Clock\" on 12 April; on 5 July Elvis Presley begins his Sun sessions with \"That's All Right\".[[loc-rockclock,loc-sun-sessions]]"
+  },
+  {
+   "year": 1979,
+   "title": "Hip hop on record",
+   "text": "The Fatback Band's \"King Tim III\" and then the Sugarhill Gang's \"Rapper's Delight\", which reaches number 36 on the <em>Billboard</em> Hot 100.[[grammy-hiphop70s,loc-rappers]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The clave, pulse by pulse",
+   "block": "deeper-clave"
+  },
+  {
+   "title": "The twelve-bar blues, chord by chord",
+   "block": "deeper-twelve-bar"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "\"One O'Clock Jump\"",
+   "who": "Count Basie and his Orchestra",
+   "year": 1937,
+   "note": "Riffs over a twelve-bar blues. Read the Library of Congress essay; Carnegie Hall's swing timeline links to recordings.[[loc-one-oclock,carnegie-swing]]",
+   "hear": "ch:blues-and-jazz-age/crazy-blues 53.17-62.59",
+   "hear_label": "its ingredient: a twelve-bar blues, 1920"
+  },
+  {
+   "work": "Carnegie Hall Jazz Concert",
+   "who": "Benny Goodman",
+   "year": 1938,
+   "note": "Swing in the concert hall. Library of Congress essay.[[loc-carnegie-1938]]"
+  },
+  {
+   "work": "\"Ko Ko\"",
+   "who": "Charlie Parker",
+   "year": 1945,
+   "note": "Bebop on the chords of \"Cherokee\". Library of Congress essay.[[loc-koko]]",
+   "hear": "ch:blues-and-jazz-age/dippermouth 5.29-19.3",
+   "hear_label": "its ingredient: a new line over the same chords, 1923"
+  },
+  {
+   "work": "<em>Kind of Blue</em>",
+   "who": "Miles Davis",
+   "year": 1959,
+   "note": "Modal jazz, the best-selling jazz record. The official album page.[[miles-kob]]"
+  },
+  {
+   "work": "\"El manisero\" (\"The Peanut Vender\")",
+   "who": "Don Azpiazú and his Havana Casino Orchestra",
+   "year": 1930,
+   "note": "Cuban son in the United States. Stream it at UCLA's Frontera Collection.[[ucla-peanut]]"
+  },
+  {
+   "work": "\"Manteca\"",
+   "who": "Dizzy Gillespie Orchestra with Chano Pozo",
+   "year": 1947,
+   "note": "Afro-Cuban jazz. Carnegie Hall's essay on Latin connections in jazz.[[carnegie-latin]]"
+  },
+  {
+   "work": "\"Chega de saudade\"",
+   "who": "Antônio Carlos Jobim and Vinicius de Moraes; João Gilberto",
+   "year": 1958,
+   "note": "Bossa nova begins. Rádio Senado's programme, with audio.[[senado-bossa]]"
+  },
+  {
+   "work": "\"Move On Up a Little Higher\"",
+   "who": "Mahalia Jackson",
+   "year": 1947,
+   "note": "A gospel record that sold a million copies.[[ebsco-mahalia]] Hear her Smithsonian Folkways album <em>I Sing Because I'm Happy</em> on Bandcamp.[[mahalia-bandcamp]]",
+   "hear": "ch:american-roots/swing-low 97.76-112.28",
+   "hear_label": "its ingredient: call and response, 1909"
+  },
+  {
+   "work": "\"Rock Around the Clock\"",
+   "who": "Bill Haley and His Comets",
+   "year": 1954,
+   "note": "A twelve-bar blues with a backbeat. Library of Congress essay.[[loc-rockclock]]",
+   "hear": "ch:ragtime-to-jazz/memphis-blues 12.18-20.25",
+   "hear_label": "its ingredient: the twelve-bar blues, 1914"
+  },
+  {
+   "work": "\"Respect\"",
+   "who": "Aretha Franklin",
+   "year": 1967,
+   "note": "Aretha Franklin's first number one. Library of Congress essay.[[loc-respect]]"
+  },
+  {
+   "work": "\"Rapper's Delight\"",
+   "who": "The Sugarhill Gang",
+   "year": 1979,
+   "note": "Number 36 on the <em>Billboard</em> Hot 100. Library of Congress essay.[[loc-rappers]]",
+   "hear": "ch:ragtime-to-jazz/livery-stable 74.8-86.68",
+   "hear_label": "its ingredient: a break, 1917"
+  },
+  {
+   "work": "<em>Appalachian Spring</em>",
+   "who": "Aaron Copland",
+   "year": 1944,
+   "note": "A ballet that ends on a Shaker hymn. The Library of Congress, where it was first danced.[[loc-appalachian]]"
+  },
+  {
+   "work": "<em>In C</em>; <em>Music for 18 Musicians</em>",
+   "who": "Terry Riley; Steve Reich",
+   "year": "1964; 1976",
+   "note": "Music made of repetition.[[wiki-in-c,ircam-reich]] Reich has recorded for Nonesuch since 1985.[[nonesuch-reich]]",
+   "hear": "ch:how-to-listen/bach-prelude 5.76-18.63",
+   "hear_label": "its ingredient: one pattern repeated (Bach, 1722)"
+  },
+  {
+   "work": "<em>Switched-On Bach</em>",
+   "who": "Wendy Carlos",
+   "year": 1968,
+   "note": "Bach on a Moog synthesizer. Computer History Museum.[[chm-switched-on]]"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1947–1948",
+   "title": "Three tools in one year",
+   "block": "bridge-1948"
+  },
+  {
+   "kicker": "Bridge · 1964–1965",
+   "title": "Repetition in two worlds",
+   "block": "bridge-1965"
+  }
+ ],
+ "meanwhile_from": 1925,
+ "meanwhile_to": 2000,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "mw-cotton-club",
+   "lane": "music",
+   "year": 1927,
+   "title": "Ellington at the Cotton Club",
+   "text": "Duke Ellington opens at the Cotton Club in Harlem on 4 December and stays until 1931.[[schaap-cotton,npr-ellington]]"
+  },
+  {
+   "id": "mw-one-oclock",
+   "lane": "music",
+   "year": 1937,
+   "title": "\"One O'Clock Jump\"",
+   "text": "Count Basie's band records its riff blues for Decca on 7 July.[[loc-one-oclock]]",
+   "img": "gottlieb-basie",
+   "alt": "Count Basie seated at a piano",
+   "hear": "ch:blues-and-jazz-age/crazy-blues 53.17-62.59",
+   "hear_label": "hear a twelve-bar blues of 1920"
+  },
+  {
+   "id": "mw-tanga",
+   "lane": "music",
+   "year": 1943,
+   "title": "\"Tanga\"",
+   "text": "Machito's Afro-Cubans, directed by Mario Bauzá, play what many count as the first Latin jazz.[[loc-machito,knkx-tanga]]",
+   "img": "gottlieb-machito",
+   "alt": "Machito, Graciela Grillo and Mario Bauzá"
+  },
+  {
+   "id": "mw-koko",
+   "lane": "music",
+   "year": 1945,
+   "title": "\"Ko Ko\"",
+   "text": "Charlie Parker records bebop's manifesto for Savoy on 26 November.[[loc-koko]]",
+   "img": "gottlieb-mintons",
+   "alt": "Musicians outside Minton's Playhouse, Harlem, 1947",
+   "hear": "ch:blues-and-jazz-age/dippermouth 5.29-19.3",
+   "hear_label": "hear a chorus of 1923"
+  },
+  {
+   "id": "mw-433",
+   "lane": "music",
+   "year": 1952,
+   "title": "<em>4′33″</em>",
+   "text": "David Tudor sits silent at the piano for John Cage's piece, at Woodstock, New York, on 29 August.[[yourclassical-cage]]"
+  },
+  {
+   "id": "mw-chega",
+   "lane": "music",
+   "year": 1958,
+   "title": "\"Chega de saudade\"",
+   "text": "Jobim and Vinicius de Moraes's song becomes one of the first landmarks of bossa nova.[[senado-bossa]]"
+  },
+  {
+   "id": "mw-in-c",
+   "lane": "music",
+   "year": 1964,
+   "title": "<em>In C</em>",
+   "text": "Terry Riley's 53 repeated phrases are first played in San Francisco on 4 November.[[wiki-in-c]]",
+   "bridge": true,
+   "hear": "ch:how-to-listen/bach-prelude 5.76-18.63",
+   "hear_label": "hear a pattern repeated, in Bach"
+  },
+  {
+   "id": "mw-herc",
+   "lane": "music",
+   "year": 1973,
+   "title": "Kool Herc's party",
+   "text": "At 1520 Sedgwick Avenue in the Bronx, on 11 August, DJ Kool Herc extends the breaks of funk records on two turntables.[[npr-herc]]",
+   "img": "mw-herc",
+   "alt": "The apartment building at 1520 Sedgwick Avenue in the Bronx",
+   "hear": "ch:ragtime-to-jazz/livery-stable 74.8-86.68",
+   "hear_label": "hear a break of 1917"
+  },
+  {
+   "id": "mw-guernica",
+   "lane": "painting",
+   "year": 1937,
+   "title": "Picasso, <em>Guernica</em>",
+   "text": "Painted in Paris between 1 May and 4 June, a huge black, white and grey canvas of a town bombed in the Spanish Civil War (Reina Sofía, Madrid).[[reina-guernica]]"
+  },
+  {
+   "id": "mw-broadway-boogie",
+   "lane": "painting",
+   "year": 1943,
+   "when": "1942–43",
+   "title": "Mondrian, <em>Broadway Boogie Woogie</em>",
+   "text": "Small squares of yellow, red and blue run along a grid like Manhattan's streets, inspired by boogie-woogie piano (Museum of Modern Art, New York).[[wiki-broadway-boogie]]"
+  },
+  {
+   "id": "mw-matisse-jazz",
+   "lane": "painting",
+   "year": 1947,
+   "title": "Matisse, <em>Jazz</em>",
+   "text": "A book of bright cut-paper images, which Matisse called drawing with scissors, published by Tériade.[[wiki-matisse-jazz]]"
+  },
+  {
+   "id": "mw-autumn-rhythm",
+   "lane": "painting",
+   "year": 1950,
+   "title": "Pollock, <em>Autumn Rhythm (Number 30)</em>",
+   "text": "Paint poured and flung in looping lines across a canvas about 17 feet wide (Metropolitan Museum of Art).[[met-autumn-rhythm]]"
+  },
+  {
+   "id": "mw-hurston",
+   "lane": "literature",
+   "year": 1937,
+   "title": "Hurston, <em>Their Eyes Were Watching God</em>",
+   "img": "mw-hurston",
+   "alt": "Zora Neale Hurston playing a drum",
+   "text": "Zora Neale Hurston's novel is published.[[pbs-black-authors]]"
+  },
+  {
+   "id": "mw-ellison",
+   "lane": "literature",
+   "year": 1952,
+   "title": "Ellison, <em>Invisible Man</em>",
+   "img": "mw-ellison",
+   "alt": "Portrait of Ralph Ellison",
+   "text": "Ralph Ellison's novel is published.[[pbs-black-authors]]"
+  },
+  {
+   "id": "mw-on-the-road",
+   "lane": "literature",
+   "year": 1957,
+   "title": "Kerouac, <em>On the Road</em>",
+   "text": "Jack Kerouac's road novel is published by Viking.[[uva-ontheroad]]"
+  },
+  {
+   "id": "mw-perseguidor",
+   "lane": "literature",
+   "year": 1959,
+   "title": "Cortázar, \"El perseguidor\"",
+   "text": "Julio Cortázar's story follows Johnny Carter, an alto saxophonist inspired by Charlie Parker.[[enc-perseguidor]]"
+  },
+  {
+   "id": "mw-jazz-singer",
+   "lane": "invention",
+   "year": 1927,
+   "title": "<em>The Jazz Singer</em>",
+   "img": "mw-jazz-singer",
+   "alt": "Poster for The Jazz Singer, 1927, with Al Jolson and Eugenie Besserer",
+   "text": "A feature film with synchronised songs and speech, on Vitaphone discs, opens on 6 October.[[ufl-vitaphone]]"
+  },
+  {
+   "id": "mw-magnetophon",
+   "lane": "invention",
+   "year": 1935,
+   "title": "Magnetic tape",
+   "img": "mw-magnetophon",
+   "alt": "An AEG Magnetophon tape recorder of 1939 in a museum",
+   "text": "AEG's Magnetophon recorder and its tape are shown at the Berlin Radio Show in August.[[chm-magnetophon]]"
+  },
+  {
+   "id": "mw-transistor",
+   "lane": "invention",
+   "year": 1947,
+   "title": "The transistor",
+   "text": "On 16 December, at Bell Labs, the first point-contact transistor amplifies a signal.[[chm-transistor]]",
+   "img": "mw-transistor",
+   "alt": "Drawing from the 1950 patent for the point-contact transistor by Bardeen and Brattain",
+   "bridge": true
+  },
+  {
+   "id": "mw-lp",
+   "lane": "invention",
+   "year": 1948,
+   "title": "The LP",
+   "text": "Columbia brings out the 33⅓ rpm long-playing record in June; RCA Victor answers with the 45 rpm single in January 1949.[[loc-lp,cbs-45]]",
+   "bridge": true
+  },
+  {
+   "id": "mw-broadcaster",
+   "lane": "invention",
+   "year": 1950,
+   "title": "The solid-body electric guitar",
+   "text": "Fender's Broadcaster, renamed Telecaster in 1951, is the first mass-produced solid-body electric guitar of the Spanish kind.[[guitarworld-strat]]",
+   "img": "mw-broadcaster",
+   "alt": "Patent drawing of the Fender Broadcaster electric guitar, 1951"
+  },
+  {
+   "id": "mw-moog",
+   "lane": "invention",
+   "year": 1964,
+   "title": "The Moog synthesizer",
+   "text": "Robert Moog presents his voltage-controlled modules in New York on 14 October.[[moog-aes]]",
+   "img": "moog-1964",
+   "alt": "The first commercial Moog synthesizer, 1964"
+  },
+  {
+   "id": "mw-walkman",
+   "lane": "invention",
+   "year": 1979,
+   "title": "The Walkman",
+   "img": "mw-walkman",
+   "alt": "A Sony Walkman TPS-L2 cassette player of 1979 in a museum",
+   "text": "Sony's portable cassette player goes on sale in Japan on 1 July.[[mentalfloss-walkman]]"
+  },
+  {
+   "id": "mw-cd",
+   "lane": "invention",
+   "year": 1982,
+   "title": "The compact disc",
+   "img": "mw-cd",
+   "alt": "A Philips CD100 compact disc player",
+   "text": "The first CD players and discs go on sale in Japan on 1 October.[[register-cd]]"
+  },
+  {
+   "id": "mw-web",
+   "lane": "invention",
+   "year": 1991,
+   "title": "The World Wide Web",
+   "img": "mw-web",
+   "alt": "The NeXT computer Tim Berners-Lee used as the first web server",
+   "text": "Proposed by Tim Berners-Lee at CERN in 1989, its software is announced to the public in August 1991.[[cern-web]]"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Big band",
+   "html": "A jazz orchestra of about fourteen to sixteen players in sections (trumpets, trombones, saxophones) over a rhythm section."
+  },
+  {
+   "term": "Riff",
+   "html": "A short phrase repeated over and over, often by one section while another answers it."
+  },
+  {
+   "term": "Contrafact",
+   "html": "A new tune written over the chords of an existing song, as bebop players did with \"I Got Rhythm\"."
+  },
+  {
+   "term": "Clave",
+   "html": "The two-bar rhythm at the heart of Cuban son and salsa; the 3-2 son clave opens with a tresillo (3+3+2)."
+  },
+  {
+   "term": "Backbeat",
+   "html": "A strong accent on beats two and four of a four-beat bar, usually on the snare drum."
+  },
+  {
+   "term": "Minimalism",
+   "html": "Music built from short patterns repeated many times and changed only slowly."
+  },
+  {
+   "term": "Musique concrète",
+   "html": "Music composed directly from recorded sounds, cut, looped and combined."
+  },
+  {
+   "term": "Synthesizer",
+   "html": "An electronic instrument that makes and shapes sound with circuits, such as oscillators and filters."
+  },
+  {
+   "term": "Swing",
+   "html": "A lilt in which pairs of eighth notes are played long-short instead of even."
+  },
+  {
+   "term": "Rhythm section",
+   "html": "The instruments that keep the beat and the chords: banjo, tuba (or string bass), drums and piano."
+  },
+  {
+   "term": "Chorus",
+   "html": "In jazz and blues, one complete time through the form, for example twelve bars of a blues."
+  },
+  {
+   "term": "Call and response",
+   "html": "A leader sings or plays a phrase and a group (or another instrument) answers it."
+  },
+  {
+   "term": "Twelve-bar blues",
+   "html": "The most common blues form: a chorus of twelve bars in three lines of four, over three chords that change in fixed places."
+  },
+  {
+   "term": "Break",
+   "html": "A short gap in which the band stops and one player fills in alone."
+  },
+  {
+   "term": "Leitmotif",
+   "html": "A short musical theme tied to a character, place or idea, which comes back when that character, place or idea returns."
+  },
+  {
+   "term": "Syncopation",
+   "html": "Accents or note starts that fall between the beats, or a note held across a beat."
+  }
+ ],
+ "sources": [
+  {
+   "id": "carnegie-bigbands",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Big Bands\".",
+   "url": "https://timeline.carnegiehall.org/genres/big-bands"
+  },
+  {
+   "id": "carnegie-swing",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Swing Bands\" (with listening links).",
+   "url": "https://timeline.carnegiehall.org/genres/swing-bands"
+  },
+  {
+   "id": "loc-sugarfoot",
+   "text": "Jeffrey Magee, \"Sugar Foot Stomp\", Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Sugar-Foot-Stomp_Magee.pdf"
+  },
+  {
+   "id": "npr-henderson",
+   "text": "NPR, \"Fletcher Henderson: Architect of Swing\" (19 Dec 2007).",
+   "url": "https://www.npr.org/2007/12/19/17370123/fletcher-henderson-architect-of-swing"
+  },
+  {
+   "id": "schaap-cotton",
+   "text": "Phil Schaap, \"Duke Ellington and the Cotton Club\".",
+   "url": "https://philschaapjazz.com/essays/duke-ellington-and-the-cotton-club"
+  },
+  {
+   "id": "npr-ellington",
+   "text": "NPR, Jazz Profiles, \"Duke Ellington\".",
+   "url": "https://legacy.npr.org/programs/jazzprofiles/archive/ellington_d1.html"
+  },
+  {
+   "id": "loc-one-oclock",
+   "text": "John Wriggle, \"One O'Clock Jump\", Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/OneOClockJump.pdf"
+  },
+  {
+   "id": "nea-basie",
+   "text": "National Endowment for the Arts, Jazz Masters, \"William 'Count' Basie\".",
+   "url": "https://www.arts.gov/honors/jazz/william-count-basie"
+  },
+  {
+   "id": "pbs-jazz-palomar",
+   "text": "PBS, <em>Jazz</em> (Ken Burns), Episode 4, \"The True Welcome\" (transcript).",
+   "url": "https://www.pbs.org/video/jazz-episode-4-true-welcome/"
+  },
+  {
+   "id": "loc-carnegie-1938",
+   "text": "Catherine Tackley, \"Benny Goodman's Famous 1938 Carnegie Hall Jazz Concert\", Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Carnegie-Hall-Jazz-Concert_Tackley.pdf"
+  },
+  {
+   "id": "carnegie-bebop",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Bebop\".",
+   "url": "https://timeline.carnegiehall.org/genres/bebop"
+  },
+  {
+   "id": "npr-parker",
+   "text": "NPR, \"Charlie Parker: Bird Lives, Part 1\" (29 Aug 2007).",
+   "url": "https://www.npr.org/2007/08/29/13999003/charlie-parker-bird-lives-part-1"
+  },
+  {
+   "id": "npr-whyjazz",
+   "text": "NPR, excerpt from Kevin Whitehead, <em>Why Jazz?</em> (23 Feb 2011).",
+   "url": "https://www.npr.org/2011/02/23/134003501/excerpt-why-jazz"
+  },
+  {
+   "id": "schaap-salt-peanuts",
+   "text": "Phil Schaap, \"The Etymology of Salt Peanuts\".",
+   "url": "https://philschaapjazz.com/essays/the-etymology-of-salt-peanuts"
+  },
+  {
+   "id": "loc-koko",
+   "text": "\"Ko Ko\", Charlie Parker (1945), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/ko-ko.pdf"
+  },
+  {
+   "id": "npr-rhythm",
+   "text": "NPR, A Blog Supreme, \"Evolution of a Song: 'I Got Rhythm'\" (19 Feb 2011).",
+   "url": "https://www.npr.org/sections/ablogsupreme/2011/02/19/133590208/evolution-of-a-song-i-got-rhythm"
+  },
+  {
+   "id": "npr-clarke",
+   "text": "NPR, A Blog Supreme, \"The Drummer Who Invented Jazz's Basic Beat\" (8 Jan 2014).",
+   "url": "https://www.npr.org/sections/ablogsupreme/2014/01/08/260769892/the-drummer-who-invented-jazzs-basic-beat"
+  },
+  {
+   "id": "npr-kindofblue",
+   "text": "NPR, \"Miles Davis: <em>Kind of Blue</em>\".",
+   "url": "https://www.npr.org/2011/01/04/10862796/miles-davis-kind-of-blue"
+  },
+  {
+   "id": "loc-kindofblue",
+   "text": "\"Kind of Blue\", Miles Davis (1959), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/KindOfBlue.pdf"
+  },
+  {
+   "id": "loc-shape",
+   "text": "\"The Shape of Jazz to Come\", Ornette Coleman (1959), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/ShapeOfJazzToCome.pdf"
+  },
+  {
+   "id": "loc-love-supreme",
+   "text": "Lewis Porter, \"A Love Supreme\", John Coltrane (1964), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Coltrane.pdf"
+  },
+  {
+   "id": "miles-kob",
+   "text": "Miles Davis (official site), <em>Kind of Blue</em>.",
+   "url": "https://www.milesdavis.com/albums/kind-of-blue/"
+  },
+  {
+   "id": "todotango-noche",
+   "text": "Todo Tango, \"Mi noche triste: the tango-canción\".",
+   "url": "https://www.todotango.com/english/history/chronicle/188/Mi-noche-triste-Mi-noche-triste-the-tango-cancion/"
+  },
+  {
+   "id": "diariodecuyo-40s",
+   "text": "Diario de Cuyo, \"Década del cuarenta: el tango después de Gardel\" (25 Jun 2022).",
+   "url": "https://www.diariodecuyo.com.ar/columnasdeopinion/Decada-del-cuarenta-el-tango-despues-de-Gardel-20220625-0083.html"
+  },
+  {
+   "id": "todotango-troilo",
+   "text": "Todo Tango, \"Orquesta Típica Aníbal Troilo\".",
+   "url": "https://www.todotango.com/english/history/chronicle/444/Orquesta-Tipica-Anibal-Troilo/"
+  },
+  {
+   "id": "ebsco-piazzolla",
+   "text": "EBSCO Research Starters, \"Astor Piazzolla\".",
+   "url": "https://ebsco.com/research-starters/history/astor-piazzolla"
+  },
+  {
+   "id": "fiu-son",
+   "text": "Díaz Ayala Cuban and Latin American Popular Music Collection, Florida International University, \"El son\" (PDF).",
+   "url": "https://latinpop.fiu.edu/VIII%20El%20son.pdf"
+  },
+  {
+   "id": "wpr-son",
+   "text": "WPR, \"The Cuban Sound: Son\".",
+   "url": "https://wpr.org/music/cuban-sound-son"
+  },
+  {
+   "id": "pugetsound-clave",
+   "text": "<em>Music Theory for the 21st-Century Classroom</em> (University of Puget Sound), \"Three-Two Clave\".",
+   "url": "https://musictheory.pugetsound.edu/mt21c/ThreeTwoClave.html"
+  },
+  {
+   "id": "cartoonresearch-peanut",
+   "text": "Cartoon Research, on Don Azpiazú's \"The Peanut Vendor\" (Victor 22483, 1930).",
+   "url": "https://cartoonresearch.com/?p=28154"
+  },
+  {
+   "id": "ucla-peanut",
+   "text": "UCLA Library, Strachwitz Frontera Collection: Don Azpiazú and his Havana Casino Orchestra, \"The Peanut Vender\" (Victor 22483-A), with audio.",
+   "url": "https://frontera.library.ucla.edu/recordings/peanut-vender-0"
+  },
+  {
+   "id": "cbs-cachao",
+   "text": "CBS News, \"Cuban Mambo Legend Cachao Dies\" (2008).",
+   "url": "https://www.cbsnews.com/news/cuban-mambo-legend-cachao-dies"
+  },
+  {
+   "id": "enc-mambo",
+   "text": "Encyclopedia.com, \"Mambo\".",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mambo"
+  },
+  {
+   "id": "loc-machito",
+   "text": "Library of Congress, In the Muse blog, \"Let's Mambo! Machito and his Afro-Cubans\" (March 2020).",
+   "url": "https://blogs.loc.gov/music/2020/03/lets-mambo-machito-and-his-afro-cubans/"
+  },
+  {
+   "id": "carnegie-latin",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Caribbean and Latin Connections in Jazz\".",
+   "url": "https://timeline.carnegiehall.org/stories/caribbean-and-latin-connections-in-jazz"
+  },
+  {
+   "id": "agencia-pelotelefone",
+   "text": "Agência Brasil, \"Primeiro samba faz hoje 100 anos e ganha exposição na Biblioteca Nacional\" (27 Nov 2016).",
+   "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2016-11/primeiro-samba-faz-hoje-100-anos-e-ganha-exposicao-na-biblioteca-nacional"
+  },
+  {
+   "id": "diariodorio-deixafalar",
+   "text": "Diário do Rio, \"Deixa Falar, a primeira escola de samba do Brasil, surgiu no Estácio\".",
+   "url": "https://diariodorio.com/deixa-falar-a-primeira-escola-de-samba-do-brasil-surgiu-no-estacio/index.html"
+  },
+  {
+   "id": "senado-bossa",
+   "text": "Rádio Senado (Brazil), \"60 anos da Bossa Nova\" (1 Oct 2018), with audio.",
+   "url": "https://www12.senado.leg.br/radio/1/curta-musical/2018/10/01/60-anos-da-bossa-nova"
+  },
+  {
+   "id": "grammy-1965",
+   "text": "Recording Academy, Grammy Awards, Album of the Year, 1965.",
+   "url": "https://www.grammy.com/awards/categories/album-of-the-year/1965/"
+  },
+  {
+   "id": "songhall-dorsey",
+   "text": "Songwriters Hall of Fame, \"Thomas A. Dorsey\".",
+   "url": "https://www.songhall.org/profiles/thomas-a-dorsey"
+  },
+  {
+   "id": "ct-dorsey",
+   "text": "Christianity Today, \"Father of Gospel Music: Thomas Dorsey\" (May 2018).",
+   "url": "https://www.christianitytoday.com/2018/05/father-gospel-music-thomas-dorsey/"
+  },
+  {
+   "id": "enc-golden-gate",
+   "text": "Encyclopedia.com, \"Golden Gate Quartet\".",
+   "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/golden-gate-quartet"
+  },
+  {
+   "id": "ebsco-mahalia",
+   "text": "EBSCO Research Starters, \"Mahalia Jackson Begins Her Recording Career\".",
+   "url": "https://www.ebsco.com/research-starters/history/mahalia-jackson-begins-her-recording-career"
+  },
+  {
+   "id": "duke-boogie",
+   "text": "Duke University, Sonic Dictionary, \"Boogie Woogie (1928)\".",
+   "url": "https://sonicdictionary.duke.edu/items/boogie-woogie-1928.html"
+  },
+  {
+   "id": "syncopated-spirituals",
+   "text": "The Syncopated Times, \"John Hammond's From Spirituals to Swing Concert\".",
+   "url": "https://syncopatedtimes.com/john-hammonds-from-spirituals-to-swing-concert/"
+  },
+  {
+   "id": "enc-jordan",
+   "text": "Encyclopedia.com, \"Louis Jordan\".",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/louis-jordan"
+  },
+  {
+   "id": "rockhall-wexler",
+   "text": "Rock &amp; Roll Hall of Fame, \"Jerry Wexler\".",
+   "url": "https://www.rockhall.com/inductees/jerry-wexler"
+  },
+  {
+   "id": "songhall-wexler",
+   "text": "Songwriters Hall of Fame, \"Jerry Wexler\".",
+   "url": "https://www.songhall.org/profiles/jerry-wexler"
+  },
+  {
+   "id": "ipm-spirituals",
+   "text": "Indiana Public Media, Night Lights, \"From Spirituals to Swing\" (radio hour, with audio).",
+   "url": "https://www.ipm.org/nightlights/music-spirituals-swing-concerts/"
+  },
+  {
+   "id": "loc-rocket88",
+   "text": "\"Rocket 88\", Jackie Brenston and his Delta Cats (1951), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Rocket-88_Propes.pdf"
+  },
+  {
+   "id": "sun-history",
+   "text": "Sun Records, \"History\".",
+   "url": "https://sunrecords.com/history/"
+  },
+  {
+   "id": "case-freed",
+   "text": "Encyclopedia of Cleveland History (Case Western Reserve University), \"Freed, Alan\".",
+   "url": "https://case.edu/ech/articles/f/freed-alan"
+  },
+  {
+   "id": "loc-rockclock",
+   "text": "\"Rock Around the Clock\", Bill Haley and His Comets (1954), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RockAroundTheClock.pdf"
+  },
+  {
+   "id": "loc-sun-sessions",
+   "text": "\"Elvis Presley's Sun Records Sessions\" (1954–55), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Sun-Records-sessions.pdf"
+  },
+  {
+   "id": "loc-tutti",
+   "text": "\"Tutti Frutti\", Little Richard (1955), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Tutti-Frutti_Masino.pdf"
+  },
+  {
+   "id": "loc-rock-essay",
+   "text": "Library of Congress, Songs of America, \"Rock\".",
+   "url": "https://www.loc.gov/static/collections/songs-of-america/articles-and-essays/musical-styles/popular-songs-of-the-day/rock.html"
+  },
+  {
+   "id": "npr-watts",
+   "text": "NPR, All Things Considered, interview with Charlie Watts (14 Nov 2012).",
+   "url": "https://text.npr.org/165130678"
+  },
+  {
+   "id": "guitarworld-strat",
+   "text": "Guitar World, \"The Creation and Evolution of the Stratocaster\".",
+   "url": "https://www.guitarworld.com/gear/electric-guitars/the-creation-and-evolution-of-the-stratocaster"
+  },
+  {
+   "id": "beatles-sullivan",
+   "text": "The Beatles (official site), \"9th February 1964: The Beatles make their Ed Sullivan Show debut\".",
+   "url": "https://www.thebeatles.com/9th-february-1964-beatles-make-their-ed-sullivan-show-debut"
+  },
+  {
+   "id": "blues-org-charles",
+   "text": "The Blues Foundation, Blues Hall of Fame, \"I Got a Woman\", Ray Charles.",
+   "url": "https://www.blues.org/award-search/-i-got-a-woman-by-ray-charles-pe"
+  },
+  {
+   "id": "rockhall-charles",
+   "text": "Rock &amp; Roll Hall of Fame, \"Ray Charles\".",
+   "url": "https://rockhall.com/inductees/ray-charles/"
+  },
+  {
+   "id": "detroit-motown",
+   "text": "Detroit Historical Society, Encyclopedia of Detroit, \"Motown Records\".",
+   "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/motown-records"
+  },
+  {
+   "id": "stax-history",
+   "text": "Stax Records (official site), \"History\".",
+   "url": "https://staxrecords.com/history/"
+  },
+  {
+   "id": "loc-respect",
+   "text": "\"Respect\", Aretha Franklin (1967), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Respect_Ochs.pdf"
+  },
+  {
+   "id": "npr-brown",
+   "text": "NPR, Fresh Air, on James Brown (1 Aug 2014).",
+   "url": "https://text.npr.org/337129875"
+  },
+  {
+   "id": "pbs-brown",
+   "text": "PBS, American Masters, \"James Brown: Career Timeline\".",
+   "url": "https://www.pbs.org/wnet/americanmasters/james-brown-career-timeline/533/"
+  },
+  {
+   "id": "npr-herc",
+   "text": "NPR, \"50 years ago, teenagers partied in the Bronx and gave rise to hip-hop\" (11 Jul 2023).",
+   "url": "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop"
+  },
+  {
+   "id": "grammy-hiphop70s",
+   "text": "Recording Academy, Grammy.com, on hip-hop records of the 1970s (50th anniversary series).",
+   "url": "https://www.grammy.com/news/hip-hop-albums-1970s-releases-videos-50th-anniversary/"
+  },
+  {
+   "id": "loc-rappers",
+   "text": "\"Rapper's Delight\", The Sugarhill Gang (1979), Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RappersDelight.pdf"
+  },
+  {
+   "id": "roland-808",
+   "text": "Roland, \"Retracing the Roland Sound in Hip Hop\".",
+   "url": "https://articles.roland.com/retracing-the-roland-sound-in-hip-hop/"
+  },
+  {
+   "id": "motown-museum",
+   "text": "Motown Museum, \"Berry Gordy\".",
+   "url": "https://www.motownmuseum.org/legacy/berry-gordy/"
+  },
+  {
+   "id": "stax-museum",
+   "text": "Stax Museum of American Soul Music, \"1957–1968\".",
+   "url": "https://staxmuseum.com/1957-1968/"
+  },
+  {
+   "id": "wiki-schoenberg-suite",
+   "text": "Wikipedia, \"Suite for Piano (Schoenberg)\".",
+   "url": "https://en.wikipedia.org/wiki/Suite_for_Piano_(Schoenberg)"
+  },
+  {
+   "id": "loc-appalachian",
+   "text": "Library of Congress Blog, \"Documenting Dance: The Making of Appalachian Spring\" (Oct 2014).",
+   "url": "https://blogs.loc.gov/loc/2014/10/documenting-dance-the-making-of-appalachian-spring/"
+  },
+  {
+   "id": "phillips-messiaen",
+   "text": "The Phillips Collection, \"Premiere in a Camp, 75 Years Ago Today\" (15 Jan 2016).",
+   "url": "https://www.phillipscollection.org/blog/2016-01-15-premiere-camp-75-years-ago-today"
+  },
+  {
+   "id": "yourclassical-cage",
+   "text": "YourClassical (American Public Media), Composers Datebook, \"John Cage\" (29 Aug), with audio.",
+   "url": "https://www.yourclassical.org/episode/2025/08/29/composers-datebook-john-cage"
+  },
+  {
+   "id": "wiki-in-c",
+   "text": "Wikipedia, \"In C\".",
+   "url": "https://en.wikipedia.org/wiki/In_C"
+  },
+  {
+   "id": "ircam-reich",
+   "text": "IRCAM, Brahms database, \"Steve Reich\".",
+   "url": "https://brahms.ircam.fr/en/steve-reich"
+  },
+  {
+   "id": "wilson-einstein",
+   "text": "Robert Wilson (official site), \"Einstein on the Beach\".",
+   "url": "https://robertwilson.com/einstein-on-the-beach"
+  },
+  {
+   "id": "ufl-vitaphone",
+   "text": "University of Florida Libraries, Belknap Collection exhibit, \"Vitaphone\".",
+   "url": "https://www.uflib.ufl.edu/spec/belknap/exhibit2002/vitaphone.htm"
+  },
+  {
+   "id": "libretexts-steiner",
+   "text": "LibreTexts, <em>Music Appreciation: A Topical Approach</em> (Prince George's Community College), \"Early Hollywood Scoring: Max Steiner and the Leitmotivic Score\".",
+   "url": "https://human.libretexts.org/Courses/Prince_Georges_Community_College/Music_Appreciation%3A_A_Topical_Approach_to_Music_Genre_and_Style/13%3A_Music_in_Film/13.02%3A_Early_Hollywood_Scoring-_Max_Steiner_and_the_Leitmotivic_Score"
+  },
+  {
+   "id": "royalholloway-herrmann",
+   "text": "Royal Holloway, University of London, TeacherHub Music, \"Bernard Herrmann's film music: Psycho and others\".",
+   "url": "https://www.royalholloway.ac.uk/research-and-education/subjects/music/about-us/teacherhubmusic/bernard-herrmanns-film-music-psycho-and-others"
+  },
+  {
+   "id": "classicfm-williams",
+   "text": "Classic FM, \"John Williams: Star Wars\".",
+   "url": "https://www.classicfm.com/composers/williams/music/john-williams-star-wars/"
+  },
+  {
+   "id": "lemelson-theremin",
+   "text": "Lemelson-MIT, \"Leon Theremin\".",
+   "url": "https://lemelson.mit.edu/resources/leon-theremin"
+  },
+  {
+   "id": "ina-grm",
+   "text": "Ina GRM on Google Arts &amp; Culture, \"The Pioneers\".",
+   "url": "https://artsandculture.google.com/story/the-pioneers-ina-grm/MgUR1noE-IOUKQ?hl=en-GB"
+  },
+  {
+   "id": "wiki-schaeffer-etudes",
+   "text": "Wikipedia, \"Cinq études de bruits\".",
+   "url": "https://en.wikipedia.org/wiki/Cinq_%C3%A9tudes_de_bruits"
+  },
+  {
+   "id": "lindahall-barron",
+   "text": "Linda Hall Library, \"Bebe and Louis Barron\".",
+   "url": "https://www.lindahall.org/bebe-and-louis-barron/"
+  },
+  {
+   "id": "moog-aes",
+   "text": "Bob Moog Foundation, on Moog's paper \"Voltage-Controlled Electronic Music Modules\" (AES convention, 14 Oct 1964).",
+   "url": "https://moogfoundation.org/?p=23485"
+  },
+  {
+   "id": "chm-switched-on",
+   "text": "Computer History Museum, <em>Revolution</em>, \"Switched-On Bach\".",
+   "url": "https://www.computerhistory.org/revolution/artifact/224/638"
+  },
+  {
+   "id": "wiki-autobahn",
+   "text": "Wikipedia, \"Autobahn (album)\".",
+   "url": "https://en.wikipedia.org/wiki/Autobahn_(album)"
+  },
+  {
+   "id": "grammy-house",
+   "text": "Recording Academy, Grammy.com, \"House music timeline\".",
+   "url": "https://www.grammy.com/news/house-music-timeline-important-artists-songs-moments"
+  },
+  {
+   "id": "wiki-detroit-techno",
+   "text": "Wikipedia, \"Detroit techno\".",
+   "url": "https://en.wikipedia.org/wiki/Detroit_techno"
+  },
+  {
+   "id": "chm-transistor",
+   "text": "Computer History Museum, The Silicon Engine, \"1947: Invention of the Point-Contact Transistor\".",
+   "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+  },
+  {
+   "id": "loc-lp",
+   "text": "Library of Congress, Now See Hear! blog, \"Inside the Archival Box: The First Long-Playing Disc\" (Apr 2019).",
+   "url": "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/"
+  },
+  {
+   "id": "chm-magnetophon",
+   "text": "Computer History Museum, The Storage Engine, \"1935: Audio Recorder Uses Low-Cost Magnetic Tape\".",
+   "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+  },
+  {
+   "id": "cbs-45",
+   "text": "CBS News, \"Almanac: The 45 RPM record\".",
+   "url": "https://www.cbsnews.com/news/almanac-the-45-RPM-record"
+  },
+  {
+   "id": "mentalfloss-walkman",
+   "text": "Mental Floss, \"July 1, 1979: Sony's Walkman Changes Recorded History\".",
+   "url": "https://www.mentalfloss.com/entertainment/music/july-1-1979-sonys-walkman-changes-recorded-history"
+  },
+  {
+   "id": "register-cd",
+   "text": "The Register, \"Compact disc is 30 years old\" (1 Oct 2012).",
+   "url": "https://www.theregister.com/2012/10/01/compact_disc_is_30_years_old/"
+  },
+  {
+   "id": "cern-web",
+   "text": "CERN, \"A short history of the Web\".",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+  },
+  {
+   "id": "enc-perseguidor",
+   "text": "Encyclopedia.com, \"The Pursuer\" (Julio Cortázar).",
+   "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/pursuer"
+  },
+  {
+   "id": "pbs-black-authors",
+   "text": "PBS, Black Culture Connection, \"10 Black Authors to Read\".",
+   "url": "https://www.pbs.org/black-culture/explore/10-black-authors-to-read/"
+  },
+  {
+   "id": "uva-ontheroad",
+   "text": "University of Virginia Library, The Sixties, \"On the Road\".",
+   "url": "https://static.lib.virginia.edu/sixties/influence/beatsny/ontheroad.html"
+  },
+  {
+   "id": "wiki-broadway-boogie",
+   "text": "The Museum of Modern Art, Art Card: Piet Mondrian, <em>Broadway Boogie Woogie</em>, 1942–43.",
+   "url": "https://www.moma.org/docs/learn/ArtCard_MOVEMENT_MONDRIAN.pdf"
+  },
+  {
+   "id": "wiki-matisse-jazz",
+   "text": "Wikipedia, \"Jazz (Henri Matisse)\".",
+   "url": "https://en.wikipedia.org/wiki/Jazz_(Henri_Matisse)"
+  },
+  {
+   "id": "reina-guernica",
+   "text": "Museo Nacional Centro de Arte Reina Sofía, \"Guernica\".",
+   "url": "https://www.museoreinasofia.es/en/collection/artwork/guernica-0"
+  },
+  {
+   "id": "met-autumn-rhythm",
+   "text": "The Metropolitan Museum of Art, Jackson Pollock, <em>Autumn Rhythm (Number 30)</em>, 1950.",
+   "url": "https://www.metmuseum.org/art/collection/search/488978"
+  },
+  {
+   "id": "commons-52nd",
+   "text": "Wikimedia Commons, \"52nd Street, New York, by Gottlieb, 1948\" (William P. Gottlieb Collection, Library of Congress; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:52nd_Street,_New_York,_by_Gottlieb,_1948.jpg"
+  },
+  {
+   "id": "mahalia-bandcamp",
+   "text": "Mahalia Jackson on Bandcamp: <em>I Sing Because I'm Happy</em> (Smithsonian Folkways).",
+   "url": "https://mahaliajackson.bandcamp.com"
+  },
+  {
+   "id": "nonesuch-reich",
+   "text": "Nonesuch Records, \"Steve Reich\".",
+   "url": "https://www.nonesuch.com/artists/steve-reich"
+  },
+  {
+   "id": "knkx-tanga",
+   "text": "KNKX, \"Jazz Caliente: Latin Jazz Starts with 'Tanga'\" (17 Feb 2017).",
+   "url": "https://www.knkx.org/jazz-and-blues/2017-02-17/jazz-caliente-latin-jazz-starts-with-tanga"
+  },
+  {
+   "id": "osu-tharpe",
+   "text": "Ohio State University, African American Experience in Ohio, \"Sister Rosetta Tharpe\".",
+   "url": "https://aaep1600.osu.edu/book/06_Tharpe.php"
+  },
+  {
+   "id": "carnegie-rnb",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Rhythm and Blues\".",
+   "url": "https://timeline.carnegiehall.org/genres/rhythm-blues"
+  },
+  {
+   "id": "ebsco-maybellene",
+   "text": "EBSCO Research Starters, \"Berry's 'Maybellene' Popularizes Rock and Roll\".",
+   "url": "https://www.ebsco.com/research-starters/music/berrys-maybellene-popularizes-rock-and-roll"
+  },
+  {
+   "id": "yourclassical-messiaen",
+   "text": "YourClassical, Composers Datebook, 15 January (Olivier Messiaen).",
+   "url": "https://www.yourclassical.org/episode/2025/01/15/composers-datebook-olivier-messiaen"
+  },
+  {
+   "id": "filmfoundation-kong",
+   "text": "The Film Foundation, <em>King Kong</em> (1933) restoration notes.",
+   "url": "https://www.film-foundation.org/king-kong-hfpa"
+  },
+  {
+   "id": "wiki-clave",
+   "text": "Wikipedia, \"Clave (rhythm)\".",
+   "url": "https://en.wikipedia.org/wiki/Clave_(rhythm)"
+  },
+  {
+   "id": "downbeat-petrillo",
+   "text": "DownBeat, \"The Petrillo Ban of 1942–44: Past, Future at War\".",
+   "url": "https://downbeat.com/news/detail/the-petrillo-ban-of-194244-past-future-at-war"
+  },
+  {
+   "id": "jazzizdiscovery-manteca",
+   "text": "Jazz Is Discovery, \"Manteca\" (Dizzy Gillespie and Chano Pozo, recorded 30 December 1947).",
+   "url": "https://jazzizdiscovery.com/?p=25768"
+  },
+  {
+   "id": "cj-swing",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"swing\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/s/swing.html"
+  },
+  {
+   "id": "swing",
+   "text": "\"Swing (jazz performance style)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Swing_(jazz_performance_style)"
+  },
+  {
+   "id": "st-europe-orch",
+   "text": "The Syncopated Times, \"Europe's Society Orchestra\" (Victor contract, personnel of the 1913-14 sessions).",
+   "url": "https://syncopatedtimes.com/europes-society-orchestra/"
+  },
+  {
+   "id": "wiki-call-response",
+   "text": "\"Call and response (music)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+  },
+  {
+   "id": "wiki-swing-low",
+   "text": "\"Swing Low, Sweet Chariot\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Swing_Low,_Sweet_Chariot"
+  },
+  {
+   "id": "livery-animals",
+   "text": "\"Livery Stable Blues\" (ODJB, 1917), Wikipedia; Britannica, \"Livery Stable Blues\".",
+   "url": "https://en.wikipedia.org/wiki/Livery_Stable_Blues"
+  },
+  {
+   "id": "loc-brass-1917",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Brass\" (Instruments of the Orchestra, Part 3: horn, <em>Mignon</em> overture; trumpet, <em>Fra Diavolo</em> overture; trombone, <em>Tannhäuser</em> Pilgrims' Chorus; tuba, <em>Siegfried</em> dragon motive; ensemble, chorale), Victor 35671, 5 December 1917.",
+   "url": "https://www.loc.gov/item/jukebox-27084/"
+  },
+  {
+   "id": "imslp-bwv846",
+   "text": "J. S. Bach, Prelude and Fugue in C major, BWV 846, scores at IMSLP (the bass notes and chords bar by bar).",
+   "url": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)"
+  },
+  {
+   "id": "omt-blues-harmony",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 6.8 \"Blues Harmony\".",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/06%3A_Jazz/6.08%3A_Blues_Harmony"
+  },
+  {
+   "id": "classicalmusic-leitmotif",
+   "text": "classical-music.com, \"What is a leitmotif?\" (musical terms).",
+   "url": "https://www.classical-music.com/features/musical-terms/leitmotif"
+  },
+  {
+   "id": "wiki-minimal",
+   "text": "Wikipedia, \"Minimal music\".",
+   "url": "https://en.wikipedia.org/wiki/Minimal_music"
+  },
+  {
+   "id": "wiki-appalachian",
+   "text": "Wikipedia, \"Appalachian Spring\" (the variations on \"Simple Gifts\" and the quiet close).",
+   "url": "https://en.wikipedia.org/wiki/Appalachian_Spring"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "reading-0-the-page",
+ "number": "R0",
+ "page": {
+  "title": "Lines, notes and bars: <em>a first look</em>",
+  "kicker": "Reading music · Start here",
+  "description": "Start here: tap the beat, then meet the staff, the clef, a note's length, rests, bars and the time signature as labelled diagrams you can hear, and follow a real page with them.",
+  "promise": "Follow a page of music as it plays, line by line, and know what each kind of sign on it is for."
+ },
+ "tracks": [
+  {
+   "id": "k265",
+   "render": "work/reading/k265-theme",
+   "render_pending": true,
+   "source": "score-k265-theme",
+   "title": "Ah, vous dirai-je, Maman: theme of the 12 Variations, K. 265",
+   "performer": "Score played by computer",
+   "year": "",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1781–82",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "The theme of Mozart's twelve variations on a song known in France as \"Ah, vous dirai-je, maman\", the tune many people know as \"Twinkle, Twinkle, Little Star\". He wrote them in 1781 or 1782, probably in Vienna;[[henle-hn165,nma-ba4779]] Christoph Torricella printed them in Vienna in 1785.[[henle-hn165]]",
+   "rec": "Score played by computer: our setting of the theme (24 bars, both repeats played) from the Peters edition, Leipzig, plate 6695, checked against a manuscript copy in the Bibliothèque nationale de France; General MIDI piano.",
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Tap once for every note: each one is a beat. Then watch the top staff: higher on the page is higher in sound.",
+     "ask": "Does the tune jump up or step down after its first two notes?"
+    },
+    {
+     "t": 9.13,
+     "title": "The long note",
+     "text": "Bar 8: one hollow head, two beats. Then the two dots by the bar line send the music back to bar 1."
+    },
+    {
+     "t": 20.87,
+     "title": "A new part",
+     "text": "Bar 9 starts just above the top line and steps down, one place a bar."
+    }
+   ]
+  },
+  {
+   "id": "elise",
+   "source": "rec-fur-elise-steppeler",
+   "title": "Für Elise (Bagatelle in A minor, WoO 59), the first section",
+   "performer": "Sebastian Steppeler (piano)",
+   "year": "2011",
+   "composer": "Ludwig van Beethoven",
+   "composed": "about 1810",
+   "lede": "Beethoven's piano piece, first printed in 1867, forty years after his death.[[henle-lvbwv,wiki-fur-elise]] This lesson follows its first section, from the two quick notes before bar 1 to the end of its second repeat: three lines of score, with every sign a first page shows.[[mutopia-931]]",
+   "rec": "Sebastian Steppeler, piano, recorded 2011; Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0), via Wikimedia Commons (file Fur_Elise.ogg). This lesson plays the first section, from the pickup to bar 24, with its repeats.",
+   "score": {
+    "svg": "work/reading/fur-elise/index/score.svg",
+    "sync": "work/reading/fur-elise/sync.json",
+    "source": "score-elise-mutopia931",
+    "label": "Mutopia edition no. 931 (public domain), engraved for this course, synced to Sebastian Steppeler's recording note by note. Bar numbers as the engraving counts them: the pickup is not counted; the first ending of the first repeat is bar 8, the second ending bar 9."
+   },
+   "features": [
+    "slow"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Put your finger on the first note, right after the clef and the time signature, and keep it just ahead of the light.",
+     "ask": "When the light reaches the end of the first line, where does it go next?"
+    },
+    {
+     "t": 10.646,
+     "title": "The repeat sign",
+     "text": "The two dots and the thick line at the end of the first line send you back to the start: the first line plays again."
+    },
+    {
+     "t": 22.564,
+     "title": "Down to the second line",
+     "text": "This time the bar under bracket 1 is skipped: the music goes on under bracket 2, at the start of the second line."
+    },
+    {
+     "t": 32.984,
+     "title": "The third line",
+     "text": "Bar 17, at the start of the third line, is the opening tune again."
+    },
+    {
+     "t": 43.148,
+     "title": "Back to bar 10",
+     "text": "The second repeat sign sends you back to the dots at the start of bar 10, in the second line."
+    },
+    {
+     "t": 60.598,
+     "title": "Bracket 2: the end",
+     "text": "The second time, bracket 1 is skipped again, and the section ends under bracket 2."
+    }
+   ],
+   "start": 0.0,
+   "end": 62.343
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "Go further: free places to learn to read music",
+   "block": "deeper-further"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Beat (pulse)",
+   "html": "The steady series of regular pulses the music sets going, which you tap your foot to; also called the pulse."
+  },
+  {
+   "term": "Staff",
+   "html": "The five lines, with the four spaces between them, on which notes are written: the higher a note sits on the staff, the higher its pitch."
+  },
+  {
+   "term": "clef",
+   "html": "A sign at the start of a staff that gives one line its note name, and with it every other line and space."
+  },
+  {
+   "term": "Grand staff",
+   "html": "The piano's pair of staves: a staff in treble clef above a staff in bass clef, joined by a brace."
+  },
+  {
+   "term": "Notehead",
+   "html": "The small oval of a note: where it sits on the staff says how high the note is, and its look, with its stem, flags or beams, says how long."
+  },
+  {
+   "term": "Stem",
+   "html": "The thin line attached to a notehead, standing up or hanging down."
+  },
+  {
+   "term": "Quarter note",
+   "html": "A note with a filled-in head and a stem; in 2/4, 3/4 and 4/4 it lasts one beat."
+  },
+  {
+   "term": "Half note",
+   "html": "A note with a hollow head and a stem, as long as two quarter notes."
+  },
+  {
+   "term": "Rest",
+   "html": "A counted silence; each note value has a rest of the same length."
+  },
+  {
+   "term": "Bar line",
+   "html": "A vertical line across the staff that divides the music into bars."
+  },
+  {
+   "term": "Time signature",
+   "html": "The sign at the start of the music that counts the beats: most often two numbers stacked, the top for how many beats fill a bar, the bottom for which note gets one beat (4 means a quarter note; in 6/8 the eighth is counted, and the beat is three eighths together); a large C means 4/4."
+  },
+  {
+   "term": "System",
+   "html": "One line of a score: here the two staves of the grand staff, joined by the brace."
+  },
+  {
+   "term": "Flag",
+   "html": "A small tail on the end of a stem: one for an eighth note, two for a sixteenth note."
+  },
+  {
+   "term": "Beam",
+   "html": "A thick line across the stems of quick notes that replaces their flags and groups them, usually one beat at a time."
+  }
+ ],
+ "sources": [
+  {
+   "id": "henle-hn165",
+   "text": "Ulrich Konrad, preface to W. A. Mozart, <em>12 Variations on \"Ah, vous dirai-je, Maman\" K. 265 (300e)</em>, G. Henle Verlag, HN 165 (Würzburg, autumn 2005): the tune traced to the 1760s; the French words; Jane Taylor's \"Twinkle, twinkle, little star\"; composed 1781/82 (Köchel's 1776 and Einstein's 1778 datings superseded); first edition Vienna, Christoph Torricella, 1785, titled \"Airs variés pour le Clavecin, ou Forte Piano\", no plate number, two incomplete copies known; Artaria's reprint of 1787 the first titled \"Ah! vous dirai-je Maman\"; the autograph's fragments.",
+   "url": "https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf"
+  },
+  {
+   "id": "nma-ba4779",
+   "text": "Kurt von Fischer, preface to W. A. Mozart, \"Ah, vous dirai-je Maman\" KV 265 (300e), urtext of the Neue Mozart-Ausgabe IX/26 (Bärenreiter BA 4779, 1961).",
+   "url": "https://www.barenreiter.co.uk/prefaces/9790006456352_Innenansicht.pdf"
+  },
+  {
+   "id": "mutopia-931",
+   "text": "The Mutopia Project, piece 931, Beethoven, \"Für Elise\" (\"Clavierstuck in A Minor\"), WoO 59, typeset by Stelios Samelis from Breitkopf & Härtel (1888); public domain (LilyPond source, 2015).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931"
+  },
+  {
+   "id": "henle-lvbwv",
+   "text": "Ludwig van Beethoven: Thematisch-bibliographisches Werkverzeichnis (G. Henle Verlag, 2014), vol. 2, WoO 59, pp. 145-146 (excerpt published by Henle): the lost autograph dated \"27. April\", probably 1810; first edition in Nohl's Neue Briefe Beethovens, 1867; the heading as Nohl reported it; sketches of 1808 and about 1810; the debate over \"Elise\".",
+   "url": "https://www.henle.de/download/KB_ausfuehrlich/2207_2_153-155.pdf"
+  },
+  {
+   "id": "wiki-fur-elise",
+   "text": "\"Für Elise\", Wikipedia (Bagatelle No. 25 in A minor, WoO 59; published by Ludwig Nohl in 1867, 40 years after Beethoven's death; the autograph lost; the identity of Elise unknown).",
+   "url": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
+  },
+  {
+   "id": "openlearn-theory",
+   "text": "The Open University, OpenLearn, \"An introduction to music theory\" (free course): the staff, its lines and spaces counted from the bottom (2.1-2.2); stem direction (2.5); time signatures (3.3); beams (3.6); rests, \"every time value has an equivalent symbol for silence\" (4.1).",
+   "url": "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-0/?printable=1"
+  },
+  {
+   "id": "libretexts-timesig",
+   "text": "Catherine Schmidt-Jones, \"Time Signature\", in Music Fundamentals (Ewell and Schmidt-Jones), LibreTexts Humanities, 2.5: the top number, the beats in a bar; the bottom number, the note that gets one beat; \"looks a little like a fraction\".",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Music_Fundamentals_(Ewell_and_Schmidt-Jones)/02%3A_Rhythm_and_Meter/2.05%3A_Time_Signature"
+  }
+ ],
+ "max_new_terms": 6,
+ "max_scenes": 6
+}

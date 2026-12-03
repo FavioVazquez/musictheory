@@ -1,0 +1,51 @@
+{
+ "source": "rec-crazy-blues",
+ "file": "assets/raw/upload.wikimedia.org/rec-crazy-blues.ogg",
+ "sha256": "6a046621249514b338fc08aed04ae3e3c500405bd5014484048b31cd39d40d19",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 48.627,
+   "near": 48.63,
+   "step_db": 7.6
+  },
+  {
+   "t": 114.703,
+   "near": 114.7,
+   "step_db": 2.3
+  },
+  {
+   "t": 142.24,
+   "near": 142.22,
+   "step_db": 5.7
+  }
+ ],
+ "provenance": "owner ear, pick-start, 2026-11-26 (seed 1619171335; answers handoff/plans/owner-pick-start-answers.json, unblinded by work/quiet-discs/pick-start/key.json)",
+ "chosen": {
+  "verse 1 (blues strain 1)": "C 48.63 (blind 1's alt)",
+  "verse 2 (blues strain 2)": "D 114.70 (blind 1's alt)",
+  "verse 3 (blues strain 3)": "B 142.22 (blind 1)"
+ },
+ "candidates": {
+  "crazy-1": {
+   "A": 47.11,
+   "B": 48.9,
+   "C": 48.63,
+   "D": 51.11,
+   "E": 49.52
+  },
+  "crazy-2": {
+   "A": 112.77,
+   "B": 115.03,
+   "C": 115.6,
+   "D": 114.7
+  },
+  "crazy-3": {
+   "A": 142.8,
+   "B": 142.22,
+   "C": 140.0
+  }
+ }
+}

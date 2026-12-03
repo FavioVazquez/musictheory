@@ -1,0 +1,1510 @@
+[
+ {
+  "name": "perf-1440",
+  "w": 1440,
+  "h": 900,
+  "dpr": 1,
+  "mobile": false,
+  "query": "?perf",
+  "steps": [
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "new Promise((r) => { const f = () => (document.documentElement.classList.contains('line-ready') ? r() : setTimeout(f, 100)); f(); })",
+    "wait": 1500
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "eval": "(() => { const P = window.__perf || {}; const q = (a, k) => { if (!a || !a.length) return null; const s = a.slice().sort((x, y) => x - y); return +s[Math.min(s.length - 1, Math.floor(s.length * k))].toFixed(2); }; const dt = (P.dt || []).slice(30), gpu = (P.gpu || []).slice(30); document.title = JSON.stringify({ tier: document.documentElement.dataset.tier, gpuName: document.documentElement.dataset.gpu, buf: P.buf, dpr: P.dpr, frames: dt.length, dt50: q(dt, 0.5), dt95: q(dt, 0.95), fps50: dt.length ? +(1000 / q(dt, 0.5)).toFixed(1) : null, over20ms: dt.filter((x) => x > 20).length, gpuExt: P.ext, gpu50: q(gpu, 0.5), gpu95: q(gpu, 0.95), gpuMax: q(gpu, 1), calls50: q(P.calls, 0.5), cpu50: q((P.cpu || []).slice(30), 0.5), cpu95: q((P.cpu || []).slice(30), 0.95), cpuMax: q((P.cpu || []).slice(30), 1), loafN: Array.isArray(P.loaf) ? P.loaf.length : P.loaf, loafSL50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[1]), 0.5) : null, loafDur50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[0]), 0.5) : null, loafScript50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[2]), 0.5) : null, loafRender50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[3]), 0.5) : null }); })()",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "perf-1920x2",
+  "w": 1920,
+  "h": 1080,
+  "dpr": 2,
+  "mobile": false,
+  "query": "?perf",
+  "steps": [
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "new Promise((r) => { const f = () => (document.documentElement.classList.contains('line-ready') ? r() : setTimeout(f, 100)); f(); })",
+    "wait": 1500
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "eval": "(() => { const P = window.__perf || {}; const q = (a, k) => { if (!a || !a.length) return null; const s = a.slice().sort((x, y) => x - y); return +s[Math.min(s.length - 1, Math.floor(s.length * k))].toFixed(2); }; const dt = (P.dt || []).slice(30), gpu = (P.gpu || []).slice(30); document.title = JSON.stringify({ tier: document.documentElement.dataset.tier, gpuName: document.documentElement.dataset.gpu, buf: P.buf, dpr: P.dpr, frames: dt.length, dt50: q(dt, 0.5), dt95: q(dt, 0.95), fps50: dt.length ? +(1000 / q(dt, 0.5)).toFixed(1) : null, over20ms: dt.filter((x) => x > 20).length, gpuExt: P.ext, gpu50: q(gpu, 0.5), gpu95: q(gpu, 0.95), gpuMax: q(gpu, 1), calls50: q(P.calls, 0.5), cpu50: q((P.cpu || []).slice(30), 0.5), cpu95: q((P.cpu || []).slice(30), 0.95), cpuMax: q((P.cpu || []).slice(30), 1), loafN: Array.isArray(P.loaf) ? P.loaf.length : P.loaf, loafSL50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[1]), 0.5) : null, loafDur50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[0]), 0.5) : null, loafScript50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[2]), 0.5) : null, loafRender50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[3]), 0.5) : null }); })()",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "perf-phone-4xcpu",
+  "w": 412,
+  "h": 823,
+  "dpr": 2,
+  "mobile": true,
+  "query": "?perf",
+  "steps": [
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "new Promise((r) => { const f = () => (document.documentElement.classList.contains('line-ready') ? r() : setTimeout(f, 100)); f(); })",
+    "wait": 1500
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "wheel": 180,
+    "times": 1,
+    "gap": 0
+   },
+   {
+    "wait": 200
+   },
+   {
+    "eval": "(() => { const P = window.__perf || {}; const q = (a, k) => { if (!a || !a.length) return null; const s = a.slice().sort((x, y) => x - y); return +s[Math.min(s.length - 1, Math.floor(s.length * k))].toFixed(2); }; const dt = (P.dt || []).slice(30), gpu = (P.gpu || []).slice(30); document.title = JSON.stringify({ tier: document.documentElement.dataset.tier, gpuName: document.documentElement.dataset.gpu, buf: P.buf, dpr: P.dpr, frames: dt.length, dt50: q(dt, 0.5), dt95: q(dt, 0.95), fps50: dt.length ? +(1000 / q(dt, 0.5)).toFixed(1) : null, over20ms: dt.filter((x) => x > 20).length, gpuExt: P.ext, gpu50: q(gpu, 0.5), gpu95: q(gpu, 0.95), gpuMax: q(gpu, 1), calls50: q(P.calls, 0.5), cpu50: q((P.cpu || []).slice(30), 0.5), cpu95: q((P.cpu || []).slice(30), 0.95), cpuMax: q((P.cpu || []).slice(30), 1), loafN: Array.isArray(P.loaf) ? P.loaf.length : P.loaf, loafSL50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[1]), 0.5) : null, loafDur50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[0]), 0.5) : null, loafScript50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[2]), 0.5) : null, loafRender50: Array.isArray(P.loaf) ? q(P.loaf.map((x) => x[3]), 0.5) : null }); })()",
+    "wait": 10
+   }
+  ],
+  "throttle": {
+   "kbps": 20000,
+   "rtt": 20,
+   "cpu": 4
+  }
+ }
+]

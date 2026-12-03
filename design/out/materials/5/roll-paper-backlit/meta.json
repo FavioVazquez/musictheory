@@ -1,0 +1,23 @@
+{
+ "world": "5",
+ "name": "roll-paper-backlit",
+ "file": "bne/RP_5194_rollo.jpg",
+ "crop": [
+  500,
+  9420,
+  400,
+  400
+ ],
+ "size": 512,
+ "kind": "paper",
+ "inpaint_bright": 28,
+ "fine": 0.7,
+ "coarse": 14,
+ "strength": 4,
+ "sha256_raw": "3842e9fd88a30d161dd792dfd8ceeaad65b7fbd7fd359c9ccefd95dc045edcf7",
+ "mean_srgb": [
+  0.3874,
+  0.2612,
+  0.116
+ ]
+}

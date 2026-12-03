@@ -1,0 +1,4190 @@
+{
+ "id": "american-roots",
+ "number": 8,
+ "page": {
+  "outcomes": ["hear a leader's call and a group's answer", "hear a march turn to its softer, contrasting trio", "hear notes that land between the beats"],
+  "title": "American roots: <em>spirituals, minstrelsy, marches</em> and the banjo",
+  "span": [
+   1840,
+   1900
+  ],
+  "kicker": "1840–1900",
+  "description": "How American music took shape between 1840 and 1900: the minstrel stage and the banjo, Stephen Foster, the spirituals and the Fisk Jubilee Singers, Sousa's marches and the cakewalk, heard on records made at the time.",
+  "promise": "Hear call and response, a five-note (pentatonic) tune, the strains and trio of a march, and the banjo, the sounds ragtime grew from.",
+  "hero": {
+   "img": "fisk-1882",
+   "alt": "Group photograph of the Fisk Jubilee Singers, men and women in formal dress, 1882",
+   "caption": "The Fisk Jubilee Singers in 1882. Photograph: Moorland-Spingarn Research Center, Howard University (public domain, via Wikimedia Commons). Look at the names printed under the singers, and the two dates on the mount: 1871 and 1881-2."
+  },
+  "stats": [
+   [
+    4,
+    "guided recordings, 1908–1909"
+   ],
+   [
+    9,
+    "band instruments to play"
+   ],
+   [
+    4,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1843,
+    "label": "Virginia Minstrels",
+    "pos": 5.0
+   },
+   {
+    "year": 1848,
+    "label": "\"Oh! Susanna\"",
+    "pos": 13.3
+   },
+   {
+    "year": 1849,
+    "label": "Bamboula",
+    "pos": 15.0
+   },
+   {
+    "year": 1857,
+    "label": "Souvenir de Porto Rico",
+    "pos": 28.3
+   },
+   {
+    "year": 1865,
+    "label": "Black minstrel troupes",
+    "pos": 41.7
+   },
+   {
+    "year": 1867,
+    "label": "Slave Songs of the US",
+    "pos": 45.0
+   },
+   {
+    "year": 1869,
+    "label": "Peace Jubilee",
+    "pos": 48.3
+   },
+   {
+    "year": 1871,
+    "label": "Fisk Jubilee Singers set out",
+    "pos": 51.7
+   },
+   {
+    "year": 1877,
+    "label": "The phonograph",
+    "pos": 61.7
+   },
+   {
+    "year": 1880,
+    "label": "Sousa leads the Marine Band",
+    "pos": 66.7
+   },
+   {
+    "year": 1889,
+    "label": "\"The Washington Post\"",
+    "pos": 81.7
+   },
+   {
+    "year": 1893,
+    "label": "\"New World\" Symphony",
+    "pos": 88.3
+   },
+   {
+    "year": 1897,
+    "label": "\"Stars and Stripes\" published",
+    "pos": 95.0
+   }
+  ],
+  "story_heading": "Six scenes, sixty years",
+  "listen_heading": "Four records, 1908–1909",
+  "ideas_heading": "Five notes, two voices and an oom-pah",
+  "ideas_intro": "Four ideas this music made famous, each played two ways with one thing changed.",
+  "band_heading": "Play a brass band of about 1890",
+  "meanwhile_heading": "The same years, elsewhere"
+ },
+ "tracks": [
+  {
+   "id": "old-folks",
+   "source": "rec-ossman-folks-moliner",
+   "gate_exception": {"reason": "no cleaner recording of the piece exists; period record (owner ruling 2026-11-26: \"Yes, both\")", "owner_heard": "2026-11-25"},
+   "loudness_exception": "a disc click at 4.2 s, inside the opening tune the first cue counts, holds plain gain about 2.5 LU under -23 LUFS; moving the start would cut the tune and the cue times",
+   "title": "Old Folks at Home (with variations)",
+   "performer": "Vess L. Ossman, banjo, with piano",
+   "year": "1909",
+   "composer": "Stephen Foster",
+   "composed": "1851",
+   "lede": "Stephen Foster wrote this song in 1851 for the minstrel stage; its first edition named E. P. Christy of Christy's Minstrels as the composer.[[pitt-foster]] Here the banjo virtuoso Vess L. Ossman, one of the most recorded musicians of his day, plays it as a theme with variations.[[wiki-ossman,loc-ossman-folks]]",
+   "rec": "Vess L. Ossman, banjo, with piano. Victor 17417, matrix B-6851-1, recorded 2 March 1909. Library of Congress, National Jukebox. Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The tune",
+     "t0": 0.0,
+     "t1": 47.6
+    },
+    {
+     "k": "B",
+     "label": "Variation 1",
+     "t0": 47.6,
+     "t1": 96.2
+    },
+    {
+     "k": "C",
+     "label": "Variation 2",
+     "t0": 96.2,
+     "t1": 140.0
+    },
+    {
+     "k": "x",
+     "short": "end",
+     "label": "Ending",
+     "short": "End",
+     "t0": 140.0,
+     "t1": 147.9
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.15,
+     "title": "The tune, note by note",
+     "text": "Banjo and piano start together. Count the banjo's notes: about three a second, the tune stated plainly, with piano chords underneath."
+    },
+    {
+     "t": 23.5,
+     "title": "Decoration creeps in",
+     "text": "Halfway through the tune the banjo starts filling the gaps with quick runs: suddenly six to nine notes a second. At 0:34 the plain notes return to finish the tune at 0:48.",
+     "ask": "Halfway through the plain tune: what changes in the banjo's notes?"
+    },
+    {
+     "t": 47.6,
+     "title": "Variation 1: the same tune, busier",
+     "text": "The whole tune again, now broken into streams of quick notes, about eight a second and up to ten. It takes about as long as the plain version did, 48 seconds: a variation keeps the tune's length and chords and changes the surface."
+    },
+    {
+     "t": 67.2,
+     "title": "A breath",
+     "text": "For five seconds the runs stop and a few plain notes mark the end of the variation's first half. The quick notes start again at 1:12."
+    },
+    {
+     "t": 96.2,
+     "title": "Variation 2",
+     "text": "It opens with five seconds of plain notes, then from 1:41 the longest stream of quick notes on the record, about 39 seconds without a break."
+    },
+    {
+     "t": 140.0,
+     "title": "Slowing to the end",
+     "text": "The runs stop and the banjo ends with slow, plain notes. The record ends at 2:28."
+    }
+   ]
+  },
+  {
+   "id": "swing-low",
+   "source": "rec-fisk-moliner-lp",
+   "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\"; note: \"Yes but voice could be a little louder on top of the static.\")", "owner_heard": "2026-11-27"},
+   "title": "Swing Low, Sweet Chariot",
+   "performer": "Fisk University Jubilee Quartet",
+   "year": "1909",
+   "composer": "Traditional spiritual",
+   "composed": "19th century",
+   "lede": "A spiritual sung by four men from Fisk University, the school whose Jubilee Singers had carried spirituals to concert halls since 1871.[[fisk-history,wiki-fisk]] This record was added to the National Recording Registry in 2002, and the song's tune is pentatonic.[[wiki-fisk,wiki-swing-low]]",
+   "rec": "Fisk University Jubilee Quartet: John Wesley Work II, James A. Myers, Noah W. Ryder, Alfred G. King. Victor 16453, matrix B-8420-3, recorded 1 December 1909. Library of Congress, National Jukebox. Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 3.3 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Refrain",
+     "t0": 1.0,
+     "t1": 22.6
+    },
+    {
+     "k": "A",
+     "label": "Refrain again",
+     "t0": 22.6,
+     "t1": 45.1
+    },
+    {
+     "k": "B",
+     "label": "Verse",
+     "t0": 45.1,
+     "t1": 69.5
+    },
+    {
+     "k": "A",
+     "label": "Refrain",
+     "t0": 69.5,
+     "t1": 97.2
+    },
+    {
+     "k": "B",
+     "label": "Verse: \"I looked over Jordan\"",
+     "t0": 97.2,
+     "t1": 122.7
+    },
+    {
+     "k": "A",
+     "label": "Refrain",
+     "t0": 122.7,
+     "t1": 148.3
+    },
+    {
+     "k": "A",
+     "label": "Refrain to the end",
+     "t0": 148.3,
+     "t1": 177.5
+    }
+   ],
+   "cues": [
+    {
+     "t": 1.0,
+     "title": "Four voices, slowly",
+     "text": "\"Swing low, sweet chariot, coming for to carry me home\": the refrain first, sung in harmony at a slow pace, about 80 beats a minute. Each line takes about twelve seconds."
+    },
+    {
+     "t": 10.8,
+     "title": "A long \"home\"",
+     "text": "The word \"home\" is held on one high note for almost two seconds before the next line begins at 0:13. Listen for this held note at the end of every refrain line."
+    },
+    {
+     "t": 22.6,
+     "title": "Count the notes",
+     "text": "The refrain again. Listen to how few different notes the tune uses: a pitch tracker following the melody finds almost only G, B, D and E, hardly any C and very little F-sharp. A tune built on five notes like this is pentatonic.[[wiki-pentatonic,wiki-swing-low]]"
+    },
+    {
+     "t": 45.1,
+     "title": "A verse",
+     "text": "New words to the same music. The verse ends at 1:03 with \"but still my soul feels heavenly bound\", and the refrain returns at 1:09."
+    },
+    {
+     "t": 97.2,
+     "title": "The call",
+     "text": "A new verse: \"I looked over Jordan, and what did I see?\""
+    },
+    {
+     "t": 104.9,
+     "title": "The answer",
+     "text": "The answer comes back with the refrain's words, \"Coming for to carry me home\". Every line of a verse gets this same answer: call and response is built into the song.[[wiki-call-response,wiki-swing-low]]",
+     "ask": "After the call: new words, or words you have heard before?"
+    },
+    {
+     "t": 112.3,
+     "title": "Call and answer again",
+     "text": "\"A band of angels coming after me\", answered at 1:58 with \"Coming for to carry me home\"."
+    },
+    {
+     "t": 122.7,
+     "title": "Refrain to the end",
+     "text": "The refrain twice more, with the long held \"home\" at the end of each line. The record ends at about 2:57."
+    }
+   ]
+  },
+  {
+   "id": "stars-stripes",
+   "score_kind": "piano",
+   "form_label": "strains",
+   "source": "rec-sousa-ssf-moliner-lp",
+   "title": "The Stars and Stripes Forever",
+   "performer": "Sousa's Band",
+   "year": "1909",
+   "composer": "John Philip Sousa",
+   "composed": "1896",
+   "lede": "Sousa wrote his best-known march at the end of 1896 and published it in 1897.[[wiki-ssf]] This four-minute Edison cylinder by his own band has room for the whole march, and more: after the last trio the band goes back to the beginning.[[commons-ssf]]",
+   "rec": "Sousa's Band. Edison Amberol 285 (four-minute wax cylinder), recorded November 1909; Thomas Edison National Historical Park, via Wikimedia Commons (clicks removed). Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 6.9 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 1.3,
+     "t1": 4.96
+    },
+    {
+     "k": "A",
+     "label": "First strain",
+     "t0": 4.96,
+     "t1": 19.11
+    },
+    {
+     "k": "B",
+     "label": "Second strain",
+     "t0": 19.11,
+     "t1": 33.1
+    },
+    {
+     "k": "C",
+     "label": "Trio, soft",
+     "t0": 33.1,
+     "t1": 61.86
+    },
+    {
+     "k": "D",
+     "label": "Breakstrain",
+     "short": "Break",
+     "t0": 61.86,
+     "t1": 82.93
+    },
+    {
+     "k": "C",
+     "label": "Trio with piccolo",
+     "t0": 82.93,
+     "t1": 110.93
+    },
+    {
+     "k": "D",
+     "label": "Breakstrain",
+     "short": "Break",
+     "t0": 110.93,
+     "t1": 131.84
+    },
+    {
+     "k": "C",
+     "label": "Trio, full band",
+     "t0": 131.84,
+     "t1": 160.1
+    },
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction again",
+     "t0": 160.1,
+     "t1": 163.7
+    },
+    {
+     "k": "A",
+     "label": "First strain",
+     "t0": 163.7,
+     "t1": 177.71
+    },
+    {
+     "k": "B",
+     "label": "Second strain",
+     "t0": 177.71,
+     "t1": 191.67
+    },
+    {
+     "k": "C",
+     "label": "Trio, soft",
+     "t0": 191.67,
+     "t1": 220.24
+    },
+    {
+     "k": "D",
+     "label": "Breakstrain",
+     "short": "Break",
+     "t0": 220.24,
+     "t1": 241.37
+    },
+    {
+     "k": "C",
+     "label": "Trio, full band",
+     "t0": 241.37,
+     "t1": 268.91
+    },
+    {
+     "k": "x",
+     "short": "end",
+     "label": "Final chord",
+     "t0": 268.91,
+     "t1": 270.6
+    }
+   ],
+   "cues": [
+    {
+     "t": 1.3,
+     "title": "Count \"one, two\"",
+     "text": "Four bars of introduction from the whole band. Tap along: 136 beats a minute, two beats to the bar, so each bar lasts under a second."
+    },
+    {
+     "t": 4.96,
+     "title": "First strain",
+     "text": "Sixteen bars, fourteen seconds. Sousa's score repeats each of the first two strains; this band plays each once.[[mutopia-ssf]]"
+    },
+    {
+     "t": 19.11,
+     "title": "Second strain",
+     "text": "A new sixteen-bar tune, still in the home key, ending at 0:33."
+    },
+    {
+     "t": 33.1,
+     "title": "The trio: softer, new key",
+     "text": "The band drops about 9 dB in level and moves to a new key: A-flat in Sousa's score, a fourth above the home key of E-flat. This is the trio, the march's long, singing middle tune.[[wiki-march,mutopia-ssf]]"
+    },
+    {
+     "t": 61.86,
+     "title": "Breakstrain: low against high",
+     "text": "Loud again. The breakstrain opens with loud, low notes; in the next bar (1:03) high notes answer them (octaves in Sousa's piano score). It lasts 24 bars.[[mutopia-ssf]]"
+    },
+    {
+     "t": 82.93,
+     "title": "The piccolo obbligato",
+     "text": "The trio returns, and above it the piccolo plays its famous decorated line: the share of sound between 2,000 and 5,000 Hz jumps about 19 dB compared with the first trio.[[wiki-march]]"
+    },
+    {
+     "t": 110.93,
+     "title": "Breakstrain again",
+     "text": "The same low-against-high exchange as at 1:02."
+    },
+    {
+     "t": 131.84,
+     "title": "Trio for everyone",
+     "text": "The trio a third time, by the full band: with the introduction, the loudest passage so far, about 12 dB above the soft trio."
+    },
+    {
+     "t": 160.1,
+     "title": "From the top",
+     "text": "A surprise: the band goes back to the introduction and plays the march again (first and second strains, soft trio, one breakstrain, full trio). A four-minute cylinder was long enough for it."
+    },
+    {
+     "t": 268.91,
+     "title": "Four and a half minutes",
+     "text": "The last chord. Without the return to the beginning the march would have ended at 2:40; the band played on for almost two more minutes."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the breakstrain begins: loud, low notes answered by high notes. There are three.",
+    "targets": [
+     61619,
+     110696,
+     220021
+    ],
+    "tolerance_ms": 600,
+    "label": "Tap at a breakstrain"
+   },
+   "score": {
+    "svg": "work/american-roots/ssf/index/score.svg",
+    "sync": "work/american-roots/ssf/sync.json",
+    "source": "score-ssf-mutopia626",
+    "piece": "sousa",
+    "label": "Sousa's piano edition (John Church, 1897; engraving from the Mutopia Project, public domain), synced to the band beat by beat. The band plays at written pitch; the piccolo's decorated line is not in the piano score.",
+    "keys": [
+     [
+      0,
+      "Eb",
+      "major"
+     ],
+     [
+      33100,
+      "Ab",
+      "major"
+     ],
+     [
+      160102,
+      "Eb",
+      "major"
+     ],
+     [
+      191669,
+      "Ab",
+      "major"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "georgia-camp-meeting",
+   "form_label": "strains",
+   "source": "rec-georgia-sousa-moliner-lp",
+   "title": "At a Georgia Camp Meeting",
+   "performer": "Sousa's Band, conducted by Walter B. Rogers",
+   "year": "1908",
+   "composer": "Kerry Mills",
+   "composed": "1897",
+   "lede": "Kerry Mills published this march himself in 1897, and it became a hit of the cakewalk craze of the 1890s.[[wiki-kerry-mills,wiki-cakewalk]] Sousa's Band recorded it for Victor several times between 1900 and 1908; this is the October 1908 recording, conducted by Walter B. Rogers.[[dahr-gcm]] Its plan is a march's, but its tunes are syncopated, a step toward ragtime.[[loc-ragtime,brit-cakewalk]]",
+   "rec": "Sousa's Band, conducted by Walter B. Rogers. Victor 16402, matrix B-2021-6, recorded 23 October 1908 in Camden, New Jersey. archive.org (78rpm collection, Public Domain Mark). Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 6.9 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 1.95,
+     "t1": 6.03
+    },
+    {
+     "k": "A",
+     "label": "Strain A",
+     "t0": 6.03,
+     "t1": 22.74
+    },
+    {
+     "k": "A",
+     "label": "Strain A again",
+     "t0": 22.74,
+     "t1": 39.31
+    },
+    {
+     "k": "B",
+     "label": "Strain B",
+     "t0": 39.31,
+     "t1": 55.67
+    },
+    {
+     "k": "B",
+     "label": "Strain B again",
+     "t0": 55.67,
+     "t1": 71.95
+    },
+    {
+     "k": "A",
+     "label": "Strain A returns",
+     "t0": 71.95,
+     "t1": 88.12
+    },
+    {
+     "k": "C",
+     "label": "Trio, in a new key",
+     "t0": 88.12,
+     "t1": 104.17
+    },
+    {
+     "k": "C",
+     "label": "Trio again",
+     "t0": 104.17,
+     "t1": 120.04
+    },
+    {
+     "k": "x",
+     "short": "link",
+     "label": "Four-bar link",
+     "t0": 120.04,
+     "t1": 124.04
+    },
+    {
+     "k": "D",
+     "label": "Strain D",
+     "t0": 124.04,
+     "t1": 139.82
+    },
+    {
+     "k": "D",
+     "label": "Strain D again",
+     "t0": 139.82,
+     "t1": 156.3
+    }
+   ],
+   "cues": [
+    {
+     "t": 1.95,
+     "title": "Four bars to start",
+     "text": "About 120 beats a minute, two beats to the bar: one bar a second."
+    },
+    {
+     "t": 6.03,
+     "title": "Strain A, twice",
+     "text": "Sixteen bars (about seventeen seconds), then the same sixteen again from 0:23. Listen for melody notes that start between the beats or are held across them: the cakewalk's syncopation.[[brit-cakewalk,loc-ragtime]]"
+    },
+    {
+     "t": 39.31,
+     "title": "Strain B, twice",
+     "text": "A new tune, sixteen bars, played again from 0:56."
+    },
+    {
+     "t": 71.95,
+     "title": "A comes back",
+     "text": "Strain A once more before the trio, as in many marches and rags.[[loc-ragtime]]",
+     "ask": "A new tune, or one you have heard before?"
+    },
+    {
+     "t": 88.12,
+     "title": "The trio: a new key",
+     "text": "The music moves to the key a fourth higher, the usual key for a trio: in the record's sound C-flat appears and C natural fades, the one note that changes between the two keys. The trio is played twice; the second time starts at 1:44.[[wiki-march]]"
+    },
+    {
+     "t": 120.04,
+     "title": "Four bars of link",
+     "text": "A short passage leads to the last tune."
+    },
+    {
+     "t": 124.04,
+     "title": "Strain D, twice",
+     "text": "A fourth tune, in the trio's key, played twice (again from 2:20) to the end at 2:36."
+    },
+    {
+     "t": 140.0,
+     "title": "Name the form",
+     "text": "Put the letters together: introduction, A A B B A, C C, link, D D. Two years later Scott Joplin's \"Maple Leaf Rag\" (1899) used the same plan of strains, A A B B A C C D D.[[loc-ragtime]]"
+    }
+   ]
+  }
+ ],
+ "demos": [
+  {
+   "id": "pentatonic",
+   "title": "Seven notes or five",
+   "block": "idea-pentatonic",
+   "pair": [
+    {
+     "name": "major",
+     "label": "Major scale (seven notes)",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       64,
+       88
+      ],
+      [
+       1,
+       0.5,
+       65,
+       88
+      ],
+      [
+       1.5,
+       0.5,
+       67,
+       88
+      ],
+      [
+       2,
+       1,
+       69,
+       88
+      ],
+      [
+       3,
+       1,
+       71,
+       88
+      ],
+      [
+       4,
+       2,
+       72,
+       88
+      ],
+      [
+       6,
+       1,
+       71,
+       88
+      ],
+      [
+       7,
+       1,
+       69,
+       88
+      ],
+      [
+       8,
+       1,
+       67,
+       88
+      ],
+      [
+       9,
+       0.5,
+       65,
+       88
+      ],
+      [
+       9.5,
+       0.5,
+       64,
+       88
+      ],
+      [
+       10,
+       1,
+       62,
+       88
+      ],
+      [
+       11,
+       1,
+       65,
+       88
+      ],
+      [
+       12,
+       1,
+       64,
+       88
+      ],
+      [
+       13,
+       1,
+       62,
+       88
+      ],
+      [
+       14,
+       2,
+       60,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       46
+      ],
+      [
+       0,
+       4,
+       55,
+       46
+      ],
+      [
+       4,
+       4,
+       48,
+       46
+      ],
+      [
+       4,
+       4,
+       55,
+       46
+      ],
+      [
+       8,
+       4,
+       48,
+       46
+      ],
+      [
+       8,
+       4,
+       55,
+       46
+      ],
+      [
+       12,
+       4,
+       48,
+       46
+      ],
+      [
+       12,
+       4,
+       55,
+       46
+      ]
+     ]
+    },
+    {
+     "name": "pentatonic",
+     "label": "Pentatonic (five notes)",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       64,
+       88
+      ],
+      [
+       1,
+       0.5,
+       67,
+       88
+      ],
+      [
+       1.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       2,
+       1,
+       72,
+       88
+      ],
+      [
+       3,
+       1,
+       74,
+       88
+      ],
+      [
+       4,
+       2,
+       76,
+       88
+      ],
+      [
+       6,
+       1,
+       74,
+       88
+      ],
+      [
+       7,
+       1,
+       72,
+       88
+      ],
+      [
+       8,
+       1,
+       69,
+       88
+      ],
+      [
+       9,
+       0.5,
+       67,
+       88
+      ],
+      [
+       9.5,
+       0.5,
+       64,
+       88
+      ],
+      [
+       10,
+       1,
+       62,
+       88
+      ],
+      [
+       11,
+       1,
+       67,
+       88
+      ],
+      [
+       12,
+       1,
+       64,
+       88
+      ],
+      [
+       13,
+       1,
+       62,
+       88
+      ],
+      [
+       14,
+       2,
+       60,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       46
+      ],
+      [
+       0,
+       4,
+       55,
+       46
+      ],
+      [
+       4,
+       4,
+       48,
+       46
+      ],
+      [
+       4,
+       4,
+       55,
+       46
+      ],
+      [
+       8,
+       4,
+       48,
+       46
+      ],
+      [
+       8,
+       4,
+       55,
+       46
+      ],
+      [
+       12,
+       4,
+       48,
+       46
+      ],
+      [
+       12,
+       4,
+       55,
+       46
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "call-response",
+   "title": "One voice or call and response",
+   "block": "idea-call-response",
+   "pair": [
+    {
+     "name": "solo",
+     "label": "One voice sings it all",
+     "tempo": 76,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 53,
+     "melody": [
+      [
+       0,
+       1,
+       62,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       0.5,
+       67,
+       88
+      ],
+      [
+       2.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       3,
+       1,
+       71,
+       88
+      ],
+      [
+       4,
+       1,
+       69,
+       88
+      ],
+      [
+       5,
+       1,
+       67,
+       88
+      ],
+      [
+       6,
+       2,
+       64,
+       88
+      ],
+      [
+       8,
+       1,
+       62,
+       88
+      ],
+      [
+       9,
+       1,
+       64,
+       88
+      ],
+      [
+       10,
+       1.5,
+       67,
+       88
+      ],
+      [
+       11.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       12,
+       1,
+       71,
+       88
+      ],
+      [
+       13,
+       1,
+       69,
+       88
+      ],
+      [
+       14,
+       2,
+       67,
+       88
+      ]
+     ]
+    },
+    {
+     "name": "group",
+     "label": "Leader calls, group answers",
+     "tempo": 76,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 53,
+     "melody": [
+      [
+       0,
+       1,
+       62,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       0.5,
+       67,
+       88
+      ],
+      [
+       2.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       3,
+       1,
+       71,
+       88
+      ],
+      [
+       4,
+       1,
+       69,
+       88
+      ],
+      [
+       5,
+       1,
+       67,
+       88
+      ],
+      [
+       6,
+       2,
+       64,
+       88
+      ],
+      [
+       8,
+       1,
+       62,
+       88
+      ],
+      [
+       9,
+       1,
+       64,
+       88
+      ],
+      [
+       10,
+       1.5,
+       67,
+       88
+      ],
+      [
+       11.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       12,
+       1,
+       71,
+       88
+      ],
+      [
+       13,
+       1,
+       69,
+       88
+      ],
+      [
+       14,
+       2,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       8,
+       1,
+       59,
+       70
+      ],
+      [
+       8,
+       1,
+       55,
+       70
+      ],
+      [
+       8,
+       1,
+       43,
+       70
+      ],
+      [
+       9,
+       1,
+       60,
+       70
+      ],
+      [
+       9,
+       1,
+       55,
+       70
+      ],
+      [
+       9,
+       1,
+       48,
+       70
+      ],
+      [
+       10,
+       1.5,
+       62,
+       70
+      ],
+      [
+       10,
+       1.5,
+       59,
+       70
+      ],
+      [
+       10,
+       1.5,
+       43,
+       70
+      ],
+      [
+       11.5,
+       0.5,
+       66,
+       70
+      ],
+      [
+       11.5,
+       0.5,
+       60,
+       70
+      ],
+      [
+       11.5,
+       0.5,
+       50,
+       70
+      ],
+      [
+       12,
+       1,
+       67,
+       70
+      ],
+      [
+       12,
+       1,
+       62,
+       70
+      ],
+      [
+       12,
+       1,
+       43,
+       70
+      ],
+      [
+       13,
+       1,
+       66,
+       70
+      ],
+      [
+       13,
+       1,
+       62,
+       70
+      ],
+      [
+       13,
+       1,
+       50,
+       70
+      ],
+      [
+       14,
+       2,
+       62,
+       70
+      ],
+      [
+       14,
+       2,
+       59,
+       70
+      ],
+      [
+       14,
+       2,
+       43,
+       70
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oom-pah",
+   "title": "A march with and without its after-beats",
+   "block": "idea-oom-pah",
+   "pair": [
+    {
+     "name": "oom",
+     "label": "Bass only (\"oom\")",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 61,
+     "melody": [
+      [
+       0,
+       0.45,
+       69,
+       92
+      ],
+      [
+       0.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       1,
+       0.9,
+       77,
+       92
+      ],
+      [
+       2,
+       0.45,
+       76,
+       92
+      ],
+      [
+       2.5,
+       0.45,
+       77,
+       92
+      ],
+      [
+       3,
+       0.9,
+       72,
+       92
+      ],
+      [
+       4,
+       0.45,
+       70,
+       92
+      ],
+      [
+       4.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       5.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       6,
+       0.45,
+       79,
+       92
+      ],
+      [
+       6.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       7,
+       0.9,
+       72,
+       92
+      ],
+      [
+       8,
+       0.45,
+       69,
+       92
+      ],
+      [
+       8.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       9,
+       0.9,
+       77,
+       92
+      ],
+      [
+       10,
+       0.45,
+       81,
+       92
+      ],
+      [
+       10.5,
+       0.45,
+       79,
+       92
+      ],
+      [
+       11,
+       0.9,
+       77,
+       92
+      ],
+      [
+       12,
+       0.45,
+       76,
+       92
+      ],
+      [
+       12.5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       13,
+       0.45,
+       72,
+       92
+      ],
+      [
+       13.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       14,
+       1.35,
+       77,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.45,
+       41,
+       92
+      ],
+      [
+       1,
+       0.45,
+       48,
+       86
+      ],
+      [
+       2,
+       0.45,
+       41,
+       92
+      ],
+      [
+       3,
+       0.45,
+       48,
+       86
+      ],
+      [
+       4,
+       0.45,
+       48,
+       92
+      ],
+      [
+       5,
+       0.45,
+       43,
+       86
+      ],
+      [
+       6,
+       0.45,
+       48,
+       92
+      ],
+      [
+       7,
+       0.45,
+       43,
+       86
+      ],
+      [
+       8,
+       0.45,
+       41,
+       92
+      ],
+      [
+       9,
+       0.45,
+       48,
+       86
+      ],
+      [
+       10,
+       0.45,
+       41,
+       92
+      ],
+      [
+       11,
+       0.45,
+       48,
+       86
+      ],
+      [
+       12,
+       0.45,
+       48,
+       92
+      ],
+      [
+       13,
+       0.45,
+       43,
+       86
+      ],
+      [
+       14,
+       0.45,
+       41,
+       92
+      ],
+      [
+       15,
+       0.45,
+       48,
+       86
+      ]
+     ]
+    },
+    {
+     "name": "oompah",
+     "label": "Bass and after-beats (\"oom-pah\")",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 61,
+     "melody": [
+      [
+       0,
+       0.45,
+       69,
+       92
+      ],
+      [
+       0.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       1,
+       0.9,
+       77,
+       92
+      ],
+      [
+       2,
+       0.45,
+       76,
+       92
+      ],
+      [
+       2.5,
+       0.45,
+       77,
+       92
+      ],
+      [
+       3,
+       0.9,
+       72,
+       92
+      ],
+      [
+       4,
+       0.45,
+       70,
+       92
+      ],
+      [
+       4.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       5.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       6,
+       0.45,
+       79,
+       92
+      ],
+      [
+       6.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       7,
+       0.9,
+       72,
+       92
+      ],
+      [
+       8,
+       0.45,
+       69,
+       92
+      ],
+      [
+       8.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       9,
+       0.9,
+       77,
+       92
+      ],
+      [
+       10,
+       0.45,
+       81,
+       92
+      ],
+      [
+       10.5,
+       0.45,
+       79,
+       92
+      ],
+      [
+       11,
+       0.9,
+       77,
+       92
+      ],
+      [
+       12,
+       0.45,
+       76,
+       92
+      ],
+      [
+       12.5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       13,
+       0.45,
+       72,
+       92
+      ],
+      [
+       13.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       14,
+       1.35,
+       77,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.45,
+       41,
+       92
+      ],
+      [
+       1,
+       0.45,
+       48,
+       86
+      ],
+      [
+       2,
+       0.45,
+       41,
+       92
+      ],
+      [
+       3,
+       0.45,
+       48,
+       86
+      ],
+      [
+       4,
+       0.45,
+       48,
+       92
+      ],
+      [
+       5,
+       0.45,
+       43,
+       86
+      ],
+      [
+       6,
+       0.45,
+       48,
+       92
+      ],
+      [
+       7,
+       0.45,
+       43,
+       86
+      ],
+      [
+       8,
+       0.45,
+       41,
+       92
+      ],
+      [
+       9,
+       0.45,
+       48,
+       86
+      ],
+      [
+       10,
+       0.45,
+       41,
+       92
+      ],
+      [
+       11,
+       0.45,
+       48,
+       86
+      ],
+      [
+       12,
+       0.45,
+       48,
+       92
+      ],
+      [
+       13,
+       0.45,
+       43,
+       86
+      ],
+      [
+       14,
+       0.45,
+       41,
+       92
+      ],
+      [
+       15,
+       0.45,
+       48,
+       86
+      ],
+      [
+       0.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       65,
+       66
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "syncopation",
+   "title": "On the beat or between",
+   "block": "idea-syncopation",
+   "pair": [
+    {
+     "name": "onbeat",
+     "label": "Tune on the beats",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 61,
+     "melody": [
+      [
+       0,
+       0.45,
+       69,
+       92
+      ],
+      [
+       0.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       1,
+       0.9,
+       77,
+       92
+      ],
+      [
+       2,
+       0.45,
+       76,
+       92
+      ],
+      [
+       2.5,
+       0.45,
+       77,
+       92
+      ],
+      [
+       3,
+       0.9,
+       72,
+       92
+      ],
+      [
+       4,
+       0.45,
+       70,
+       92
+      ],
+      [
+       4.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       5.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       6,
+       0.45,
+       79,
+       92
+      ],
+      [
+       6.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       7,
+       0.9,
+       72,
+       92
+      ],
+      [
+       8,
+       0.45,
+       69,
+       92
+      ],
+      [
+       8.5,
+       0.45,
+       72,
+       92
+      ],
+      [
+       9,
+       0.9,
+       77,
+       92
+      ],
+      [
+       10,
+       0.45,
+       81,
+       92
+      ],
+      [
+       10.5,
+       0.45,
+       79,
+       92
+      ],
+      [
+       11,
+       0.9,
+       77,
+       92
+      ],
+      [
+       12,
+       0.45,
+       76,
+       92
+      ],
+      [
+       12.5,
+       0.45,
+       74,
+       92
+      ],
+      [
+       13,
+       0.45,
+       72,
+       92
+      ],
+      [
+       13.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       14,
+       1.35,
+       77,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.45,
+       41,
+       92
+      ],
+      [
+       1,
+       0.45,
+       48,
+       86
+      ],
+      [
+       2,
+       0.45,
+       41,
+       92
+      ],
+      [
+       3,
+       0.45,
+       48,
+       86
+      ],
+      [
+       4,
+       0.45,
+       48,
+       92
+      ],
+      [
+       5,
+       0.45,
+       43,
+       86
+      ],
+      [
+       6,
+       0.45,
+       48,
+       92
+      ],
+      [
+       7,
+       0.45,
+       43,
+       86
+      ],
+      [
+       8,
+       0.45,
+       41,
+       92
+      ],
+      [
+       9,
+       0.45,
+       48,
+       86
+      ],
+      [
+       10,
+       0.45,
+       41,
+       92
+      ],
+      [
+       11,
+       0.45,
+       48,
+       86
+      ],
+      [
+       12,
+       0.45,
+       48,
+       92
+      ],
+      [
+       13,
+       0.45,
+       43,
+       86
+      ],
+      [
+       14,
+       0.45,
+       41,
+       92
+      ],
+      [
+       15,
+       0.45,
+       48,
+       86
+      ],
+      [
+       0.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       65,
+       66
+      ]
+     ]
+    },
+    {
+     "name": "syncopated",
+     "label": "Tune syncopated",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 61,
+     "melody": [
+      [
+       0,
+       0.2,
+       69,
+       92
+      ],
+      [
+       0.25,
+       0.45,
+       72,
+       92
+      ],
+      [
+       0.75,
+       1.15,
+       77,
+       92
+      ],
+      [
+       2,
+       0.2,
+       76,
+       92
+      ],
+      [
+       2.25,
+       0.45,
+       77,
+       92
+      ],
+      [
+       2.75,
+       1.15,
+       72,
+       92
+      ],
+      [
+       4,
+       0.2,
+       70,
+       92
+      ],
+      [
+       4.25,
+       0.45,
+       72,
+       92
+      ],
+      [
+       4.75,
+       0.7,
+       74,
+       92
+      ],
+      [
+       5.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       6,
+       0.2,
+       79,
+       92
+      ],
+      [
+       6.25,
+       0.45,
+       76,
+       92
+      ],
+      [
+       6.75,
+       1.15,
+       72,
+       92
+      ],
+      [
+       8,
+       0.2,
+       69,
+       92
+      ],
+      [
+       8.25,
+       0.45,
+       72,
+       92
+      ],
+      [
+       8.75,
+       1.15,
+       77,
+       92
+      ],
+      [
+       10,
+       0.2,
+       81,
+       92
+      ],
+      [
+       10.25,
+       0.45,
+       79,
+       92
+      ],
+      [
+       10.75,
+       1.15,
+       77,
+       92
+      ],
+      [
+       12,
+       0.2,
+       76,
+       92
+      ],
+      [
+       12.25,
+       0.45,
+       74,
+       92
+      ],
+      [
+       12.75,
+       0.7,
+       72,
+       92
+      ],
+      [
+       13.5,
+       0.45,
+       76,
+       92
+      ],
+      [
+       14,
+       1.35,
+       77,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.45,
+       41,
+       92
+      ],
+      [
+       1,
+       0.45,
+       48,
+       86
+      ],
+      [
+       2,
+       0.45,
+       41,
+       92
+      ],
+      [
+       3,
+       0.45,
+       48,
+       86
+      ],
+      [
+       4,
+       0.45,
+       48,
+       92
+      ],
+      [
+       5,
+       0.45,
+       43,
+       86
+      ],
+      [
+       6,
+       0.45,
+       48,
+       92
+      ],
+      [
+       7,
+       0.45,
+       43,
+       86
+      ],
+      [
+       8,
+       0.45,
+       41,
+       92
+      ],
+      [
+       9,
+       0.45,
+       48,
+       86
+      ],
+      [
+       10,
+       0.45,
+       41,
+       92
+      ],
+      [
+       11,
+       0.45,
+       48,
+       86
+      ],
+      [
+       12,
+       0.45,
+       48,
+       92
+      ],
+      [
+       13,
+       0.45,
+       43,
+       86
+      ],
+      [
+       14,
+       0.45,
+       41,
+       92
+      ],
+      [
+       15,
+       0.45,
+       48,
+       86
+      ],
+      [
+       0.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       0.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       1.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       2.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       3.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       4.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       5.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       6.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       7.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       8.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       9.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       10.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       11.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       12.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       55,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       58,
+       66
+      ],
+      [
+       13.5,
+       0.3,
+       64,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       14.5,
+       0.3,
+       65,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       57,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       60,
+       66
+      ],
+      [
+       15.5,
+       0.3,
+       65,
+       66
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "home", "leaning", "home", "away", "home", "away", "leaning", "home", "home", "leaning", "home", "away", "home", "leaning", "home"],
+  "title": "A brass band, about 1890",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "cornet",
+    "name": "Cornet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Melody",
+    "range": [
+     52,
+     82
+    ],
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "The lead voice. Cornets carried the tunes of nineteenth-century brass bands, and the best players were the bands' stars.[[brit-cornet,wiki-cornet]]",
+    "more": "Herbert L. Clarke, heard here, was Sousa's cornet soloist for many years and one of the most famous cornetists of his time.[[wiki-clarke]]",
+    "img": "card-cornet",
+    "img_alt": "Colour lithograph of a woman playing a cornet, 1888 cigarette card",
+    "real": {
+     "source": "rec-clarke-lp",
+     "start": 24,
+     "end": 44,
+     "label": "Herbert L. Clarke, 1909",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "piccolo",
+    "name": "Piccolo",
+    "family": "woodwind",
+    "gm_program": 72,
+    "group": "Melody",
+    "range": [
+     74,
+     108
+    ],
+    "range_text": "Sounds about D5 to C8, an octave above written",
+    "range_cite": "wiki-piccolo",
+    "written": "Sounds an octave higher than written",
+    "role": "The highest voice: decorations above the tune. Its line over the last trios of \"The Stars and Stripes Forever\" is perhaps the most famous piccolo part in band music.[[wiki-march]]",
+    "more": "A half-size flute. In a band of brass it cuts through because it plays so high.[[wiki-piccolo]]",
+    "img": "inst-piccolo",
+    "img_alt": "Wooden piccolo with metal keys, made by Theodore Berteling, about 1860-75",
+    "real": {
+     "source": "rec-woodwinds-moliner-lp",
+     "start": 1,
+     "end": 16,
+     "label": "the piccolo's turn on a Victor demonstration record, 1912",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Melody",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds about D3 to B♭6",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "In Sousa's concert band the clarinets took the place a string section has in an orchestra: tunes an octave up, and fast running figures.[[yourclassical-band]]",
+    "more": "The excerpt is a modern recording: a clarinet improvising over one jazz chord.",
+    "img": "card-clarinet",
+    "img_alt": "Colour lithograph of a woman playing a clarinet, 1888 cigarette card",
+    "real": {
+     "source": "rec-jazz-clarinet-serolillo",
+     "start": 0.2,
+     "end": 13.0,
+     "label": "Serolillo, 2011: a jazz clarinet line over one chord (Wikimedia Commons)"
+    }
+   },
+   {
+    "id": "althorn",
+    "name": "Alto horn",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Harmony",
+    "range": [
+     45,
+     75
+    ],
+    "range_text": "Sounds about A2 to E♭5",
+    "range_cite": "wiki-alto-horn",
+    "written": "E-flat instrument: sounds a major sixth lower than written",
+    "role": "The after-beats: short chords between the bass notes, the \"pah\" of oom-pah. Alto horns filled in the middle of the band's harmony.[[wiki-alto-horn]]",
+    "more": "One of the saxhorns, the family of valved brass instruments Adolphe Sax patented in Paris in 1845 that supplied brass bands with their middle and low voices.[[wiki-saxhorn]] No solo record of an alto horn of the time was found; the real recording is its orchestral cousin, the French horn, in the same register.",
+    "img": "inst-alto-horn",
+    "img_alt": "Brass alto saxhorn in E-flat with upright bell, made about 1850-75",
+    "real": {
+     "source": "rec-brass-althorn-moliner-lp",
+     "start": 1,
+     "end": 15,
+     "label": "A French horn, not an alto horn: no solo alto-horn record of the time was found. The French horn's turn on Victor's brass demonstration record, 1912, in the alto horn's register",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "euphonium",
+    "name": "Euphonium",
+    "family": "brass",
+    "gm_program": 58,
+    "group": "Harmony",
+    "range": [
+     40,
+     67
+    ],
+    "range_text": "Easily about E2 to G4 (soloists up to D5 and beyond)",
+    "range_cite": "wiki-euphonium",
+    "role": "The countermelody: a second tune in the tenor register that moves when the cornets hold.[[wiki-euphonium]]",
+    "more": "A tenor-voiced valved brass instrument with a wide conical bore and a warm tone. Simone Mantia, heard here, was Sousa's euphonium soloist from 1895 to 1903.[[wiki-euphonium,wiki-mantia]]",
+    "img": "inst-baritone",
+    "img_alt": "Brass baritone saxhorn in B-flat, the euphonium's close relative, made about 1850-79",
+    "real": {
+     "source": "rec-mantia-moliner-lp",
+     "start": 49,
+     "end": 63,
+     "label": "Simone Mantia, euphonium, with Arthur Pryor's Band, 1903",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "trombone",
+    "name": "Trombone",
+    "family": "brass",
+    "gm_program": 57,
+    "group": "Harmony",
+    "range": [
+     40,
+     77
+    ],
+    "range_text": "About E2 to F5 (tenor trombone)",
+    "range_cite": "vsl-trombone",
+    "role": "Sustained harmony in the middle and low register, and sometimes a countermelody of its own; the slide lets it glide between notes.[[vsl-trombone]]",
+    "more": "Arthur Pryor, heard here, was the trombone soloist of Sousa's Band from 1892 to 1903.[[wiki-pryor]]",
+    "img": "card-trombone",
+    "img_alt": "Colour lithograph of a woman playing a trombone, 1888 cigarette card",
+    "real": {
+     "source": "rec-pryor-moliner-lp",
+     "start": 8,
+     "end": 28,
+     "label": "Arthur Pryor, 1904",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "tuba",
+    "name": "Tuba",
+    "family": "brass",
+    "gm_program": 58,
+    "group": "Bass and drums",
+    "range": [
+     26,
+     67
+    ],
+    "range_text": "About D1 to G4",
+    "range_cite": "vsl-tuba",
+    "role": "The bass on the beats, the \"oom\" of oom-pah, under the chords of the alto horns between the beats.[[brit-tuba,loc-ragtime]]",
+    "more": "The bass tuba was patented in 1835. Acoustic recording caught little of the lowest and highest sounds; studios even swapped double basses for tubas, which recorded better.[[vsl-tuba,sci-acoustic]]",
+    "img": "card-tuba",
+    "img_alt": "Colour lithograph of a woman playing a tuba, 1888 cigarette card",
+    "real": {
+     "source": "rec-brass-tuba-moliner-lp",
+     "start": 111,
+     "end": 123,
+     "label": "the tuba's turn on a Victor demonstration record, 1912",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "snare",
+    "name": "Snare drum",
+    "family": "percussion",
+    "gm_program": "drums",
+    "group": "Bass and drums",
+    "range_text": "Unpitched",
+    "role": "The march rhythm: crisp eighth and sixteenth notes and short rolls into the phrase ends.[[wiki-snare]]",
+    "more": "Wires (snares) stretched across the lower head give the drum its dry, rattling sound.[[wiki-snare]]",
+    "img": "inst-snare",
+    "img_alt": "American infantry side drum with a painted eagle, about 1864",
+    "real": {
+     "source": "rec-snare-rolls-macleod",
+     "start": 0.5,
+     "end": 12.75,
+     "label": "Kevin MacLeod, 2006: snare-drum rolls"
+    }
+   },
+   {
+    "id": "bassdrum",
+    "name": "Bass drum and cymbals",
+    "family": "percussion",
+    "gm_program": "drums",
+    "group": "Bass and drums",
+    "range_text": "Unpitched",
+    "role": "The beat itself, heavier on beat one, with a cymbal crash to mark the big moments.[[wiki-bass-drum]]",
+    "more": "In a marching band the bass drum sets the step.[[wiki-bass-drum]] Acoustic records caught little of the lowest sounds, and no period record exposes it clearly, so no solo recording of it is offered here.[[sci-acoustic]]",
+    "img": "card-drum",
+    "img_alt": "Colour lithograph of a woman with a bass drum, 1888 cigarette card"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full band",
+    "parts": [
+     "cornet",
+     "piccolo",
+     "clarinet",
+     "althorn",
+     "euphonium",
+     "trombone",
+     "tuba",
+     "snare",
+     "bassdrum"
+    ]
+   },
+   {
+    "label": "Brass band only",
+    "parts": [
+     "cornet",
+     "althorn",
+     "euphonium",
+     "trombone",
+     "tuba",
+     "snare",
+     "bassdrum"
+    ]
+   },
+   {
+    "label": "Oom-pah: tuba and alto horns",
+    "parts": [
+     "tuba",
+     "althorn"
+    ]
+   },
+   {
+    "label": "Tune and countermelody",
+    "parts": [
+     "cornet",
+     "euphonium"
+    ]
+   },
+   {
+    "label": "Drums",
+    "parts": [
+     "snare",
+     "bassdrum"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+ {
+  "year": 1867,
+  "title": "The spirituals in print",
+  "text": "<em>Slave Songs of the United States</em>, collected by William Francis Allen, Charles Pickard Ware and Lucy McKim Garrison, is the first major collection of spirituals: 136 songs, with tunes.[[wiki-slave-songs]]"
+ },
+ {
+  "year": 1871,
+  "title": "The Fisk Jubilee Singers set out",
+  "text": "On 6 October 1871 a small choir of Fisk University students leaves Nashville on a fund-raising tour. Their concerts of spirituals take them across the North and to Europe, and pay for Jubilee Hall.[[fisk-history,wiki-fisk]]"
+ },
+ {
+  "year": 1877,
+  "title": "Sound is recorded",
+  "text": "Thomas Edison announces the phonograph, which records sound on a cylinder covered in tinfoil. Ten years later Emile Berliner patents the gramophone and its flat disc.[[wiki-phonograph,wiki-berliner]]"
+ },
+ {
+  "year": 1889,
+  "title": "A march for a new dance",
+  "text": "Sousa, leader of the Marine Band, writes the march that becomes the music of the two-step.[[wiki-washington-post,wiki-marine-band]]"
+ },
+ {
+  "year": 1893,
+  "title": "A symphony from the New World",
+  "text": "Antonín Dvořák, head of the National Conservatory in New York, hears spirituals sung by his student Harry T. Burleigh. His Symphony \"From the New World\" has its premiere at Carnegie Hall on 16 December.[[wiki-dvorak9,wiki-burleigh]]"
+ },
+ {
+  "year": 1897,
+  "title": "Sousa's best-known march",
+  "text": "Sousa's march, written at the end of 1896, is published by the John Church Company.[[wiki-ssf]]"
+ }
+],
+ "deeper": [
+  {
+   "title": "March form: the letters and the keys",
+   "block": "deep-march"
+  },
+  {
+   "title": "The pentatonic scale on a keyboard",
+   "block": "deep-pentatonic"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "\"Oh! Susanna\"",
+   "who": "Stephen Foster",
+   "year": "1848",
+   "note": "The song that made Foster's name, written for the minstrel stage and sung everywhere.[[wiki-foster]]"
+  },
+  {
+   "work": "<em>Bamboula</em>",
+   "who": "Louis Moreau Gottschalk",
+   "year": "published 1849",
+   "note": "A piano piece by a young New Orleans virtuoso, built on a Creole dance tune; a hit in Paris.[[wiki-bamboula]]"
+  },
+  {
+   "work": "<em>Souvenir de Porto Rico</em>",
+   "who": "Louis Moreau Gottschalk",
+   "year": "1857",
+   "note": "A piano march from his years in the Caribbean, built on Puerto Rican music.[[wiki-gottschalk]]"
+  },
+  {
+   "work": "<em>Slave Songs of the United States</em>",
+   "who": "Allen, Ware and Garrison (eds.)",
+   "year": "1867",
+   "note": "The first major collection of spirituals; read the tunes of \"Roll, Jordan, Roll\" and \"Michael, Row the Boat Ashore\".[[wiki-slave-songs]]"
+  },
+  {
+   "work": "\"Swing Low, Sweet Chariot\"", "hear": "swing-low 45.13-57.39", "hear_label": "the Fisk quartet",
+   "who": "Fisk University Jubilee Quartet",
+   "year": "rec. 1909",
+   "note": "The refrain answers every line: call and response on a pentatonic tune.[[wiki-swing-low,loc-fisk]]"
+  },
+  {
+   "work": "\"The Washington Post\"",
+   "who": "John Philip Sousa",
+   "year": "1889",
+   "note": "A march in 6/8 that became the music of a dance craze, the two-step.[[wiki-washington-post]]"
+  },
+  {
+   "work": "\"The Stars and Stripes Forever\"", "hear": "stars-stripes 33.10-47.36", "hear_label": "the trio",
+   "who": "John Philip Sousa",
+   "year": "1896",
+   "note": "The model American march: two strains, a trio, a breakstrain and the piccolo's obbligato.[[wiki-ssf]]"
+  },
+  {
+   "work": "\"At a Georgia Camp Meeting\"", "hear": "georgia-camp-meeting 6.03-14.23", "hear_label": "the first strain",
+   "who": "Kerry Mills",
+   "year": "1897",
+   "note": "The cakewalk that took syncopation into band music, two years before \"Maple Leaf Rag\".[[wiki-kerry-mills,loc-ragtime]]"
+  },
+  {
+   "work": "Symphony No. 9, \"From the New World\"",
+   "who": "Antonín Dvořák",
+   "year": "1893",
+   "note": "Hear the slow movement's cor anglais tune and listen for the five-note scale in it.[[wiki-dvorak9]]"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1889",
+   "title": "A two-step in Washington, a gamelan in Paris",
+   "block": "bridge-1889"
+  },
+  {
+   "kicker": "Bridge · 1893",
+   "title": "A symphony and a painting",
+   "block": "bridge-1893"
+  }
+ ],
+ "meanwhile_from": 1840,
+ "meanwhile_to": 1900,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "virginia-minstrels",
+   "lane": "music",
+   "year": 1843,
+   "title": "The Virginia Minstrels",
+   "text": "Four blackface performers led by Dan Emmett give one of the first full minstrel shows in New York, with fiddle, banjo, tambourine and bones.[[wiki-virginia-minstrels]]",
+   "img": "mw-virginia-minstrels",
+   "alt": "Sheet-music cover showing the four Virginia Minstrels with their instruments, 1843",
+   "bridge": false
+  },
+  {
+   "id": "oh-susanna",
+   "lane": "music",
+   "year": 1848,
+   "title": "\"Oh! Susanna\"",
+   "text": "Stephen Foster's song is published and spreads across the country.[[wiki-foster]]",
+   "img": "foster-hicks",
+   "alt": "Painted portrait of Stephen Foster",
+   "bridge": false
+  },
+  {
+   "id": "bamboula",
+   "lane": "music",
+   "year": 1849,
+   "title": "<em>Bamboula</em> in Paris",
+   "text": "Louis Moreau Gottschalk, born in New Orleans, publishes his piano piece in Paris.[[wiki-bamboula]]",
+   "img": "gottschalk-brady",
+   "alt": "Photograph of Louis Moreau Gottschalk",
+   "bridge": false
+  },
+  {
+   "id": "slave-songs",
+   "lane": "music",
+   "year": 1867,
+   "title": "<em>Slave Songs of the United States</em>",
+   "text": "The first major collection of spirituals, 136 songs.[[wiki-slave-songs]]",
+   "img": "slave-songs-1867",
+   "alt": "Title page of Slave Songs of the United States, 1867",
+   "bridge": false
+  },
+  {
+   "id": "peace-jubilee",
+   "lane": "music",
+   "year": 1869,
+   "title": "The National Peace Jubilee",
+   "text": "Bandmaster Patrick Gilmore fills a Boston coliseum with 10,926 singers and about a thousand players.[[wiki-peace-jubilee]]",
+   "img": "mw-jubilee-1869",
+   "alt": "The Boston Coliseum built for the 1869 Peace Jubilee",
+   "bridge": false
+  },
+  {
+   "id": "fisk-tour",
+   "lane": "music",
+   "year": 1871,
+   "title": "The Jubilee Singers' first tour", "hear": "swing-low 45.13-57.39", "hear_label": "hear the Fisk quartet, 1909",
+   "text": "Fisk students leave Nashville on 6 October to sing for their university.[[fisk-history]]",
+   "img": "fisk-1882",
+   "alt": "The Fisk Jubilee Singers, 1882",
+   "bridge": false
+  },
+  {
+   "id": "washington-post",
+   "lane": "music",
+   "year": 1889,
+   "title": "\"The Washington Post\"",
+   "text": "Sousa, leader of the Marine Band, writes the march that becomes the music of the two-step.[[wiki-washington-post,wiki-marine-band]]",
+   "img": "marine-band-1891",
+   "alt": "The United States Marine Band with John Philip Sousa, 1891",
+   "bridge": true
+  },
+  {
+   "id": "new-world",
+   "lane": "music",
+   "year": 1893,
+   "title": "Dvořák's \"New World\"",
+   "text": "The symphony has its premiere at Carnegie Hall, New York, on 16 December.[[wiki-dvorak9]]",
+   "img": "dvorak-1882",
+   "alt": "Photograph of Antonín Dvořák",
+   "bridge": true
+  },
+  {
+   "id": "ssf",
+   "lane": "music",
+   "year": 1897,
+   "title": "\"The Stars and Stripes Forever\"", "hear": "stars-stripes 33.10-47.36", "hear_label": "hear the trio",
+   "text": "Sousa's march, written at the end of 1896, is published by the John Church Company.[[wiki-ssf]]",
+   "img": "sousa",
+   "alt": "Photograph of John Philip Sousa",
+   "bridge": false
+  },
+  {
+   "id": "flatboatmen",
+   "lane": "painting",
+   "year": 1846,
+   "title": "Bingham, <em>The Jolly Flatboatmen</em>",
+   "text": "George Caleb Bingham paints river boatmen, one of them dancing to a fiddle.[[wiki-bingham]]",
+   "img": "mw-flatboatmen",
+   "alt": "Painting of flatboatmen on a river, one dancing to a fiddle",
+   "bridge": false
+  },
+  {
+   "id": "banjo-player",
+   "lane": "painting",
+   "year": 1856,
+   "title": "Mount, <em>The Banjo Player</em>",
+   "text": "William Sidney Mount paints a Black musician with his banjo.[[commons-mount,gac-mount]]",
+   "img": "mount-banjo-player",
+   "alt": "Painting of a young man playing the banjo",
+   "bridge": false
+  },
+  {
+   "id": "snap-whip",
+   "lane": "painting",
+   "year": 1872,
+   "title": "Homer, <em>Snap the Whip</em>",
+   "text": "Winslow Homer paints schoolboys at play outside a country schoolhouse.[[wiki-snap-whip]]",
+   "img": "mw-snap-whip",
+   "alt": "Painting of boys playing snap the whip in a field",
+   "bridge": false
+  },
+  {
+   "id": "banjo-lesson",
+   "lane": "painting",
+   "year": 1893,
+   "title": "Tanner, <em>The Banjo Lesson</em>",
+   "text": "Henry Ossawa Tanner paints an old man teaching a boy to play the banjo (Hampton University Museum).[[wiki-banjo-lesson,nhc-banjo-lesson]]",
+   "img": "mw-banjo-lesson",
+   "alt": "Henry Ossawa Tanner's painting The Banjo Lesson: an old man teaches a boy to play the banjo",
+   "bridge": true
+  },
+  {
+   "id": "douglass",
+   "lane": "literature",
+   "year": 1845,
+   "title": "Douglass's <em>Narrative</em>",
+   "text": "Frederick Douglass publishes the story of his life in slavery and his escape.[[wiki-narrative]]",
+   "img": "mw-douglass-1845",
+   "alt": "Engraved portrait of Frederick Douglass, frontispiece of his Narrative, 1845",
+   "bridge": false
+  },
+  {
+   "id": "leaves-of-grass",
+   "lane": "literature",
+   "year": 1855,
+   "title": "<em>Leaves of Grass</em>",
+   "text": "Walt Whitman publishes the first edition of his poems himself.[[wiki-leaves]]",
+   "img": "mw-whitman",
+   "alt": "Engraved portrait of the young Walt Whitman",
+   "bridge": false
+  },
+  {
+   "id": "huck-finn",
+   "lane": "literature",
+   "year": 1885,
+   "title": "<em>Adventures of Huckleberry Finn</em>",
+   "text": "Mark Twain's novel of a raft journey down the Mississippi appears in the United States (London, December 1884).[[wiki-huck]]",
+   "img": "mw-twain",
+   "alt": "Painted portrait of Mark Twain",
+   "bridge": false
+  },
+  {
+   "id": "lowly-life",
+   "lane": "literature",
+   "year": 1896,
+   "title": "<em>Lyrics of Lowly Life</em>",
+   "text": "Paul Laurence Dunbar's <em>Lyrics of Lowly Life</em> appears with an introduction by W. D. Howells, whose review that year had made him nationally known.[[wiki-dunbar]]",
+   "img": "mw-dunbar",
+   "alt": "Photograph of Paul Laurence Dunbar",
+   "bridge": false
+  },
+  {
+   "id": "golden-spike",
+   "lane": "invention",
+   "year": 1869,
+   "title": "The golden spike",
+   "text": "The first transcontinental railroad is completed at Promontory Summit, Utah, on 10 May.[[wiki-golden-spike]]",
+   "img": "mw-golden-spike",
+   "alt": "Crowd and two locomotives meeting at Promontory Summit",
+   "bridge": false
+  },
+  {
+   "id": "telephone",
+   "lane": "invention",
+   "year": 1876,
+   "title": "The telephone",
+   "text": "Alexander Graham Bell receives US patent 174,465 on 7 March.[[wiki-telephone]]",
+   "img": "mw-bell-patent",
+   "alt": "Patent drawing of Bell's telephone",
+   "bridge": false
+  },
+  {
+   "id": "phonograph",
+   "lane": "invention",
+   "year": 1877,
+   "title": "The phonograph",
+   "text": "Thomas Edison announces his machine for recording and playing back sound.[[wiki-phonograph]]",
+   "img": "edison-phonograph",
+   "alt": "Thomas Edison seated beside his tin-foil phonograph",
+   "bridge": false
+  },
+  {
+   "id": "gramophone",
+   "lane": "invention",
+   "year": 1887,
+   "title": "The gramophone",
+   "text": "Emile Berliner patents a machine that records on a flat disc.[[wiki-berliner]]",
+   "bridge": false
+  },
+  {
+   "id": "columbian",
+   "lane": "invention",
+   "year": 1893,
+   "title": "The World's Columbian Exposition",
+   "text": "Chicago's world's fair runs from May to October.[[wiki-columbian]]",
+   "img": "mw-columbian",
+   "alt": "The Court of Honor at the Chicago world's fair, 1893",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Call and response",
+   "html": "A leader sings or plays a phrase and a group (or another instrument) answers it."
+  },
+  {
+   "term": "Pentatonic scale",
+   "html": "A scale of five notes in the octave; the major pentatonic leaves out the fourth and seventh notes of the major scale (C D E G A)."
+  },
+  {
+   "term": "Spiritual",
+   "html": "A religious folk song created by enslaved African Americans, later arranged for choirs and concert singers."
+  },
+  {
+   "term": "Refrain",
+   "html": "The words and music that come back after each verse."
+  },
+  {
+   "term": "Minstrel show",
+   "html": "A stage entertainment of the nineteenth century in which performers, at first white men in blackface, sang, danced and played comic scenes built on racial caricature."
+  },
+  {
+   "term": "Strain",
+   "html": "One self-contained section of a march, cakewalk or rag, usually sixteen bars."
+  },
+  {
+   "term": "Trio",
+   "html": "The contrasting middle part of a march, usually softer and in the key a fourth higher."
+  },
+  {
+   "term": "Breakstrain",
+   "html": "A passage between statements of a march's trio in which low and high instruments take turns; also called the \"dogfight\"."
+  },
+  {
+   "term": "Obbligato",
+   "html": "A decorative line played above the main tune, such as the piccolo's part in \"The Stars and Stripes Forever\"."
+  },
+  {
+   "term": "Oom-pah",
+   "html": "The march accompaniment: a bass note on the beat (\"oom\") and a short chord between beats (\"pah\")."
+  },
+  {
+   "term": "Cakewalk",
+   "html": "A strutting couples' dance, once a contest with a cake as the prize, and the syncopated music written for it."
+  },
+  {
+   "term": "Syncopation",
+   "html": "Accents or note starts that fall between the beats, or a note held across a beat."
+  },
+  {
+   "term": "Theme and variations",
+   "html": "A tune followed by a series of repeats, each changing something: rhythm, mode, accompaniment, instruments."
+  },
+  {
+   "term": "Thumb string",
+   "html": "The short fifth string of the five-string banjo, played by the thumb, usually as a repeated high drone note."
+  },
+  {
+   "term": "Two-step",
+   "html": "A quick couples' dance of the 1890s danced to marches in 6/8."
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-minstrel",
+   "text": "\"Minstrel show\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Minstrel_show"
+  },
+  {
+   "id": "wiki-virginia-minstrels",
+   "text": "\"Virginia Minstrels\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Minstrels"
+  },
+  {
+   "id": "wiki-banjo",
+   "text": "\"Banjo\", Wikipedia (African origins, history).",
+   "url": "https://en.wikipedia.org/wiki/Banjo"
+  },
+  {
+   "id": "wiki-sweeney",
+   "text": "\"Joel Sweeney\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Joel_Sweeney"
+  },
+  {
+   "id": "wiki-five-string",
+   "text": "\"Five-string banjo\", Wikipedia (the short fifth string).",
+   "url": "https://en.wikipedia.org/wiki/Five-string_banjo"
+  },
+  {
+   "id": "mcclung-banjo",
+   "text": "McClung Museum, University of Tennessee, \"The Banjo: From Africa to America and Beyond\".",
+   "url": "https://mcclungmuseum.utk.edu/exhibitions/the-banjo-from-africa-to-america-and-beyond/"
+  },
+  {
+   "id": "wiki-foster",
+   "text": "\"Stephen Foster\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Stephen_Foster"
+  },
+  {
+   "id": "wiki-slave-songs",
+   "text": "\"Slave Songs of the United States\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Slave_Songs_of_the_United_States"
+  },
+  {
+   "id": "fisk-history",
+   "text": "Fisk University, \"History\".",
+   "url": "https://www.fisk.edu/about/history/"
+  },
+  {
+   "id": "wiki-fisk",
+   "text": "\"Fisk Jubilee Singers\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers"
+  },
+  {
+   "id": "loc-fisk",
+   "text": "Library of Congress, National Jukebox: Fisk University Jubilee Quartet, \"Swing Low, Sweet Chariot\", Victor 16453 (1909).",
+   "url": "https://www.loc.gov/item/jukebox-128141/"
+  },
+  {
+   "id": "wiki-swing-low",
+   "text": "\"Swing Low, Sweet Chariot\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Swing_Low,_Sweet_Chariot"
+  },
+  {
+   "id": "wiki-bamboula",
+   "text": "\"Bamboula (Gottschalk)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Bamboula_(Gottschalk)"
+  },
+  {
+   "id": "wiki-gottschalk",
+   "text": "\"Louis Moreau Gottschalk\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Louis_Moreau_Gottschalk"
+  },
+  {
+   "id": "wiki-marine-band",
+   "text": "\"United States Marine Band\", Wikipedia (Sousa as leader, 1880-1892).",
+   "url": "https://en.wikipedia.org/wiki/United_States_Marine_Band"
+  },
+  {
+   "id": "wiki-sousa",
+   "text": "\"John Philip Sousa\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/John_Philip_Sousa"
+  },
+  {
+   "id": "wiki-washington-post",
+   "text": "\"The Washington Post (march)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/The_Washington_Post_(march)"
+  },
+  {
+   "id": "wiki-ssf",
+   "text": "\"The Stars and Stripes Forever\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/The_Stars_and_Stripes_Forever"
+  },
+  {
+   "id": "mutopia-ssf",
+   "text": "J. P. Sousa, <em>The Stars and Stripes Forever</em>, piano edition, John Church Company, 1897; Mutopia Project engraving by Benjamin Bloomfield (public domain).",
+   "url": "https://www.mutopiaproject.org/cgibin/make-table.cgi?searchingfor=stars+and+stripes"
+  },
+  {
+   "id": "commons-ssf",
+   "text": "Wikimedia Commons, \"Sousa's Band - Stars and Stripes Forever.ogg\" (Edison Amberol 285, November 1909; NPS EDIS 36682).",
+   "url": "https://commons.wikimedia.org/wiki/File:Sousa%27s_Band_-_Stars_and_Stripes_Forever.ogg"
+  },
+  {
+   "id": "wiki-march",
+   "text": "\"March (music)\", Wikipedia (strains, trio, dogfight, the piccolo solo).",
+   "url": "https://en.wikipedia.org/wiki/March_(music)"
+  },
+  {
+   "id": "wiki-phonograph",
+   "text": "\"Phonograph\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  {
+   "id": "wiki-berliner",
+   "text": "\"Emile Berliner\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Emile_Berliner"
+  },
+  {
+   "id": "wiki-kerry-mills",
+   "text": "\"Kerry Mills\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Kerry_Mills"
+  },
+  {
+   "id": "wiki-cakewalk",
+   "text": "\"Cakewalk\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Cakewalk"
+  },
+  {
+   "id": "brit-cakewalk",
+   "text": "Britannica, \"Cakewalk\".",
+   "url": "https://www.britannica.com/art/cakewalk"
+  },
+  {
+   "id": "loc-ragtime",
+   "text": "Library of Congress, \"History of Ragtime\" (Ragtime collection essay).",
+   "url": "https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/"
+  },
+  {
+   "id": "wiki-dvorak9",
+   "text": "\"Symphony No. 9 (Dvořák)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)"
+  },
+  {
+   "id": "wiki-burleigh",
+   "text": "\"Harry Burleigh\", Wikipedia (Dvořák's New York Herald interview, 21 May 1893).",
+   "url": "https://en.wikipedia.org/wiki/Harry_Burleigh"
+  },
+  {
+   "id": "wiki-pentatonic",
+   "text": "\"Pentatonic scale\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Pentatonic_scale"
+  },
+  {
+   "id": "wiki-call-response",
+   "text": "\"Call and response (music)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+  },
+  {
+   "id": "wiki-ossman",
+   "text": "\"Vess Ossman\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Vess_Ossman"
+  },
+  {
+   "id": "loc-ossman-folks",
+   "text": "Library of Congress, National Jukebox: Vess L. Ossman, \"Old Folks at Home (with variations)\", Victor 17417 (1909).",
+   "url": "https://www.loc.gov/item/jukebox-127257/"
+  },
+  {
+   "id": "dahr-gcm",
+   "text": "Discography of American Historical Recordings, Victor matrix B-2021, \"At a Georgia Camp Meeting\", Sousa's Band.",
+   "url": "https://adp.library.ucsb.edu/index.php/matrix/refer/200003395"
+  },
+  {
+   "id": "wiki-clarke",
+   "text": "\"Herbert L. Clarke\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Herbert_L._Clarke"
+  },
+  {
+   "id": "wiki-pryor",
+   "text": "\"Arthur Pryor\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Arthur_Pryor"
+  },
+  {
+   "id": "wiki-mantia",
+   "text": "\"Simone Mantia\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Simone_Mantia"
+  },
+  {
+   "id": "loc-christie",
+   "text": "Library of Congress, National Jukebox: Louis H. Christie, \"Comin' Thro' the Rye\", Victor 1454 (1902).",
+   "url": "https://www.loc.gov/item/jukebox-4143/"
+  },
+  {
+   "id": "wiki-peace-jubilee",
+   "text": "\"National Peace Jubilee\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/National_Peace_Jubilee"
+  },
+  {
+   "id": "wiki-expo-1889",
+   "text": "\"Exposition Universelle (1889)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1889)"
+  },
+  {
+   "id": "wiki-banjo-lesson",
+   "text": "\"The Banjo Lesson\", Wikipedia (Hampton University Museum).",
+   "url": "https://en.wikipedia.org/wiki/The_Banjo_Lesson"
+  },
+  {
+   "id": "commons-mount",
+   "text": "Wikimedia Commons, William Sidney Mount, \"Banjo Player\", 1856 (Long Island Museum).",
+   "url": "https://commons.wikimedia.org/wiki/File:William_Sidney_Mount,_Banjo_Player,_1856.tif"
+  },
+  {
+   "id": "wiki-bingham",
+   "text": "\"George Caleb Bingham\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/George_Caleb_Bingham"
+  },
+  {
+   "id": "wiki-snap-whip",
+   "text": "\"Snap the Whip\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Snap_the_Whip"
+  },
+  {
+   "id": "wiki-narrative",
+   "text": "\"Narrative of the Life of Frederick Douglass, an American Slave\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Narrative_of_the_Life_of_Frederick_Douglass,_an_American_Slave"
+  },
+  {
+   "id": "wiki-leaves",
+   "text": "\"Leaves of Grass\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Leaves_of_Grass"
+  },
+  {
+   "id": "wiki-huck",
+   "text": "\"Adventures of Huckleberry Finn\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+  },
+  {
+   "id": "wiki-dunbar",
+   "text": "\"Paul Laurence Dunbar\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Paul_Laurence_Dunbar"
+  },
+  {
+   "id": "wiki-golden-spike",
+   "text": "\"Golden spike\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Golden_spike"
+  },
+  {
+   "id": "wiki-telephone",
+   "text": "\"Invention of the telephone\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+  },
+  {
+   "id": "wiki-columbian",
+   "text": "\"World's Columbian Exposition\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition"
+  },
+  {
+   "id": "wiki-saxhorn",
+   "text": "\"Saxhorn\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Saxhorn"
+  },
+  {
+   "id": "wiki-alto-horn",
+   "text": "\"Alto horn\", Wikipedia (range, E-flat transposition).",
+   "url": "https://en.wikipedia.org/wiki/Alto_horn"
+  },
+  {
+   "id": "wiki-euphonium",
+   "text": "\"Euphonium\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Euphonium"
+  },
+  {
+   "id": "wiki-piccolo",
+   "text": "\"Piccolo\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Piccolo"
+  },
+  {
+   "id": "wiki-snare",
+   "text": "\"Snare drum\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Snare_drum"
+  },
+  {
+   "id": "wiki-bass-drum",
+   "text": "\"Bass drum\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Bass_drum"
+  },
+  {
+   "id": "wiki-cornet",
+   "text": "\"Cornet\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Cornet"
+  },
+  {
+   "id": "brit-cornet",
+   "text": "Britannica, \"Cornet\".",
+   "url": "https://www.britannica.com/art/cornet"
+  },
+  {
+   "id": "brit-tuba",
+   "text": "Britannica, \"Tuba\".",
+   "url": "https://www.britannica.com/art/tuba"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-trombone",
+   "text": "Vienna Symphonic Library Academy, \"Tenor trombone\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/tenor-trombone"
+  },
+  {
+   "id": "vsl-tuba",
+   "text": "Vienna Symphonic Library Academy, \"Bass tuba\" (range; patented 1835).",
+   "url": "https://www.vsl.co.at/academy/brass/bass-tuba"
+  },
+  {
+   "id": "sci-acoustic",
+   "text": "Science Museum Group Journal, \"Acoustic recording\".",
+   "url": "https://journal.sciencemuseum.ac.uk/article/acoustic-recording"
+  },
+  {
+   "id": "wiki-cylinder",
+   "text": "\"Phonograph cylinder\", Wikipedia (two-minute and four-minute Amberol cylinders).",
+   "url": "https://en.wikipedia.org/wiki/Phonograph_cylinder"
+  },
+  {
+   "id": "wiki-vaudeville",
+   "text": "\"Vaudeville\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Vaudeville"
+  },
+  {
+   "id": "pitt-foster",
+   "text": "University of Pittsburgh Library System, Center for American Music, \"Stephen Collins Foster: biography\".",
+   "url": "https://www.library.pitt.edu/foster-biography"
+  },
+  {
+   "id": "carnegie-spiritual",
+   "text": "Carnegie Hall, Timeline of African American Music, \"Concert Spiritual\".",
+   "url": "https://timeline.carnegiehall.org/genres/concert-spiritual"
+  },
+  {
+   "id": "tinfoil-marine",
+   "text": "Tim Gracyk, \"The United States Marine Band on early records\" (tinfoil.com).",
+   "url": "https://www.tinfoil.com/cm-9909.htm"
+  },
+  {
+   "id": "laphil-dvorak9",
+   "text": "Los Angeles Philharmonic (Hollywood Bowl), programme note by Dave Kopplin, Dvořák, Symphony No. 9.",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/5331/symphony-no-9-from-the-new-world"
+  },
+  {
+   "id": "yourclassical-band",
+   "text": "YourClassical, \"Concert band instrumentation\" (2019).",
+   "url": "https://www.yourclassical.org/story/2019/08/26/concert-band-instrumentation"
+  },
+  {
+   "id": "gac-mount",
+   "text": "Google Arts &amp; Culture (Long Island Museum), William Sidney Mount, <em>The Banjo Player</em>, 1856.",
+   "url": "https://artsandculture.google.com/asset/the-banjo-player-william-sidney-mount/swEFiexWKiAgsg"
+  },
+  {
+   "id": "nhc-banjo-lesson",
+   "text": "National Humanities Center, <em>The Banjo Lesson</em>, 1893 (caption: Hampton University Museum).",
+   "url": "https://nationalhumanitiescenter.org/pds/maai2/identity/text4/banjo.pdf"
+  },
+  {
+   "id": "dvorak-cz-9",
+   "text": "Antonín Dvořák (Akademie Klasické Hudby, with the Dvořák Society), \"Symphony No. 9\".",
+   "url": "https://www.antonin-dvorak.cz/en/work/symphony-no-9/"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "laid": {
+  "size": 1024,
+  "from": "1/laid-paper",
+  "source": "sgv/VM100_7RES_0029.jp2",
+  "sha256_raw": "36b09ea2ed818b96b05156761773101d5826ce15a9e06becf15252a5ce368342",
+  "bytes": 838804
+ },
+ "plate": {
+  "size": 1024,
+  "from": "2/plate-paper",
+  "source": "rijks/RP-P-1938-1383.jpg",
+  "sha256_raw": "d2ad6da6441e4870acd1cf1ff717986b65a7d833faab84deff65e24d12a1d474",
+  "bytes": 1552292
+ },
+ "wove": {
+  "size": 1024,
+  "from": "3/wove-paper",
+  "source": "wustl/b25699623_0000.jp2",
+  "sha256_raw": "f758d5a3bab6ca7ce289766e9c42a416ecfac156f2460ec9c84da4303d667798",
+  "bytes": 1147461
+ },
+ "cover": {
+  "size": 1024,
+  "from": "5/cover-paper",
+  "source": "wustl/b89641127_0000.jp2",
+  "sha256_raw": "6dca3c208dd4c858e58611ad56fd644b542efffdbcfb87546b71abda9c6e654b",
+  "bytes": 1258625
+ },
+ "roll": {
+  "size": 512,
+  "from": "5/roll-paper-backlit",
+  "source": "bne/RP_5194_rollo.jpg",
+  "sha256_raw": "3842e9fd88a30d161dd792dfd8ceeaad65b7fbd7fd359c9ccefd95dc045edcf7",
+  "bytes": 393321
+ },
+ "perfs": {
+  "from": "5/perforations",
+  "bytes": 17703,
+  "cells": [
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     841,
+     19852
+    ]
+   },
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     1120,
+     12242
+    ]
+   },
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     380,
+     16113
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     994,
+     8024
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     1119,
+     19854
+    ]
+   },
+   {
+    "diameter_px": 10.5,
+    "scan_xy": [
+     954,
+     12241
+    ]
+   },
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     883,
+     6373
+    ]
+   },
+   {
+    "diameter_px": 10.5,
+    "scan_xy": [
+     1022,
+     3391
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     883,
+     4104
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     617,
+     14695
+    ]
+   },
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     1022,
+     3346
+    ]
+   },
+   {
+    "diameter_px": 10.5,
+    "scan_xy": [
+     1022,
+     8757
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     618,
+     15243
+    ]
+   },
+   {
+    "diameter_px": 10.5,
+    "scan_xy": [
+     827,
+     8046
+    ]
+   },
+   {
+    "diameter_px": 9.5,
+    "scan_xy": [
+     883,
+     21594
+    ]
+   },
+   {
+    "diameter_px": 10.0,
+    "scan_xy": [
+     1050,
+     3761
+    ]
+   }
+  ]
+ }
+}

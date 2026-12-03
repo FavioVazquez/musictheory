@@ -1,0 +1,29 @@
+{
+  "name": "musictheory-design",
+  "private": true,
+  "description": "Brand boards, tokens and the seeded illustration generator for the musictheory site",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/alegreya": "5.3.0",
+    "@fontsource-variable/azeret-mono": "5.3.0",
+    "@fontsource-variable/bodoni-moda": "5.3.0",
+    "@fontsource-variable/eb-garamond": "5.3.0",
+    "@fontsource-variable/libre-bodoni": "5.3.0",
+    "@fontsource-variable/newsreader": "5.3.0",
+    "@fontsource-variable/onest": "5.3.1",
+    "@fontsource-variable/spline-sans-mono": "5.3.0",
+    "@fontsource/abril-fatface": "5.3.0",
+    "@fontsource/alegreya-sans": "5.3.0",
+    "@fontsource/bigelow-rules": "5.3.0",
+    "@fontsource/ewert": "5.3.0",
+    "@fontsource/federant": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/im-fell-dw-pica": "5.3.0",
+    "@fontsource/im-fell-english": "5.3.0",
+    "@fontsource/limelight": "5.3.0",
+    "@fontsource/rye": "5.3.0",
+    "@fontsource/sancreek": "5.3.0",
+    "puppeteer-core": "25.17.0"
+  }
+}

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t,s;try{t=localStorage.getItem('mt-theme');s=localStorage.getItem('studio-theme');if(s!==null){if(t!=='dark'&&t!=='light'&&(s==='dark'||s==='light')){t=s;localStorage.setItem('mt-theme',s)}localStorage.removeItem('studio-theme')}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}var r=document.documentElement;r.dataset.theme=t;r.dataset.mode=t;r.style.colorScheme=t})()</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>{{T:meta.index_title}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+{{HREFLANG}}
+<link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="studio-modules/fonts.css">
+<link rel="stylesheet" href="studio-modules/tokens.css">
+<link rel="stylesheet" href="assets/course.css">
+</head>
+<body class="ix">
+<a class="skip" href="#main">{{T:chrome.skip_link}}</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lift" x1="0" x2="1"><stop offset="0" stop-color="oklch(99% 0.01 90)" stop-opacity="0"/><stop offset="0.45" stop-color="oklch(99% 0.01 90)" stop-opacity="0.5"/><stop offset="0.55" stop-color="oklch(99% 0.01 90)" stop-opacity="0.5"/><stop offset="1" stop-color="oklch(99% 0.01 90)" stop-opacity="0"/></linearGradient></defs></svg>
+{{HEADER|up=|current=listen|centre=years}}
+<script>(function(){var b=document.querySelector('.menu-btn'),s=document.getElementById('menu-sheet');
+document.querySelectorAll('a[data-twin]').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.href.split('#')[0]+location.hash;});});
+if(!b||!s)return;function shut(f){s.hidden=true;b.setAttribute('aria-expanded','false');if(f)b.focus();}
+b.addEventListener('click',function(){if(s.hidden){s.hidden=false;b.setAttribute('aria-expanded','true');var a=s.querySelector('a');if(a)a.focus();}else shut(true);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!s.hidden)shut(true);});
+document.addEventListener('click',function(e){if(!s.hidden&&!s.contains(e.target)&&!b.contains(e.target))shut(false);});})();</script>
+
+<main id="main">
+<section class="door" aria-labelledby="listen-h">
+  <div class="intro">
+    <div class="title-block"><h1 class="door-k" id="listen-h">{{T:index.heading}}</h1>{{HUB_FILM}}</div>
+    <div class="door-d"><p>{{LEDE}}</p><p class="door-start">{{T:index.start_here}}</p><p class="door-line">{{T:index.line_note}}</p></div>
+    <div class="before">{{BEFORE}}{{READING_CARD}}</div>
+  </div>
+  <nav class="ix-order" aria-label="{{T:index.order_heading}}"><p class="eyebrow mono">{{T:index.order_heading}}</p><ol>{{ORDER}}</ol></nav>
+  <section class="about" aria-labelledby="about-h">
+    <h2 class="about-k" id="about-h">{{T:about.heading}}</h2>
+    <div class="about-cols">
+      <div><p>{{T:about.what}}</p><p>{{ABOUT_WHO}}</p><p class="about-time">{{ABOUT_TIME}}</p><p class="gl-all"><a href="glossary/">{{T:glossary.all_link}}</a></p>{{READING_LINK}}{{LONG_FILM}}</div>
+      <div><h3>{{T:about.outcomes_heading}}</h3><ul><li>{{T:about.o1}}</li><li>{{T:about.o2}}</li><li>{{T:about.o3}}</li><li>{{T:about.o4}}</li><li>{{T:about.o5}}</li><li>{{T:about.o6}}</li></ul></div>
+      <div><h3>{{T:about.how_heading}}</h3><p>{{T:about.how}}</p><h3>{{T:about.see_heading}}</h3><p>{{T:about.see}}</p></div>
+    </div>
+  </section>
+  <div class="index" data-plates="{{HAS_PLATES}}">
+    <nav class="rail" aria-label="{{T:nav.chapters_aria}}">
+      <ol>{{RAIL}}</ol>
+    </nav>
+    <div class="line" style="--bar:{{BAR}};height:{{LINE_H}};--bar-h:{{BAR_H}};--spans-top:{{SPANS_TOP}};--cards-top:{{CARDS_TOP}}">
+      {{TICKS}}
+      <p class="dbar-k mono">{{BAR_NOTE}}</p>
+      {{WORLDS}}
+      {{PLATES}}
+      <span class="dbar" aria-hidden="true"></span>
+      {{LEAN_INLINE}}
+    </div>
+    <div class="ch-caps">{{CAPS}}</div>
+  </div>
+  <div class="{{LEANS_CLASS}}">
+    <p class="eyebrow mono">{{T:index.lean_in}}</p>
+    <ul class="lean-list">{{LEAN}}</ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-rule" aria-hidden="true"><span class="foot-staff"></span><span class="foot-bar"></span></div>
+  <div class="foot-cols">
+    <div>
+      <h2 class="foot-k">{{T:footer.sources_heading}}</h2>
+      <p>{{T:footer.sources_text_index}}</p>
+    </div>
+    <div>
+      <h2 class="foot-k">{{T:footer.made_heading}}</h2>
+      <p>{{T:footer.made_text_index}}</p>
+    </div>
+    <div>
+      <h2 class="foot-k">{{T:footer.cutoff_heading}}</h2>
+      <p>{{T:footer.cutoff_text_index}}</p>
+    </div>
+  </div>
+</footer>
+<script src="studio-modules/modules.js"></script>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  // "Hear the opening": one audio element, one opening at a time; the light runs across the engraved opening
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var audio = new Audio(), cur = null, raf = 0;
+  // the bar's sound control, as on every other page (design on 5964a9e: the hub plays sound and had none)
+  var barR = document.querySelector('header.bar .bar-r');
+  if (barR && window.MTSound && !document.querySelector('.mt-sound')) barR.insertBefore(window.MTSound.control(), barR.querySelector('.mt-theme'));   // before the theme switch, the bar's last control (design 31c7f40)
+  // a Play while the site is muted (director 2026-11-29; the owner: the sound control "gets lost ... it's very
+  // important"): the button shows "Sound is off: turn on" instead of playing silently, and that press unmutes and plays.
+  // studio's MTSound.ask when the bus has it, so the behaviour is one across the site; else this local notice
+  function soundAsk(btn, go) {
+    var S = window.MTSound;
+    if (!S || !S.muted) { go(); return; }
+    if (S.ask) { S.ask(btn).then(function (ok) { if (ok) go(); }); return; }
+    var n = btn.parentNode.querySelector('.snd-off');
+    if (!n) {
+      n = document.createElement('button'); n.type = 'button'; n.className = 'snd-off mono'; n.textContent = '{{TJ:index.sound_off_on}}';
+      n.addEventListener('click', function () { S.setMuted(false); n.remove(); go(); });
+      btn.insertAdjacentElement('afterend', n);
+    }
+    n.focus();
+  }
+  // the course film (owner 2026-11-29): nothing plays until the reader presses play (no autoplay, preload none); it
+  // takes the page's one sound bus, so an opening that is playing fades out and the bar's mute and volume apply
+  document.querySelectorAll('[data-film]').forEach(function (fig) {
+    var v = fig.querySelector('video'), b = fig.querySelector('.hf-play'); if (!v) return;
+    var S = window.MTSound, stop = function () { v.pause(); };
+    var vol = function (l) { v.volume = Math.max(0, Math.min(1, l)); };
+    v.addEventListener('play', function () { fig.classList.add('on'); if (b) b.hidden = true; if (S) { S.claim(stop); vol(S.level()); } });
+    v.addEventListener('pause', function () { if (S) S.release(stop); });
+    if (S) S.on(vol);
+    v.addEventListener('play', function () { v.controls = true; });   /* native controls once it plays (design) */
+    if (b) b.addEventListener('click', function () { soundAsk(b, function () { b.hidden = true; v.controls = true; v.play().catch(function () { b.hidden = false; }); v.focus(); }); });
+  });
+  audio.preload = 'none';
+  function light(world, show) {
+    var svg = document.querySelector('.w' + world + ' .inc'); if (!svg) return null;
+    var g = svg.querySelector('.move-light'), still = svg.querySelector('.still-light');
+    if (g) g.setAttribute('opacity', show && !reduce ? '1' : '0');
+    if (still) still.style.opacity = show && !reduce ? '0' : '';
+    return svg;
+  }
+  function stop() {
+    cancelAnimationFrame(raf); if (window.MTSound) window.MTSound.pause(audio); else audio.pause();
+    if (cur) { document.querySelectorAll('.hear[data-world="' + cur + '"]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); b.querySelector('.hear-l').textContent = '{{TJ:index.hear_opening}}'; }); light(cur, false); }
+    cur = null;
+  }
+  function follow(svg) {
+    var tx = svg.dataset.tx.split(',').map(function (p) { p = p.split(':'); return [+p[0], +p[1]]; });
+    var g = svg.querySelector('.move-light'), w = +svg.dataset.w;
+    (function step() {
+      var t = audio.currentTime * 1000, x;
+      if (t <= tx[0][0]) x = tx[0][1] - 4;
+      else if (t >= tx[tx.length - 1][0]) { var k = Math.min(1, (t - tx[tx.length - 1][0]) / 600); x = tx[tx.length - 1][1] + k * 6; g.setAttribute('opacity', String(1 - k)); }
+      else { for (var i = 1; i < tx.length && tx[i][0] < t; i++); var a = tx[i - 1], b = tx[i]; x = a[1] + (b[1] - a[1]) * (t - a[0]) / Math.max(1, b[0] - a[0]); }
+      g.setAttribute('transform', 'translate(' + Math.min(w - 2, x).toFixed(2) + ' 0)');
+      if (!audio.paused) raf = requestAnimationFrame(step);
+    })();
+  }
+  // the cutoff note sits right-aligned to the red rule; where one line would run past the page margin it wraps in the
+  // room it has, and the map moves down by the added lines (design on 9d0ddd3: at 1280 px and narrower its start ran
+  // off the left edge; Q-EDGE)
+  var note = document.querySelector('.dbar-k'), ix = document.querySelector('.index');
+  function fitNote() {
+    if (!note || !ix) return;
+    note.classList.remove('wrap'); note.style.maxWidth = ''; ix.style.marginTop = '';
+    if (getComputedStyle(note).display === 'none') return;
+    var edge = (document.querySelector('.about') || document.querySelector('.door .intro') || ix).getBoundingClientRect().left;   // the page margin
+    var r = note.getBoundingClientRect(), room = Math.floor(r.right - edge);
+    if (r.left >= edge - 0.5) return;
+    var h1 = r.height;
+    note.classList.add('wrap'); note.style.maxWidth = room + 'px';
+    ix.style.marginTop = (parseFloat(getComputedStyle(ix).marginTop) + Math.max(0, note.getBoundingClientRect().height - h1)) + 'px';
+  }
+  var fitT = 0;
+  addEventListener('resize', function () { clearTimeout(fitT); fitT = setTimeout(fitNote, 60); });
+  fitNote(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNote);
+  audio.addEventListener('ended', stop);
+  document.querySelectorAll('.hear').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var w = btn.dataset.world;
+      if (cur === w) { stop(); return; }
+      soundAsk(btn, function () {
+      stop();
+      cur = w; audio.src = btn.dataset.src; audio.currentTime = 0;
+      document.querySelectorAll('.hear[data-world="' + w + '"]').forEach(function (b) { b.setAttribute('aria-pressed', 'true'); b.querySelector('.hear-l').textContent = '{{TJ:common.stop}}'; });
+      var svg = light(w, true);
+      // through the page's one sound bus, so the bar's sound control mutes it and sets its volume (design on 5964a9e)
+      (window.MTSound ? window.MTSound.play(audio, { owner: { fadeOut: stop } }) : audio.play()).then(function () { if (svg && !reduce) follow(svg); }).catch(stop);
+      });
+    });
+  });
+})();
+</script>
+<script>
+/* mt-theme: the site's one theme switch (design spec 2026-11-30). Load once per page, after the bar (or defer).
+   Stored choice in localStorage 'mt-theme' wins; with nothing stored the page follows prefers-color-scheme, live.
+   Sets data-theme (studio, home) and data-mode (course) on <html>, keeps every [data-mt-theme] button's aria-pressed
+   true in dark, and fires a 'mt-theme' event on document (detail: 'light' | 'dark') for canvases that redraw. */
+(function () {
+  if (window.MTTheme) return;
+  var root = document.documentElement, KEY = 'mt-theme', mq = matchMedia('(prefers-color-scheme: dark)');
+  function stored() { try { var t = localStorage.getItem(KEY); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } }
+  function sync() { var on = String(root.dataset.theme === 'dark'); document.querySelectorAll('[data-mt-theme]').forEach(function (b) { b.setAttribute('aria-pressed', on); }); }
+  function apply(t) {
+    var was = root.dataset.theme; root.dataset.theme = t; root.dataset.mode = t; root.style.colorScheme = t; sync();
+    if (was !== t) document.dispatchEvent(new CustomEvent('mt-theme', { detail: t }));
+  }
+  function set(t) { try { localStorage.setItem(KEY, t); } catch (e) {} apply(t); }
+  apply(stored() || root.dataset.theme || (mq.matches ? 'dark' : 'light'));
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest && e.target.closest('[data-mt-theme]'); if (!b) return;
+    set(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  });
+  if (mq.addEventListener) mq.addEventListener('change', function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); });
+  addEventListener('storage', function (e) { if (e.key === KEY && (e.newValue === 'dark' || e.newValue === 'light')) apply(e.newValue); });
+  addEventListener('pageshow', function (e) { if (e.persisted) apply(stored() || (mq.matches ? 'dark' : 'light')); });   // Back/Forward from the bfcache
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
+  window.MTTheme = { get: function () { return root.dataset.theme; }, set: set, sync: sync };
+})();
+</script>
+</body>
+</html>

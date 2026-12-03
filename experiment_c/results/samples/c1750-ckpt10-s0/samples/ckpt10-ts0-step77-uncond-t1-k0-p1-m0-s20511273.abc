@@ -1,0 +1,36 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s0
+X:1
+ clef=bass
+L:1/8
+V:1 clef=treble-8
+V:3 clef=treble
+V:3 clef=treble-8
+V:4 clef=bass
+ B2|[V:2]F AX:1
+V:7M:4/4
+M:4/4
+M:2/2
+K:Bb
+V:2 clef=treble
+V:2 clef=tenor
+V:3|
+V:4 clef=bass
+V:6 clef=bass
+V:9 clef=soprano
+|[V:7]f8 B8|[V:2]A,4 C,8|[V:5]z16|
+[V:1](3b
+[V:1]d8|[V:2]G8|[V:3]z16|[V:4]z16|
+[V:1]z16|[V:2]F,2 G, C2 D2 ^C2|[V:4]_[M:2/1 E,,4|
+[V:1]z16|[V:2]z16|[V:3]D,4 C,8|
+[V:1]E64|
+[V:1]c16||[V:2]G16||[V:3]C16||[V:4]C,16||
+ E4|[V:2]A,6 B,2 C4 D8|[V:4]C4 C6|
+[V:1]z4|[V:3]A,,16 A,8|
+[V:1]E8 E4 B,8|[V:3]z8 D,16|
+[V:1]D4|[V:19]z8 A,8|
+[V:1]B,8 B,6|[V:3]G, G,2 A,8 G,4|
+[V:1]B,8 B,4- clef=bass
+[V:1]F4|[V:3]D,8 F,8|[V:4]z8 F,8-|
+[V:1]B,4 D8|[V:3]z16|[V:5]C,4 E,4 F,4|
+[V:1]e8|[V:2]g4 clef=bass
+[V:1]C4 B,4 B,8|[V:3]B,4 G,4 E,4|

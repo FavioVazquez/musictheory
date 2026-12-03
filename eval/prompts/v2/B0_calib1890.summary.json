@@ -1,0 +1,146 @@
+{
+ "build": "v2",
+ "experiment": "calib1890",
+ "arm": "B0",
+ "inputs_sha256": {
+  "test.jsonl": "69819f3c9a26479efc0b497e356e90f3a54202a56b4a015e5d09c101a8923c61",
+  "train.jsonl": "f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6",
+  "val.jsonl": "e8f93428f4afd7101b922000bff20495f7c6694804ef9b2e2a39efae5c177a83"
+ },
+ "excluded_composers": [
+  "Botsford, George",
+  "Joplin, Scott",
+  "Mills, Kerry"
+ ],
+ "categories": {
+  "nocturne": {
+   "status": "short: 5 prompts",
+   "eligible": 5,
+   "drawn": 5,
+   "sources": {
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "OpenScore/Lieder": 1,
+    "pl-wnifc/humdrum-chopin-first-editions": 1,
+    "pl-wnifc/humdrum-polish-scores": 1
+   },
+   "composers": {
+    "John Field": 2,
+    "Chopin, Fryderyk": 1,
+    "Louise Reichardt": 1,
+    "Wolff, Edward": 1
+   }
+  },
+  "waltz": {
+   "status": "short: 16 prompts",
+   "eligible": 16,
+   "drawn": 16,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 12,
+    "pl-wnifc/humdrum-chopin-first-editions": 2,
+    "WolfgangDrescher/schubert-dances": 1,
+    "music21-corpus/airdsAirs": 1
+   },
+   "composers": {
+    "Szlag\u00f3rski, Walenty": 5,
+    "Wysocki, Kasper Napoleon": 3,
+    "Chopin, Fryderyk": 2,
+    "Moniuszko, Stanis\u0142aw": 2,
+    "(none)": 1,
+    "Danielski, Florian": 1,
+    "Nowakowski, J\u00f3zef": 1,
+    "Schubert, Franz": 1
+   }
+  },
+  "mazurka": {
+   "status": "ok",
+   "eligible": 25,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 12,
+    "pl-wnifc/humdrum-chopin-first-editions": 6,
+    "craigsapp/chopin-mazurkas": 2
+   },
+   "composers": {
+    "Chopin, Fryderyk": 6,
+    "Anonim": 4,
+    "Szlag\u00f3rski, Walenty": 3,
+    "Chopin, Frederic": 2,
+    "B\u0105darzewska, Tekla": 1,
+    "Damse, J\u00f3zef": 1,
+    "Krogulski, J\u00f3zef W\u0142adys\u0142aw": 1,
+    "Nowakowski, J\u00f3zef": 1,
+    "Stefani, J\u00f3zef": 1
+   }
+  },
+  "chorale": {
+   "status": "ok",
+   "eligible": 28,
+   "drawn": 20,
+   "sources": {
+    "DDMAL/Flexible_harmonic_chorale_annotations": 19,
+    "craigsapp/bach-370-chorales": 1
+   },
+   "composers": {
+    "Bach, Johann Sebastian": 20
+   }
+  },
+  "minuet": {
+   "status": "ok",
+   "eligible": 28,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 7,
+    "music21-corpus/airdsAirs": 4,
+    "MutopiaProject/MutopiaProject": 2,
+    "craigsapp/beethoven-piano-sonatas": 2,
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "craigsapp/haydn-piano-sonatas": 1,
+    "craigsapp/mozart-piano-sonatas": 1,
+    "musedata/humdrum-haydn-quartets": 1
+   },
+   "composers": {
+    "(none)": 4,
+    "Beethoven, Ludwig van": 2,
+    "Haydn, Franz Joseph": 2,
+    "Holland, Jan Dawid": 2,
+    "Fernando Sor (1778-1839)": 1,
+    "Fils, Anton": 1,
+    "Henry Purcell": 1,
+    "Joseph Haydn": 1,
+    "Kreith": 1,
+    "Lessel, Franciszek": 1,
+    "Ludwig Van Beethoven": 1,
+    "Mozart, Wolfgang Amadeus": 1,
+    "Pleyel, Ignace": 1,
+    "Stefani, J\u00f3zef": 1
+   }
+  },
+  "lied": {
+   "status": "ok",
+   "eligible": 80,
+   "drawn": 20,
+   "sources": {
+    "OpenScore/Lieder": 15,
+    "pl-wnifc/humdrum-polish-scores": 4,
+    "humdrum-tools/schubert-songs": 1
+   },
+   "composers": {
+    "Franz Schubert": 3,
+    "Josephine Lang": 3,
+    "Robert Schumann": 3,
+    "Corona Schr\u00f6ter": 2,
+    "Hector Berlioz": 1,
+    "Johanna Kinkel": 1,
+    "Moniuszko, Stanis\u0142aw": 1,
+    "Noskowski, Zygmunt": 1,
+    "Peter Cornelius": 1,
+    "Schubert, Franz Peter": 1,
+    "Stefani, J\u00f3zef": 1,
+    "Szymanowska, Maria": 1,
+    "Virginia Gabriel": 1
+   }
+  }
+ },
+ "n_prompts": 101,
+ "sha256": "d826b8f5c5dfa18822c387631641add0cd91f068f7e8df66949e2251cf12f340"
+}

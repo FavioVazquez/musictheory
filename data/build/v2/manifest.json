@@ -1,0 +1,526 @@
+{
+ "version": "v2",
+ "files": {
+  "finalize_report.json": {
+   "bytes": 367,
+   "sha256": "82f6d2b100fc019acada0992c49ca03b1cbc35eaec06b684af015293fd38606a"
+  },
+  "patch_report.json": {
+   "bytes": 11724,
+   "sha256": "bb20b7b47b80d7227d6566d47b3fcebe241ba1f34dbef4063cc24fb6a39e6f4e"
+  },
+  "scores_stats.json": {
+   "bytes": 11210,
+   "sha256": "03904f886d30526a77a7be5b3ceaed930dcf56dd48b2195a05945318af5c6458"
+  },
+  "test.jsonl": {
+   "bytes": 4454328,
+   "sha256": "69819f3c9a26479efc0b497e356e90f3a54202a56b4a015e5d09c101a8923c61"
+  },
+  "text_docs.parquet": {
+   "bytes": 45894851,
+   "sha256": "3346e8f1e594e7aeacc85c7360a5353f78438f2b15b30d3aa0cc552e8a799372"
+  },
+  "text_stats.json": {
+   "bytes": 90706,
+   "sha256": "785d15a63c05f4662cbc15363454c3f2346a82b252384996d663685d54aad9af"
+  },
+  "text_train.jsonl": {
+   "bytes": 23964782414,
+   "sha256": "05606ca76d1f5fdf683012a35099fd15aeb77a093828403d71e7ab47490a104c"
+  },
+  "text_val.jsonl": {
+   "bytes": 131736569,
+   "sha256": "64831ebb18d0871723fe7515e3916c8f3d612ed5cbae98079b9baa11b02ea70f"
+  },
+  "train.jsonl": {
+   "bytes": 105863126,
+   "sha256": "f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6"
+  },
+  "val.jsonl": {
+   "bytes": 4155348,
+   "sha256": "e8f93428f4afd7101b922000bff20495f7c6694804ef9b2e2a39efae5c177a83"
+  },
+  "works.parquet": {
+   "bytes": 3954785,
+   "sha256": "f634f3d6616bc7ce07f7e0e8abf389d7c5dec89c0272fb29f8094a53ce34107e"
+  },
+  "calib1890/test.jsonl": {
+   "bytes": 3912855,
+   "sha256": "505bb2574e7d34da7ecdd2aa23339d5715fe7f215dd588030731efed9882c345"
+  },
+  "calib1890/text_train.jsonl": {
+   "bytes": 16233679451,
+   "sha256": "f8a9ae0059c5539014d59aebd835b4d1f5985c161d0b6466d3443a135ff5defe"
+  },
+  "calib1890/text_val.jsonl": {
+   "bytes": 81536076,
+   "sha256": "748fb1fbb19d45f73a009e0a7bc46bd921b68ccd956672d4bfb8bcbc2ff71fd1"
+  },
+  "calib1890/train.jsonl": {
+   "bytes": 96700138,
+   "sha256": "7995031fa256596e63d4f109b53dc3194bae7b7eca07a9e77c1710d28e524ebd"
+  },
+  "calib1890/val.jsonl": {
+   "bytes": 3757301,
+   "sha256": "23373a5d55ead6edd4fb81bc82b8a6c172894eff4ba40fa56accaf60fe3e1166"
+  },
+  "eval_only/reference_post1911.jsonl": {
+   "bytes": 1009034,
+   "sha256": "86a6dccc1d51c062a612066f7f9c18ba8acd22b94280835cad178ff918b0be65"
+  },
+  "audit_logs/date_checks.jsonl": {
+   "bytes": 2666134,
+   "sha256": "686d11bf5cccda2f10531c495b76fdc67fb9d10b52fc9e4812d864228a8269da"
+  },
+  "audit_logs/doc_actions.jsonl": {
+   "bytes": 3611,
+   "sha256": "897a531e41e36cc965dbfa01d1be6699fdc89c5b5a49f1582d434bc9d8b8e2d6"
+  },
+  "audit_logs/modern_gate.jsonl": {
+   "bytes": 3854263,
+   "sha256": "5326bc28538de5b8e66b6cde551fdd48ab8882a17016e67ea7e62538fb883cca"
+  },
+  "audit_logs/removed_spans.jsonl": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ },
+ "git_head": "a3fff010cb3b377195d66835a43366b1638ff610",
+ "scores": {
+  "train": {
+   "exp:main1909": {
+    "works": 20314,
+    "notes": 15127383,
+    "abc_chars": 91533961,
+    "est_tokens": 36613584
+   },
+   "exp:calib1890": {
+    "works": 15778,
+    "notes": 14067003,
+    "abc_chars": 85436071,
+    "est_tokens": 34174428
+   },
+   "all": {
+    "works": 20314,
+    "notes": 15127383,
+    "abc_chars": 91533961,
+    "est_tokens": 36613584
+   }
+  },
+  "val": {
+   "exp:main1909": {
+    "works": 932,
+    "notes": 584169,
+    "abc_chars": 3513375,
+    "est_tokens": 1405350
+   },
+   "exp:calib1890": {
+    "works": 679,
+    "notes": 541097,
+    "abc_chars": 3284815,
+    "est_tokens": 1313926
+   },
+   "all": {
+    "works": 932,
+    "notes": 584169,
+    "abc_chars": 3513375,
+    "est_tokens": 1405350
+   }
+  },
+  "test": {
+   "exp:main1909": {
+    "works": 1109,
+    "notes": 623489,
+    "abc_chars": 3695401,
+    "est_tokens": 1478160
+   },
+   "exp:calib1890": {
+    "works": 853,
+    "notes": 565583,
+    "abc_chars": 3325186,
+    "est_tokens": 1330074
+   },
+   "all": {
+    "works": 1109,
+    "notes": 623489,
+    "abc_chars": 3695401,
+    "est_tokens": 1478160
+   }
+  },
+  "reference_post1911": {
+   "exp:(none)": {
+    "works": 578,
+    "notes": 111794,
+    "abc_chars": 654069,
+    "est_tokens": 261627
+   },
+   "all": {
+    "works": 578,
+    "notes": 111794,
+    "abc_chars": 654069,
+    "est_tokens": 261627
+   }
+  }
+ },
+ "text": {
+  "records": {
+   "ia_music:duplicate": 2,
+   "ia_music:scrubbed_docs": 2,
+   "pg19:scrubbed_docs": 4232,
+   "pg19:duplicate": 20,
+   "loc:scrubbed_docs": 3398,
+   "loc:lccn_1998_1999_rejected": 13,
+   "blbooks:scrubbed_docs": 2,
+   "hmd:duplicate": 2865,
+   "hmd:scrubbed_docs": 3,
+   "train:music_prose": 1680,
+   "train:general": 860797,
+   "train:dropped_docs": 35,
+   "val:music_prose": 8,
+   "val:general": 4209
+  },
+  "est_tokens_chars_div_4": {
+   "train:music_prose": 83455496,
+   "train:general": 5721282390,
+   "val:music_prose": 549614,
+   "val:general": 31417594
+  },
+  "chars": {
+   "train:music_prose:main1909": 333821986,
+   "train:music_prose:calib1890": 146488182,
+   "train:general:main1909": 22885129563,
+   "train:general:calib1890": 15604314953,
+   "val:music_prose:main1909": 2198458,
+   "val:general:main1909": 125670377,
+   "val:general:calib1890": 79163404,
+   "val:music_prose:calib1890": 13189
+  },
+  "base": "v1.4.2"
+ },
+ "scores_build": {
+  "base": "build/v1.4.2",
+  "records": {
+   "train": 20314,
+   "train:main1909": 20314,
+   "train:calib1890": 15778,
+   "val": 932,
+   "val:main1909": 932,
+   "val:calib1890": 679,
+   "test": 1109,
+   "test:main1909": 1109,
+   "test:calib1890": 853,
+   "reference_post1911": 578
+  },
+  "notes": {
+   "train": 15127383,
+   "train:main1909": 15127383,
+   "train:calib1890": 14067003,
+   "val": 584169,
+   "val:main1909": 584169,
+   "val:calib1890": 541097,
+   "test": 623489,
+   "test:main1909": 623489,
+   "test:calib1890": 565583,
+   "reference_post1911": 111794
+  },
+  "new_works_scanned": 12628,
+  "new_set_counts": {
+   "train": 5796,
+   "excluded": 6428,
+   "reference": 402,
+   "buffer": 2
+  },
+  "new_by_source_split": {
+   "MutopiaProject/MutopiaProject test": 69,
+   "MutopiaProject/MutopiaProject train": 1032,
+   "MutopiaProject/MutopiaProject val": 49,
+   "WolfgangDrescher/chaminade-album-des-enfants train": 10,
+   "WolfgangDrescher/chaminade-album-des-enfants val": 1,
+   "WolfgangDrescher/faure-dolly-suite train": 1,
+   "WolfgangDrescher/kittel-24-chorales train": 1,
+   "WolfgangDrescher/lassus-bicinia test": 1,
+   "WolfgangDrescher/lassus-bicinia train": 10,
+   "WolfgangDrescher/lassus-bicinia val": 1,
+   "WolfgangDrescher/lassus-tricinium-project test": 34,
+   "WolfgangDrescher/lassus-tricinium-project train": 901,
+   "WolfgangDrescher/lassus-tricinium-project val": 22,
+   "WolfgangDrescher/mendelssohn-choral-works train": 19,
+   "WolfgangDrescher/mendelssohn-choral-works val": 3,
+   "WolfgangDrescher/schiorring-choral-bog train": 10,
+   "WolfgangDrescher/schiorring-choral-bog val": 1,
+   "WolfgangDrescher/schubert-dances test": 4,
+   "WolfgangDrescher/schubert-dances train": 12,
+   "WolfgangDrescher/schubert-dances val": 1,
+   "WolfgangDrescher/schumann-album-fuer-die-jugend train": 1,
+   "WolfgangDrescher/schumann-kinderszenen train": 1,
+   "WolfgangDrescher/schumann-kinderszenen val": 1,
+   "WolfgangDrescher/tchaikovsky-childrens-album train": 1,
+   "WolfgangDrescher/tchaikovsky-the-seasons test": 1,
+   "WolfgangDrescher/tchaikovsky-the-seasons train": 2,
+   "WolfgangDrescher/tchaikovsky-the-seasons val": 1,
+   "craigsapp/creighton-nova-scotia reference_post1911": 151,
+   "craigsapp/densmore-teton-sioux reference_post1911": 244,
+   "craigsapp/scriabin reference_post1911": 7,
+   "craigsapp/scriabin test": 1,
+   "craigsapp/scriabin train": 20,
+   "craigsapp/vivaldi-op6 train": 3,
+   "omr test": 1,
+   "omr train": 5,
+   "omr val": 3,
+   "pdmx-v9 (zenodo 15571083) test": 174,
+   "pdmx-v9 (zenodo 15571083) train": 3239,
+   "pdmx-v9 (zenodo 15571083) val": 158,
+   "pl-wnifc/mikolaj-gomolka-psalms train": 2
+  },
+  "new_reasons": {
+   "train": 5796,
+   "source excluded": 2546,
+   "composer without dates": 734,
+   "split integrity": 564,
+   "duplicate of WolfgangDrescher__lassus-tricinium-project": 439,
+   "reference": 402,
+   "canonicalization failed": 389,
+   "dated only by composer death within 1895-1909 (needs a compo": 336,
+   "near-duplicate of mutopia": 204,
+   "near-duplicate of pdmx": 160,
+   "duplicate of pl-wnifc__humdrum-polish-scores": 146,
+   "anonymous work without dated source": 139,
+   "duplicate of mutopia": 105,
+   "duplicate of pdmx": 92,
+   "near-duplicate of asap": 57,
+   "composition date only (1895) in 1895-1909 with no cited firs": 32,
+   "only an upper bound in the reference window (not dated)": 30,
+   "near-duplicate of ccarh__essen-folksong-collection": 25,
+   "duplicate of humdrum-tools__inventions": 24,
+   "near-duplicate of humdrum-tools__inventions": 24,
+   "near-duplicate of humdrum-tools__bach-wtc": 21,
+   "duplicate of humdrum-tools__bach-wtc": 21,
+   "duplicate of craigsapp__art-of-the-fugue": 20,
+   "near-duplicate of music21-corpus": 19,
+   "duplicate of DDMAL__Flexible_harmonic_chorale_annotations": 17,
+   "near-duplicate of pl-wnifc__humdrum-chopin-first-editions": 17,
+   "near-duplicate of openscore-lieder": 15,
+   "composition date only (1903) in 1895-1909 with no cited firs": 15,
+   "near-duplicate of DDMAL__Flexible_harmonic_chorale_annotatio": 14,
+   "near-duplicate of musedata__humdrum-bach-brandenburg": 14,
+   "duplicate of asap": 13,
+   "near-duplicate of craigsapp__beethoven-piano-sonatas": 13,
+   "composer whose works were mostly first published long after ": 13,
+   "near-duplicate of openscore-sq": 12,
+   "near-duplicate of craigsapp__mozart-piano-sonatas": 12,
+   "near-duplicate of craigsapp__art-of-the-fugue": 11,
+   "found later date": 11,
+   "near-duplicate of benory__1520s-project-scores": 11,
+   "duplicate of SEILSdataset__SEILSdataset": 10,
+   "duplicate of benory__1520s-project-scores": 8
+  },
+  "log": {
+   "mutopia": 1565,
+   "omr": 1556,
+   "omr_handcheck_failed": 8,
+   "omr_imprint_moved_later": 1,
+   "pdmx": 6085,
+   "kern_v2": 3448,
+   "found_later_date": 43,
+   "found_arrangement": 119,
+   "already_in_v142_by_id": 26,
+   "title_genre_rejected": 0,
+   "dedup": {
+    "exact_dup_of_v142": 288,
+    "exact_dup_among_new": 638,
+    "near_dup_new_removed": 671,
+    "near_dup_v142_restored": 48,
+    "near_dup_total_marked": 719
+   },
+   "split": {
+    "new_in_v142_cluster": 1519,
+    "direct_base_splits:1": 1024,
+    "new_in_mixed_split_cluster": 1323,
+    "direct_base_splits:0": 5328,
+    "direct_base_splits:2": 8,
+    "new_components_touching_two_v142_splits": 9,
+    "new_works_in_components_touching_two_v142_splits": 564,
+    "a5_multi_split_components:excluded_train_and_heldout": 9,
+    "a5_multi_split_works:excluded_train_and_heldout": 564,
+    "policy:component-heldout:train": 4520,
+    "policy:component-heldout:test": 1594,
+    "policy:component-heldout:val": 246,
+    "policy:component-heldout:cross_split_new_new_links": 0,
+    "policy:component-heldout:cross_split_new_v142_links": 19453,
+    "policy:component-heldout:new_train_linked_to_v142_heldout": 0,
+    "policy:component-heldout:new_heldout_linked_to_v142_train": 19447,
+    "policy:direct-heldout:train": 5821,
+    "policy:direct-heldout:test": 292,
+    "policy:direct-heldout:val": 247,
+    "policy:direct-heldout:cross_split_new_new_links": 103,
+    "policy:direct-heldout:cross_split_new_v142_links": 9,
+    "policy:direct-heldout:new_train_linked_to_v142_heldout": 0,
+    "policy:direct-heldout:new_heldout_linked_to_v142_train": 9,
+    "policy:seeded:train": 5841,
+    "policy:seeded:test": 278,
+    "policy:seeded:val": 241,
+    "policy:seeded:cross_split_new_new_links": 0,
+    "policy:seeded:cross_split_new_v142_links": 39,
+    "policy:seeded:new_train_linked_to_v142_heldout": 31,
+    "policy:seeded:new_heldout_linked_to_v142_train": 8,
+    "policy:new-components:train": 5275,
+    "policy:new-components:val": 254,
+    "policy:new-components:test": 831,
+    "policy:new-components:cross_split_new_new_links": 0,
+    "policy:new-components:cross_split_new_v142_links": 816,
+    "policy:new-components:new_train_linked_to_v142_heldout": 0,
+    "policy:new-components:new_heldout_linked_to_v142_train": 815,
+    "policy:amendment5:train": 5275,
+    "policy:amendment5:val": 241,
+    "policy:amendment5:test": 280,
+    "policy:amendment5:excluded": 564,
+    "policy:amendment5:cross_split_new_new_links": 0,
+    "policy:amendment5:cross_split_new_v142_links": 0,
+    "policy:amendment5:new_train_linked_to_v142_heldout": 0,
+    "policy:amendment5:new_heldout_linked_to_v142_train": 0,
+    "links_new_new": 75868,
+    "links_new_v142": 19659,
+    "split:train": 5275,
+    "split:val": 241,
+    "split:test": 280,
+    "split:excluded": 564
+   },
+   "mixed_policy": "amendment5",
+   "topup": {
+    "spiritual": {
+     "held_out_test": 20,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "march": {
+     "held_out_test": 24,
+     "moved_new": 0,
+     "new_in_category": 28
+    },
+    "rag": {
+     "held_out_test": 6,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "cakewalk": {
+     "held_out_test": 0,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "hornpipe": {
+     "held_out_test": 21,
+     "moved_new": 0,
+     "new_in_category": 4
+    },
+    "reel": {
+     "held_out_test": 31,
+     "moved_new": 0,
+     "new_in_category": 5
+    },
+    "minstrel_song": {
+     "held_out_test": 4,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "parlour_song": {
+     "held_out_test": 7,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "habanera": {
+     "held_out_test": 0,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "danza": {
+     "held_out_test": 0,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "chorale": {
+     "held_out_test": 20,
+     "moved_new": 0,
+     "new_in_category": 20
+    },
+    "minuet": {
+     "held_out_test": 20,
+     "moved_new": 1,
+     "new_in_category": 61
+    },
+    "waltz": {
+     "held_out_test": 20,
+     "moved_new": 1,
+     "new_in_category": 35
+    },
+    "lied": {
+     "held_out_test": 51,
+     "moved_new": 0,
+     "new_in_category": 0
+    },
+    "mazurka": {
+     "held_out_test": 21,
+     "moved_new": 0,
+     "new_in_category": 8
+    },
+    "nocturne": {
+     "held_out_test": 5,
+     "moved_new": 3,
+     "new_in_category": 7
+    }
+   },
+   "v142_tags_removed": {
+    "craigsapp__beethoven-string-quartets:kern/quartet13-4": [
+     "danza"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/01_With_wisdom,_goodness,_grace/lc6679725": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/02_Out_in_the_windy_West/lc6681689": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/03_Hark!_The_world_is_full_of_thy_praise/lc6682890": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/04_For_all_the_wonder_of_thy_regal_day/lc6683117": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/05_The_seaboards_are_her_mantle#U2019s_hem/lc6683352": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/06_Who_can_dwell_with_greatness/lc6683493": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/07_Lady_on_the_Silver_Throne/lc6684909": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/08_A_Century#U2019s_Penultimate/lc6550942": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/09_With_still_increasing_blessings/lc6685238": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/10_To_her_beneath_whose_stedfast_star/lc6686265": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/11_A_thousand_years,_by_sea_and_land/lc6688176": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/12_Flora#U2019s_Queen/lc6688667": [
+     "chorale"
+    ],
+    "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/13_The_Triumph_of_Victoria/lc6690090": [
+     "chorale"
+    ]
+   },
+   "v142_excluded_arranger": {
+    "pdmx:QmP459Gg8em3qE6QpfaoCogABdTCaPp16WSM2ZP41nUu4o": "test"
+   },
+   "v142_records_written": 16735,
+   "v142_records_in_input": 16735,
+   "v142_records_changed_split": 0
+  },
+  "proto_blues_ids": [],
+  "seconds": 642
+ }
+}

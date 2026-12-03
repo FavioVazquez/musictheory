@@ -1,0 +1,1954 @@
+{
+ "schema": "instrument-explorer/1",
+ "title": "Una orquesta clásica, hacia 1790",
+ "samples": "../../../listen/classical-style/samples/{program}/{midi}.js",
+ "instruments": [
+  {
+   "id": "violin",
+   "name": "Violín",
+   "family": "strings",
+   "gm_program": 40,
+   "range": [
+    55,
+    105
+   ],
+   "role_html": "Lleva la melodía del minueto: la pregunta en los compases 1-4, la respuesta en los compases 5-8.",
+   "demo": [
+    [
+     0,
+     455,
+     69
+    ],
+    [
+     455,
+     909,
+     74
+    ],
+    [
+     909,
+     1364,
+     78
+    ],
+    [
+     1364,
+     1818,
+     76
+    ],
+    [
+     1818,
+     2273,
+     79
+    ],
+    [
+     2273,
+     2727,
+     73
+    ],
+    [
+     2727,
+     3182,
+     74
+    ],
+    [
+     3182,
+     3636,
+     78
+    ],
+    [
+     3636,
+     4091,
+     81
+    ],
+    [
+     4091,
+     5000,
+     76
+    ],
+    [
+     5000,
+     5455,
+     69
+    ],
+    [
+     5455,
+     5909,
+     74
+    ],
+    [
+     5909,
+     6364,
+     78
+    ],
+    [
+     6364,
+     6818,
+     81
+    ],
+    [
+     6818,
+     7273,
+     79
+    ],
+    [
+     7273,
+     7727,
+     83
+    ],
+    [
+     7727,
+     8182,
+     79
+    ],
+    [
+     8182,
+     8636,
+     78
+    ],
+    [
+     8636,
+     9091,
+     76
+    ],
+    [
+     9091,
+     9545,
+     73
+    ],
+    [
+     9545,
+     10909,
+     74
+    ]
+   ],
+   "group": "Cuerdas",
+   "range_text": "Sol3 a La7",
+   "more_html": "El líder de la familia de las cuerdas y, en un cuarteto de cuerda, la primera de cuatro voces iguales. En el cuarteto \"La alondra\" de Haydn, los otros tres arrancan un acompañamiento machacón y el primer violín entra muy por encima, en 0:11 del fragmento.<sup class=\"c\"><a href=\"#src-47\">47</a></sup> Extensión: Sol3 a La7.<sup class=\"c\"><a href=\"#src-48\">48</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-violin.jpg",
+    "alt": "Un violín visto de frente",
+    "credit": "Violín \"The Gould\", Cremona, 1693 (The Metropolitan Museum of Art), Antonio Stradivari, 1693. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-violin.mp3",
+    "label": "Musopen String Quartet, 2012: Haydn, cuarteto \"La alondra\", comienzo",
+    "credit_html": "Haydn, Cuarteto de cuerda op. 64 n.º 5 en re, \"La alondra\", I. Allegro moderato. Musopen String Quartet, 2012. Dominio público (liberada al dominio público por Musopen; página del archivo en Wikimedia Commons)."
+   }
+  },
+  {
+   "id": "viola",
+   "name": "Viola",
+   "family": "strings",
+   "gm_program": 41,
+   "range": [
+    48,
+    93
+   ],
+   "role_html": "Rellena el segundo y el tercer tiempo de cada compás con acordes de dos notas: el \"pa-pa\" del minueto.",
+   "demo": [
+    [
+     455,
+     818,
+     57
+    ],
+    [
+     455,
+     818,
+     62
+    ],
+    [
+     909,
+     1273,
+     57
+    ],
+    [
+     909,
+     1273,
+     62
+    ],
+    [
+     1818,
+     2182,
+     55
+    ],
+    [
+     1818,
+     2182,
+     61
+    ],
+    [
+     2273,
+     2636,
+     55
+    ],
+    [
+     2273,
+     2636,
+     61
+    ],
+    [
+     3182,
+     3545,
+     57
+    ],
+    [
+     3182,
+     3545,
+     62
+    ],
+    [
+     3636,
+     4000,
+     57
+    ],
+    [
+     3636,
+     4000,
+     62
+    ],
+    [
+     4545,
+     4909,
+     57
+    ],
+    [
+     4545,
+     4909,
+     61
+    ],
+    [
+     5000,
+     5364,
+     57
+    ],
+    [
+     5000,
+     5364,
+     61
+    ],
+    [
+     5909,
+     6273,
+     57
+    ],
+    [
+     5909,
+     6273,
+     62
+    ],
+    [
+     6364,
+     6727,
+     57
+    ],
+    [
+     6364,
+     6727,
+     62
+    ],
+    [
+     7273,
+     7636,
+     55
+    ],
+    [
+     7273,
+     7636,
+     59
+    ],
+    [
+     7727,
+     8091,
+     55
+    ],
+    [
+     7727,
+     8091,
+     59
+    ],
+    [
+     8636,
+     9000,
+     55
+    ],
+    [
+     8636,
+     9000,
+     61
+    ],
+    [
+     9091,
+     9455,
+     55
+    ],
+    [
+     9091,
+     9455,
+     61
+    ],
+    [
+     9545,
+     10909,
+     57
+    ],
+    [
+     9545,
+     10909,
+     62
+    ]
+   ],
+   "group": "Cuerdas",
+   "range_text": "Do3 a La6",
+   "more_html": "Un poco más grande y más grave que el violín, con un sonido más oscuro; su cuerda más grave es el do debajo del do central.<sup class=\"c\"><a href=\"#src-49\">49</a></sup> El fragmento viene del micrófono propio de las violas en una grabación de 2012 de la obertura de Le nozze di Figaro de Mozart, con la orquesta alrededor. Extensión: Do3 a La6.<sup class=\"c\"><a href=\"#src-49\">49</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-viola.jpg",
+    "alt": "Una viola vista de frente",
+    "credit": "Viola, 1757 (The Metropolitan Museum of Art), Robert Horne, 1757. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-viola.mp3",
+    "label": "Sesión de Musopen, 2012: Mozart, Le nozze di Figaro, obertura (el micrófono de las violas)",
+    "credit_html": "Mozart, Le nozze di Figaro, K. 492, obertura: el micrófono de apoyo de la sección de violas (archivo \"viola F_03.wav\") de la sesión multipista de Musopen de 2012 (\"MUSOPEN: Mozart: Marriage of Figaro\", Internet Archive); fragmento; solo ganancia simple. Sesión orquestal de Musopen (la orquesta no se nombra en el elemento), 2012. CC0 1.0 (la licencia del elemento de Internet Archive, en su colección Musopen)."
+   }
+  },
+  {
+   "id": "cello",
+   "name": "Violonchelo",
+   "family": "strings",
+   "gm_program": 42,
+   "range": [
+    36,
+    81
+   ],
+   "role_html": "Toca el bajo: una nota en cada primer tiempo, la fundamental del acorde (la nota que le da nombre).",
+   "demo": [
+    [
+     0,
+     455,
+     50
+    ],
+    [
+     1364,
+     1818,
+     45
+    ],
+    [
+     2727,
+     3182,
+     50
+    ],
+    [
+     4091,
+     4545,
+     45
+    ],
+    [
+     5455,
+     5909,
+     50
+    ],
+    [
+     6818,
+     7273,
+     43
+    ],
+    [
+     8182,
+     8636,
+     45
+    ],
+    [
+     9545,
+     10909,
+     38
+    ]
+   ],
+   "group": "Cuerdas",
+   "range_text": "Do2 a La5",
+   "more_html": "Se sostiene entre las rodillas y se toca con arco; su cuerda más grave es el do dos octavas por debajo del do central.<sup class=\"c\"><a href=\"#src-50\">50</a></sup> El fragmento es el comienzo de la primera Suite para violonchelo de Bach. Extensión: Do2 a La5.<sup class=\"c\"><a href=\"#src-50\">50</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-cello.jpg",
+    "alt": "Un violonchelo austriaco del siglo XVIII visto de frente",
+    "credit": "Violonchelo, Austria, siglo XVIII (The Metropolitan Museum of Art), Anónimo (Austria), siglo XVIII. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-cello.mp3",
+    "label": "Chris, 2024: Bach, Suite para violonchelo n.º 1, Preludio",
+    "credit_html": "Bach, Suite para violonchelo n.º 1 en sol mayor, BWV 1007, Preludio (\"Bach Cello Suite 1 Prelude (BWV 1007) Played by Chris\", Wikimedia Commons); fragmento; solo ganancia simple. Chris (violonchelo); subida como obra propia por Fopseh, 21 de diciembre de 2024 (subida a Commons). CC0 (página del archivo en Wikimedia Commons: obra propia, publicada bajo CC0 por quien la subió: \"This recording was made to be released into the Public Domain so anyone may use it freely\")."
+   }
+  },
+  {
+   "id": "flute",
+   "name": "Flauta",
+   "family": "woodwind",
+   "gm_program": 73,
+   "range": [
+    59,
+    98
+   ],
+   "role_html": "Hace eco del final de la pregunta en el compás 4 y luego toca la respuesta una octava por encima del violín.",
+   "demo": [
+    [
+     4545,
+     4773,
+     88
+    ],
+    [
+     4773,
+     5000,
+     85
+    ],
+    [
+     5455,
+     5909,
+     86
+    ],
+    [
+     5909,
+     6364,
+     90
+    ],
+    [
+     6364,
+     6818,
+     93
+    ],
+    [
+     6818,
+     7273,
+     91
+    ],
+    [
+     7273,
+     7727,
+     95
+    ],
+    [
+     7727,
+     8182,
+     91
+    ],
+    [
+     8182,
+     8636,
+     90
+    ],
+    [
+     8636,
+     9091,
+     88
+    ],
+    [
+     9091,
+     9545,
+     85
+    ],
+    [
+     9545,
+     10909,
+     86
+    ]
+   ],
+   "group": "Maderas",
+   "range_text": "Si3 a Re7 (la flauta moderna)",
+   "more_html": "Se sopla a través de un orificio, sin lengüeta: suave y hueca en el grave, brillante en el agudo.<sup class=\"c\"><a href=\"#src-51\">51</a></sup> Para la versión de París de su Orfeo (1774), Gluck le dio el solo de la \"Danza de los espíritus bienaventurados\".<sup class=\"c\"><a href=\"#src-10\">10</a></sup> El fragmento es el comienzo de Vltava (1874) de Smetana, donde las flautas representan los manantiales del río. Extensión: Si3 a Re7 (la flauta moderna).<sup class=\"c\"><a href=\"#src-51\">51</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-flute.jpg",
+    "alt": "Una flauta travesera de madera del siglo XVIII",
+    "credit": "Flauta travesera en do, Francia, siglo XVIII (The Metropolitan Museum of Art), Anónimo (Francia), siglo XVIII. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-flute.mp3",
+    "label": "Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, los manantiales",
+    "credit_html": "Smetana, Má vlast, n.º 2, Vltava (completo), grabación Kickstarter de Musopen. Czech National Symphony Orchestra, grabada para Musopen (sesiones de Kickstarter), 2012. Public Domain Mark 1.0: publicada por Musopen a partir de su proyecto de Kickstarter (Czech National Symphony Orchestra, 2012; elemento de archive.org MusopenCollectionAsFlac); solo ganancia simple."
+   }
+  },
+  {
+   "id": "oboe",
+   "name": "Oboe",
+   "family": "woodwind",
+   "gm_program": 68,
+   "range": [
+    58,
+    91
+   ],
+   "role_html": "Dobla la melodía del violín en la respuesta y le añade un filo de lengüeta.",
+   "demo": [
+    [
+     5000,
+     5455,
+     69
+    ],
+    [
+     5455,
+     5909,
+     74
+    ],
+    [
+     5909,
+     6364,
+     78
+    ],
+    [
+     6364,
+     6818,
+     81
+    ],
+    [
+     6818,
+     7273,
+     79
+    ],
+    [
+     7273,
+     7727,
+     83
+    ],
+    [
+     7727,
+     8182,
+     79
+    ],
+    [
+     8182,
+     8636,
+     78
+    ],
+    [
+     8636,
+     9091,
+     76
+    ],
+    [
+     9091,
+     9545,
+     73
+    ],
+    [
+     9545,
+     10909,
+     74
+    ]
+   ],
+   "group": "Maderas",
+   "range_text": "Si♭3 a Sol6 (el oboe moderno)",
+   "more_html": "Una lengüeta doble: dos láminas de caña vibran una contra otra.<sup class=\"c\"><a href=\"#src-52\">52</a></sup> Para la década de 1790 las sinfonías solían pedir dos flautas, dos oboes, dos clarinetes, dos fagotes, dos cornos y dos trompetas, con timbales.<sup class=\"c\"><a href=\"#src-53\">53</a></sup> El fragmento es el breve solo del oboe en el primer movimiento de la Quinta sinfonía de Beethoven. Extensión: Si♭3 a Sol6 (el oboe moderno).<sup class=\"c\"><a href=\"#src-52\">52</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-oboe.jpg",
+    "alt": "Un oboe de boj del siglo XVIII con llaves de latón",
+    "credit": "Oboe, Gran Bretaña, hacia 1770-90 (The Metropolitan Museum of Art), Thomas Collier, hacia 1770-1790. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-oboe.mp3",
+    "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Quinta sinfonía, el oboe solo",
+    "credit_html": "Beethoven, Sinfonía n.º 5 en do menor, op. 67, I. Allegro con brio (movimiento completo, con la repetición de la exposición), concierto en vivo. Fulda Symphonic Orchestra, dir. Simon Schindler (Grosser Saal der Orangerie Fulda), grab. 10 de marzo de 2002. (O) Fulda Symphonic Orchestra, director Simon Schindler, Grosser Saal der Orangerie Fulda, 10 de marzo de 2002; EFF Open Audio License 1.0; publicada por la orquesta (en su propia página, archivada el 3 de agosto de 2004); las etiquetas del propio archivo se conservan sin cambios; solo ganancia simple."
+   }
+  },
+  {
+   "id": "clarinet",
+   "name": "Clarinete",
+   "family": "woodwind",
+   "gm_program": 71,
+   "range": [
+    50,
+    94
+   ],
+   "role_html": "Sostiene una nota suave por compás en el medio de la textura.",
+   "demo": [
+    [
+     0,
+     1364,
+     66
+    ],
+    [
+     1364,
+     2727,
+     67
+    ],
+    [
+     2727,
+     4091,
+     66
+    ],
+    [
+     4091,
+     5455,
+     64
+    ],
+    [
+     5455,
+     6818,
+     66
+    ],
+    [
+     6818,
+     8182,
+     67
+    ],
+    [
+     8182,
+     9545,
+     64
+    ],
+    [
+     9545,
+     10909,
+     66
+    ]
+   ],
+   "group": "Maderas",
+   "range_text": "Suena de Re3 a Si♭6 (el clarinete moderno en si bemol)",
+   "more_html": "El miembro más nuevo de la orquesta: la orquesta de la corte de Mannheim fue la primera en tener sus propios clarinetistas, hacia 1758, y para 1780 la mayoría de las orquestas tenía un par.<sup class=\"c\"><a href=\"#src-28\">28</a></sup> Mozart escribió \"¡Ah, si tuviéramos también clarinetes!\" desde Mannheim en 1778, y más tarde compuso su Quinteto para clarinete (1789) y su Concierto para clarinete (1791) para su amigo Anton Stadler.<sup class=\"c\"><a href=\"#src-54\">54</a>,<a href=\"#src-55\">55</a>,<a href=\"#src-56\">56</a></sup> El fragmento es el solo del clarinete cerca del final del cuarto movimiento de la Symphonie fantastique de Berlioz. Extensión: Suena de Re3 a Si♭6 (el clarinete moderno en si bemol).<sup class=\"c\"><a href=\"#src-57\">57</a></sup>",
+   "written": "Instrumento en si bemol: suena una segunda mayor más grave de lo escrito",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-clarinet.jpg",
+    "alt": "Un clarinete de boj con llaves de latón, de finales del siglo XVIII",
+    "credit": "Clarinete, Gran Bretaña, finales del siglo XVIII o principios del XIX (The Metropolitan Museum of Art), Valentine Metzler, finales del siglo XVIII o principios del XIX. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-clarinet.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique IV, la idée fixe en el clarinete, y luego el estallido",
+    "credit_html": "Berlioz, Symphonie fantastique, op. 14 (sinfonía completa en un archivo de 51:10; la pista del capítulo es el IV y el comienzo del V, 2.169,5-2.600,0 s; fragmentos del explorador del I, el III y el IV), Radio Rumana, archivo DVD-FM-173, en vivo, Sala de la Radio, Bucarest, 12 de noviembre de 2010. National Radio Orchestra (Orchestra Națională Radio), dir. Tiberiu Soare; director musical Viorel Ioachimescu; ingeniero de sonido Octavian Reu; productora Societatea Română de Radiodifuziune, 12 de noviembre de 2010. CC BY-SA 4.0, usada de buena fe: grabación en vivo propia de Radio Rumana (archivo DVD-FM-173, Sala de la Radio, 12 de noviembre de 2010), publicada por la emisora a través de Europeana; National Radio Orchestra, Tiberiu Soare; solo ganancia simple."
+   }
+  },
+  {
+   "id": "bassoon",
+   "name": "Fagot",
+   "family": "woodwind",
+   "gm_program": 70,
+   "range": [
+    34,
+    75
+   ],
+   "role_html": "Sube tres notas hacia la respuesta y luego dobla el bajo del violonchelo una octava más arriba.",
+   "demo": [
+    [
+     4091,
+     4545,
+     45
+    ],
+    [
+     4545,
+     5000,
+     47
+    ],
+    [
+     5000,
+     5455,
+     49
+    ],
+    [
+     5455,
+     5909,
+     62
+    ],
+    [
+     6818,
+     7273,
+     55
+    ],
+    [
+     8182,
+     8636,
+     57
+    ],
+    [
+     9545,
+     10909,
+     50
+    ]
+   ],
+   "group": "Maderas",
+   "range_text": "Si♭1 a Mi♭5 (el fagot moderno)",
+   "more_html": "El bajo de las maderas: una lengüeta doble sobre un tubo largo doblado sobre sí mismo.<sup class=\"c\"><a href=\"#src-58\">58</a></sup> El fragmento es el final del primer movimiento del Concierto para violín de Mendelssohn, donde un fagot se queda sosteniendo. Extensión: Si♭1 a Mi♭5 (el fagot moderno).<sup class=\"c\"><a href=\"#src-58\">58</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-bassoon-whole.jpg",
+    "alt": "Un fagot de madera del siglo XVIII",
+    "credit": "Fagot en do, Suiza, 1771 (The Metropolitan Museum of Art), instrumento completo; versión de 1280 px de Wikimedia Commons, Taller Jeanneret, 1771. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-bassoon.mp3",
+    "label": "Radio Rumana, 2015: Mendelssohn, Concierto para violín, final del primer movimiento: un fagot se queda sosteniendo",
+    "credit_html": "Mendelssohn, Concierto para violín en mi menor, op. 64 (completo en un archivo de 28:35; la pista del capítulo es el primer movimiento y la nota sostenida del fagot, 0-818,0 s), Radio Rumana, archivo DVD-FM-1143, en vivo, Sala de la Radio, Bucarest, 16 de octubre de 2015. Alexandru Tomescu (violín), National Radio Orchestra (Orchestra Națională Radio), dir. Mihail Agafița; director musical Viorel Ioachimescu; ingeniero de sonido Octavian Reu; productora Societatea Română de Radiodifuziune, 16 de octubre de 2015. CC BY-SA 4.0, usada de buena fe: grabación en vivo propia de Radio Rumana (archivo DVD-FM-1143, Sala de la Radio, 16 de octubre de 2015), publicada por la emisora a través de Europeana; Alexandru Tomescu, National Radio Orchestra, Mihail Agafița; solo ganancia simple."
+   }
+  },
+  {
+   "id": "horn",
+   "name": "Corno natural",
+   "family": "brass",
+   "gm_program": 60,
+   "range": [
+    35,
+    77
+   ],
+   "role_html": "Sostiene la nota de casa, re, o el la de arriba: los dos pilares de la armonía, las notas que mejor toca un corno con tonillo en re.",
+   "demo": [
+    [
+     0,
+     1364,
+     62
+    ],
+    [
+     1364,
+     2727,
+     57
+    ],
+    [
+     2727,
+     4091,
+     62
+    ],
+    [
+     4091,
+     5455,
+     57
+    ],
+    [
+     5455,
+     6818,
+     62
+    ],
+    [
+     6818,
+     8182,
+     62
+    ],
+    [
+     8182,
+     9545,
+     57
+    ],
+    [
+     9545,
+     10909,
+     62
+    ]
+   ],
+   "group": "Metales y timbales",
+   "range_text": "Construido sin válvulas, un corno natural tiene muchas menos notas que uno moderno; el corno moderno suena aproximadamente de Si1 a Fa5",
+   "more_html": "Sin válvulas: un tubo enrollado cuyas notas abiertas son una serie armónica. Los intérpretes cambiaban de tonalidad insertando otro tramo de tubo, un tonillo, y podían modificar la altura de las notas entre los armónicos moviendo la mano dentro del pabellón (sonidos tapados), lo que también cambia el timbre.<sup class=\"c\"><a href=\"#src-59\">59</a>,<a href=\"#src-60\">60</a></sup> La grabación es de un corno moderno de válvulas: la llamada del corno en el primer movimiento de la Quinta sinfonía de Beethoven. Extensión: Construido sin válvulas, un corno natural tiene muchas menos notas que uno moderno; el corno moderno suena aproximadamente de Si1 a Fa5.<sup class=\"c\"><a href=\"#src-61\">61</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-horn.jpg",
+    "alt": "Un corno natural de latón con un pabellón ancho y un tonillo extraíble",
+    "credit": "Corno de orquesta (natural), Alemania, hacia 1830 (The Metropolitan Museum of Art), Anónimo (Alemania), hacia 1830. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-horn.mp3",
+    "label": "Un corno moderno de válvulas, en lugar del corno natural. Fulda Symphonic Orchestra, 2002: Beethoven, Quinta sinfonía, la llamada del corno (0:43,6), y luego las cuerdas",
+    "credit_html": "Beethoven, Sinfonía n.º 5 en do menor, op. 67, I. Allegro con brio (movimiento completo, con la repetición de la exposición), concierto en vivo. Fulda Symphonic Orchestra, dir. Simon Schindler (Grosser Saal der Orangerie Fulda), grab. 10 de marzo de 2002. (O) Fulda Symphonic Orchestra, director Simon Schindler, Grosser Saal der Orangerie Fulda, 10 de marzo de 2002; EFF Open Audio License 1.0; publicada por la orquesta (en su propia página, archivada el 3 de agosto de 2004); las etiquetas del propio archivo se conservan sin cambios; solo ganancia simple."
+   }
+  },
+  {
+   "id": "trumpet",
+   "name": "Trompeta natural",
+   "family": "brass",
+   "gm_program": 56,
+   "range": [
+    54,
+    84
+   ],
+   "role_html": "Una llamada en el primer tiempo del comienzo, el la abierto que cierra la pregunta y una fanfarria hacia el final: solo notas de la serie armónica de re.",
+   "demo": [
+    [
+     0,
+     455,
+     74
+    ],
+    [
+     4091,
+     5000,
+     69
+    ],
+    [
+     8182,
+     8636,
+     69
+    ],
+    [
+     8636,
+     9091,
+     69
+    ],
+    [
+     9091,
+     9545,
+     76
+    ],
+    [
+     9545,
+     10909,
+     74
+    ]
+   ],
+   "group": "Metales y timbales",
+   "range_text": "Construida sin válvulas, una trompeta natural tiene muchas menos notas que una moderna; la trompeta moderna en do toca de Fa♯3 a Do6",
+   "more_html": "Como el corno, la trompeta de la época no tenía válvulas, así que tocaba las notas de una serie armónica; en la orquesta clásica las trompetas, cuando se usaban, iban en pareja, y con los timbales daban peso a los pasajes fuertes y festivos.<sup class=\"c\"><a href=\"#src-62\">62</a></sup> La grabación es de trompetas modernas de válvulas, en la Water Music de Handel. Extensión: Construida sin válvulas, una trompeta natural tiene muchas menos notas que una moderna; la trompeta moderna en do toca de Fa♯3 a Do6.<sup class=\"c\"><a href=\"#src-63\">63</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-trumpet-whole.jpg",
+    "alt": "Una larga trompeta natural de latón sin válvulas",
+    "credit": "Trompeta natural en re, Alemania, 1790 (The Metropolitan Museum of Art), instrumento completo; versión de 1280 px de Wikimedia Commons, Andreas Naeplaesnigg, 1790. CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-trumpet.mp3",
+    "label": "Trompetas modernas de válvulas, en lugar de trompetas naturales. Marine Chamber Orchestra, 2017: Handel, Water Music, Alla hornpipe (trompetas y timbales, respondidos por los cornos)",
+    "credit_html": "Handel, Water Music, Suite n.º 2 en re (HWV 349), Alla hornpipe; concierto del 29 de enero de 2017, Schlesinger Concert Hall, Alexandria, Virginia, dir. mayor Michelle Rakers (transcodificación MP3 en Commons del archivo Opus). Marine Chamber Orchestra, United States Marine Band, 29 de enero de 2017. Dominio público (obra del gobierno federal de EE. UU.; comprobado en la página del archivo en Commons el 24 de noviembre de 2026)."
+   }
+  },
+  {
+   "id": "timpani",
+   "name": "Timbales",
+   "family": "percussion",
+   "gm_program": 47,
+   "range": [
+    36,
+    61
+   ],
+   "role_html": "Afinados en re y la, la nota de casa y su quinta: golpes en los primeros tiempos de los compases 1, 4 y 7, y un redoble hacia el último acorde.",
+   "demo": [
+    [
+     0,
+     455,
+     50
+    ],
+    [
+     4091,
+     4545,
+     45
+    ],
+    [
+     8182,
+     8636,
+     45
+    ],
+    [
+     9091,
+     9205,
+     45
+    ],
+    [
+     9205,
+     9318,
+     45
+    ],
+    [
+     9318,
+     9432,
+     45
+    ],
+    [
+     9432,
+     9545,
+     45
+    ],
+    [
+     9545,
+     10455,
+     50
+    ]
+   ],
+   "group": "Metales y timbales",
+   "range_text": "Aproximadamente de Do2 a Do♯4 en un juego de tambores",
+   "more_html": "Tambores de caldera: un parche tensado sobre una caldera de cobre, afinado en notas definidas.<sup class=\"c\"><a href=\"#src-64\">64</a></sup> En la orquesta clásica a menudo se les unían las trompetas en los pasajes fuertes; en este minueto están afinados en re y la.<sup class=\"c\"><a href=\"#src-62\">62</a></sup> El fragmento es el trueno lejano de los timbales al final del tercer movimiento de la Symphonie fantastique de Berlioz. Extensión: Aproximadamente de Do2 a Do♯4 en un juego de tambores.<sup class=\"c\"><a href=\"#src-64\">64</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-timpani.jpg",
+    "alt": "Un solo timbal de cobre con tornillos de afinación alrededor del borde",
+    "credit": "Timbal, probablemente Alemania, fines del siglo XVIII (?) (The Metropolitan Museum of Art), Anónimo (probablemente Alemania), finales del siglo XVIII (?). CC0 (The Metropolitan Museum of Art, acceso abierto)."
+   },
+   "recording": {
+    "src": "../../../listen/classical-style/media/real-timpani.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, el final",
+    "credit_html": "Berlioz, Symphonie fantastique, op. 14 (sinfonía completa en un archivo de 51:10; la pista del capítulo es el IV y el comienzo del V, 2.169,5-2.600,0 s; fragmentos del explorador del I, el III y el IV), Radio Rumana, archivo DVD-FM-173, en vivo, Sala de la Radio, Bucarest, 12 de noviembre de 2010. National Radio Orchestra (Orchestra Națională Radio), dir. Tiberiu Soare; director musical Viorel Ioachimescu; ingeniero de sonido Octavian Reu; productora Societatea Română de Radiodifuziune, 12 de noviembre de 2010. CC BY-SA 4.0, usada de buena fe: grabación en vivo propia de Radio Rumana (archivo DVD-FM-173, Sala de la Radio, 12 de noviembre de 2010), publicada por la emisora a través de Europeana; National Radio Orchestra, Tiberiu Soare; solo ganancia simple."
+   }
+  },
+  {
+   "id": "fortepiano",
+   "name": "Fortepiano",
+   "family": "keyboard",
+   "gm_program": 0,
+   "range": [
+    29,
+    89
+   ],
+   "role_html": "Toca un bajo Alberti bajo la respuesta: cada acorde roto en más grave, más aguda, del medio, más aguda.",
+   "demo": [
+    [
+     5455,
+     5682,
+     50
+    ],
+    [
+     5682,
+     5909,
+     57
+    ],
+    [
+     5909,
+     6136,
+     54
+    ],
+    [
+     6136,
+     6364,
+     57
+    ],
+    [
+     6364,
+     6591,
+     54
+    ],
+    [
+     6591,
+     6818,
+     57
+    ],
+    [
+     6818,
+     7045,
+     43
+    ],
+    [
+     7045,
+     7273,
+     50
+    ],
+    [
+     7273,
+     7500,
+     47
+    ],
+    [
+     7500,
+     7727,
+     50
+    ],
+    [
+     7727,
+     7955,
+     47
+    ],
+    [
+     7955,
+     8182,
+     50
+    ],
+    [
+     8182,
+     8409,
+     45
+    ],
+    [
+     8409,
+     8636,
+     55
+    ],
+    [
+     8636,
+     8864,
+     49
+    ],
+    [
+     8864,
+     9091,
+     55
+    ],
+    [
+     9091,
+     9318,
+     49
+    ],
+    [
+     9318,
+     9545,
+     55
+    ],
+    [
+     9545,
+     10909,
+     38
+    ],
+    [
+     9545,
+     10909,
+     50
+    ],
+    [
+     9545,
+     10909,
+     54
+    ],
+    [
+     9545,
+     10909,
+     57
+    ]
+   ],
+   "group": "Teclado",
+   "range_text": "Unas cinco octavas (aquí de Fa1 a Fa6; un piano Walter de hacia 1796 llegaba a Sol6); el sonido es el piano moderno de General MIDI",
+   "more_html": "El piano de la época de Mozart: un armazón ligero de madera, unas cinco octavas, pequeños macillos forrados de cuero.<sup class=\"c\"><a href=\"#src-15\">15</a></sup> Un piano Walter de hacia 1796 llegaba hasta Sol6.<sup class=\"c\"><a href=\"#src-65\">65</a></sup> El fortepiano del propio Mozart, construido por Anton Walter, está en su casa natal de Salzburgo.<sup class=\"c\"><a href=\"#src-16\">16</a></sup> Al principio sus apagadores se levantaban con palancas de mano; luego se cambiaron por palancas de rodilla, quizá por deseo de Mozart, como las de los pianos Stein que él conocía.<sup class=\"c\"><a href=\"#src-17\">17</a></sup> La imagen muestra un piano Walter posterior, construido por Walter & Son hacia 1810. No se encontró ninguna grabación de fortepiano de dominio público, así que este instrumento no tiene fragmento real. Extensión: Unas cinco octavas (aquí de Fa1 a Fa6; un piano Walter de hacia 1796 llegaba a Sol6); el sonido es el piano moderno de General MIDI.<sup class=\"c\"><a href=\"#src-15\">15</a></sup>",
+   "image": {
+    "src": "../../../listen/classical-style/media/cs-walter-fortepiano.jpg",
+    "alt": "Un fortepiano Walter & Son posterior, hacia 1810: un esbelto piano de cola de madera",
+    "credit": "Fortepiano (Hammerflügel) de Anton Walter & Sohn, Viena, hacia 1810 (Musikinstrumenten-Museum Berlin, cat. 5423); fotografía de 2009, Fotografía de Museumsinsulaner (usuario de Wikimedia Commons); instrumento de Anton Walter & Sohn, hacia 1810 (instrumento); 2009 (fotografía). Dominio público (liberada por el fotógrafo; Wikimedia Commons)."
+   }
+  }
+ ],
+ "ensemble_demo": {
+  "notes": [
+   [
+    0,
+    455,
+    50,
+    "cello"
+   ],
+   [
+    0,
+    455,
+    50,
+    "timpani"
+   ],
+   [
+    0,
+    455,
+    69,
+    "violin"
+   ],
+   [
+    0,
+    455,
+    74,
+    "trumpet"
+   ],
+   [
+    0,
+    1364,
+    62,
+    "horn"
+   ],
+   [
+    0,
+    1364,
+    66,
+    "clarinet"
+   ],
+   [
+    455,
+    818,
+    57,
+    "viola"
+   ],
+   [
+    455,
+    818,
+    62,
+    "viola"
+   ],
+   [
+    455,
+    909,
+    74,
+    "violin"
+   ],
+   [
+    909,
+    1273,
+    57,
+    "viola"
+   ],
+   [
+    909,
+    1273,
+    62,
+    "viola"
+   ],
+   [
+    909,
+    1364,
+    78,
+    "violin"
+   ],
+   [
+    1364,
+    1818,
+    45,
+    "cello"
+   ],
+   [
+    1364,
+    1818,
+    76,
+    "violin"
+   ],
+   [
+    1364,
+    2727,
+    57,
+    "horn"
+   ],
+   [
+    1364,
+    2727,
+    67,
+    "clarinet"
+   ],
+   [
+    1818,
+    2182,
+    55,
+    "viola"
+   ],
+   [
+    1818,
+    2182,
+    61,
+    "viola"
+   ],
+   [
+    1818,
+    2273,
+    79,
+    "violin"
+   ],
+   [
+    2273,
+    2636,
+    55,
+    "viola"
+   ],
+   [
+    2273,
+    2636,
+    61,
+    "viola"
+   ],
+   [
+    2273,
+    2727,
+    73,
+    "violin"
+   ],
+   [
+    2727,
+    3182,
+    50,
+    "cello"
+   ],
+   [
+    2727,
+    3182,
+    74,
+    "violin"
+   ],
+   [
+    2727,
+    4091,
+    62,
+    "horn"
+   ],
+   [
+    2727,
+    4091,
+    66,
+    "clarinet"
+   ],
+   [
+    3182,
+    3545,
+    57,
+    "viola"
+   ],
+   [
+    3182,
+    3545,
+    62,
+    "viola"
+   ],
+   [
+    3182,
+    3636,
+    78,
+    "violin"
+   ],
+   [
+    3636,
+    4000,
+    57,
+    "viola"
+   ],
+   [
+    3636,
+    4000,
+    62,
+    "viola"
+   ],
+   [
+    3636,
+    4091,
+    81,
+    "violin"
+   ],
+   [
+    4091,
+    4545,
+    45,
+    "bassoon"
+   ],
+   [
+    4091,
+    4545,
+    45,
+    "cello"
+   ],
+   [
+    4091,
+    4545,
+    45,
+    "timpani"
+   ],
+   [
+    4091,
+    5000,
+    69,
+    "trumpet"
+   ],
+   [
+    4091,
+    5000,
+    76,
+    "violin"
+   ],
+   [
+    4091,
+    5455,
+    57,
+    "horn"
+   ],
+   [
+    4091,
+    5455,
+    64,
+    "clarinet"
+   ],
+   [
+    4545,
+    4773,
+    88,
+    "flute"
+   ],
+   [
+    4545,
+    4909,
+    57,
+    "viola"
+   ],
+   [
+    4545,
+    4909,
+    61,
+    "viola"
+   ],
+   [
+    4545,
+    5000,
+    47,
+    "bassoon"
+   ],
+   [
+    4773,
+    5000,
+    85,
+    "flute"
+   ],
+   [
+    5000,
+    5364,
+    57,
+    "viola"
+   ],
+   [
+    5000,
+    5364,
+    61,
+    "viola"
+   ],
+   [
+    5000,
+    5455,
+    49,
+    "bassoon"
+   ],
+   [
+    5000,
+    5455,
+    69,
+    "oboe"
+   ],
+   [
+    5000,
+    5455,
+    69,
+    "violin"
+   ],
+   [
+    5455,
+    5682,
+    50,
+    "fortepiano"
+   ],
+   [
+    5455,
+    5909,
+    50,
+    "cello"
+   ],
+   [
+    5455,
+    5909,
+    62,
+    "bassoon"
+   ],
+   [
+    5455,
+    5909,
+    74,
+    "oboe"
+   ],
+   [
+    5455,
+    5909,
+    74,
+    "violin"
+   ],
+   [
+    5455,
+    5909,
+    86,
+    "flute"
+   ],
+   [
+    5455,
+    6818,
+    62,
+    "horn"
+   ],
+   [
+    5455,
+    6818,
+    66,
+    "clarinet"
+   ],
+   [
+    5682,
+    5909,
+    57,
+    "fortepiano"
+   ],
+   [
+    5909,
+    6136,
+    54,
+    "fortepiano"
+   ],
+   [
+    5909,
+    6273,
+    57,
+    "viola"
+   ],
+   [
+    5909,
+    6273,
+    62,
+    "viola"
+   ],
+   [
+    5909,
+    6364,
+    78,
+    "oboe"
+   ],
+   [
+    5909,
+    6364,
+    78,
+    "violin"
+   ],
+   [
+    5909,
+    6364,
+    90,
+    "flute"
+   ],
+   [
+    6136,
+    6364,
+    57,
+    "fortepiano"
+   ],
+   [
+    6364,
+    6591,
+    54,
+    "fortepiano"
+   ],
+   [
+    6364,
+    6727,
+    57,
+    "viola"
+   ],
+   [
+    6364,
+    6727,
+    62,
+    "viola"
+   ],
+   [
+    6364,
+    6818,
+    81,
+    "oboe"
+   ],
+   [
+    6364,
+    6818,
+    81,
+    "violin"
+   ],
+   [
+    6364,
+    6818,
+    93,
+    "flute"
+   ],
+   [
+    6591,
+    6818,
+    57,
+    "fortepiano"
+   ],
+   [
+    6818,
+    7045,
+    43,
+    "fortepiano"
+   ],
+   [
+    6818,
+    7273,
+    43,
+    "cello"
+   ],
+   [
+    6818,
+    7273,
+    55,
+    "bassoon"
+   ],
+   [
+    6818,
+    7273,
+    79,
+    "oboe"
+   ],
+   [
+    6818,
+    7273,
+    79,
+    "violin"
+   ],
+   [
+    6818,
+    7273,
+    91,
+    "flute"
+   ],
+   [
+    6818,
+    8182,
+    62,
+    "horn"
+   ],
+   [
+    6818,
+    8182,
+    67,
+    "clarinet"
+   ],
+   [
+    7045,
+    7273,
+    50,
+    "fortepiano"
+   ],
+   [
+    7273,
+    7500,
+    47,
+    "fortepiano"
+   ],
+   [
+    7273,
+    7636,
+    55,
+    "viola"
+   ],
+   [
+    7273,
+    7636,
+    59,
+    "viola"
+   ],
+   [
+    7273,
+    7727,
+    83,
+    "oboe"
+   ],
+   [
+    7273,
+    7727,
+    83,
+    "violin"
+   ],
+   [
+    7273,
+    7727,
+    95,
+    "flute"
+   ],
+   [
+    7500,
+    7727,
+    50,
+    "fortepiano"
+   ],
+   [
+    7727,
+    7955,
+    47,
+    "fortepiano"
+   ],
+   [
+    7727,
+    8091,
+    55,
+    "viola"
+   ],
+   [
+    7727,
+    8091,
+    59,
+    "viola"
+   ],
+   [
+    7727,
+    8182,
+    79,
+    "oboe"
+   ],
+   [
+    7727,
+    8182,
+    79,
+    "violin"
+   ],
+   [
+    7727,
+    8182,
+    91,
+    "flute"
+   ],
+   [
+    7955,
+    8182,
+    50,
+    "fortepiano"
+   ],
+   [
+    8182,
+    8409,
+    45,
+    "fortepiano"
+   ],
+   [
+    8182,
+    8636,
+    45,
+    "cello"
+   ],
+   [
+    8182,
+    8636,
+    45,
+    "timpani"
+   ],
+   [
+    8182,
+    8636,
+    57,
+    "bassoon"
+   ],
+   [
+    8182,
+    8636,
+    69,
+    "trumpet"
+   ],
+   [
+    8182,
+    8636,
+    78,
+    "oboe"
+   ],
+   [
+    8182,
+    8636,
+    78,
+    "violin"
+   ],
+   [
+    8182,
+    8636,
+    90,
+    "flute"
+   ],
+   [
+    8182,
+    9545,
+    57,
+    "horn"
+   ],
+   [
+    8182,
+    9545,
+    64,
+    "clarinet"
+   ],
+   [
+    8409,
+    8636,
+    55,
+    "fortepiano"
+   ],
+   [
+    8636,
+    8864,
+    49,
+    "fortepiano"
+   ],
+   [
+    8636,
+    9000,
+    55,
+    "viola"
+   ],
+   [
+    8636,
+    9000,
+    61,
+    "viola"
+   ],
+   [
+    8636,
+    9091,
+    69,
+    "trumpet"
+   ],
+   [
+    8636,
+    9091,
+    76,
+    "oboe"
+   ],
+   [
+    8636,
+    9091,
+    76,
+    "violin"
+   ],
+   [
+    8636,
+    9091,
+    88,
+    "flute"
+   ],
+   [
+    8864,
+    9091,
+    55,
+    "fortepiano"
+   ],
+   [
+    9091,
+    9205,
+    45,
+    "timpani"
+   ],
+   [
+    9091,
+    9318,
+    49,
+    "fortepiano"
+   ],
+   [
+    9091,
+    9455,
+    55,
+    "viola"
+   ],
+   [
+    9091,
+    9455,
+    61,
+    "viola"
+   ],
+   [
+    9091,
+    9545,
+    73,
+    "oboe"
+   ],
+   [
+    9091,
+    9545,
+    73,
+    "violin"
+   ],
+   [
+    9091,
+    9545,
+    76,
+    "trumpet"
+   ],
+   [
+    9091,
+    9545,
+    85,
+    "flute"
+   ],
+   [
+    9205,
+    9318,
+    45,
+    "timpani"
+   ],
+   [
+    9318,
+    9432,
+    45,
+    "timpani"
+   ],
+   [
+    9318,
+    9545,
+    55,
+    "fortepiano"
+   ],
+   [
+    9432,
+    9545,
+    45,
+    "timpani"
+   ],
+   [
+    9545,
+    10455,
+    50,
+    "timpani"
+   ],
+   [
+    9545,
+    10909,
+    38,
+    "cello"
+   ],
+   [
+    9545,
+    10909,
+    38,
+    "fortepiano"
+   ],
+   [
+    9545,
+    10909,
+    50,
+    "bassoon"
+   ],
+   [
+    9545,
+    10909,
+    50,
+    "fortepiano"
+   ],
+   [
+    9545,
+    10909,
+    54,
+    "fortepiano"
+   ],
+   [
+    9545,
+    10909,
+    57,
+    "fortepiano"
+   ],
+   [
+    9545,
+    10909,
+    57,
+    "viola"
+   ],
+   [
+    9545,
+    10909,
+    62,
+    "horn"
+   ],
+   [
+    9545,
+    10909,
+    62,
+    "viola"
+   ],
+   [
+    9545,
+    10909,
+    66,
+    "clarinet"
+   ],
+   [
+    9545,
+    10909,
+    74,
+    "oboe"
+   ],
+   [
+    9545,
+    10909,
+    74,
+    "trumpet"
+   ],
+   [
+    9545,
+    10909,
+    74,
+    "violin"
+   ],
+   [
+    9545,
+    10909,
+    86,
+    "flute"
+   ]
+  ],
+  "loop_ms": 10909,
+  "chords": [
+   {
+    "t_ms": 0,
+    "end_ms": 1364,
+    "label": "D",
+    "job": "casa"
+   },
+   {
+    "t_ms": 1364,
+    "end_ms": 2727,
+    "label": "A7",
+    "job": "hacia casa"
+   },
+   {
+    "t_ms": 2727,
+    "end_ms": 4091,
+    "label": "D",
+    "job": "casa"
+   },
+   {
+    "t_ms": 4091,
+    "end_ms": 5455,
+    "label": "A",
+    "job": "hacia casa"
+   },
+   {
+    "t_ms": 5455,
+    "end_ms": 6818,
+    "label": "D",
+    "job": "casa"
+   },
+   {
+    "t_ms": 6818,
+    "end_ms": 8182,
+    "label": "G",
+    "job": "lejos"
+   },
+   {
+    "t_ms": 8182,
+    "end_ms": 9545,
+    "label": "A7",
+    "job": "hacia casa"
+   },
+   {
+    "t_ms": 9545,
+    "end_ms": 10909,
+    "label": "D",
+    "job": "casa"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Orquesta completa",
+    "ids": [
+     "violin",
+     "viola",
+     "cello",
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "trumpet",
+     "timpani",
+     "fortepiano"
+    ]
+   },
+   {
+    "label": "Solo cuerdas",
+    "ids": [
+     "violin",
+     "viola",
+     "cello"
+    ]
+   },
+   {
+    "label": "Melodía y bajo",
+    "ids": [
+     "violin",
+     "cello"
+    ]
+   },
+   {
+    "label": "Maderas y corno",
+    "ids": [
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn"
+    ]
+   },
+   {
+    "label": "Trompeta y timbales",
+    "ids": [
+     "trumpet",
+     "timpani"
+    ]
+   },
+   {
+    "label": "Fortepiano y cuerdas",
+    "ids": [
+     "fortepiano",
+     "violin",
+     "viola",
+     "cello"
+    ]
+   }
+  ]
+ }
+}

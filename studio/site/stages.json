@@ -1,0 +1,107 @@
+{
+  "_note": "Where the experiment stands: one text for the Experiment landing, the showcase's story landing and the results story (studio stages.py; owner 2026-11-26 via the director: build in public, everything but the final write-up, the paper and the final results). The words are the writeup lane's public status text (main writeup/public/STATUS.md, fe0d084 and since then 2704c7b, 8ab579d, e93c73a, 4187016, 5ce5f25, b2a180d and 3b3d8b9 (29 November: v2 trained and in evaluation, Experiment C's ladder started, the pilot gate's one-line result); fact-checked against main), quoted or condensed, never restated (director 2026-11-26). v2's 'now' is a dated one-liner: update its date and text from the writeup lane's current line. No v2 or Experiment C samples, scores or outputs: stages.check refuses links to model output (v2 and Experiment C are complete: their reports are final, director 2026-12-02). 2 December 2026: re-read from STATUS on main 573e2c9 (writeup 8a02444; the final v2 and Experiment C verdicts, quoted from STATUS's own lines; director approved the lines). Repository paths link to the published repository's main branch. The 'now' line says what is running, never what a run decided: no chosen size or budget, no rung that only runs if an earlier one won (500M), no pilot share (design W4, 2026-11-26; stages.check refuses these words). 2 December 2026, 16:15Z (owner ruling 16:12Z, via the director): STORY, the one lead paragraph (handoff/plans/STORY-2026-12-02.md): the lede is its status line, v2's status its v2 sentences byte for byte (as in writeup's new STATUS box), Experiment C's status its short form; v2 complete, its dated 'now' line dropped (nothing runs); the order of work and the ladder in the past tense. Re-pinned to writeup b21f936 (STATUS's STORY box; ES lines from STATUS.es.md: 'piezas reales reservadas', 'rasgos protoclásicos: el bajo de tambor').",
+  "_status": {
+    "path": "writeup/public/STATUS.md",
+    "commit": "b21f936",
+    "sha256": "ed25bb583e56e6102427bfcc554c9e39103c4585842b36b89a53ae3cc3e73192",
+    "_how": "sha256 of `git show main:writeup/public/STATUS.md` when the block was last re-read; stages.check compares it with main's"
+  },
+  "kicker": "Where it stands",
+  "title": "One question, three experiments",
+  "lede": "Phase one, v2 and Experiment C are final; a third attempt is in preparation. Every table is on [the results page](writeup/public/RESULTS-v2.md).",
+  "stages": [
+    {
+      "key": "phase-one",
+      "name": "Phase one",
+      "state": "complete",
+      "state_label": "Complete · final",
+      "status": "Finished; its results are final. [Read the verdicts](page:story).",
+      "body": [
+        "Phase one is a null result from an instrument that was too weak. The models were under-trained and wrote mostly incoherent music; the one supported effect behaves like noise, and the pipeline failed the calibration task it would need to pass before any positive main result could be believed. That does not show that a model “won’t invent jazz”. It shows that this first setup could not answer the question. The verdicts are final for build v1.4.2, and v2 does not revise them."
+      ],
+      "facts": [
+        {
+          "label": "Pre-registration",
+          "text": "Frozen at commit 8add256 on 22 November 2026, before any model trained on the real corpus.",
+          "href": "docs/PREREGISTRATION.md",
+          "source": "The protocol"
+        }
+      ]
+    },
+    {
+      "key": "v2",
+      "name": "v2",
+      "state": "complete",
+      "state_label": "Complete · final",
+      "status": "v2, a larger second attempt, writes music that holds together far more often (77.3% coherent in the headline arm; real pieces 85.6%). Its verdict, in the wording frozen before it was run: \"no elevation over its corpus and baselines\". No jazz trait rose enough to count, so it is not there yet, and its 1890 ragtime check did not pass either. [Every table](writeup/public/RESULTS-v2.md).",
+      "body": [
+        "A redesigned second attempt. It keeps phase one’s charter, cutoff, hypotheses, statistics and verdict wording, and changes the parts that made phase one’s instrument weak: a ladder of model sizes, each with its own token budget; 5 training seeds; a pilot coherence gate; a larger corpus; and automated judges in place of the listening panel. It also makes arm E, an iterated “generations” loop, confirmatory. Phase one’s only supported headline hypothesis (arm A, H3) is the named replication target. A positive v2 result would be reported as a second, redesigned attempt after a null first one, side by side with phase one’s verdicts, never in place of them."
+      ],
+      "facts": [
+        {
+          "label": "Order of work",
+          "text": "v2 ran in this order: (1) the model-size ladder; (2) a frozen rule picked the model size and token budget; (3) the pilot was trained and sampled, and the pilot coherence gate was run; (4) the main v2 runs, 5 seeds each for the main experiment, the calibration experiment and the score-only control; (5) Experiment C trained whenever the GPU was free of v2 work, and gave way to v2."
+        },
+        {
+          "label": "Pre-registration",
+          "text": "Frozen at commit 4f61394 on 23 November 2026, before any v2 model trained (the model-size ladder included) and before any v2 generation existed. Six dated amendments are appended to the frozen text; all six predate any v2 generation.",
+          "href": "docs/v2/PREREGISTRATION.md",
+          "source": "The protocol and its amendments"
+        },
+        {
+          "label": "Public timestamps",
+          "text": "Two public GitHub gists record the SHA-256 of a manifest file that lists the SHA-256 of every frozen pre-registration file. On 24 November 2026 at 07:59:58 UTC, [the first gist](https://gist.github.com/FavioVazquez/76f4537b0f565d0d60ce8fa1c71aa69c) recorded docs/FROZEN-HASHES-2026-11-24.txt, which covers the frozen files of phase one, v2 and Experiment C as they stood at their freeze commits; those frozen bytes ship in [docs/frozen-2026-11-24/](docs/frozen-2026-11-24/). On 26 November 2026, [the second gist](https://gist.github.com/FavioVazquez/1dae6766edbe1ae7d4ff4ba26e2bc967) recorded docs/FROZEN-HASHES-2026-11-26.txt, which covers the current files with their amendments. The first gist predates the scoring of any v2 or Experiment C output. For phase one, whose results came earlier, it shows only that the protocol has not changed since that date. v2’s and Experiment C’s frozen texts are exact byte prefixes of their current files. Phase one’s differs in one line: its first amendment replaced the placeholder “(none yet)” under the Amendments heading. Every amendment is dated and published with its protocol.",
+          "href": "docs/TIMESTAMPS.md",
+          "source": "How to check both"
+        },
+        {
+          "label": "Data",
+          "text": "Data build 10, frozen on 24 November 2026: 20,314 training works for the main experiment (phase one: 15,044), with new works from PDMX, Mutopia, further Humdrum/kern collections and optical music recognition, from a genre-blind sampling frame that targets no style. The build went through ten runs and nine independent leakage audits; the final audit of build 10 reads “CLEAN” (all five checks pass, with minor notes). A later tokenizer audit found inner-voice four-bar spans shared between training and held-out pieces; they were ruled not to be links under the registered split rule and are disclosed, and as a stricter check v2’s criteria S2 and S4 must also pass on the held-out pieces with no such shared spans.",
+          "href": "data/build/v2/LEAKAGE_AUDIT.md",
+          "source": "The audit"
+        },
+        {
+          "label": "Judge validation",
+          "text": "The listening panel (criterion S6) is replaced by automated judges (S6-auto), tested on real, human-composed pieces before any generated piece was judged. Judge 1 (a score-reading agent with frozen instructions) passed in both experiments: it separated pre-1909 pieces from 1912-1935 jazz-family pieces with AUC 0.989 and 0.988, against a bar of 0.85, and 1895-1909 rags and marches from later rags, blues and stride with AUC 0.915 and 0.912, against a bar of 0.70. Those rag sets are small (8 or 7 against 17 pieces), so the rag tests have little power. Judge 2 (the MAEST audio model) failed in both experiments, so S6-auto rests on judge 1 alone.",
+          "href": "eval/results/s6_gate_v2/",
+          "source": "The validation results"
+        },
+        {
+          "label": "Training ladder",
+          "text": "Before the main runs, a ladder of model sizes (30M, 100M and 250M parameters; 500M only if 250M won) trained on phase one’s data to choose v2’s model size and token budget by a frozen rule: a larger size or budget won only if it lowered validation bits per byte by at least 1%. Its results are v2 outputs and are not reported here.",
+          "href": "docs/v2/PREREGISTRATION.md#33-budget-and-size-choice-knowledge-free-validation-loss-only",
+          "source": "The rule"
+        },
+        {
+          "label": "Pilot",
+          "text": "At least 50% of 500 pilot samples must be coherent and not copies, with one pre-declared remedy (double the budget and retrain once). The gate has run, and its result is the one line published for it: “Pilot coherence gate: PASS. 0.764 of the 500 pilot samples are coherent and not copies (bar 0.50).”",
+          "href": "eval/v2/PILOT-GATE.md",
+          "source": "The gate’s result"
+        }
+      ]
+    },
+    {
+      "key": "expc",
+      "name": "Experiment C: a calibration on an earlier change of style",
+      "state": "complete",
+      "state_label": "Complete · final",
+      "status": "Final: \"proto-Classical features (c_drum_bass)\"; one Classical marker rose in its headline arm. It changes how the jazz result is read, never its wording. [The results page](writeup/public/RESULTS-v2.md).",
+      "body": [
+        "A second test of the same question. A null result on jazz could mean that jazz was out of reach, or that this setup cannot move beyond its corpus at all. Experiment C asks the same question on a transition that is thoroughly notated: a model trained only on music dated to 31 December 1750 or earlier is tested for whether its music moves toward the style of 1760-1800. It is a calibration: its result changes how the jazz result should be read, never the jazz verdict’s wording."
+      ],
+      "facts": [
+        {
+          "label": "Pre-registration",
+          "text": "Frozen at commit a208dc7 on 24 November 2026, before any Experiment C tokenizer, data preparation or model. Two dated amendments followed.",
+          "href": "docs/expc/PREREGISTRATION.md",
+          "source": "The protocol"
+        }
+      ]
+    }
+  ],
+  "note": "No piece or score that v2 or Experiment C generated is played on this site. Experiment C’s generated samples are in the repository with its report, minus the ones its copy check flagged or could not check; v2’s follow after launch, once the samples the copy check disqualified have been removed and their text lines have been checked for overlap with the text corpus.",
+  "_sources": {
+    "words": "writeup/public/STATUS.md on main (fe0d084, 2026-11-26 03:23 UTC; public timestamps and the running line as of e93c73a and 2704c7b): opening paragraph (lede); Phase one 'What this means' and closing pre-registration sentence; v2 section (frozen at 4f61394 on 23 November 2026, changes table, arm E, replication target, six amendments all predating any v2 generation, public timestamps (two gists: 24 November 2026 at 07:59:58 UTC on docs/FROZEN-HASHES-2026-11-24.txt, frozen bytes in docs/frozen-2026-11-24/; 26 November 2026 on docs/FROZEN-HASHES-2026-11-26.txt; v2's and Experiment C's frozen texts byte prefixes; phase one's one-line '(none yet)' difference), build 10 frozen 24 November 2026, 20,314 / 15,044 training works, ten runs and nine independent leakage audits, CLEAN with all five checks, judge 1 AUC 0.989 and 0.988 against 0.85, judge 2 failed, small rag sets, ladder 30M 100M 250M 500M and the 1% rule, pilot 50% of 500 with bar 0.50); Experiment C section (1750, 1760-1800, frozen at a208dc7 on 24 November 2026, two dated amendments, status); 'What is running now' (as of 26 November 2026: the ladder in its last stage, on the single GPU; the order of work in 5 steps (1) to (5), 5 seeds each for main1909, calib1890 and the score-only control); 'What comes later' (the paper after both reports). Design wording notes W1-W5 on 5d708e7 (2026-11-26): the rag tests named (AUC 0.915 and 0.912, bar 0.70; 8 or 7 against 17 pieces), the later tokenizer audit's disclosure and the stricter S2/S4 check, S6-auto defined (criterion S6), the note about what v2 and C generate.",
+    "checked": "Figures re-read on main by the studio lane 2026-11-26: eval/results/s6_gate_v2/gate_main1909.json and gate_calib1890.json (0.9888, 0.9878; bar 0.85); docs/FROZEN-HASHES.txt (8add256, 4f61394, a208dc7); docs/v2/PREREGISTRATION.md section 3.3; data/reports/v2/BUILD_REPORT.md (20,314); data/build/v2/LEAKAGE_AUDIT.md (CLEAN); fact-checker pass on the earlier draft. Design W6/W7 on 1badd15 (2026-11-26), re-read on main 892a5a1: docs/TIMESTAMPS.md (second gist 1dae6766edbe1ae7d4ff4ba26e2bc967, 2026-11-26 03:23:40 UTC); sha256 of docs/FROZEN-HASHES-2026-11-24.txt = 9f795c5a... and of docs/FROZEN-HASHES-2026-11-26.txt = 3256844748928ede..., as the gists list; docs/frozen-2026-11-24/ v2 and Experiment C protocols are byte prefixes of the current files; phase one's frozen protocol differs from the current file's first lines only at line 429, '(none yet)' replaced by Amendment 1. Re-read on main 3b3d8b9 by the studio lane 2026-11-29: writeup/public/STATUS.md (and STATUS.es.md) opening, Experiment C status, 'What is running now', order item 5 and the pilot paragraph; eval/v2/PILOT-GATE.md, whose line is quoted as published: 'Pilot coherence gate: PASS. 0.764 of the 500 pilot samples are coherent and not copies (bar 0.50).' Re-read on main f92547d by the studio lane 2026-11-30: the STATUS pair was only redated (writeup lane: 'Status as of' and the 'What is running now' blockquote, 29 to 30 November, EN and ES); v2's now line takes the new date, its text unchanged. Re-read on main dd09077 by the studio lane 2026-11-30: redated again, 30 November to 1 December 2026 (the same four lines, EN and ES; the owner publishes on Tue 1 Dec); the now line takes 2026-12-01, its text unchanged. Re-read by the studio lane 2026-12-02 for STORY: eval/results/v2/main1909/report.md lines 438-439 (arm A coherence-ok share: model 77.3%, held-out real pieces 85.6%); the director's fact-check of STORY against eval/results/phase1/main1909/report.md and writeup/public/RESULTS-v2.md."
+  }
+}

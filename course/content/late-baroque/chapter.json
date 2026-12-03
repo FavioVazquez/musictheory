@@ -1,0 +1,3197 @@
+{
+ "id": "late-baroque",
+ "number": 3,
+ "page": {
+  "outcomes": ["hear an orchestra's tune return between a soloist's passages", "hear loud and soft set side by side like steps", "follow one short tune as it passes from voice to voice"],
+  "title": "The late Baroque: <em>Bach, Handel, Vivaldi</em>",
+  "span": [
+   1700,
+   1750
+  ],
+  "kicker": "1700–1750",
+  "description": "Hear the music of Bach, Handel and Vivaldi, 1700 to 1750: follow a fugue's subject through three voices, hear a concerto's ritornello return between the soloist's episodes, and meet the harpsichord, the natural trumpet and the Baroque orchestra.",
+  "promise": "Follow a fugue subject from voice to voice, hear a ritornello return, tell a soloist from the tutti, and hear loud and soft set side by side.",
+  "hero": {
+   "img": "lb-hero-ricci-rehearsal",
+   "alt": "Singers and players rehearse an opera around a harpsichord in an elegant room",
+   "caption": "Marco Ricci, <em>Rehearsal of an Opera</em>, about 1709: Italian opera arrives in London (Google Art Project; Wikimedia Commons, public domain). Look at the harpsichord in the middle of the room, with string players on its left, singers on its right, and a man in a red coat standing behind it with one arm stretched out."
+  },
+  "music_by": "Antonio Vivaldi, Johann Sebastian Bach and George Frideric Handel",
+  "roundel": {
+   "img": "htl-bach-haussmann",
+   "alt": "Portrait of Johann Sebastian Bach holding a sheet of music",
+   "caption": "Johann Sebastian Bach, painted by Elias Gottlob Haussmann in 1746"
+  },
+  "play_label": "Play Bach's Fugue in C minor",
+  "stats": [
+   [
+    4,
+    "guided pieces: a render and three modern recordings"
+   ],
+   [
+    9,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1703,
+    "label": "Vivaldi at the Pietà",
+    "pos": 6
+   },
+   {
+    "year": 1708,
+    "label": "Bach at Weimar",
+    "pos": 16
+   },
+   {
+    "year": 1711,
+    "label": "L'estro armonico",
+    "pos": 22
+   },
+   {
+    "year": 1717,
+    "label": "Water Music",
+    "pos": 34
+   },
+   {
+    "year": 1721,
+    "label": "Brandenburg Concertos",
+    "pos": 42
+   },
+   {
+    "year": 1722,
+    "label": "Well-Tempered Clavier",
+    "pos": 44
+   },
+   {
+    "year": 1723,
+    "label": "Bach to Leipzig",
+    "pos": 46
+   },
+   {
+    "year": 1725,
+    "label": "The Four Seasons",
+    "pos": 50
+   },
+   {
+    "year": 1727,
+    "label": "St Matthew Passion",
+    "pos": 54
+   },
+   {
+    "year": 1733,
+    "label": "Rameau's first opera",
+    "pos": 66
+   },
+   {
+    "year": 1734,
+    "label": "Farinelli in London",
+    "pos": 68
+   },
+   {
+    "year": 1741,
+    "label": "Goldberg Variations",
+    "pos": 82
+   },
+   {
+    "year": 1742,
+    "label": "Messiah in Dublin",
+    "pos": 84
+   },
+   {
+    "year": 1747,
+    "label": "The Musical Offering",
+    "pos": 94
+   },
+   {
+    "year": 1750,
+    "label": "Bach dies",
+    "pos": 100
+   }
+  ],
+  "story_heading": "Five scenes, fifty years",
+  "listen_heading": "A fugue, a concerto, a dance and a chorus",
+  "ideas_heading": "One voice or two, plain or ornamented",
+  "ideas_intro": "Two short demos. Each plays twice with exactly one thing changed: listen for what is different. The third, loud and soft, sits in scene 2.",
+  "band_heading": "Play a Baroque orchestra",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Listening to a fugue, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "tracks": [
+  {
+   "id": "fugue-c-minor",
+   "score_kind": "piano",
+   "voices": {"names": ["soprano", "alto", "bass"], "upper": [[7.083, 79], [7.292, 78], [7.5, 79], [7.917, 72], [8.333, 75], [8.75, 79], [8.958, 78], [9.167, 79], [9.583, 81], [10.0, 74], [10.417, 79], [10.625, 78], [10.833, 79], [11.25, 81], [11.667, 72], [11.875, 74], [12.083, 75], [12.917, 74], [13.125, 72], [13.333, 70], [13.75, 75], [13.958, 74], [14.167, 75], [14.583, 67], [15.0, 68], [15.417, 77], [15.625, 75], [15.833, 77], [16.25, 69], [16.667, 70], [17.083, 79], [17.292, 77], [17.5, 79], [17.917, 71], [18.333, 72], [18.75, 74], [18.958, 75], [19.167, 77], [20.0, 77], [20.417, 75], [20.625, 74], [20.833, 72], [21.042, 70], [21.25, 68], [21.458, 67], [21.667, 65], [22.083, 80], [22.5, 79], [22.917, 77], [23.333, 75], [23.75, 74], [24.167, 75], [24.583, 77], [25.0, 71], [25.417, 72], [25.833, 74], [26.25, 71]], "entries": [{"voice": "alto", "label": "subject", "t0": 0.417, "t1": 6.667}, {"voice": "soprano", "label": "answer", "t0": 7.083, "t1": 13.333}, {"voice": "bass", "label": "subject", "t0": 20.417, "t1": 26.667}], "how": "scripts/fugue-voices.py 8: the Mutopia source's voices, matched to all 133 top-staff notes of bars 1-8"},
+   "source": "score-bwv847-mutopia",
+   "render": "work/late-baroque/fugue-c-minor",
+   "title": "Fugue No. 2 in C minor, BWV 847",
+   "performer": "Our render: General MIDI harpsichord",
+   "year": "render",
+   "composer": "Johann Sebastian Bach",
+   "composed": "1722 (Book I of The Well-Tempered Clavier)",
+   "start": 0.0,
+   "end": null,
+   "lede": "The second fugue of <em>The Well-Tempered Clavier</em>, Book I (1722), for three voices. One short subject enters in each voice in turn and then keeps coming back, in new keys and new registers: eight entries in under two minutes.[[brit-wtc,nbs-bwv847]]",
+   "rec": "Our render of the Mutopia Project edition no. 1941 (Mutopia-2014/03/02-1941), typeset by Urs Metzger from the Edition Peters (CC BY-SA 4.0): studio renderer, General MIDI harpsichord, one steady tempo of 72 quarter notes a minute, so each bar lasts 3.33 seconds. For the renderer the two upper voices were written as two voices on one staff and LilyPond's layout commands were removed; no note was changed (checked against Mutopia's own MIDI file).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition: alto, soprano, bass",
+     "t0": 0.0,
+     "t1": 26.667,
+     "short": "exposition"
+    },
+    {
+     "k": "x",
+     "label": "Episode: down the stairs",
+     "t0": 26.667,
+     "t1": 33.333,
+     "short": "episode"
+    },
+    {
+     "k": "A",
+     "label": "Subject in the soprano, in a major key",
+     "t0": 33.333,
+     "t1": 40.0,
+     "short": "entry"
+    },
+    {
+     "k": "x",
+     "label": "Episode: rising runs",
+     "t0": 40.0,
+     "t1": 46.667,
+     "short": "episode"
+    },
+    {
+     "k": "A",
+     "label": "Subject in the alto",
+     "t0": 46.667,
+     "t1": 53.333,
+     "short": "entry"
+    },
+    {
+     "k": "x",
+     "label": "Episode",
+     "t0": 53.333,
+     "t1": 63.333,
+     "short": "episode"
+    },
+    {
+     "k": "A",
+     "label": "Subject in the soprano, home key",
+     "t0": 63.333,
+     "t1": 70.0,
+     "short": "entry"
+    },
+    {
+     "k": "x",
+     "label": "Episode: down the stairs again",
+     "t0": 70.0,
+     "t1": 85.0,
+     "short": "episode"
+    },
+    {
+     "k": "A",
+     "label": "Subject in the bass, lower",
+     "t0": 85.0,
+     "t1": 95.0,
+     "short": "entry"
+    },
+    {
+     "k": "x",
+     "label": "Last entry over a held low C",
+     "t0": 95.0,
+     "t1": 103.333,
+     "short": "coda"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many voices does this fugue have? Count them as they come in, one at a time. Then keep listening for the opening tune: how often does it come back?"
+    },
+    {
+     "t": 0.42,
+     "title": "The subject, alone",
+     "text": "One voice (the alto, the middle one) plays the subject on its own: a quick turn around one note, a drop, then the same turn again on the same note. It lasts about two bars, under seven seconds."
+    },
+    {
+     "t": 7.08,
+     "title": "The answer, higher",
+     "text": "The soprano enters with the same tune, starting a fifth higher. Underneath, the alto carries on with a new line of quick falling notes: two tunes at once.[[brit-fugue]]"
+    },
+    {
+     "t": 20.42,
+     "title": "The bass enters",
+     "text": "The third voice, low: the subject in the bass, back in the home key. All three voices are now in, and the exposition is complete when its entry ends at 0:27.[[brit-fugue]]"
+    },
+    {
+     "t": 26.67,
+     "title": "Down the stairs",
+     "text": "An episode: the top voice plays a scrap of the subject starting on a high G, then the same scrap a step lower at 0:30, while the bass runs down in quick notes. This repeating-at-a-new-pitch is a sequence."
+    },
+    {
+     "t": 33.75,
+     "title": "The subject in a major key",
+     "text": "The soprano has the whole subject again, now in E-flat major: the same shape, sounding brighter. At 0:47 the alto takes it, in G minor."
+    },
+    {
+     "t": 63.75,
+     "title": "Home again",
+     "text": "The soprano brings the subject back in C minor, the key it started in."
+    },
+    {
+     "t": 85.42,
+     "title": "The bass, an octave lower",
+     "text": "The bass has the subject once more, an octave below its first entry at 0:20: the deepest notes of the piece."
+    },
+    {
+     "t": 95.0,
+     "title": "A held note under the last entry",
+     "text": "The bass holds a low C (a pedal point, as at the end of the C major prelude in chapter 0) while the soprano plays the subject one last time from 1:35."
+    },
+    {
+     "t": 101.67,
+     "title": "A major chord to end",
+     "text": "The last chord is C major, not C minor: a bright ending after a piece in minor, often called a Picardy third."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the subject begins, in any voice: listen for the quick turn around one note, then the drop. There are eight entries, the first right at the start.",
+    "targets": [
+     417,
+     7083,
+     20417,
+     33750,
+     47083,
+     63750,
+     85417,
+     95417
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap the subject"
+   }
+  },
+  {
+   "id": "spring",
+   "source": "rec-spring-harrison",
+   "title": "The Four Seasons: Spring, first movement (Allegro)",
+   "performer": "John Harrison (violin), Wichita State University Chamber Players, Robert Turizziani",
+   "year": "2000",
+   "composer": "Antonio Vivaldi",
+   "composed": "published 1725",
+   "start": 0.0,
+   "end": null,
+   "lede": "The first concerto of Vivaldi's <em>Four Seasons</em>, printed in Amsterdam in 1725 with a sonnet about spring. The orchestra's ritornello comes back between episodes that paint the sonnet's birds, streams and thunderstorm.[[brit-four-seasons,cmslc-four-seasons]]",
+   "rec": "John Harrison (violin) with the Wichita State University Chamber Players, conductor Robert Turizziani, live and unedited in Wiedemann Recital Hall, Wichita State University, 6 February 2000: a modern performance. Recording copyright John Harrison, released under CC BY-SA (1.0 or later; used here under CC BY-SA 4.0), with his permission on file at Wikimedia (ticket 2007022510020031). Excerpt; plain gain only. Licence checked on the Commons file page 2026-11-26.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Ritornello, loud, then echoed soft",
+     "t0": 0,
+     "t1": 33.4,
+     "short": "ritornello"
+    },
+    {
+     "k": "B",
+     "label": "Birds: the solo violin",
+     "t0": 33.4,
+     "t1": 70.83,
+     "short": "birds"
+    },
+    {
+     "k": "A",
+     "label": "Ritornello",
+     "t0": 70.83,
+     "t1": 78.44,
+     "short": "ritornello"
+    },
+    {
+     "k": "C",
+     "label": "Streams",
+     "t0": 78.44,
+     "t1": 103.57,
+     "short": "streams"
+    },
+    {
+     "k": "A",
+     "label": "Ritornello in a new key",
+     "t0": 103.57,
+     "t1": 111.08,
+     "short": "ritornello"
+    },
+    {
+     "k": "D",
+     "label": "Thunderstorm",
+     "t0": 111.08,
+     "t1": 138.43,
+     "short": "storm"
+    },
+    {
+     "k": "A",
+     "label": "Ritornello in minor",
+     "t0": 138.43,
+     "t1": 146.15,
+     "short": "ritornello"
+    },
+    {
+     "k": "B",
+     "label": "Birds again",
+     "t0": 146.15,
+     "t1": 164.84,
+     "short": "birds"
+    },
+    {
+     "k": "A",
+     "label": "Ritornello",
+     "t0": 164.84,
+     "t1": 177.55,
+     "short": "ritornello"
+    },
+    {
+     "k": "E",
+     "label": "Solo",
+     "t0": 177.55,
+     "t1": 192.6,
+     "short": "solo"
+    },
+    {
+     "k": "A",
+     "label": "Last ritornello, loud then soft",
+     "t0": 192.6,
+     "t1": 215.28,
+     "short": "Last A"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0,
+     "title": "Before you play",
+     "text": "Count how many times the orchestra's opening tune comes back. Does it always come back the same?"
+    },
+    {
+     "t": 1.5,
+     "title": "The ritornello",
+     "text": "The whole orchestra, with the soloist playing along, plays the opening tune loud. Under it the cellos repeat one low note on every beat (best on headphones).[[mutopia-spring]]"
+    },
+    {
+     "t": 8.85,
+     "title": "The echo",
+     "text": "The same phrase again, suddenly soft: the level drops by about 8 decibels in one step. That is terraced dynamics. At 0:16 the next phrase comes loud, and at 0:25 its echo comes soft.[[brit-terrace]]"
+    },
+    {
+     "t": 33.4,
+     "title": "Birds",
+     "text": "The bass drops out and the solo violin, with two violins of the orchestra, trills and chirps on high notes. The parts mark it \"song of the birds\".[[mutopia-spring,cmslc-four-seasons]]"
+    },
+    {
+     "t": 70.83,
+     "title": "The return",
+     "text": "The whole orchestra is back with the ritornello: the return that gives it its name, from the Italian for \"return\".[[brit-ritornello]]"
+    },
+    {
+     "t": 78.44,
+     "title": "Streams",
+     "text": "Softer, darker running notes in the violins together, the soloist among them; no solo here: the sonnet's streams.[[cmslc-four-seasons,mutopia-spring]]"
+    },
+    {
+     "t": 103.57,
+     "title": "Back in a new key",
+     "text": "The ritornello again, loud, but now in a new key (B major): the music has travelled.[[mutopia-spring]]"
+    },
+    {
+     "t": 111.08,
+     "title": "Thunder",
+     "text": "The thunder: the orchestra hammers fast repeated notes on one chord, and the violins flash upwards in quick scales. From 1:59 the solo violin answers alone with rapid broken-chord figures.[[mutopia-spring]]"
+    },
+    {
+     "t": 138.43,
+     "title": "The ritornello in minor",
+     "text": "After the storm the ritornello returns in a minor key (C-sharp minor), and the birds sing again from 2:31.[[mutopia-spring]]"
+    },
+    {
+     "t": 192.6,
+     "title": "The last return",
+     "text": "The full orchestra brings the ritornello home in the opening key, and at 3:21 the final phrase is echoed softly, as at the start."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the whole orchestra comes back after an episode. There are five returns after the opening.",
+    "targets": [
+     70830,
+     103570,
+     138430,
+     164840,
+     192620
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap at each return"
+   }
+  },
+  {
+   "id": "hornpipe",
+   "source": "rec-hornpipe-usmc",
+   "title": "Water Music: Alla hornpipe",
+   "performer": "Marine Chamber Orchestra, United States Marine Band, cond. Michelle Rakers",
+   "year": "2017",
+   "composer": "George Frideric Handel",
+   "composed": "played on the Thames, 1717",
+   "start": 0.0,
+   "end": null,
+   "lede": "A dance from Handel's <em>Water Music</em>, music for royal river parties like King George I's trip up the Thames on 17 July 1717. Trumpets and horns answer each other, and the dance has the shape A-B-A: a first part, a contrasting middle, and the first part again from the head.[[cso-water-music,brit-water-music]]",
+   "rec": "Marine Chamber Orchestra of the United States Marine Band, conducted by Major Michelle Rakers, Schlesinger Concert Hall, Alexandria, Virginia, 29 January 2017. A work of the US federal government, in the public domain (Wikimedia Commons file page, checked 2026-11-24).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First part",
+     "t0": 0.0,
+     "t1": 57.6,
+     "short": "A"
+    },
+    {
+     "k": "A",
+     "label": "First part again",
+     "t0": 57.6,
+     "t1": 115.0,
+     "short": "A repeat"
+    },
+    {
+     "k": "B",
+     "label": "Middle part, minor key, no brass",
+     "t0": 115.0,
+     "t1": 167.6,
+     "short": "B"
+    },
+    {
+     "k": "A",
+     "label": "First part, from the head",
+     "t0": 167.6,
+     "t1": 228.6,
+     "short": "da capo"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Who plays the tune first? And when the trumpets arrive, who answers them?"
+    },
+    {
+     "t": 1.0,
+     "title": "The tune",
+     "text": "Strings and oboes play the hornpipe, a dance in a quick three: count ONE two three on each bar."
+    },
+    {
+     "t": 15.4,
+     "title": "Trumpets and drums",
+     "text": "The full band comes in with trumpets, and drums strike two notes, the home note and the note a fourth below it (measured as D and A). Handel's music survives only in copies, and none of them has a part for drums: the timpani are this band's addition.[[barenreiter-water-music]]"
+    },
+    {
+     "t": 22.2,
+     "title": "The horns answer",
+     "text": "The trumpets stop and the horns answer on their own, softer and lower, with no bass under them."
+    },
+    {
+     "t": 26.8,
+     "title": "Call and answer",
+     "text": "The trumpets and drums are back. Trumpets and horns keep trading phrases through the first part.[[brit-natural-trumpet]]"
+    },
+    {
+     "t": 58.5,
+     "title": "The first part again",
+     "text": "The whole first part is repeated, tune first."
+    },
+    {
+     "t": 115.8,
+     "title": "The middle part",
+     "text": "A new tune in a minor key, played by strings and oboes alone: no trumpets, horns or drums."
+    },
+    {
+     "t": 168.1,
+     "title": "From the head",
+     "text": "The opening tune returns in the strings and oboes, exactly as at the start: da capo.[[brit-da-capo]]"
+    },
+    {
+     "t": 182.7,
+     "title": "Trumpets once more",
+     "text": "Trumpets, drums and horns return for the end of the dance; the last chord sounds at 3:43."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the middle part begins, and again when the opening tune comes back from the head.",
+    "targets": [
+     115830,
+     168050
+    ],
+    "tolerance_ms": 2000,
+    "label": "Tap at the B and the return"
+   }
+  },
+  {
+   "id": "hallelujah",
+   "source": "rec-hallelujah-korea-2019",
+   "title": "Messiah: \"Hallelujah\" chorus",
+   "performer": "The National Chorus of Korea",
+   "year": "2019",
+   "composer": "George Frideric Handel",
+   "composed": "1741 (first performed 1742)",
+   "start": 0.0,
+   "end": null,
+   "lede": "The chorus that closes Part Two of <em>Messiah</em>, first performed in Dublin on 13 April 1742, here sung live by The National Chorus of Korea at the Seoul Arts Center on 3 December 2019. The choir moves between all voices singing together and voices entering one after another.[[brit-messiah]]",
+   "rec": "The National Chorus of Korea, conductor 윤의중 (Euijoong Yoon), live at the Seoul Arts Center Concert Hall, 3 December 2019: a modern performance of music Handel wrote in 1741. Published on YouTube by the ArteTV channel as \"G. F. 헨델 - 할렐루야 (오라토리오 '메시아' 중에서)\" (G. F. Handel: Hallelujah, from the oratorio Messiah), youtube.com/watch?v=IueFDoUxPt8, under the Creative Commons Attribution licence, CC BY 3.0, and copied to Wikimedia Commons. Excerpt; plain gain only. Licence checked on the Commons file page and on archived copies of the YouTube page (16 April 2022, 2 November 2024).",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Orchestra",
+     "t0": 0.0,
+     "t1": 7.2,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Hallelujah",
+     "t0": 7.2,
+     "t1": 70.6,
+     "short": "Hallelujah"
+    },
+    {
+     "k": "B",
+     "label": "Softer",
+     "t0": 70.6,
+     "t1": 81.8,
+     "short": "soft"
+    },
+    {
+     "k": "C",
+     "label": "For ever and ever",
+     "t0": 81.8,
+     "t1": 123.7,
+     "short": "for ever"
+    },
+    {
+     "k": "D",
+     "label": "King of Kings",
+     "t0": 123.7,
+     "t1": 146.4,
+     "short": "King of Kings"
+    },
+    {
+     "k": "A",
+     "label": "Hallelujah to the end",
+     "t0": 146.4,
+     "t1": 210.76,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Near the end the sopranos hold long, high notes. Does each one go up or down?"
+    },
+    {
+     "t": 1.0,
+     "title": "The orchestra alone",
+     "text": "The orchestra plays the opening on its own, already in the rhythm of the word \"Hallelujah\"."
+    },
+    {
+     "t": 7.2,
+     "title": "The choir",
+     "text": "The choir comes in: every part sings \"Hallelujah\" in the same rhythm, a block of chords. The level jumps by about 8 decibels."
+    },
+    {
+     "t": 70.6,
+     "title": "Suddenly softer",
+     "text": "The level drops, by about 7 decibels on average, and stays down for 11 seconds: the quiet passage of the chorus, \"The kingdom of this world\"."
+    },
+    {
+     "t": 81.8,
+     "title": "Loud again",
+     "text": "Full voice again for \"the kingdom of our Lord, and of His Christ\". At 1:29 the basses begin \"And He shall reign for ever and ever\"."
+    },
+    {
+     "t": 123.7,
+     "title": "King of Kings",
+     "text": "The sopranos hold one high note on \"King of Kings\" while the other voices answer underneath."
+    },
+    {
+     "t": 130.0,
+     "title": "A step higher",
+     "text": "The same long note a step higher; then a step higher again at 2:16, and once more at 2:23."
+    },
+    {
+     "t": 199.3,
+     "title": "The last Hallelujah",
+     "text": "After two seconds of silence, the final \"Hallelujah\", slow, with its last syllable held on a high D to the end at 3:30."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the sopranos start a new long note on \"King of Kings\". There are four, each one a step higher.",
+    "targets": [
+     123700,
+     130000,
+     136340,
+     142630
+    ],
+    "tolerance_ms": 1200,
+    "label": "Tap the long notes"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "counterpoint",
+   "title": "One voice or two",
+   "block": "idea-counterpoint",
+   "changes": "a second voice continues under the answer",
+   "pair": [
+    {
+     "name": "one-voice",
+     "label": "One voice at a time",
+     "tempo": 72,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       0.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       1,
+       0.5,
+       72,
+       92
+      ],
+      [
+       1.5,
+       0.5,
+       67,
+       92
+      ],
+      [
+       2,
+       0.5,
+       68,
+       92
+      ],
+      [
+       2.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       2.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       3,
+       0.5,
+       72,
+       92
+      ],
+      [
+       3.5,
+       0.5,
+       74,
+       92
+      ],
+      [
+       4,
+       0.5,
+       67,
+       92
+      ],
+      [
+       4.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       4.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       5,
+       0.5,
+       72,
+       92
+      ],
+      [
+       5.5,
+       0.5,
+       74,
+       92
+      ],
+      [
+       6,
+       0.25,
+       65,
+       92
+      ],
+      [
+       6.25,
+       0.25,
+       67,
+       92
+      ],
+      [
+       6.5,
+       1,
+       68,
+       92
+      ],
+      [
+       7.5,
+       0.25,
+       67,
+       92
+      ],
+      [
+       7.75,
+       0.25,
+       65,
+       92
+      ],
+      [
+       8.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       8.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       9,
+       0.5,
+       79,
+       92
+      ],
+      [
+       9.5,
+       0.5,
+       72,
+       92
+      ],
+      [
+       10,
+       0.5,
+       75,
+       92
+      ],
+      [
+       10.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       10.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       11,
+       0.5,
+       79,
+       92
+      ],
+      [
+       11.5,
+       0.5,
+       81,
+       92
+      ],
+      [
+       12,
+       0.5,
+       74,
+       92
+      ],
+      [
+       12.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       12.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       13,
+       0.5,
+       79,
+       92
+      ],
+      [
+       13.5,
+       0.5,
+       81,
+       92
+      ],
+      [
+       14,
+       0.25,
+       72,
+       92
+      ],
+      [
+       14.25,
+       0.25,
+       74,
+       92
+      ],
+      [
+       14.5,
+       1,
+       75,
+       92
+      ],
+      [
+       15.5,
+       0.25,
+       74,
+       92
+      ],
+      [
+       15.75,
+       0.25,
+       72,
+       92
+      ]
+     ]
+    },
+    {
+     "name": "two-voices",
+     "label": "With a second voice",
+     "tempo": 72,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 6,
+     "melody": [
+      [
+       0.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       0.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       1,
+       0.5,
+       72,
+       92
+      ],
+      [
+       1.5,
+       0.5,
+       67,
+       92
+      ],
+      [
+       2,
+       0.5,
+       68,
+       92
+      ],
+      [
+       2.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       2.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       3,
+       0.5,
+       72,
+       92
+      ],
+      [
+       3.5,
+       0.5,
+       74,
+       92
+      ],
+      [
+       4,
+       0.5,
+       67,
+       92
+      ],
+      [
+       4.5,
+       0.25,
+       72,
+       92
+      ],
+      [
+       4.75,
+       0.25,
+       71,
+       92
+      ],
+      [
+       5,
+       0.5,
+       72,
+       92
+      ],
+      [
+       5.5,
+       0.5,
+       74,
+       92
+      ],
+      [
+       6,
+       0.25,
+       65,
+       92
+      ],
+      [
+       6.25,
+       0.25,
+       67,
+       92
+      ],
+      [
+       6.5,
+       1,
+       68,
+       92
+      ],
+      [
+       7.5,
+       0.25,
+       67,
+       92
+      ],
+      [
+       7.75,
+       0.25,
+       65,
+       92
+      ],
+      [
+       8.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       8.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       9,
+       0.5,
+       79,
+       92
+      ],
+      [
+       9.5,
+       0.5,
+       72,
+       92
+      ],
+      [
+       10,
+       0.5,
+       75,
+       92
+      ],
+      [
+       10.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       10.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       11,
+       0.5,
+       79,
+       92
+      ],
+      [
+       11.5,
+       0.5,
+       81,
+       92
+      ],
+      [
+       12,
+       0.5,
+       74,
+       92
+      ],
+      [
+       12.5,
+       0.25,
+       79,
+       92
+      ],
+      [
+       12.75,
+       0.25,
+       78,
+       92
+      ],
+      [
+       13,
+       0.5,
+       79,
+       92
+      ],
+      [
+       13.5,
+       0.5,
+       81,
+       92
+      ],
+      [
+       14,
+       0.25,
+       72,
+       92
+      ],
+      [
+       14.25,
+       0.25,
+       74,
+       92
+      ],
+      [
+       14.5,
+       1,
+       75,
+       92
+      ],
+      [
+       15.5,
+       0.25,
+       74,
+       92
+      ],
+      [
+       15.75,
+       0.25,
+       72,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       8,
+       0.25,
+       63,
+       80
+      ],
+      [
+       8.25,
+       0.25,
+       72,
+       80
+      ],
+      [
+       8.5,
+       0.25,
+       71,
+       80
+      ],
+      [
+       8.75,
+       0.25,
+       69,
+       80
+      ],
+      [
+       9,
+       0.25,
+       67,
+       80
+      ],
+      [
+       9.25,
+       0.25,
+       65,
+       80
+      ],
+      [
+       9.5,
+       0.25,
+       63,
+       80
+      ],
+      [
+       9.75,
+       0.25,
+       62,
+       80
+      ],
+      [
+       10,
+       0.5,
+       60,
+       80
+      ],
+      [
+       10.5,
+       0.5,
+       75,
+       80
+      ],
+      [
+       11,
+       0.5,
+       74,
+       80
+      ],
+      [
+       11.5,
+       0.5,
+       72,
+       80
+      ],
+      [
+       12,
+       0.5,
+       70,
+       80
+      ],
+      [
+       12.5,
+       0.5,
+       69,
+       80
+      ],
+      [
+       13,
+       0.5,
+       70,
+       80
+      ],
+      [
+       13.5,
+       0.5,
+       72,
+       80
+      ],
+      [
+       14,
+       0.5,
+       66,
+       80
+      ],
+      [
+       14.5,
+       0.5,
+       67,
+       80
+      ],
+      [
+       15,
+       0.5,
+       69,
+       80
+      ],
+      [
+       15.5,
+       0.5,
+       66,
+       80
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terraced",
+   "title": "Loud and soft: steps or a slope",
+   "block": "idea-terraced",
+   "changes": "how the loudness changes: in one step, or gradually",
+   "pair": [
+    {
+     "name": "terraced",
+     "label": "In one step (terraced)",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 48,
+     "melody": [
+      [
+       0,
+       0.5,
+       74,
+       112
+      ],
+      [
+       0.5,
+       0.5,
+       74,
+       112
+      ],
+      [
+       1,
+       0.5,
+       78,
+       112
+      ],
+      [
+       1.5,
+       0.5,
+       81,
+       112
+      ],
+      [
+       2,
+       1,
+       86,
+       112
+      ],
+      [
+       3,
+       0.5,
+       81,
+       112
+      ],
+      [
+       3.5,
+       0.5,
+       78,
+       112
+      ],
+      [
+       4,
+       0.5,
+       79,
+       112
+      ],
+      [
+       4.5,
+       0.5,
+       78,
+       112
+      ],
+      [
+       5,
+       0.5,
+       76,
+       112
+      ],
+      [
+       5.5,
+       0.5,
+       74,
+       112
+      ],
+      [
+       6,
+       1,
+       73,
+       112
+      ],
+      [
+       7,
+       1,
+       74,
+       112
+      ],
+      [
+       8,
+       0.5,
+       74,
+       46
+      ],
+      [
+       8.5,
+       0.5,
+       74,
+       46
+      ],
+      [
+       9,
+       0.5,
+       78,
+       46
+      ],
+      [
+       9.5,
+       0.5,
+       81,
+       46
+      ],
+      [
+       10,
+       1,
+       86,
+       46
+      ],
+      [
+       11,
+       0.5,
+       81,
+       46
+      ],
+      [
+       11.5,
+       0.5,
+       78,
+       46
+      ],
+      [
+       12,
+       0.5,
+       79,
+       46
+      ],
+      [
+       12.5,
+       0.5,
+       78,
+       46
+      ],
+      [
+       13,
+       0.5,
+       76,
+       46
+      ],
+      [
+       13.5,
+       0.5,
+       74,
+       46
+      ],
+      [
+       14,
+       1,
+       73,
+       46
+      ],
+      [
+       15,
+       1,
+       74,
+       46
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       50,
+       96
+      ],
+      [
+       1,
+       1,
+       45,
+       96
+      ],
+      [
+       2,
+       1,
+       50,
+       96
+      ],
+      [
+       3,
+       1,
+       54,
+       96
+      ],
+      [
+       4,
+       1,
+       55,
+       96
+      ],
+      [
+       5,
+       1,
+       57,
+       96
+      ],
+      [
+       6,
+       1,
+       45,
+       96
+      ],
+      [
+       7,
+       1,
+       50,
+       96
+      ],
+      [
+       8,
+       1,
+       50,
+       40
+      ],
+      [
+       9,
+       1,
+       45,
+       40
+      ],
+      [
+       10,
+       1,
+       50,
+       40
+      ],
+      [
+       11,
+       1,
+       54,
+       40
+      ],
+      [
+       12,
+       1,
+       55,
+       40
+      ],
+      [
+       13,
+       1,
+       57,
+       40
+      ],
+      [
+       14,
+       1,
+       45,
+       40
+      ],
+      [
+       15,
+       1,
+       50,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "gradual",
+     "label": "Gradually (a fade)",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 48,
+     "melody": [
+      [
+       0,
+       0.5,
+       74,
+       112
+      ],
+      [
+       0.5,
+       0.5,
+       74,
+       110
+      ],
+      [
+       1,
+       0.5,
+       78,
+       108
+      ],
+      [
+       1.5,
+       0.5,
+       81,
+       106
+      ],
+      [
+       2,
+       1,
+       86,
+       103
+      ],
+      [
+       3,
+       0.5,
+       81,
+       99
+      ],
+      [
+       3.5,
+       0.5,
+       78,
+       97
+      ],
+      [
+       4,
+       0.5,
+       79,
+       95
+      ],
+      [
+       4.5,
+       0.5,
+       78,
+       93
+      ],
+      [
+       5,
+       0.5,
+       76,
+       91
+      ],
+      [
+       5.5,
+       0.5,
+       74,
+       89
+      ],
+      [
+       6,
+       1,
+       73,
+       86
+      ],
+      [
+       7,
+       1,
+       74,
+       82
+      ],
+      [
+       8,
+       0.5,
+       74,
+       78
+      ],
+      [
+       8.5,
+       0.5,
+       74,
+       76
+      ],
+      [
+       9,
+       0.5,
+       78,
+       74
+      ],
+      [
+       9.5,
+       0.5,
+       81,
+       72
+      ],
+      [
+       10,
+       1,
+       86,
+       69
+      ],
+      [
+       11,
+       0.5,
+       81,
+       65
+      ],
+      [
+       11.5,
+       0.5,
+       78,
+       63
+      ],
+      [
+       12,
+       0.5,
+       79,
+       61
+      ],
+      [
+       12.5,
+       0.5,
+       78,
+       59
+      ],
+      [
+       13,
+       0.5,
+       76,
+       57
+      ],
+      [
+       13.5,
+       0.5,
+       74,
+       55
+      ],
+      [
+       14,
+       1,
+       73,
+       52
+      ],
+      [
+       15,
+       1,
+       74,
+       48
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       50,
+       96
+      ],
+      [
+       1,
+       1,
+       45,
+       92
+      ],
+      [
+       2,
+       1,
+       50,
+       89
+      ],
+      [
+       3,
+       1,
+       54,
+       85
+      ],
+      [
+       4,
+       1,
+       55,
+       82
+      ],
+      [
+       5,
+       1,
+       57,
+       78
+      ],
+      [
+       6,
+       1,
+       45,
+       74
+      ],
+      [
+       7,
+       1,
+       50,
+       71
+      ],
+      [
+       8,
+       1,
+       50,
+       67
+      ],
+      [
+       9,
+       1,
+       45,
+       63
+      ],
+      [
+       10,
+       1,
+       50,
+       60
+      ],
+      [
+       11,
+       1,
+       54,
+       56
+      ],
+      [
+       12,
+       1,
+       55,
+       53
+      ],
+      [
+       13,
+       1,
+       57,
+       49
+      ],
+      [
+       14,
+       1,
+       45,
+       45
+      ],
+      [
+       15,
+       1,
+       50,
+       42
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ornaments",
+   "title": "Plain and ornamented",
+   "block": "idea-ornaments",
+   "changes": "ornaments added to the tune",
+   "pair": [
+    {
+     "name": "plain",
+     "label": "Plain tune",
+     "tempo": 63,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       71,
+       88
+      ],
+      [
+       1,
+       1,
+       74,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       2,
+       78,
+       88
+      ],
+      [
+       5,
+       1,
+       76,
+       88
+      ],
+      [
+       6,
+       1,
+       74,
+       88
+      ],
+      [
+       7,
+       1,
+       72,
+       88
+      ],
+      [
+       8,
+       1,
+       71,
+       88
+      ],
+      [
+       9,
+       2,
+       69,
+       88
+      ],
+      [
+       11,
+       1,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       43,
+       70
+      ],
+      [
+       3,
+       3,
+       50,
+       70
+      ],
+      [
+       6,
+       1,
+       48,
+       70
+      ],
+      [
+       7,
+       1,
+       45,
+       70
+      ],
+      [
+       8,
+       1,
+       47,
+       70
+      ],
+      [
+       9,
+       2,
+       50,
+       70
+      ],
+      [
+       11,
+       1,
+       43,
+       72
+      ]
+     ]
+    },
+    {
+     "name": "ornamented",
+     "label": "With ornaments",
+     "tempo": 63,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       0.5,
+       71,
+       88
+      ],
+      [
+       0.5,
+       0.5,
+       72,
+       88
+      ],
+      [
+       1,
+       0.75,
+       74,
+       88
+      ],
+      [
+       1.75,
+       0.25,
+       76,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       1.5,
+       78,
+       88
+      ],
+      [
+       4.5,
+       0.25,
+       79,
+       88
+      ],
+      [
+       4.75,
+       0.25,
+       78,
+       88
+      ],
+      [
+       5,
+       1,
+       76,
+       88
+      ],
+      [
+       6,
+       0.5,
+       74,
+       88
+      ],
+      [
+       6.5,
+       0.25,
+       76,
+       88
+      ],
+      [
+       6.75,
+       0.25,
+       74,
+       88
+      ],
+      [
+       7,
+       0.5,
+       72,
+       88
+      ],
+      [
+       7.5,
+       0.25,
+       74,
+       88
+      ],
+      [
+       7.75,
+       0.25,
+       72,
+       88
+      ],
+      [
+       8,
+       1,
+       71,
+       88
+      ],
+      [
+       9,
+       0.25,
+       71,
+       88
+      ],
+      [
+       9.25,
+       0.25,
+       69,
+       88
+      ],
+      [
+       9.5,
+       0.25,
+       71,
+       88
+      ],
+      [
+       9.75,
+       0.25,
+       69,
+       88
+      ],
+      [
+       10,
+       0.25,
+       71,
+       88
+      ],
+      [
+       10.25,
+       0.25,
+       69,
+       88
+      ],
+      [
+       10.5,
+       0.5,
+       69,
+       88
+      ],
+      [
+       11,
+       1,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       43,
+       70
+      ],
+      [
+       3,
+       3,
+       50,
+       70
+      ],
+      [
+       6,
+       1,
+       48,
+       70
+      ],
+      [
+       7,
+       1,
+       45,
+       70
+      ],
+      [
+       8,
+       1,
+       47,
+       70
+      ],
+      [
+       9,
+       2,
+       50,
+       70
+      ],
+      [
+       11,
+       1,
+       43,
+       72
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "leaning", "home", "home", "away", "leaning", "new_home", "new_home", "home", "leaning", "home", "home"],
+  "title": "A Baroque orchestra, about 1720",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Plays the ritornello tune with the oboe (bars 1-4 and 9-12), then turns soloist for the running sixteenth notes of the episode (bars 5-8).",
+    "more": "The leading instrument of the Baroque orchestra and the usual soloist in Vivaldi's concertos. Its four strings start at the G below middle C.[[vsl-violin,brit-vivaldi]]",
+    "img": "lb-violin-stradivari",
+    "img_alt": "The back of a Stradivari violin in flamed golden-orange maple",
+    "real": {
+     "source": "rec-spring-harrison",
+     "start": 177.55,
+     "end": 190.55,
+     "label": "John Harrison: Vivaldi, Spring, the soloist's running notes"
+    }
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Continuo",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Plays the bass line all the way through: repeated eighth notes in the ritornello, walking quarter notes in the episode.",
+    "more": "With a keyboard, the cello is the core of the basso continuo, the bass part that runs under almost all Baroque ensemble music.[[brit-continuo,vsl-cello]]",
+    "img": "lb-cello-stradivari",
+    "img_alt": "A Stradivari cello standing upright in a glass museum case",
+    "real": {
+     "source": "rec-bach-cello-chris",
+     "start": 0.5,
+     "end": 16.4,
+     "label": "Chris, 2024: Bach, Cello Suite No. 1, Prelude"
+    }
+   },
+   {
+    "id": "harpsichord",
+    "name": "Harpsichord",
+    "family": "keyboard",
+    "gm_program": 6,
+    "group": "Continuo",
+    "range": [
+     29,
+     89
+    ],
+    "range_text": "F1 to F6 (FF to f'''), the compass of a Dulcken harpsichord, Antwerp, 1745",
+    "range_cite": "si-dulcken",
+    "role": "The continuo player: the bass in the left hand, short chords in the right, every beat in the loud sections, every other beat in the episode.",
+    "more": "Its strings are plucked by quills on jacks, so touch changes the loudness only slightly; louder and softer come from a second keyboard and stops.[[brit-harpsichord]]",
+    "img": "lb-harpsichord-grimaldi",
+    "img_alt": "An Italian harpsichord on an ornate gilded stand",
+    "real": {
+     "source": "rec-siegel-rameau-musette",
+     "start": 1.6,
+     "end": 18.82,
+     "label": "Richard Siegel: Rameau, Musette en rondeau"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Winds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6 (modern oboe)",
+    "range_cite": "vsl-oboe",
+    "role": "Doubles the violin's tune in the ritornellos and echoes the solo softly in bar 8.",
+    "more": "A double-reed instrument and the main woodwind of the Baroque orchestra, often doubling the violins.[[vsl-oboe]]",
+    "img": "lb-oboe-denner",
+    "img_alt": "A slender Baroque oboe in honey-coloured boxwood with ivory rings",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 1228.6,
+     "end": 1240.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the distant oboe's answer"
+    }
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Continuo",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5",
+    "range_cite": "vsl-bassoon",
+    "role": "Doubles the cello's bass line from start to finish, giving it a reedy edge.",
+    "more": "The bass of the woodwinds, a double reed on a long folded tube; in the Baroque it often strengthened the continuo bass.[[vsl-bassoon,brit-continuo]]",
+    "img": "lb-bassoon",
+    "img_alt": "A tall wooden Baroque bassoon with its curved brass crook",
+    "real": {
+     "source": "rec-mendelssohn-tomescu",
+     "start": 808.5,
+     "end": 822.0,
+     "label": "Romanian Radio, 2015: Mendelssohn, Violin Concerto, end of the first movement: one bassoon holds on"
+    }
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Winds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (modern concert flute)",
+    "range_cite": "vsl-flute",
+    "role": "Echoes the solo violin softly in bar 6, then joins the tune in the last ritornello.",
+    "more": "Blown across a hole, with no reed. The Baroque flute was made of wood or ivory, like the pair in the picture; the recorder, blown at the end, was its older cousin.[[vsl-flute]]",
+    "img": "lb-flute-oberlender",
+    "img_alt": "Two ivory Baroque flutes lying side by side",
+    "real": {
+     "source": "rec-vltava-musopen",
+     "start": 2.0,
+     "end": 18.0,
+     "label": "A modern flute, standing in for the wooden Baroque flute. Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, the springs"
+    }
+   },
+   {
+    "id": "trumpet",
+    "name": "Natural trumpet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Trumpets and drums",
+    "range": [
+     62,
+     86
+    ],
+    "range_text": "Built without valves, it has far fewer notes than a modern trumpet; here D4 to D6",
+    "range_cite": "brit-natural-trumpet",
+    "role": "Plays a fanfare in the two loud ritornellos only, on the notes its valveless tube allows, and rests in the soft episode.",
+    "more": "A trumpet without valves plays only the notes of the harmonic series of its tube; high up, in the clarino register, they come close enough together to play a tune. With the timpani it stood for festivity and power.[[brit-natural-trumpet,brit-kettledrum]]",
+    "img": "lb-trumpet-haas",
+    "img_alt": "A long valveless brass trumpet with a flared bell and hanging tassels",
+    "real": {
+     "source": "rec-hornpipe-usmc",
+     "start": 15.4,
+     "end": 30.0,
+     "label": "Modern valved trumpets, standing in for natural trumpets. Marine Chamber Orchestra, 2017: Handel, Water Music, Alla hornpipe (trumpets and drums, answered by horns)"
+    }
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Trumpets and drums",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "About C2 to C♯4 across a set of drums",
+    "range_cite": "vsl-timpani",
+    "role": "Strikes the home note (D) and the A a fourth below it in the loud sections, and rolls into the last chord.",
+    "more": "Kettledrums tuned to two notes, usually the home note and the fifth note of the scale; in the Baroque orchestra they play with the trumpets.[[brit-kettledrum,vsl-timpani]]",
+    "img": "lb-timpani",
+    "img_alt": "A pair of kettledrums with cream-painted bowls and gilt decoration",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2042.0,
+     "end": 2062.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the end"
+    }
+   },
+   {
+    "id": "organ",
+    "name": "Organ",
+    "family": "keyboard",
+    "gm_program": 19,
+    "group": "Continuo",
+    "range": [
+     36,
+     84
+    ],
+    "range_text": "C2 to C6 on the manual keys of Silbermann's Freiberg organ (its pedal reaches lower)",
+    "range_cite": "freiberg-dom",
+    "role": "Holds the chords under the two ritornellos, as the organ sustains the harmony in a church performance.",
+    "more": "In church music the organ was the continuo instrument. Gottfried Silbermann built the great organ of Freiberg Cathedral in 1711-1714, and in 1746 Bach and Silbermann examined a new organ together at Naumburg.[[freiberg-dom,diapason-naumburg]]",
+    "img": "lb-organ-silbermann",
+    "img_alt": "The gilded case and silver pipe towers of Silbermann's organ in Freiberg Cathedral"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full orchestra",
+    "parts": [
+     "violin",
+     "cello",
+     "harpsichord",
+     "oboe",
+     "bassoon",
+     "flute",
+     "trumpet",
+     "timpani",
+     "organ"
+    ]
+   },
+   {
+    "label": "Continuo only",
+    "parts": [
+     "cello",
+     "harpsichord",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "Soloist and continuo",
+    "parts": [
+     "violin",
+     "cello",
+     "harpsichord"
+    ]
+   },
+   {
+    "label": "Trumpet and drums",
+    "parts": [
+     "trumpet",
+     "timpani"
+    ]
+   },
+   {
+    "label": "Winds",
+    "parts": [
+     "oboe",
+     "flute",
+     "bassoon"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1711,
+   "title": "The concerto travels",
+   "text": "Vivaldi's <em>L'estro armonico</em>, twelve concertos, is printed in Amsterdam by Estienne Roger. Through it his concerto style, with its returning ritornello, spreads across Europe, and Bach arranges several of the concertos for keyboard.[[brit-estro,diapason-estro,nbs-bwv596]]"
+  },
+  {
+   "year": 1722,
+   "title": "Every key at the keyboard",
+   "text": "Bach finishes Book I of <em>The Well-Tempered Clavier</em>: a prelude and fugue in each of the 24 major and minor keys, playable on one tuning.[[brit-wtc,brit-tuning]]"
+  },
+  {
+   "year": 1733,
+   "title": "Rameau's first opera",
+   "text": "Jean-Philippe Rameau, already known for his harpsichord pieces and his treatise on harmony, has his first opera, <em>Hippolyte et Aricie</em>, staged at the Paris Opéra.[[brit-rameau,brit-hippolyte]]"
+  },
+  {
+   "year": 1742,
+   "title": "<em>Messiah</em>",
+   "text": "Handel's oratorio is first performed in Dublin on 13 April. After his Italian operas lost their London public, oratorio in English gave him a new one.[[brit-messiah,brit-beggars-opera]]"
+  },
+  {
+   "year": 1750,
+   "title": "The end of an age",
+   "text": "Bach dies in Leipzig on 28 July. The year is often used to mark the end of the Baroque era, which began around 1600.[[brit-bach-facts,brit-baroque]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Reading a fugue's exposition",
+   "block": "deeper-exposition"
+  },
+  {
+   "title": "Equal and well temperament",
+   "block": "deeper-temperament"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "Brandenburg Concertos",
+   "who": "J. S. Bach",
+   "year": "dedicated 1721",
+   "note": "Six concertos, each for a different group of soloists; No. 5 gives the harpsichord a long solo of its own."
+  },
+  {
+   "work": "The Well-Tempered Clavier, Book I",
+   "who": "J. S. Bach",
+   "year": "1722",
+   "note": "All 48 pieces: try counting the voices in each fugue, and tapping the subject.",
+   "hear": "fugue-c-minor 20-26.667",
+   "hear_label": "the C minor fugue: the third voice enters"
+  },
+  {
+   "work": "The Four Seasons (complete)",
+   "who": "Antonio Vivaldi",
+   "year": "published 1725",
+   "note": "Four concertos, each with its sonnet: summer's storm, autumn's hunt, winter's chattering teeth.",
+   "hear": "spring 111.08-122.6",
+   "hear_label": "the storm in \"Spring\", with the solo violin at 1:57"
+  },
+  {
+   "work": "St Matthew Passion",
+   "who": "J. S. Bach",
+   "year": "1727",
+   "note": "Two choirs and two orchestras tell the Passion story, with chorales the congregation knew."
+  },
+  {
+   "work": "Goldberg Variations",
+   "who": "J. S. Bach",
+   "year": "1741",
+   "note": "An aria and thirty variations; listen for the canons, one voice copying another, in every third variation up to the 27th."
+  },
+  {
+   "work": "Water Music",
+   "who": "George Frideric Handel",
+   "year": "1717",
+   "note": "The three suites from the Thames, with horns and trumpets in the open air.",
+   "hear": "hornpipe 15.4-30",
+   "hear_label": "the hornpipe: trumpets, then horns answering"
+  },
+  {
+   "work": "Messiah (complete)",
+   "who": "George Frideric Handel",
+   "year": "1741-42",
+   "note": "Arias, recitatives and choruses; \"The trumpet shall sound\" is a da capo aria with a trumpet solo.",
+   "hear": "hallelujah 6.7-16.2",
+   "hear_label": "the choir's first \"Hallelujahs\", sung in 2019"
+  },
+  {
+   "work": "Pièces de clavecin",
+   "who": "Jean-Philippe Rameau",
+   "year": "1706-1741",
+   "note": "French harpsichord pieces full of ornaments and pictures in sound, such as \"La poule\" (the hen)."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1685",
+   "title": "Three born in one year",
+   "block": "bridge-1685"
+  },
+  {
+   "kicker": "Bridge · 1717",
+   "title": "Pleasure on the water",
+   "block": "bridge-1717"
+  },
+  {
+   "kicker": "Bridge · 1722",
+   "title": "The theory and the practice",
+   "block": "bridge-1722"
+  }
+ ],
+ "meanwhile_from": 1700,
+ "meanwhile_to": 1750,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "cristofori",
+   "lane": "music",
+   "year": 1700,
+   "title": "Cristofori's piano",
+   "text": "In Florence, Bartolomeo Cristofori builds a keyboard whose hammers play soft or loud by touch; three of his pianos survive, the oldest from 1720.[[met-cristofori]]",
+   "when": "about 1700",
+   "img": "htl-cristofori-piano",
+   "alt": "Cristofori's grand piano of 1720 at the Metropolitan Museum"
+  },
+  {
+   "id": "estro",
+   "lane": "music",
+   "year": 1711,
+   "title": "<em>L'estro armonico</em>",
+   "text": "Vivaldi's twelve concertos are printed in Amsterdam by Estienne Roger, his first works published outside Italy.[[brit-estro]]",
+   "img": "lb-estro-armonico",
+   "alt": "Engraved title page of L'estro armonico",
+   "hear": "spring 70.83-78.44",
+   "hear_label": "hear a Vivaldi ritornello come back, in \"Spring\" (1725)"
+  },
+  {
+   "id": "rinaldo",
+   "lane": "music",
+   "year": 1711,
+   "title": "Handel's <em>Rinaldo</em>",
+   "text": "Handel's first Italian opera for London is a success; he settles in the city the next year.[[brit-rinaldo,brit-handel]]",
+   "img": "lb-handel-denner",
+   "alt": "Handel in a large white wig and brown coat"
+  },
+  {
+   "id": "newcomen",
+   "lane": "invention",
+   "year": 1712,
+   "title": "Newcomen's engine",
+   "text": "Thomas Newcomen's atmospheric steam engine starts work near Dudley Castle, pumping water out of mines.[[brit-newcomen]]",
+   "img": "lb-newcomen-engine",
+   "alt": "Cut-away engraving of a Newcomen engine house with its great rocking beam"
+  },
+  {
+   "id": "fahrenheit",
+   "lane": "invention",
+   "year": 1714,
+   "title": "The mercury thermometer",
+   "text": "Daniel Gabriel Fahrenheit makes a mercury thermometer; his temperature scale follows in 1724.[[brit-fahrenheit]]",
+   "img": "lb-fahrenheit-thermometer",
+   "fit": "page",
+   "alt": "A tall early thermometer with its scale board in a museum case"
+  },
+  {
+   "id": "cythera",
+   "lane": "painting",
+   "year": 1717,
+   "title": "Watteau, <em>Pilgrimage to Cythera</em>",
+   "text": "Antoine Watteau's painting of couples about to board a boat is accepted by the Royal Academy in Paris.[[louvre-cythere]]",
+   "img": "lb-watteau-cythera",
+   "alt": "Couples in silk descend a wooded hillside to a gilded boat",
+   "bridge": true
+  },
+  {
+   "id": "water-music",
+   "lane": "music",
+   "year": 1717,
+   "title": "<em>Water Music</em> on the Thames",
+   "text": "Handel's music is played from a barge for King George I on 17 July; the king has it played three times over.[[cso-water-music]]",
+   "img": "lb-canaletto-thames",
+   "alt": "The Thames crowded with ceremonial barges, St Paul's dome behind",
+   "bridge": true,
+   "hear": "hornpipe 1-15.3",
+   "hear_label": "hear the hornpipe from the Water Music"
+  },
+  {
+   "id": "mezzetin",
+   "lane": "painting",
+   "year": 1718,
+   "title": "Watteau, <em>Mezzetin</em>",
+   "text": "A comic actor from the Italian theatre sings to his guitar in a garden.[[met-mezzetin]]",
+   "when": "about 1718-20",
+   "img": "lb-watteau-mezzetin",
+   "alt": "The actor Mezzetin in a striped costume sings to his guitar"
+  },
+  {
+   "id": "crusoe",
+   "lane": "literature",
+   "year": 1719,
+   "title": "<em>Robinson Crusoe</em>",
+   "text": "Daniel Defoe's story of a castaway is published in London.[[brit-crusoe]]",
+   "img": "lb-robinson-crusoe",
+   "alt": "Frontispiece of Crusoe in goatskins beside the title page"
+  },
+  {
+   "id": "brandenburg",
+   "lane": "music",
+   "year": 1721,
+   "title": "The Brandenburg Concertos",
+   "text": "Bach, music director at Köthen, dedicates six concertos for different groups of instruments to the Margrave of Brandenburg on 24 March.[[barenreiter-brandenburg,brit-brandenburg]]",
+   "img": "lb-brandenburg-title",
+   "alt": "Bach's handwritten French title page of the six concertos"
+  },
+  {
+   "id": "traite",
+   "lane": "music",
+   "year": 1722,
+   "title": "Rameau's <em>Traité de l'harmonie</em>",
+   "text": "In Paris, Jean-Philippe Rameau explains harmony through chords and their roots.[[brit-traite]]",
+   "img": "lb-rameau-traite",
+   "alt": "Printed title page of the Traité de l'harmonie",
+   "bridge": true,
+   "hear": "fugue-c-minor 0-13.333",
+   "hear_label": "hear Bach's 1722 fugue: the first two voices"
+  },
+  {
+   "id": "leipzig",
+   "lane": "music",
+   "year": 1723,
+   "title": "Bach in Leipzig",
+   "text": "Bach becomes cantor of St Thomas's in Leipzig, in charge of music for the city's main churches, until his death.[[brit-bach-facts]]",
+   "img": "lb-thomaskirche",
+   "alt": "St Thomas Church and St Thomas School, Leipzig"
+  },
+  {
+   "id": "gulliver",
+   "lane": "literature",
+   "year": 1726,
+   "title": "<em>Gulliver's Travels</em>",
+   "text": "Jonathan Swift's satire of travels to Lilliput and beyond is published in London.[[brit-gulliver]]",
+   "img": "lb-gulliver",
+   "alt": "Engraved portrait of Captain Gulliver facing the title page"
+  },
+  {
+   "id": "st-matthew",
+   "lane": "music",
+   "year": 1727,
+   "title": "The <em>St Matthew Passion</em>",
+   "text": "Bach's Passion for two choirs and two orchestras is probably first performed on Good Friday in Leipzig.[[brit-smp,nbs-bwv244]]",
+   "img": "lb-st-matthew-passion",
+   "alt": "A page of Bach's score with the Gospel words in red ink"
+  },
+  {
+   "id": "beggars-opera",
+   "lane": "music",
+   "year": 1728,
+   "title": "<em>The Beggar's Opera</em>",
+   "text": "John Gay's ballad opera, with English songs, mocks Italian opera and fills the theatre at Lincoln's Inn Fields.[[brit-beggars-opera]]",
+   "img": "lb-beggars-opera",
+   "alt": "A theatre stage with Macheath in red between two pleading women"
+  },
+  {
+   "id": "chardin",
+   "lane": "painting",
+   "year": 1733,
+   "title": "Chardin, <em>Soap Bubbles</em>",
+   "text": "Jean Siméon Chardin paints a young man blowing a bubble from a window.[[met-chardin]]",
+   "when": "about 1733-34",
+   "img": "lb-chardin-soap-bubbles",
+   "alt": "A young man at a window blows a large soap bubble"
+  },
+  {
+   "id": "farinelli",
+   "lane": "music",
+   "year": 1734,
+   "title": "Farinelli in London",
+   "text": "The castrato Farinelli joins the opera company that rivals Handel's.[[brit-farinelli]]",
+   "img": "lb-farinelli-nazari",
+   "alt": "Farinelli in a blue embroidered coat, one hand on a harpsichord"
+  },
+  {
+   "id": "lettres",
+   "lane": "literature",
+   "year": 1734,
+   "title": "Voltaire, <em>Lettres philosophiques</em>",
+   "text": "Voltaire's letters praising English ideas are published and condemned in France.[[brit-letters-england]]",
+   "img": "lb-voltaire-lettres",
+   "alt": "Printed title page of Lettres philosophiques"
+  },
+  {
+   "id": "h1",
+   "lane": "invention",
+   "year": 1735,
+   "title": "Harrison's H1",
+   "text": "John Harrison finishes his first sea clock, built from 1730 to find longitude at sea.[[rmg-h1]]",
+   "img": "lb-harrison-h1",
+   "alt": "Harrison's H1, a brass clock of balances and springs, in a display case"
+  },
+  {
+   "id": "goldberg",
+   "lane": "music",
+   "year": 1741,
+   "title": "The Goldberg Variations",
+   "text": "Bach publishes an aria with thirty variations for a harpsichord with two keyboards, nine of them canons.[[nbs-bwv988,imslp-goldberg]]",
+   "img": "lb-goldberg-title",
+   "alt": "Engraved title page of the Clavier Übung in an ornamental frame"
+  },
+  {
+   "id": "messiah",
+   "lane": "music",
+   "year": 1742,
+   "title": "<em>Messiah</em> in Dublin",
+   "text": "Handel's oratorio is first performed in Dublin on 13 April.[[brit-messiah]]",
+   "img": "lb-messiah-hallelujah",
+   "alt": "Handel's handwritten score, the last bars of the Hallelujah chorus",
+   "hear": "hallelujah 123.7-138",
+   "hear_label": "hear \"King of Kings\", sung in 2019"
+  },
+  {
+   "id": "hogarth",
+   "lane": "painting",
+   "year": 1743,
+   "title": "Hogarth, <em>Marriage A-la-Mode</em>",
+   "text": "William Hogarth paints his six-picture story of a fashionable marriage.[[ng-hogarth]]",
+   "when": "about 1743",
+   "img": "lb-hogarth-marriage",
+   "alt": "A weary young couple slump in a lavish drawing room"
+  },
+  {
+   "id": "leyden",
+   "lane": "invention",
+   "year": 1746,
+   "title": "The Leyden jar",
+   "text": "Pieter van Musschenbroek in Leiden stores electric charge in a glass jar; Ewald von Kleist had found the same in 1745.[[brit-leyden]]",
+   "img": "lb-leyden-jar",
+   "alt": "Two dark glass Leyden jars in a museum case"
+  },
+  {
+   "id": "panini",
+   "lane": "painting",
+   "year": 1747,
+   "title": "Panini, <em>Musical Fête</em>",
+   "text": "Giovanni Paolo Panini paints a concert in Rome's Teatro Argentina, given for the marriage of the French Dauphin.[[louvre-panini]]",
+   "img": "lb-panini-fete-musicale",
+   "alt": "A packed opera house with tiers of boxes and a large orchestra on stage"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Concerto",
+   "html": "A piece for one or more soloists and orchestra, in which the soloists and the full group take turns.[[brit-concerto]]"
+  },
+  {
+   "term": "Tutti",
+   "html": "Italian for \"all\": the whole orchestra playing together, as against the soloist."
+  },
+  {
+   "term": "Ritornello",
+   "html": "From the Italian for \"return\": the orchestra's tune that comes back, often in new keys, between the episodes of a Baroque concerto."
+  },
+  {
+   "term": "Terraced dynamics",
+   "html": "Loud and soft set side by side in blocks, changing in one step rather than by a gradual crescendo."
+  },
+  {
+   "term": "Basso continuo",
+   "html": "The bass line that runs under almost all ensemble music from about 1600 to 1750, with chords filled in by a keyboard or plucked instrument."
+  },
+  {
+   "term": "Counterpoint",
+   "html": "Two or more independent tunes sounding at the same time."
+  },
+  {
+   "term": "Fugue",
+   "html": "A piece in which one short tune, the subject, enters in each voice in turn and then returns throughout."
+  },
+  {
+   "term": "Subject",
+   "html": "The main tune of a fugue, stated alone at the start and then by each voice."
+  },
+  {
+   "term": "Sequence",
+   "html": "A short figure repeated at a higher or lower pitch, often a step at a time.[[brit-sequence]]"
+  },
+  {
+   "term": "Pedal point",
+   "html": "A note held, usually in the bass, while the chords above it change."
+  },
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Da capo",
+   "html": "Italian for \"from the head\": go back to the start and play the first part again, giving the shape A-B-A. In a da capo aria the singer adds ornaments to the return."
+  },
+  {
+   "term": "Castrato",
+   "html": "A male singer castrated before puberty to keep a high voice; the stars of Italian opera in the Baroque."
+  },
+  {
+   "term": "Oratorio",
+   "html": "A large sacred work for soloists, choir and orchestra, performed as a concert, without acting or scenery."
+  },
+  {
+   "term": "Temperament",
+   "html": "A way of tuning a keyboard so that its intervals are shared out slightly impure, letting more keys sound in tune."
+  }
+ ],
+ "sources": [
+  {
+   "id": "brit-bach-facts",
+   "text": "Encyclopaedia Britannica, \"Johann Sebastian Bach Facts\".",
+   "url": "https://www.britannica.com/facts/Johann-Sebastian-Bach"
+  },
+  {
+   "id": "brit-handel",
+   "text": "Encyclopaedia Britannica, \"George Frideric Handel\".",
+   "url": "https://www.britannica.com/biography/George-Frideric-Handel"
+  },
+  {
+   "id": "brit-scarlatti",
+   "text": "Encyclopaedia Britannica, \"Domenico Scarlatti\" (summary).",
+   "url": "https://www.britannica.com/summary/Domenico-Scarlatti"
+  },
+  {
+   "id": "uh-engines",
+   "text": "University of Houston, <em>The Engines of Our Ingenuity</em>, episode 1186 (Bach and Handel).",
+   "url": "https://engines.egr.uh.edu/episode/1186"
+  },
+  {
+   "id": "brit-vivaldi",
+   "text": "Encyclopaedia Britannica, \"Antonio Vivaldi\".",
+   "url": "https://www.britannica.com/biography/Antonio-Vivaldi"
+  },
+  {
+   "id": "brit-pieta",
+   "text": "Encyclopaedia Britannica, \"Ospedale della Pietà\".",
+   "url": "https://www.britannica.com/topic/Ospedale-della-Pieta"
+  },
+  {
+   "id": "brit-estro",
+   "text": "Encyclopaedia Britannica, \"L'Estro armonico\".",
+   "url": "https://www.britannica.com/topic/LEstro-armonico"
+  },
+  {
+   "id": "diapason-estro",
+   "text": "<em>The Diapason</em>, \"Emulation and Inspiration: J. S. Bach's Transcriptions from Vivaldi's <em>L'estro armonico</em>\".",
+   "url": "https://www.thediapason.com/content/emulation-and-inspiration-j-s-bachs-transcriptions-vivaldis-lestro-armonico"
+  },
+  {
+   "id": "nbs-bwv596",
+   "text": "Netherlands Bach Society, \"Concerto in D minor, BWV 596\".",
+   "url": "https://www.bachvereniging.nl/en/bwv/bwv-596"
+  },
+  {
+   "id": "brit-four-seasons",
+   "text": "Encyclopaedia Britannica, \"The Four Seasons\".",
+   "url": "https://www.britannica.com/topic/The-Four-Seasons-by-Vivaldi"
+  },
+  {
+   "id": "cmslc-four-seasons",
+   "text": "Chamber Music Society of Lincoln Center, \"Vivaldi: The Four Seasons, Op. 8, Nos. 1-4\" (programme note).",
+   "url": "https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons"
+  },
+  {
+   "id": "mutopia-spring",
+   "text": "Mutopia Project, Vivaldi, <em>La Primavera</em> / Spring, Op. 8 No. 1 (edition from Performers' Facsimiles; parts with the printed markings).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=301"
+  },
+  {
+   "id": "brit-ritornello",
+   "text": "Encyclopaedia Britannica, \"Ritornello\".",
+   "url": "https://www.britannica.com/art/ritornello"
+  },
+  {
+   "id": "brit-concerto-grosso",
+   "text": "Encyclopaedia Britannica, \"Concerto grosso\".",
+   "url": "https://www.britannica.com/art/concerto-grosso-music"
+  },
+  {
+   "id": "brit-terrace",
+   "text": "Encyclopaedia Britannica, \"How did terrace dynamics strengthen the contrast between tutti and soli groups?\".",
+   "url": "https://www.britannica.com/art/How-did-terrace-dynamics-strengthen-the-contrast-between-tutti-and-soli-groups"
+  },
+  {
+   "id": "brit-harpsichord",
+   "text": "Encyclopaedia Britannica, \"Keyboard instrument: The harpsichord\".",
+   "url": "https://www.britannica.com/art/keyboard-instrument/The-harpsichord"
+  },
+  {
+   "id": "met-cristofori",
+   "text": "The Metropolitan Museum of Art, \"The Piano: The Pianofortes of Bartolomeo Cristofori (1655-1731)\".",
+   "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731"
+  },
+  {
+   "id": "brit-landowska",
+   "text": "Encyclopaedia Britannica, \"Wanda Landowska\".",
+   "url": "https://www.britannica.com/biography/Wanda-Landowska"
+  },
+  {
+   "id": "porta-polonica-landowska",
+   "text": "Porta Polonica, \"Wanda Landowska\".",
+   "url": "https://www.porta-polonica.de/en/Atlas-of-remembrance-places/wanda-landowska?page=2"
+  },
+  {
+   "id": "brit-wtc",
+   "text": "Encyclopaedia Britannica, \"The Well-Tempered Clavier, BWV 846-893\".",
+   "url": "https://www.britannica.com/topic/The-Well-Tempered-Clavier-BWV-846-893"
+  },
+  {
+   "id": "nbs-bwv847",
+   "text": "Netherlands Bach Society, \"The Well-Tempered Clavier I, No. 2 in C minor, BWV 847\".",
+   "url": "https://www.bachvereniging.nl/en/bwv/bwv-847"
+  },
+  {
+   "id": "mutopia-bwv847",
+   "text": "Mutopia Project, Bach, <em>Das Wohltemperierte Clavier I</em>, Fuga II, BWV 847 (no. 1941, typeset by Urs Metzger from the Edition Peters, CC BY-SA 4.0).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1941"
+  },
+  {
+   "id": "brit-fugue",
+   "text": "Encyclopaedia Britannica, \"Fugue\".",
+   "url": "https://www.britannica.com/art/fugue"
+  },
+  {
+   "id": "brit-tuning",
+   "text": "Encyclopaedia Britannica, \"Tuning and temperament\".",
+   "url": "https://www.britannica.com/art/tuning-and-temperament"
+  },
+  {
+   "id": "brit-equal-temperament",
+   "text": "Encyclopaedia Britannica, \"Equal temperament\".",
+   "url": "https://www.britannica.com/art/equal-temperament"
+  },
+  {
+   "id": "brit-rinaldo",
+   "text": "Encyclopaedia Britannica, \"Rinaldo\" (opera by Handel).",
+   "url": "https://www.britannica.com/topic/Rinaldo-opera-by-Handel"
+  },
+  {
+   "id": "brit-opera-seria",
+   "text": "Encyclopaedia Britannica, \"Opera seria\".",
+   "url": "https://www.britannica.com/art/opera-seria"
+  },
+  {
+   "id": "brit-da-capo",
+   "text": "Encyclopaedia Britannica, \"Da capo aria\".",
+   "url": "https://www.britannica.com/art/da-capo-aria"
+  },
+  {
+   "id": "brit-castrato",
+   "text": "Encyclopaedia Britannica, \"Castrato\".",
+   "url": "https://www.britannica.com/art/castrato"
+  },
+  {
+   "id": "brit-farinelli",
+   "text": "Encyclopaedia Britannica, \"Farinelli\".",
+   "url": "https://www.britannica.com/biography/Farinelli"
+  },
+  {
+   "id": "brit-water-music",
+   "text": "Encyclopaedia Britannica, \"Water Music\".",
+   "url": "https://www.britannica.com/topic/Water-Music"
+  },
+  {
+   "id": "cso-water-music",
+   "text": "Chicago Symphony Orchestra, \"50 instruments on a boat: Can you Handel it?\" (quotes the <em>Daily Courant</em>, July 1717).",
+   "url": "https://chicagosymphony.org/inside-the-music/article/8319/50-instruments-on-a-boat-can-you-handel-it"
+  },
+  {
+   "id": "brit-beggars-opera",
+   "text": "Encyclopaedia Britannica, \"The Beggar's Opera\".",
+   "url": "https://www.britannica.com/topic/The-Beggars-Opera"
+  },
+  {
+   "id": "brit-oratorio",
+   "text": "Encyclopaedia Britannica, \"Oratorio\".",
+   "url": "https://www.britannica.com/art/oratorio"
+  },
+  {
+   "id": "brit-messiah",
+   "text": "Encyclopaedia Britannica, \"Messiah\" (oratorio by Handel).",
+   "url": "https://www.britannica.com/topic/Messiah-oratorio-by-Handel"
+  },
+  {
+   "id": "hhh-handel",
+   "text": "Handel Hendrix House, \"Learn about Handel\".",
+   "url": "https://handelhendrix.org/discover/learn-about-handel"
+  },
+  {
+   "id": "imslp-messiah-timp",
+   "text": "IMSLP, Handel, <em>Messiah</em>: timpani part (includes the Hallelujah chorus).",
+   "url": "https://imslp.org/wiki/Messiah,_HWV_56_(Handel,_George_Frideric)"
+  },
+  {
+   "id": "bard-ton-messiah",
+   "text": "The Orchestra Now (Bard College), \"Handel's Messiah\" (programme note).",
+   "url": "https://ton.bard.edu/handels-messiah-2/"
+  },
+  {
+   "id": "dahr-4433",
+   "text": "UC Santa Barbara Library, Discography of American Historical Recordings, \"Edison matrix 4433. Hallelujah chorus / Oratorio Chorus\".",
+   "url": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000151890/4433-Hallelujah_chorus"
+  },
+  {
+   "id": "brit-natural-trumpet",
+   "text": "Encyclopaedia Britannica, \"Natural trumpet\".",
+   "url": "https://www.britannica.com/art/natural-trumpet"
+  },
+  {
+   "id": "brit-kettledrum",
+   "text": "Encyclopaedia Britannica, \"Kettledrum\".",
+   "url": "https://www.britannica.com/art/kettledrum"
+  },
+  {
+   "id": "brit-cantata",
+   "text": "Encyclopaedia Britannica, \"Cantata\".",
+   "url": "https://www.britannica.com/art/cantata-music"
+  },
+  {
+   "id": "brit-smp",
+   "text": "Encyclopaedia Britannica, \"St. Matthew Passion, BWV 244\".",
+   "url": "https://www.britannica.com/topic/St-Matthew-Passion-BWV-244"
+  },
+  {
+   "id": "nbs-bwv244",
+   "text": "Netherlands Bach Society, \"St Matthew Passion, BWV 244\".",
+   "url": "https://www.bachvereniging.nl/en/bwv/bwv-244"
+  },
+  {
+   "id": "brit-brandenburg",
+   "text": "Encyclopaedia Britannica, \"Brandenburg Concertos\".",
+   "url": "https://www.britannica.com/topic/Brandenburg-Concertos"
+  },
+  {
+   "id": "barenreiter-brandenburg",
+   "text": "Bärenreiter, J. S. Bach, <em>Six Brandenburg Concertos</em>, BWV 1046-1051, New Bach Edition, preface (the autograph dedication, Köthen, 24 March 1721).",
+   "url": "https://www.barenreiter.co.uk/prefaces/9790006200085_Innenansicht.pdf"
+  },
+  {
+   "id": "nbs-bwv988",
+   "text": "Netherlands Bach Society, \"Goldberg Variations, BWV 988\".",
+   "url": "https://www.bachvereniging.nl/en/bwv/bwv-988"
+  },
+  {
+   "id": "imslp-goldberg",
+   "text": "IMSLP, \"Goldberg-Variationen, BWV 988\" (the 1741 Balthasar Schmid print, \"vors Clavicimbal mit 2 Manualen\").",
+   "url": "https://imslp.org/wiki/Goldberg-Variationen,_BWV_988_(Bach,_Johann_Sebastian)"
+  },
+  {
+   "id": "oxford-frederick",
+   "text": "University of Oxford, Music Faculty Library, \"Musicalisches Opfer, 1747\".",
+   "url": "https://frederick.mml.ox.ac.uk/item11"
+  },
+  {
+   "id": "brit-baroque",
+   "text": "Encyclopaedia Britannica, \"Baroque music\".",
+   "url": "https://www.britannica.com/art/Baroque-music"
+  },
+  {
+   "id": "brit-continuo",
+   "text": "Encyclopaedia Britannica, \"Basso continuo\".",
+   "url": "https://www.britannica.com/art/basso-continuo"
+  },
+  {
+   "id": "brit-traite",
+   "text": "Encyclopaedia Britannica, \"Traité de l'harmonie\".",
+   "url": "https://www.britannica.com/topic/Traite-de-lharmonie-by-Rameau"
+  },
+  {
+   "id": "brit-rameau",
+   "text": "Encyclopaedia Britannica, \"Jean-Philippe Rameau\".",
+   "url": "https://www.britannica.com/biography/Jean-Philippe-Rameau"
+  },
+  {
+   "id": "brit-hippolyte",
+   "text": "Encyclopaedia Britannica, \"Hippolyte et Aricie\".",
+   "url": "https://www.britannica.com/topic/Hippolyte-et-Aricie"
+  },
+  {
+   "id": "louvre-cythere",
+   "text": "Musée du Louvre, \"Pèlerinage à l'île de Cythère\" (collection record).",
+   "url": "https://collections.louvre.fr/en/ark:/53355/cl010061995"
+  },
+  {
+   "id": "met-mezzetin",
+   "text": "The Metropolitan Museum of Art, Antoine Watteau, \"Mezzetin\" (34.138).",
+   "url": "https://www.metmuseum.org/art/collection/search/437926"
+  },
+  {
+   "id": "brit-newcomen",
+   "text": "Encyclopaedia Britannica, \"Thomas Newcomen\".",
+   "url": "https://www.britannica.com/biography/Thomas-Newcomen"
+  },
+  {
+   "id": "brit-crusoe",
+   "text": "Encyclopaedia Britannica, \"Robinson Crusoe\".",
+   "url": "https://www.britannica.com/topic/Robinson-Crusoe-novel"
+  },
+  {
+   "id": "brit-gulliver",
+   "text": "Encyclopaedia Britannica, \"Gulliver's Travels\".",
+   "url": "https://www.britannica.com/topic/Gullivers-Travels"
+  },
+  {
+   "id": "brit-letters-england",
+   "text": "Encyclopaedia Britannica, \"Letters on England\" (<em>Lettres philosophiques</em>).",
+   "url": "https://www.britannica.com/topic/Letters-on-England"
+  },
+  {
+   "id": "rmg-h1",
+   "text": "Royal Museums Greenwich, \"H1\" (collection record).",
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79139"
+  },
+  {
+   "id": "brit-fahrenheit",
+   "text": "Encyclopaedia Britannica, \"Daniel Gabriel Fahrenheit\".",
+   "url": "https://www.britannica.com/biography/Daniel-Gabriel-Fahrenheit"
+  },
+  {
+   "id": "brit-leyden",
+   "text": "Encyclopaedia Britannica, \"Leyden jar\".",
+   "url": "https://www.britannica.com/technology/Leyden-jar"
+  },
+  {
+   "id": "ng-hogarth",
+   "text": "The National Gallery, London, \"William Hogarth\".",
+   "url": "https://www.nationalgallery.org.uk/artists/william-hogarth"
+  },
+  {
+   "id": "met-chardin",
+   "text": "The Metropolitan Museum of Art, Jean Siméon Chardin, \"Soap Bubbles\".",
+   "url": "https://www.metmuseum.org/art/collection/search/435888"
+  },
+  {
+   "id": "louvre-panini",
+   "text": "Musée du Louvre, Panini, \"Fête musicale donnée par le cardinal de La Rochefoucauld au théâtre Argentina à Rome, le 15 juillet 1747\" (collection record).",
+   "url": "https://collections.louvre.fr/en/ark:/53355/cl010066827"
+  },
+  {
+   "id": "freiberg-dom",
+   "text": "Freiberger Dom, \"Great Organ by Silbermann\" (built 1711-1714; compass).",
+   "url": "https://www.freiberger-dom.de/en/dom-st-marien/virtual-tour/great-organ-by-silbermann.html"
+  },
+  {
+   "id": "diapason-naumburg",
+   "text": "<em>The Diapason</em>, \"Monumental organs in monumental churches\" (Bach and Silbermann examine the Naumburg organ, 1746).",
+   "url": "https://www.thediapason.com/content/monumental-organs-monumental-churches"
+  },
+  {
+   "id": "si-dulcken",
+   "text": "Smithsonian, National Museum of American History, \"Dulcken Double Manual Harpsichord\" (Antwerp, 1745; compass FF-f''').",
+   "url": "https://www.si.edu/object/nmah_605990"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "brit-concerto",
+   "text": "Encyclopaedia Britannica, \"Concerto\".",
+   "url": "https://www.britannica.com/art/concerto-music"
+  },
+  {
+   "id": "brit-sequence",
+   "text": "Encyclopaedia Britannica, \"Sequence\" (musical composition).",
+   "url": "https://www.britannica.com/art/sequence-musical-composition"
+  },
+  {
+   "id": "bachdigital-p415",
+   "text": "Bach Digital, <em>Das Wohltemperirte Clavier</em> I, autograph, D-B Mus.ms. Bach P 415 (Staatsbibliothek zu Berlin).",
+   "url": "https://bachdigital.dl.uni-leipzig.de/receive/BachDigitalSource_source_00001361"
+  },
+  {
+   "id": "imslp-water-music",
+   "text": "IMSLP, \"Water Music, HWV 348-350 (Handel, George Frideric)\" (scores and parts).",
+   "url": "https://imslp.org/wiki/Water_Music_(Handel,_George_Frideric)"
+  },
+  {
+   "id": "barenreiter-water-music",
+   "text": "Bärenreiter, G. F. Handel, <em>Water Music</em>, HWV 348-350, Hallische Händel-Ausgabe, preface (the orchestration of the surviving sources).",
+   "url": "https://www.barenreiter.co.uk/prefaces/9790006205202_Innenansicht.pdf"
+  }
+ ]
+}

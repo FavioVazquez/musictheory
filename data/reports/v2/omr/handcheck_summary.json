@@ -1,0 +1,69 @@
+{
+ "checked": 20,
+ "fail": 8,
+ "fail_ids": [
+  "omr:imslp-ia-fb488c722618390d:mvt8",
+  "omr:loc-1c95834b93af83c3:mvt3",
+  "omr:loc-7ef040dd696523e8:mvt6",
+  "omr:loc-e97a285e0396ce60:mvt1",
+  "omr:loc-20853b1d91f6d946:mvt1",
+  "omr:imslp-ia-51472855a14c41fa:mvt1",
+  "omr:imslp-ia-6fbd74118e5b0a1e:mvt5",
+  "omr:imslp-ia-efcea60432257eb1:mvt16"
+ ],
+ "fail_reasons": {
+  "omr:imslp-ia-fb488c722618390d:mvt8": "rhythm error 10.9% > 10%",
+  "omr:loc-1c95834b93af83c3:mvt3": "not the scan's music; pitch error 88.0% > 10%; rhythm error 36.4% > 10%",
+  "omr:loc-7ef040dd696523e8:mvt6": "pitch error 21.0% > 10%; rhythm error 40.0% > 10%",
+  "omr:loc-e97a285e0396ce60:mvt1": "not the scan's music; pitch error 62.0% > 10%; rhythm error 31.2% > 10%",
+  "omr:loc-20853b1d91f6d946:mvt1": "pitch error 10.9% > 10%; rhythm error 19.3% > 10%",
+  "omr:imslp-ia-51472855a14c41fa:mvt1": "pitch error 30.4% > 10%",
+  "omr:imslp-ia-6fbd74118e5b0a1e:mvt5": "pitch error 11.1% > 10%; rhythm error 12.2% > 10%",
+  "omr:imslp-ia-efcea60432257eb1:mvt16": "pitch error 11.4% > 10%"
+ },
+ "pooled": {
+  "pitch_error_rate": 0.1666,
+  "pitch_ci95": [
+   0.0481,
+   0.3147
+  ],
+  "rhythm_error_rate": 0.0726,
+  "rhythm_ci95": [
+   0.0347,
+   0.1296
+  ],
+  "bar_length_error_share": 0.242
+ },
+ "passing_only": {
+  "n": 12,
+  "pitch_error_rate": 0.0306,
+  "pitch_ci95": [
+   0.0172,
+   0.048
+  ],
+  "rhythm_error_rate": 0.0239,
+  "rhythm_ci95": [
+   0.0154,
+   0.036
+  ]
+ },
+ "imprint": {
+  "agrees": 6,
+  "contradicts": 2,
+  "no printed year": 12,
+  "contradiction_share": 0.1,
+  "trigger_over_5pct": true,
+  "contradictions": {
+   "omr:imslp-ia-fb488c722618390d:mvt8": "catalogue 1830, printed 1893",
+   "omr:loc-1c95834b93af83c3:mvt3": "catalogue 1897, printed 1896"
+  },
+  "note": "trigger: every OMR item's imprint is checked before the build; the admitted OMR items are exactly these 20, all checked here"
+ },
+ "bar_length_diagnostic": {
+  "bars": 1424,
+  "some_voice_underfills": 281,
+  "share": 0.1973,
+  "scope": "movements passing the hand check"
+ },
+ "sensitivity_missing_note_also_rhythm_error": "n=14 would fail (rhythm 10/98); n=12 still fails; n=15 passes (checker notes); the committed protocol counts a missing note as a pitch error only"
+}

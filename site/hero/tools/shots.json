@@ -1,0 +1,16 @@
+[
+ { "name": "start", "w": 1440, "h": 900, "steps": [ {"wait": 400, "shot": "0400ms"}, {"wait": 3600, "shot": "1440"} ] },
+ { "name": "seq", "w": 1440, "h": 900, "steps": [ {"wait": 3500}, {"frames": 24, "every": 90, "scrollBy": 110} ] },
+ { "name": "era1", "w": 1440, "h": 900, "query": "#at=1627", "steps": [ {"wait": 7000}, {"wheel": 100, "times": 6, "gap": 50}, {"wait": 1500, "shot": "1627"} ] },
+ { "name": "era2", "w": 1440, "h": 900, "query": "#at=1668", "steps": [ {"wait": 7000}, {"wheel": 100, "times": 6, "gap": 50}, {"wait": 1500, "shot": "1668"} ] },
+ { "name": "sound", "w": 1440, "h": 900, "query": "#at=1611", "steps": [ {"wait": 7000}, {"click": "#sound", "wait": 3000, "shot": "on-a"}, {"wait": 3000, "shot": "on-b"} ] },
+ { "name": "v1899", "w": 1440, "h": 900, "query": "#at=1899", "steps": [ {"wait": 7000, "shot": "arrive"} ] },
+ { "name": "v1909", "w": 1440, "h": 900, "query": "#at=1909", "steps": [ {"wait": 7000}, {"wheel": 100, "times": 8, "gap": 60}, {"wait": 1500, "shot": "punch"}, {"frames": 16, "every": 120, "scrollBy": 45} ] },
+ { "name": "vsound", "w": 1440, "h": 900, "query": "#at=1909", "steps": [ {"wait": 7000}, {"click": "#sound", "wait": 5000, "shot": "on"} ] },
+ { "name": "bar", "w": 1440, "h": 900, "query": "#at=bar", "steps": [ {"wait": 8000, "shot": "bar"}, {"wheel": 100, "times": 8, "gap": 60}, {"wait": 1800, "shot": "after"} ] },
+ { "name": "mobile", "w": 390, "h": 844, "dpr": 2, "mobile": true, "steps": [ {"wait": 4000, "shot": "start"}, {"scroll": 1200, "wait": 2500, "shot": "1200"} ] },
+ { "name": "mobile1909", "w": 390, "h": 844, "dpr": 2, "mobile": true, "query": "#at=1909", "steps": [ {"wait": 8000, "shot": "1909"} ] },
+ { "name": "tier2d", "w": 1440, "h": 900, "query": "?tier=2d#at=1909", "steps": [ {"wait": 7000, "shot": "1909"} ] },
+ { "name": "static", "w": 1440, "h": 900, "reduce": true, "steps": [ {"wait": 3000, "shot": "top"}, {"click": ".pbtn", "wait": 4000, "shot": "playing"} ] },
+ { "name": "doors", "w": 1440, "h": 900, "steps": [ {"wait": 3000}, {"eval": "document.querySelector('#sequel').scrollIntoView()", "wait": 2000, "shot": "sequel"}, {"eval": "document.querySelector('#doors').scrollIntoView()", "wait": 1500, "shot": "doors"} ] }
+]

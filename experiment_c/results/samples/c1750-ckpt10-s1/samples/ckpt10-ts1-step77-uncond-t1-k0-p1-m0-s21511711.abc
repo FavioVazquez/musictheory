@@ -1,0 +1,60 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s1
+X:1
+
+X:1
+ ^D2|
+ clef=soprano
+M:4/2 B2 B2|[V:2]G e2-|[V:2] C,12| A,,8|
+M:4/4
+K:Ab
+V:2 clef=mezzosoprano
+L:1/8
+[M:3/2|[V:4]C16| C8-|[V:3]z16|[V:4]z16| E8-|[V:3]D8|[V:5]z8|
+L:1/8
+M:2/1
+ A,2|[V:4]z16|
+L:1/8
+K:F
+K:E
+K:C
+K:E
+L:1/8
+V:2 clef=treble
+V:2 clef=tenor
+V:1 clef=bass
+L:1/8
+K:B
+V:3 clef=treble-8 z2|[V:4]C,b[V:1]c6 d3/2 clef=treble
+[V:1]A8 F4 F4|[V:3]G4 E4|[V:3]z4|[V:3]E,2,8|
+[V:1]B6 d2 d4-|[V:2]z4 C4 A,4|[V:4]z8 F,8|
+[V:1]c2 =A4 e2-|[V:2]d|[V:2]E2|[V:2]d3 c c B2|[V:2]D8 F,8|
+[V:1]d6 B3 G|[V:3]A,2 A, F,|
+[V:1]A4 B4 c8|[V:3]z4|[V:3]B, D2|[V:3]D,2 D,2|
+[V:1]c2 c4 d4 c4 A4- B,4|[V:4]_[M:3/4 clef=soprano
+[V:1]G4 F4 ^F4 c4 d4-|[V:2]B8|[V:11]z8 G,2 F,4|[V:6]z16|
+[V:1]d8 d4 z8|[V:2]z16|[V:3]z4 G2|[V:3]C3 B, D E F E F F F ^F2 z4|[V:6]C,8 C,4 D,4|
+[V:1]d4 c4 c2 G F A B A A3 F F F2|[V:3]z16|[V:4]z16|
+[V:1]A2 G2 A|[V:2]F2 G|[V:3]z8|
+[V:1]B4 A4 G2|[V:3]D2 D2 D2 ^E2 G2|[V:2]F G A2 A2 E3/2 E G G D C E C2 D2 E F G F2|[V:2]B,4 z2 A2 z4|
+[V:1]A4 c4 =B8|[V:2] G8-|[V:3]F4 B4 G2|[V:2]G4 F3[V:1]f ^f3 c'|[V:2]E2 F F E G A2|[V:2]F4 B,2 C4 F,3 F, D,|
+[V:1]B B =B E|[V:7]B,, F, F, E,2|
+[V:1]d4 A4|[V:2]z16 z2 f2 c2|[V:2]z2 B A F F G z4|[V:2]z F F F D|[V:4]B, B, ^C8|
+[V:1]f26 E E D D C4|
+[V:1]b2 b3 b a3 a/2 d'/2 a/2 c'/2[V:1]a/2 b2 =g b2 d'4 e[V:1]f|[V:2]z8|[V:9]C, E, C, E, G,,2|
+[V:1]e =e z4|[V:3]z4 G2 G3|[V:5]F, G,, A,,|
+V:5 clef=bass
+[V:1]z4|[V:2]=|[V:2]z6|[V:2]f3 c c4|[V:3]G2 G2 G2|[V:3]z4 D3 D F, A,|
+[V:1]a2 f2|[V:6]F4 z4|[V:2]z2 E c4|X:1
+[V:1]f4 g2 g4 z f f c'2|[V:2]b4|[V:2]F ^A,4 E,4|
+ d'^C G, G,|
+[V:1]g2 f2 c'2' b b2 (3a d' g4|[V:2]c2 c4|[V:3]z12|[V:4]z12]z32|[V:6]G,16|
+[V:1]f b2-|[V:2]e2 c G|[V:3]G,,4 G,,4|
+ d2-|[V:2]z8|[V:4]C8|[V:2]A, G, D4 F2|[V:3]B,,6|[V:5]D3 D G,4-|
+[V:1]z12|[V:3]d6 A|[V:5]c3 ^e,4|
+V:4 clef=bass
+[V:1]=A2|[V:2]z16|[V:8]G,4|[V:5]z16|
+|[V:16]z24]E,4 z16e4 f2|[V:2]B4 e4|[V:3]z2|[V:4]^e4 e4 _d4 z2 e2|[V:2]z8|[V:3]z8|[V:4]z8|[V:5]z8|[V:6]z8|[V:7]z8 F,,4 C,4|
+[V:1]z4|[V:2]d|[V:5]z8 C,4 D,4|
+[V:1]A2 A2 d3 B A G2|[V:2]F,2 =D,6 B,,2|
+[V:1]^B4 c4|[V:3]C3 F B4 z2|[V:7]E,6 E, B, C8|[V:3]C,4 C,4 _G z|
+[V:1]e2 d2 f4|[V:3]z4 z2 B/2|[V:2]z G G G3 G A z2|[V:6]z4 C2 E4 G3 G G F-|[V:2]C,2b z/2 G/2 A/2 A/2|[V:3]A,/2 E,/2 E,/2 F,,|

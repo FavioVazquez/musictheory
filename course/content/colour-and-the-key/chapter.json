@@ -1,0 +1,3217 @@
+{
+ "id": "colour-and-the-key",
+ "number": 10,
+ "page": {
+  "outcomes": ["hear chords slide together as one block", "hear the same chords change colour with the instrument", "notice when music gives the ear no home note"],
+  "title": "Colour and <em>the edge of the key</em>",
+  "span": [
+   1888,
+   1913
+  ],
+  "kicker": "1888–1913",
+  "description": "Listen to Europe from 1888 to 1913: Satie's Gymnopédie rocking on two chords, Debussy's Voiles on a six-note scale and the black keys, chords that slide, La mer's waves of sound, and Schoenberg's music with no home key, with modern recordings, our renders and demos.",
+  "promise": "Hear chords that rock instead of going home, a scale with no home note and the five black keys, chords that slide as one block, sound colour as the subject, and music that leaves the key altogether.",
+  "hero": {
+   "img": "ce-satie-rusinol",
+   "alt": "A man in a top hat and overcoat seated sideways at a harmonium, a pipe in his mouth, drawn in black on brown paper",
+   "caption": "Erik Satie playing the harmonium, drawn by Santiago Rusiñol in 1891 (Wikimedia Commons, public domain).[[commons-satie-rusinol]] Look at the top hat, the overcoat and the pipe: Satie seated sideways at the harmonium, three years after the Gymnopédies."
+  },
+  "stats": [
+   [
+    4,
+    "modern recordings, 1976–2015"
+   ],
+   [
+    2,
+    "renders of first editions"
+   ],
+   [
+    6,
+    "ideas to hear"
+   ],
+   [
+    4,
+    "instruments to play"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1888,
+    "label": "Gymnopédies",
+    "pos": 2
+   },
+   {
+    "year": 1889,
+    "label": "The Exposition",
+    "pos": 4
+   },
+   {
+    "year": 1892,
+    "label": "The Nutcracker",
+    "pos": 16
+   },
+   {
+    "year": 1894,
+    "label": "Faune",
+    "pos": 24
+   },
+   {
+    "year": 1895,
+    "label": "Faune published",
+    "pos": 28
+   },
+   {
+    "year": 1897,
+    "label": "The Sorcerer's Apprentice",
+    "pos": 36
+   },
+   {
+    "year": 1899,
+    "label": "Pavane, Verklärte Nacht",
+    "pos": 44
+   },
+   {
+    "year": 1902,
+    "label": "Pelléas",
+    "pos": 56
+   },
+   {
+    "year": 1905,
+    "label": "La mer",
+    "pos": 68
+   },
+   {
+    "year": 1907,
+    "label": "Scriabin's Fifth",
+    "pos": 76
+   },
+   {
+    "year": 1908,
+    "label": "Children's Corner",
+    "pos": 80
+   },
+   {
+    "year": 1909,
+    "label": "Op. 11",
+    "pos": 84
+   },
+   {
+    "year": 1910,
+    "label": "Voiles published, after the cutoff",
+    "pos": 88
+   },
+   {
+    "year": 1912,
+    "label": "Pierrot lunaire, after the cutoff",
+    "pos": 96
+   },
+   {
+    "year": 1913,
+    "label": "The Rite, after the cutoff",
+    "pos": 98
+   }
+  ],
+  "story_heading": "Six scenes, twenty-five years",
+  "listen_heading": "Six records: four recordings, two renders",
+  "ideas_heading": "A floating scale, sliding chords and no home key",
+  "ideas_intro": "Three short pieces written for the course, each played twice with exactly one thing changed: listen for what is different. Three more sit in the scenes above.",
+  "band_heading": "Play a colour orchestra",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Finding your way through Voiles, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Erik Satie, Claude Debussy and Arnold Schoenberg",
+ "roundel": {
+  "img": "ce-debussy-nadar",
+  "alt": "Claude Debussy, half-length, in a dark suit and bow tie, looking to his left",
+  "caption": "Claude Debussy, photographed by the Nadar studio, about 1908"
+ },
+ "play_label": "Play Satie's Gymnopédie",
+ "tracks": [
+  {
+   "id": "gymnopedie",
+   "score_kind": "piano",
+   "source": "rec-gymnopedie-macleod",
+   "title": "Gymnopédie No. 1",
+   "performer": "Kevin MacLeod, piano",
+   "year": "2011",
+   "composer": "Erik Satie",
+   "composed": "1888",
+   "start": 0.0,
+   "end": null,
+   "loudness_exception": "peak-limited by its own piano attacks (loudest about 1:03 and 2:32); plain gain only (director ruling F, 2026-11-26)",
+   "lede": "Satie composed his three Gymnopédies between February and 2 April 1888; the first was printed in a Paris magazine that August and published on its own in 1895.[[henle-gymnopedies]] Over two chords that rock back and forth, a slow tune is played; then the whole page is played again, with a different ending. Kevin MacLeod recorded it in 2011 and published it under a Creative Commons licence.[[commons-gymnopedie-macleod]]",
+   "rec": "Kevin MacLeod, piano: his own arrangement and performance, 2011 (ISRC USUAN1100787), published by him under Creative Commons Attribution 3.0 (CC BY 3.0), via Wikimedia Commons. Played at an almost even speed throughout; the source does not say whether on an acoustic or a sampled piano. Complete; plain gain only.",
+   "score": {
+    "svg": "work/colour-and-the-key/gymnopedie/index/score.svg",
+    "sync": "work/colour-and-the-key/gymnopedie/sync.json",
+    "source": "score-gymnopedie-mutopia",
+    "label": "Mutopia edition no. 37 (public domain), typeset by the Mutopia Project (Evin Robertson, from a Dover reprint), engraved by the studio with the repeat written out, so the score follows both passes."
+   },
+   "sections": [
+    {
+     "k": "i",
+     "label": "Two chords, rocking",
+     "t0": 0.0,
+     "t1": 10.18,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "The tune",
+     "t0": 10.18,
+     "t1": 72.52
+    },
+    {
+     "k": "x",
+     "label": "First ending",
+     "t0": 72.52,
+     "t1": 91.21,
+     "short": "ending 1"
+    },
+    {
+     "k": "i",
+     "label": "The two chords again",
+     "t0": 91.21,
+     "t1": 101.35,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "The tune again",
+     "t0": 101.35,
+     "t1": 163.7
+    },
+    {
+     "k": "x",
+     "label": "Second ending, and the last chord",
+     "t0": 163.7,
+     "t1": 187.09,
+     "short": "ending 2"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Before the tune arrives, the piano sways between two chords. Does the music seem to want to get somewhere, or is it content to rock?"
+    },
+    {
+     "t": 0.06,
+     "title": "A low note, then a chord",
+     "text": "At 0:00.1 a low note, then a soft chord above it; a few seconds later a different low note and a different chord.",
+     "ask": "How many different chords do you hear?"
+    },
+    {
+     "t": 2.38,
+     "title": "The second chord",
+     "text": "From 0:02.4 the second chord; then the first again, and the second again: four bars of rocking."
+    },
+    {
+     "t": 10.18,
+     "title": "The tune",
+     "text": "At 0:10.2 the tune comes in, slow and high, over the same two chords.",
+     "ask": "Does the rocking change under the tune?"
+    },
+    {
+     "t": 28.87,
+     "title": "The tune starts again",
+     "text": "At 0:28.9 the tune starts again from its first notes, then goes a different way."
+    },
+    {
+     "t": 72.52,
+     "title": "First ending",
+     "text": "At 1:12.5 the first ending: the tune settles on long notes."
+    },
+    {
+     "t": 91.21,
+     "title": "The whole page again",
+     "text": "At 1:31.2 the two chords again, as at the start: Satie has the page played twice."
+    },
+    {
+     "t": 101.35,
+     "title": "The tune, second time",
+     "text": "At 1:41.3 the tune again."
+    },
+    {
+     "t": 163.7,
+     "title": "A different ending",
+     "text": "At 2:43.7 the second ending, which takes a different turn from the first; the last chord sounds at 3:00.1.",
+     "ask": "Does it end the way the first pass did?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the tune comes in, each time.",
+    "targets": [
+     10180,
+     101350
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap when the tune enters"
+   }
+  },
+  {
+   "id": "voiles",
+   "source": "rec-voiles-tanasescu",
+   "title": "Voiles (Préludes, Book I, No. 2)",
+   "performer": "Andrei Tănăsescu, piano",
+   "year": "1976",
+   "composer": "Claude Debussy",
+   "composed": "1909–10 (Book I)",
+   "start": 0.0,
+   "end": 145.0,
+   "loudness_exception": "peak-limited by its own climax (about 1:45); plain gain only (director ruling F, 2026-11-26)",
+   "lede": "\"Voiles\" belongs to a book of twelve preludes that Debussy wrote between December 1909 and February 1910, right at this site's cutoff of 31 December 1909; Durand published it after the cutoff, in 1910.[[bnf-delphes,imslp-preludes1]] Debussy gave the first preludes in Paris on 25 May 1910.[[bnf-delphes,djupdal-concerts]] Romanian Radio recorded this performance in its studio in 1976 and published it under a Creative Commons licence.[[eu-voiles]]",
+   "rec": "Andrei Tănăsescu, piano. Romanian Radio (Societatea Română de Radiodifuziune), studio, archive tape C 49473, 1976 (archive date 11 August 1976). Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Excerpt: the first 2:25 of the prelude; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Six-note scale: falling pairs over a low held note",
+     "t0": 0.0,
+     "t1": 88.0
+    },
+    {
+     "k": "A",
+     "label": "Six-note scale, growing loud",
+     "t0": 88.0,
+     "t1": 96.7,
+     "short": "louder"
+    },
+    {
+     "k": "B",
+     "label": "Black keys only",
+     "t0": 96.7,
+     "t1": 129.13
+    },
+    {
+     "k": "A",
+     "label": "The six-note scale again",
+     "t0": 129.13,
+     "t1": 145.0
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Does the music lean toward one home note, or float? And listen for the moment its colour changes."
+    },
+    {
+     "t": 1.06,
+     "title": "Falling pairs",
+     "text": "At 0:01.1 two notes at a time, high and soft, falling together."
+    },
+    {
+     "t": 10.0,
+     "title": "A low note that stays",
+     "text": "From about 0:10.0 a low B♭ sounds, and keeps coming back under everything above it.",
+     "ask": "What does the lowest note do?"
+    },
+    {
+     "t": 88.0,
+     "title": "Louder",
+     "text": "From 1:28.0 the music grows to its loudest so far, still on the same six notes."
+    },
+    {
+     "t": 96.7,
+     "title": "Black keys",
+     "text": "At 1:36.7 the colour changes: from here the notes are the five black keys of the piano, and a run sweeps up and down.",
+     "ask": "How many different notes now?"
+    },
+    {
+     "t": 106.0,
+     "title": "The loudest moment",
+     "text": "Around 1:46.0 the loudest moment of the prelude; at 1:47.5 it drops back to soft."
+    },
+    {
+     "t": 129.13,
+     "title": "The six notes again",
+     "text": "At 2:09.1 the first scale comes back, soft and quick."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the colour changes to the black keys, and again when the first scale comes back.",
+    "targets": [
+     96700,
+     129130
+    ],
+    "tolerance_ms": 800,
+    "label": "Tap each change of scale"
+   }
+  },
+  {
+   "id": "pavane",
+   "source": "rec-pavane-dussaut",
+   "keep_tags": true,
+   "title": "Pavane pour une infante défunte",
+   "performer": "Thérèse Dussaut, piano",
+   "year": "1976",
+   "composer": "Maurice Ravel",
+   "composed": "1899",
+   "start": 0.0,
+   "end": null,
+   "loudness_exception": "peak-limited by its own ff chords (3:10-5:01); plain gain only (director ruling F, 2026-11-26)",
+   "lede": "Ravel's slow piano piece was published in Paris by Demets in 1899.[[imslp-pavane,sibley-pavane]] Its tune is heard three times; between, whole chords move together.",
+   "rec": "(O) Thérèse Dussaut, piano; recorded by Glenn White, Seattle, 1976; Pandora Music. EFF Open Audio License, from the label's archived licence page (Wikimedia Commons records it as interchangeable with Creative Commons BY-SA 2.0), via Wikimedia Commons. The whole piece; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The tune, over a plucked bass",
+     "t0": 0.0,
+     "t1": 53.6,
+     "short": "tune"
+    },
+    {
+     "k": "B",
+     "label": "Far off: chords move with the tune",
+     "t0": 53.6,
+     "t1": 113.8,
+     "short": "far off"
+    },
+    {
+     "k": "A",
+     "label": "The tune comes home",
+     "t0": 113.8,
+     "t1": 167.4,
+     "short": "home"
+    },
+    {
+     "k": "C",
+     "label": "Very soft and smooth, darker",
+     "t0": 167.4,
+     "t1": 241.6,
+     "short": "darker"
+    },
+    {
+     "k": "A",
+     "label": "The tune a last time, over flowing notes",
+     "t0": 241.6,
+     "t1": 308.3,
+     "short": "last"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many times does the opening tune come back?"
+    },
+    {
+     "t": 53.6,
+     "title": "Far off",
+     "text": "At 0:53.6 the music moves away from the tune, very soft: the score says \"Très lointain\", very far off.[[sibley-pavane]]"
+    },
+    {
+     "t": 105.3,
+     "title": "Chords that slide",
+     "text": "At 1:45.3 a string of loud, stressed chords moves together as one block, a step at a time.[[sibley-pavane]]",
+     "ask": "Do the chords' notes go separate ways, or slide together?"
+    },
+    {
+     "t": 113.8,
+     "title": "Home",
+     "text": "At 1:53.8 the tune comes back, in its first key."
+    },
+    {
+     "t": 241.6,
+     "title": "A last time",
+     "text": "At 4:01.6 the tune comes back a last time, over a stream of quick notes."
+    }
+   ]
+  },
+  {
+   "id": "lamer",
+   "source": "rec-lamer-doni",
+   "title": "La mer: II. Jeux de vagues",
+   "performer": "National Radio Orchestra (Romania), Valentin Doni",
+   "year": "2015",
+   "composer": "Claude Debussy",
+   "composed": "1903–05",
+   "start": 554.0,
+   "end": 988.0,
+   "lede": "Debussy composed La mer, three movements for orchestra, between August 1903 and 5 March 1905; the Concerts Lamoureux gave the first performance in Paris on 15 October 1905.[[bnf-lamer]] The second movement is called \"Jeux de vagues\", play of the waves. Romanian Radio recorded this performance in 2015 and published it under a Creative Commons licence.[[eu-lamer]]",
+   "rec": "National Radio Orchestra (Orchestra Națională Radio), conductor Valentin Doni. Romanian Radio (Societatea Română de Radiodifuziune), live, Radio Hall, Bucharest, 4 December 2015, archive DVD-FM-1187; sound engineer Daniel Corjos, music director Gabriela Dina. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Excerpt: the second movement, complete; plain gain only.",
+   "sections": [
+    {
+     "k": "x",
+     "label": "Soft: sounds come and go",
+     "t0": 554.0,
+     "t1": 661.0,
+     "short": "soft"
+    },
+    {
+     "k": "x",
+     "label": "Louder swells",
+     "t0": 661.0,
+     "t1": 807.0,
+     "short": "swells"
+    },
+    {
+     "k": "x",
+     "label": "The brightest sound",
+     "t0": 807.0,
+     "t1": 821.0,
+     "short": "bright"
+    },
+    {
+     "k": "x",
+     "label": "Quieter, then the longest build",
+     "t0": 821.0,
+     "t1": 893.2,
+     "short": "build"
+    },
+    {
+     "k": "x",
+     "label": "The sound falls away, and fades",
+     "t0": 893.2,
+     "t1": 988.0,
+     "short": "fade"
+    }
+   ],
+   "cues": [
+    {
+     "t": 554.0,
+     "title": "Before you play",
+     "text": "Is there a tune you could hum all the way through, or is it the sound itself that changes: loud and soft, bright and dark?"
+    },
+    {
+     "t": 556.0,
+     "title": "It begins",
+     "text": "At 0:02.0 the movement begins, softly."
+    },
+    {
+     "t": 593.0,
+     "title": "A first swell",
+     "text": "From 0:39.0 a first swell; the sound grows brighter for a few seconds, then at 0:47.0 drops back to almost nothing."
+    },
+    {
+     "t": 661.0,
+     "title": "Louder swells",
+     "text": "From 1:47.0 the swells grow louder and longer."
+    },
+    {
+     "t": 743.0,
+     "title": "A loud wave",
+     "text": "At 3:09.0 a loud wave of sound, gone again within four seconds.",
+     "ask": "Did a tune arrive, or a wave of sound?"
+    },
+    {
+     "t": 807.0,
+     "title": "The brightest sound",
+     "text": "From 4:13.0 to about 4:24.0 the brightest stretch of the movement: the high instruments on top, loud."
+    },
+    {
+     "t": 869.0,
+     "title": "The longest build",
+     "text": "From 5:15.0 the longest build of all, to the loudest moment at 5:36.5."
+    },
+    {
+     "t": 893.2,
+     "title": "Falling away",
+     "text": "At 5:39.2 the sound falls away within two seconds."
+    },
+    {
+     "t": 967.0,
+     "title": "The fade",
+     "text": "From 6:53.0 the music fades; the last sounds die at about 7:12.6.",
+     "ask": "Where did the loudest moment come: early, in the middle, or near the end?"
+    }
+   ]
+  },
+  {
+   "id": "faune",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Flute", "short": "Fl."}],
+   "source": "score-faune-fromont",
+   "render": "work/colour-and-the-key/faune",
+   "title": "Prélude à l'après-midi d'un faune: the flute's opening (bars 1-4)",
+   "performer": "Our render, General MIDI flute",
+   "year": "render",
+   "composer": "Claude Debussy",
+   "composed": "1894",
+   "lede": "Debussy's prelude was first played on 22 December 1894 at the Société Nationale in Paris, conducted by Gustave Doret, and published by Fromont in 1895.[[bso-faune,imslp-faune]] It opens with a flute alone. No open recording of the orchestra was found, so this is our render of the flute's first four bars.",
+   "rec": "Our render of bars 1-4 from the first edition (Paris: E. Fromont, [1895], plate E. 1091 F.; BnF Gallica, via IMSLP, public domain), engraved by the studio, read bar by bar from the scan; General MIDI flute from the MuseScore_General SoundFont, at quarter = 60, the studio's choice for the print's \"Très modéré\".",
+   "score": {
+    "source": "score-faune-fromont",
+    "label": "Engraved by the studio from the first edition, Paris: E. Fromont, [1895] (BnF Gallica, via IMSLP, public domain): the solo flute, bars 1-4."
+   },
+   "sections": [
+    {
+     "k": "A",
+     "label": "The line winds down and back",
+     "t0": 0.0,
+     "t1": 9.0,
+     "short": "twice"
+    },
+    {
+     "k": "B",
+     "label": "It climbs higher, then settles",
+     "t0": 9.0,
+     "t1": 17.0,
+     "short": "higher"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "One flute, alone. Does its line climb, fall, or wind back on itself?"
+    },
+    {
+     "t": 0.0,
+     "title": "The flute",
+     "text": "The flute begins on a long note, slides down, mostly by the smallest steps, and winds back up.",
+     "ask": "Where does the line end up: higher, lower, or where it began?"
+    },
+    {
+     "t": 4.5,
+     "title": "Again",
+     "text": "At 0:04.5 the same figure again, note for note."
+    },
+    {
+     "t": 9.0,
+     "title": "Higher",
+     "text": "At 0:09.0 the line climbs higher than before, then settles down and stops at 0:16.0."
+    }
+   ]
+  },
+  {
+   "id": "op11",
+   "score_kind": "piano",
+   "source": "score-op11-ue1910",
+   "render": "work/colour-and-the-key/op11",
+   "title": "Three Piano Pieces, Op. 11: No. 1, opening (bars 1-11)",
+   "performer": "Our render, General MIDI piano",
+   "year": "render",
+   "composer": "Arnold Schoenberg",
+   "composed": "February 1909",
+   "lede": "Schoenberg wrote the first two of his Three Piano Pieces in February 1909 and the third that August; Etta Werndorff played them in Vienna on 14 January 1910, just after this site's cutoff, and Universal Edition published them in October 1910.[[henle-op11,imslp-op11]] This is our render of the first piece's opening from that edition.",
+   "rec": "Our render of bars 1-11 from the first edition (Vienna: Universal Edition, 1910, plate U.E. 2991; IMSLP, public domain), engraved by the studio, read bar by bar from the scan; General MIDI piano from the MuseScore_General SoundFont, at quarter = 66 for the print's \"Mäßige\" and 52 from bar 9, \"langsamer\" (the studio's choices).",
+   "score": {
+    "source": "score-op11-ue1910",
+    "label": "Engraved by the studio from the first edition, Vienna: Universal Edition, 1910 (via IMSLP, public domain): No. 1, bars 1-11."
+   },
+   "sections": [
+    {
+     "k": "A",
+     "label": "Three notes, then chords",
+     "t0": 0.0,
+     "t1": 8.182,
+     "short": "opening"
+    },
+    {
+     "k": "x",
+     "label": "The music goes on, with no home key",
+     "t0": 8.182,
+     "t1": 33.2,
+     "short": "on"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Try to hum a home note, a note the music seems to want to end on."
+    },
+    {
+     "t": 0.909,
+     "title": "Three notes",
+     "text": "A tune of three notes, falling, then soft chords under it.",
+     "ask": "Could you hum a home note?"
+    },
+    {
+     "t": 8.182,
+     "title": "On it goes",
+     "text": "From 0:08.2 short phrases, each answered by soft chords; none of them comes to rest."
+    },
+    {
+     "t": 21.818,
+     "title": "Slower",
+     "text": "At 0:21.8 the music slows down (the score says \"langsamer\", slower) and ends the excerpt at 0:32.2."
+    }
+   ]
+  }
+ ],
+ "demos": [
+  {
+   "id": "rocking",
+   "title": "Chords that go home, or chords that rock",
+   "block": "idea-rocking",
+   "changes": "the chords under the tune: the same tune and rhythm over chords that lead home, or over Satie's two chords rocking back and forth",
+   "pair": [
+    {
+     "name": "cadence",
+     "label": "Chords that lead home",
+     "tempo": 66,
+     "beats": 15,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       1,
+       1,
+       78,
+       80
+      ],
+      [
+       2,
+       1,
+       81,
+       80
+      ],
+      [
+       3,
+       1,
+       79,
+       80
+      ],
+      [
+       4,
+       1,
+       78,
+       80
+      ],
+      [
+       5,
+       1,
+       73,
+       80
+      ],
+      [
+       6,
+       1,
+       71,
+       80
+      ],
+      [
+       7,
+       1,
+       73,
+       80
+      ],
+      [
+       8,
+       1,
+       74,
+       80
+      ],
+      [
+       9,
+       3,
+       69,
+       80
+      ],
+      [
+       12,
+       3,
+       66,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       43,
+       58
+      ],
+      [
+       1,
+       2,
+       59,
+       58
+      ],
+      [
+       1,
+       2,
+       62,
+       58
+      ],
+      [
+       1,
+       2,
+       67,
+       58
+      ],
+      [
+       3,
+       1,
+       38,
+       58
+      ],
+      [
+       4,
+       2,
+       57,
+       58
+      ],
+      [
+       4,
+       2,
+       62,
+       58
+      ],
+      [
+       4,
+       2,
+       66,
+       58
+      ],
+      [
+       6,
+       1,
+       45,
+       58
+      ],
+      [
+       7,
+       2,
+       55,
+       58
+      ],
+      [
+       7,
+       2,
+       61,
+       58
+      ],
+      [
+       7,
+       2,
+       64,
+       58
+      ],
+      [
+       9,
+       1,
+       38,
+       58
+      ],
+      [
+       10,
+       2,
+       57,
+       58
+      ],
+      [
+       10,
+       2,
+       62,
+       58
+      ],
+      [
+       10,
+       2,
+       66,
+       58
+      ],
+      [
+       12,
+       1,
+       38,
+       58
+      ],
+      [
+       13,
+       2,
+       57,
+       58
+      ],
+      [
+       13,
+       2,
+       62,
+       58
+      ],
+      [
+       13,
+       2,
+       66,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "rocking",
+     "label": "Satie's two chords, rocking",
+     "tempo": 66,
+     "beats": 15,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       1,
+       1,
+       78,
+       80
+      ],
+      [
+       2,
+       1,
+       81,
+       80
+      ],
+      [
+       3,
+       1,
+       79,
+       80
+      ],
+      [
+       4,
+       1,
+       78,
+       80
+      ],
+      [
+       5,
+       1,
+       73,
+       80
+      ],
+      [
+       6,
+       1,
+       71,
+       80
+      ],
+      [
+       7,
+       1,
+       73,
+       80
+      ],
+      [
+       8,
+       1,
+       74,
+       80
+      ],
+      [
+       9,
+       3,
+       69,
+       80
+      ],
+      [
+       12,
+       3,
+       66,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       43,
+       58
+      ],
+      [
+       1,
+       2,
+       59,
+       58
+      ],
+      [
+       1,
+       2,
+       62,
+       58
+      ],
+      [
+       1,
+       2,
+       66,
+       58
+      ],
+      [
+       3,
+       1,
+       38,
+       58
+      ],
+      [
+       4,
+       2,
+       57,
+       58
+      ],
+      [
+       4,
+       2,
+       61,
+       58
+      ],
+      [
+       4,
+       2,
+       66,
+       58
+      ],
+      [
+       6,
+       1,
+       43,
+       58
+      ],
+      [
+       7,
+       2,
+       59,
+       58
+      ],
+      [
+       7,
+       2,
+       62,
+       58
+      ],
+      [
+       7,
+       2,
+       66,
+       58
+      ],
+      [
+       9,
+       1,
+       38,
+       58
+      ],
+      [
+       10,
+       2,
+       57,
+       58
+      ],
+      [
+       10,
+       2,
+       61,
+       58
+      ],
+      [
+       10,
+       2,
+       66,
+       58
+      ],
+      [
+       12,
+       1,
+       43,
+       58
+      ],
+      [
+       13,
+       2,
+       59,
+       58
+      ],
+      [
+       13,
+       2,
+       62,
+       58
+      ],
+      [
+       13,
+       2,
+       66,
+       58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whole-tone",
+   "title": "The major scale, or the whole-tone scale",
+   "block": "idea-whole-tone",
+   "changes": "the scale: the same rhythm and shape, up five steps and back to C, on the major scale or on the whole-tone scale",
+   "pair": [
+    {
+     "name": "major-scale",
+     "label": "Major scale: has half steps",
+     "tempo": 96,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       60,
+       80
+      ],
+      [
+       1,
+       1,
+       62,
+       80
+      ],
+      [
+       2,
+       1,
+       64,
+       80
+      ],
+      [
+       3,
+       1,
+       65,
+       80
+      ],
+      [
+       4,
+       1,
+       67,
+       80
+      ],
+      [
+       5,
+       1,
+       69,
+       80
+      ],
+      [
+       6,
+       1,
+       67,
+       80
+      ],
+      [
+       7,
+       1,
+       65,
+       80
+      ],
+      [
+       8,
+       1,
+       64,
+       80
+      ],
+      [
+       9,
+       1,
+       62,
+       80
+      ],
+      [
+       10,
+       2,
+       60,
+       80
+      ]
+     ]
+    },
+    {
+     "name": "whole-tone",
+     "label": "Whole-tone scale: every step the same size",
+     "tempo": 96,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       60,
+       80
+      ],
+      [
+       1,
+       1,
+       62,
+       80
+      ],
+      [
+       2,
+       1,
+       64,
+       80
+      ],
+      [
+       3,
+       1,
+       66,
+       80
+      ],
+      [
+       4,
+       1,
+       68,
+       80
+      ],
+      [
+       5,
+       1,
+       70,
+       80
+      ],
+      [
+       6,
+       1,
+       68,
+       80
+      ],
+      [
+       7,
+       1,
+       66,
+       80
+      ],
+      [
+       8,
+       1,
+       64,
+       80
+      ],
+      [
+       9,
+       1,
+       62,
+       80
+      ],
+      [
+       10,
+       2,
+       60,
+       80
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "black-keys",
+   "title": "The major scale, or the black keys only",
+   "block": "idea-black-keys",
+   "changes": "the scale: the same rhythm and shape from F♯, on the major scale (the tune crosses one half step, A♯ to B) or on the five black keys only",
+   "pair": [
+    {
+     "name": "seven-note",
+     "label": "Major scale: crosses a half step",
+     "tempo": 96,
+     "beats": 10,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       66,
+       80
+      ],
+      [
+       1,
+       1,
+       68,
+       80
+      ],
+      [
+       2,
+       1,
+       70,
+       80
+      ],
+      [
+       3,
+       1,
+       71,
+       80
+      ],
+      [
+       4,
+       1,
+       73,
+       80
+      ],
+      [
+       5,
+       1,
+       71,
+       80
+      ],
+      [
+       6,
+       1,
+       70,
+       80
+      ],
+      [
+       7,
+       1,
+       68,
+       80
+      ],
+      [
+       8,
+       2,
+       66,
+       80
+      ]
+     ]
+    },
+    {
+     "name": "black-keys",
+     "label": "Black keys only: no half steps",
+     "tempo": 96,
+     "beats": 10,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       66,
+       80
+      ],
+      [
+       1,
+       1,
+       68,
+       80
+      ],
+      [
+       2,
+       1,
+       70,
+       80
+      ],
+      [
+       3,
+       1,
+       73,
+       80
+      ],
+      [
+       4,
+       1,
+       75,
+       80
+      ],
+      [
+       5,
+       1,
+       73,
+       80
+      ],
+      [
+       6,
+       1,
+       70,
+       80
+      ],
+      [
+       7,
+       1,
+       68,
+       80
+      ],
+      [
+       8,
+       2,
+       66,
+       80
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "slide",
+   "title": "Chords that lead, or chords that slide",
+   "block": "idea-slide",
+   "changes": "how the chords move under the same top line: each chord leading to the next, or one chord shape sliding up and down with the tune",
+   "pair": [
+    {
+     "name": "functional",
+     "label": "Each chord leads to the next",
+     "tempo": 80,
+     "beats": 9,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       84
+      ],
+      [
+       1,
+       1,
+       69,
+       84
+      ],
+      [
+       2,
+       1,
+       72,
+       84
+      ],
+      [
+       3,
+       1,
+       69,
+       84
+      ],
+      [
+       4,
+       1,
+       67,
+       84
+      ],
+      [
+       5,
+       1,
+       64,
+       84
+      ],
+      [
+       6,
+       1,
+       62,
+       84
+      ],
+      [
+       7,
+       2,
+       60,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       48,
+       58
+      ],
+      [
+       0,
+       1,
+       60,
+       58
+      ],
+      [
+       0,
+       1,
+       64,
+       58
+      ],
+      [
+       1,
+       1,
+       41,
+       58
+      ],
+      [
+       1,
+       1,
+       60,
+       58
+      ],
+      [
+       1,
+       1,
+       65,
+       58
+      ],
+      [
+       2,
+       1,
+       48,
+       58
+      ],
+      [
+       2,
+       1,
+       64,
+       58
+      ],
+      [
+       2,
+       1,
+       67,
+       58
+      ],
+      [
+       3,
+       1,
+       50,
+       58
+      ],
+      [
+       3,
+       1,
+       62,
+       58
+      ],
+      [
+       3,
+       1,
+       65,
+       58
+      ],
+      [
+       4,
+       1,
+       43,
+       58
+      ],
+      [
+       4,
+       1,
+       59,
+       58
+      ],
+      [
+       4,
+       1,
+       62,
+       58
+      ],
+      [
+       5,
+       1,
+       48,
+       58
+      ],
+      [
+       5,
+       1,
+       55,
+       58
+      ],
+      [
+       5,
+       1,
+       60,
+       58
+      ],
+      [
+       6,
+       1,
+       43,
+       58
+      ],
+      [
+       6,
+       1,
+       55,
+       58
+      ],
+      [
+       6,
+       1,
+       59,
+       58
+      ],
+      [
+       7,
+       2,
+       36,
+       58
+      ],
+      [
+       7,
+       2,
+       52,
+       58
+      ],
+      [
+       7,
+       2,
+       55,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "parallel",
+     "label": "The same chord shape slides",
+     "tempo": 80,
+     "beats": 9,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       84
+      ],
+      [
+       1,
+       1,
+       69,
+       84
+      ],
+      [
+       2,
+       1,
+       72,
+       84
+      ],
+      [
+       3,
+       1,
+       69,
+       84
+      ],
+      [
+       4,
+       1,
+       67,
+       84
+      ],
+      [
+       5,
+       1,
+       64,
+       84
+      ],
+      [
+       6,
+       1,
+       62,
+       84
+      ],
+      [
+       7,
+       2,
+       60,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       48,
+       58
+      ],
+      [
+       0,
+       1,
+       60,
+       58
+      ],
+      [
+       0,
+       1,
+       64,
+       58
+      ],
+      [
+       1,
+       1,
+       50,
+       58
+      ],
+      [
+       1,
+       1,
+       62,
+       58
+      ],
+      [
+       1,
+       1,
+       66,
+       58
+      ],
+      [
+       2,
+       1,
+       53,
+       58
+      ],
+      [
+       2,
+       1,
+       65,
+       58
+      ],
+      [
+       2,
+       1,
+       69,
+       58
+      ],
+      [
+       3,
+       1,
+       50,
+       58
+      ],
+      [
+       3,
+       1,
+       62,
+       58
+      ],
+      [
+       3,
+       1,
+       66,
+       58
+      ],
+      [
+       4,
+       1,
+       48,
+       58
+      ],
+      [
+       4,
+       1,
+       60,
+       58
+      ],
+      [
+       4,
+       1,
+       64,
+       58
+      ],
+      [
+       5,
+       1,
+       45,
+       58
+      ],
+      [
+       5,
+       1,
+       57,
+       58
+      ],
+      [
+       5,
+       1,
+       61,
+       58
+      ],
+      [
+       6,
+       1,
+       43,
+       58
+      ],
+      [
+       6,
+       1,
+       55,
+       58
+      ],
+      [
+       6,
+       1,
+       59,
+       58
+      ],
+      [
+       7,
+       2,
+       41,
+       58
+      ],
+      [
+       7,
+       2,
+       53,
+       58
+      ],
+      [
+       7,
+       2,
+       57,
+       58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "title": "The same chords, two colours",
+   "block": "idea-colours",
+   "changes": "the instrument: the same four chords and top line, played by strings or by a celesta",
+   "pair": [
+    {
+     "name": "strings",
+     "label": "Strings",
+     "tempo": 60,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 48,
+     "melody": [
+      [
+       0,
+       2,
+       67,
+       80
+      ],
+      [
+       2,
+       2,
+       69,
+       80
+      ],
+      [
+       4,
+       2,
+       72,
+       80
+      ],
+      [
+       6,
+       2,
+       69,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       58
+      ],
+      [
+       0,
+       2,
+       60,
+       58
+      ],
+      [
+       0,
+       2,
+       64,
+       58
+      ],
+      [
+       2,
+       2,
+       50,
+       58
+      ],
+      [
+       2,
+       2,
+       62,
+       58
+      ],
+      [
+       2,
+       2,
+       66,
+       58
+      ],
+      [
+       4,
+       2,
+       53,
+       58
+      ],
+      [
+       4,
+       2,
+       65,
+       58
+      ],
+      [
+       4,
+       2,
+       69,
+       58
+      ],
+      [
+       6,
+       2,
+       50,
+       58
+      ],
+      [
+       6,
+       2,
+       62,
+       58
+      ],
+      [
+       6,
+       2,
+       66,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "celesta",
+     "label": "Celesta",
+     "tempo": 60,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 8,
+     "envelope": "struck",
+     "melody": [
+      [
+       0,
+       2,
+       67,
+       80
+      ],
+      [
+       2,
+       2,
+       69,
+       80
+      ],
+      [
+       4,
+       2,
+       72,
+       80
+      ],
+      [
+       6,
+       2,
+       69,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       58
+      ],
+      [
+       0,
+       2,
+       60,
+       58
+      ],
+      [
+       0,
+       2,
+       64,
+       58
+      ],
+      [
+       2,
+       2,
+       50,
+       58
+      ],
+      [
+       2,
+       2,
+       62,
+       58
+      ],
+      [
+       2,
+       2,
+       66,
+       58
+      ],
+      [
+       4,
+       2,
+       53,
+       58
+      ],
+      [
+       4,
+       2,
+       65,
+       58
+      ],
+      [
+       4,
+       2,
+       69,
+       58
+      ],
+      [
+       6,
+       2,
+       50,
+       58
+      ],
+      [
+       6,
+       2,
+       62,
+       58
+      ],
+      [
+       6,
+       2,
+       66,
+       58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no-key",
+   "title": "A tune in a key, or a tune with no key",
+   "block": "idea-no-key",
+   "changes": "the pitches: the same rhythm and the same ups and downs, in C minor or with no key",
+   "pair": [
+    {
+     "name": "tonal",
+     "label": "In C minor: heads home",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       80
+      ],
+      [
+       1,
+       1,
+       63,
+       80
+      ],
+      [
+       2,
+       1.5,
+       62,
+       80
+      ],
+      [
+       3.5,
+       0.5,
+       65,
+       80
+      ],
+      [
+       4,
+       1,
+       63,
+       80
+      ],
+      [
+       5,
+       1,
+       62,
+       80
+      ],
+      [
+       6,
+       0.5,
+       59,
+       80
+      ],
+      [
+       6.5,
+       1.5,
+       60,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       58
+      ],
+      [
+       0,
+       2,
+       51,
+       58
+      ],
+      [
+       0,
+       2,
+       55,
+       58
+      ],
+      [
+       2,
+       2,
+       43,
+       58
+      ],
+      [
+       2,
+       2,
+       50,
+       58
+      ],
+      [
+       2,
+       2,
+       59,
+       58
+      ],
+      [
+       4,
+       2,
+       48,
+       58
+      ],
+      [
+       4,
+       2,
+       51,
+       58
+      ],
+      [
+       4,
+       2,
+       55,
+       58
+      ],
+      [
+       6,
+       0.5,
+       43,
+       58
+      ],
+      [
+       6,
+       0.5,
+       53,
+       58
+      ],
+      [
+       6,
+       0.5,
+       59,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       36,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       48,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       55,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "atonal",
+     "label": "No key: no note is home",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       71,
+       80
+      ],
+      [
+       1,
+       1,
+       68,
+       80
+      ],
+      [
+       2,
+       1.5,
+       67,
+       80
+      ],
+      [
+       3.5,
+       0.5,
+       70,
+       80
+      ],
+      [
+       4,
+       1,
+       69,
+       80
+      ],
+      [
+       5,
+       1,
+       65,
+       80
+      ],
+      [
+       6,
+       0.5,
+       61,
+       80
+      ],
+      [
+       6.5,
+       1.5,
+       62,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       42,
+       58
+      ],
+      [
+       0,
+       2,
+       53,
+       58
+      ],
+      [
+       0,
+       2,
+       59,
+       58
+      ],
+      [
+       2,
+       2,
+       46,
+       58
+      ],
+      [
+       2,
+       2,
+       57,
+       58
+      ],
+      [
+       2,
+       2,
+       61,
+       58
+      ],
+      [
+       4,
+       2,
+       44,
+       58
+      ],
+      [
+       4,
+       2,
+       50,
+       58
+      ],
+      [
+       4,
+       2,
+       59,
+       58
+      ],
+      [
+       6,
+       0.5,
+       42,
+       58
+      ],
+      [
+       6,
+       0.5,
+       53,
+       58
+      ],
+      [
+       6,
+       0.5,
+       59,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       46,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       57,
+       58
+      ],
+      [
+       6.5,
+       1.5,
+       61,
+       58
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "title": "A colour orchestra of about 1905, and the piano",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Colour",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (the modern flute)",
+    "range_cite": "vsl-flute",
+    "role": "Plays a tune on the six notes of the whole-tone scale in bars 1-4, then a black-key answer in bars 5-8.",
+    "more": "Debussy gave the flute the first notes of his <em>Prélude à l'après-midi d'un faune</em> (scene 5), and in 1913 wrote <em>Syrinx</em> for flute alone, after this site's cutoff of 31 December 1909.[[imslp-syrinx]] The excerpt is from <em>Syrinx</em>: the flute in its low register.[[eu-syrinx]]",
+    "img": "card-flute",
+    "img_alt": "A modern concert flute",
+    "real": {
+     "source": "rec-syrinx-corvin",
+     "start": 63.0,
+     "end": 80.0,
+     "label": "Matei Corvin, Romanian Radio, 1977: Debussy, Syrinx (1913), the low register"
+    }
+   },
+   {
+    "id": "harp",
+    "name": "Harp",
+    "family": "plucked",
+    "gm_program": 46,
+    "group": "Colour",
+    "range": [
+     23,
+     102
+    ],
+    "range_text": "About C♭1 to G♭7",
+    "range_cite": "wiki-pedal-harp",
+    "role": "Sweeps up the whole-tone scale in bars 1-4, then up the black keys in bars 5-8.",
+    "more": "Plucked strings; pedals retune them, so a harp can be set to a scale before the music starts.[[wiki-pedal-harp]] The excerpt is Debussy's first Arabesque for piano, played on the harp.[[eu-arabesque]]",
+    "real": {
+     "source": "rec-arabesque-roncea",
+     "start": 0.0,
+     "end": 18.0,
+     "label": "Ion Ivan Roncea, Romanian Radio, live, 2013: Debussy, Arabesque No. 1, played on the harp"
+    }
+   },
+   {
+    "id": "celesta",
+    "name": "Celesta",
+    "family": "keyboard",
+    "gm_program": 8,
+    "group": "Colour",
+    "range": [
+     60,
+     108
+    ],
+    "range_text": "About C4 to C8 (sounding; written an octave lower)",
+    "range_cite": "vsl-celesta",
+    "written": "Sounds an octave higher than written",
+    "role": "Doubles the flute's whole-tone tune an octave higher in bars 1-4, then adds a high black-key run.",
+    "more": "A keyboard whose felt-covered hammers strike steel bars; Auguste Mustel developed it in Paris in 1886.[[vsl-celesta,cmc-celesta]] Tchaikovsky used it in <em>The Nutcracker</em> (1892).[[vsl-celesta,petipa-nutcracker]] No open recording of a celesta from these years was found, so there is no real excerpt; the sound is General MIDI's.",
+    "img": "ce-celesta-mustel",
+    "img_alt": "A small upright wooden cabinet with a keyboard, MUSTEL above the keys"
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Piano",
+    "range": [
+     21,
+     108
+    ],
+    "range_text": "A0 to C8 (88 keys)",
+    "range_cite": "wiki-piano",
+    "role": "Holds a low B♭ under bars 1-4, as Debussy does in Voiles; in bars 5-8 plays chords that slide in parallel.",
+    "more": "Satie's Gymnopédies and Debussy's preludes are piano music. The excerpt is the opening of the Gymnopédie from scene 1.",
+    "img": "card-piano",
+    "img_alt": "A grand piano",
+    "real": {
+     "source": "rec-gymnopedie-macleod",
+     "start": 0.0,
+     "end": 14.0,
+     "label": "Kevin MacLeod, 2011: Satie, Gymnopédie No. 1, the opening"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Everyone",
+    "parts": [
+     "flute",
+     "harp",
+     "celesta",
+     "piano"
+    ]
+   },
+   {
+    "label": "The six-note scale",
+    "parts": [
+     "flute",
+     "harp",
+     "celesta"
+    ]
+   },
+   {
+    "label": "Piano alone",
+    "parts": [
+     "piano"
+    ]
+   },
+   {
+    "label": "Flute and celesta",
+    "parts": [
+     "flute",
+     "celesta"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1889,
+   "title": "A gamelan in Paris",
+   "text": "At the Exposition universelle in Paris, Debussy hears a Javanese gamelan in the Javanese village.[[ledoux-voiles,amscholar-gamelan]]"
+  },
+  {
+   "year": 1894,
+   "title": "A flute alone",
+   "text": "On 22 December, at the Société Nationale in Paris, Debussy's <em>Prélude à l'après-midi d'un faune</em> is first played: it opens with one flute.[[bso-faune]]"
+  },
+  {
+   "year": 1905,
+   "title": "La mer",
+   "text": "On 15 October the Concerts Lamoureux in Paris give the first performance of Debussy's <em>La mer</em>, for orchestra.[[bnf-lamer]]"
+  },
+  {
+   "year": 1909,
+   "title": "Music with no key",
+   "text": "In February and August, Schoenberg writes his Three Piano Pieces, Op. 11, music without a home key; they are first played on 14 January 1910, just after the cutoff.[[henle-op11]]"
+  },
+  {
+   "year": 1913,
+   "title": "The Rite of Spring",
+   "text": "After this site's cutoff, on 29 May, at the Théâtre des Champs-Élysées in Paris, Stravinsky's ballet is first performed.[[nac-rite]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Satie's two chords",
+   "block": "deeper-satie"
+  },
+  {
+   "title": "The map of Voiles",
+   "block": "deeper-voiles"
+  },
+  {
+   "title": "Two whole-tone scales, and planing",
+   "block": "deeper-whole-tone"
+  },
+  {
+   "title": "Schoenberg's three-note cell",
+   "block": "deeper-op11"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "Gymnopédies (all three)",
+   "who": "Erik Satie",
+   "year": "1888",
+   "note": "Three slow dances; the third was printed in 1888, the second only in 1895.[[henle-gymnopedies]]",
+   "hear": "gymnopedie 9-23",
+   "hear_label": "the tune comes in"
+  },
+  {
+   "work": "Prélude à l'après-midi d'un faune",
+   "who": "Claude Debussy",
+   "year": "1894",
+   "note": "The whole prelude, from the flute's first notes to the full orchestra.[[bso-faune]]"
+  },
+  {
+   "work": "Pavane pour une infante défunte",
+   "who": "Maurice Ravel",
+   "year": "1899",
+   "note": "A slow piano piece; listen for chords that slide.[[imslp-pavane,hutchinson-impressionism]]"
+  },
+  {
+   "work": "Verklärte Nacht",
+   "who": "Arnold Schoenberg",
+   "year": "1899",
+   "note": "For six string players, first played in Vienna in 1902: Schoenberg ten years before his music left the key.[[imslp-verklarte]]"
+  },
+  {
+   "work": "Jeux d'eau",
+   "who": "Maurice Ravel",
+   "year": "1901",
+   "note": "A piano piece about fountains, first played by Ricardo Viñes in 1902.[[henle-jeuxdeau,imslp-jeuxdeau,ircam-jeuxdeau]]"
+  },
+  {
+   "work": "Symphony No. 5",
+   "who": "Gustav Mahler",
+   "year": "1901–02",
+   "note": "Composed in 1901 and 1902; first played in Cologne in 1904.[[mahler-fdn]]"
+  },
+  {
+   "work": "Salome",
+   "who": "Richard Strauss",
+   "year": "1905",
+   "note": "An opera first performed in Dresden in December 1905.[[boosey-salome]]"
+  },
+  {
+   "work": "La mer (complete)",
+   "who": "Claude Debussy",
+   "year": "1903–05",
+   "note": "All three movements; the second is the one in this chapter.[[bnf-lamer]]",
+   "hear": "lamer 250-264",
+   "hear_label": "the brightest moment"
+  },
+  {
+   "work": "Piano Sonata No. 5",
+   "who": "Alexander Scriabin",
+   "year": "1907",
+   "note": "Finished in December 1907 and published by the composer in 1908.[[henle-scriabin5]]"
+  },
+  {
+   "work": "Children's Corner",
+   "who": "Claude Debussy",
+   "year": "1908",
+   "note": "Six piano pieces; the last, \"Golliwogg's Cake-walk\", borrows the American dance of chapter 11.[[henle-childrenscorner]]"
+  },
+  {
+   "work": "Préludes, Book I (complete)",
+   "who": "Claude Debussy",
+   "year": "1909–10",
+   "note": "Twelve preludes, published in 1910, after the cutoff; \"Voiles\" is the second.[[bnf-delphes,imslp-preludes1]]",
+   "hear": "voiles 89-103",
+   "hear_label": "the colour changes"
+  },
+  {
+   "work": "Three Piano Pieces, Op. 11 (complete)",
+   "who": "Arnold Schoenberg",
+   "year": "1909",
+   "note": "All three pieces, first played in Vienna in January 1910, two weeks after the cutoff.[[henle-op11]]"
+  },
+  {
+   "work": "Pierrot lunaire",
+   "who": "Arnold Schoenberg",
+   "year": "1912",
+   "note": "Songs for a reciting voice and five players, first performed in Berlin in October 1912, after this site's cutoff.[[imslp-pierrot]]"
+  },
+  {
+   "work": "The Rite of Spring",
+   "who": "Igor Stravinsky",
+   "year": "1913",
+   "note": "The ballet first performed in Paris on 29 May 1913, also after the cutoff.[[nac-rite,bso-rite]]"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1899",
+   "title": "Four new things in one year",
+   "block": "bridge-1899"
+  },
+  {
+   "kicker": "Bridge · 1909",
+   "title": "A pond with no horizon and a set of preludes",
+   "block": "bridge-1909"
+  },
+  {
+   "kicker": "Bridge · 1911",
+   "title": "A concert and a painting",
+   "block": "bridge-1911"
+  }
+ ],
+ "meanwhile_from": 1888,
+ "meanwhile_to": 1913,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature and thought"
+  },
+  {
+   "id": "invention",
+   "label": "Science and invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "gymnopedies",
+   "lane": "music",
+   "year": 1888,
+   "title": "Satie's <em>Gymnopédies</em>",
+   "text": "Erik Satie composes three slow piano dances between February and April; the third is printed that year.[[henle-gymnopedies]]",
+   "img": "mw-gymnopedies",
+   "alt": "Cover of the first edition of Satie's Gymnopédies",
+   "hear": "gymnopedie 0-10",
+   "hear_label": "hear its opening",
+   "bridge": false
+  },
+  {
+   "id": "expo-1889",
+   "lane": "music",
+   "year": 1889,
+   "title": "A Javanese village in Paris",
+   "text": "The Exposition universelle in Paris has a Javanese village, where Debussy hears a gamelan, an orchestra of gongs and tuned metal bars.[[ledoux-voiles,amscholar-gamelan]]",
+   "img": "ce-expo1889-javanese",
+   "alt": "Two towers with pagoda roofs either side of a gate, a crowd in hats in front",
+   "bridge": false
+  },
+  {
+   "id": "nutcracker",
+   "lane": "music",
+   "year": 1892,
+   "title": "<em>The Nutcracker</em>",
+   "text": "Tchaikovsky's ballet is first staged at the Imperial Mariinsky Theatre in St Petersburg on 18 December; its orchestra includes the new celesta.[[petipa-nutcracker,vsl-celesta]]",
+   "img": "mw-nutcracker",
+   "alt": "Photograph of the first performance of The Nutcracker at the Mariinsky Theatre, 1892",
+   "bridge": false
+  },
+  {
+   "id": "faune",
+   "lane": "music",
+   "year": 1894,
+   "title": "<em>Prélude à l'après-midi d'un faune</em>",
+   "text": "Debussy's prelude is first played at the Société Nationale in Paris on 22 December, conducted by Gustave Doret.[[bso-faune]]",
+   "img": "mw-faune",
+   "alt": "First page of Debussy's manuscript of the Prélude à l'après-midi d'un faune",
+   "bridge": false
+  },
+  {
+   "id": "traumdeutung",
+   "lane": "literature",
+   "year": 1899,
+   "title": "<em>The Interpretation of Dreams</em>",
+   "text": "Sigmund Freud's book is published in November, dated 1900.[[wiki-traumdeutung,loc-freud]]",
+   "img": "mw-traumdeutung",
+   "alt": "Title page of the first edition of Freud's Die Traumdeutung, Deuticke, 1899",
+   "when": "1899 (dated 1900)",
+   "bridge": true
+  },
+  {
+   "id": "dukas",
+   "lane": "music",
+   "year": 1897,
+   "title": "<em>The Sorcerer's Apprentice</em>",
+   "text": "Paul Dukas conducts the first performance of <em>L'apprenti sorcier</em>, his orchestral scherzo after a ballad by Goethe, at a concert of the Société Nationale de Musique on 18 May.[[bso-dukas,bruzane-dukas]]",
+   "bridge": false
+  },
+  {
+   "id": "pavane",
+   "lane": "music",
+   "year": 1899,
+   "title": "Ravel's <em>Pavane</em>",
+   "text": "Maurice Ravel's <em>Pavane pour une infante défunte</em> for piano is published in Paris by Demets.[[imslp-pavane]]",
+   "img": "mw-pavane",
+   "alt": "Colour cover of the Demets edition of Ravel's Pavane pour une infante défunte",
+   "hear": "pavane 1.5-14.5",
+   "hear_label": "hear its opening tune",
+   "bridge": true
+  },
+  {
+   "id": "verklarte",
+   "lane": "music",
+   "year": 1899,
+   "title": "<em>Verklärte Nacht</em>",
+   "text": "Arnold Schoenberg composes his string sextet; it is first played in Vienna on 18 March 1902, with the Rosé Quartet.[[imslp-verklarte]]",
+   "bridge": true
+  },
+  {
+   "id": "pelleas",
+   "lane": "music",
+   "year": 1902,
+   "title": "<em>Pelléas et Mélisande</em>",
+   "text": "Debussy's opera is first performed in Paris on 30 April, conducted by André Messager.[[imslp-pelleas]]",
+   "img": "mw-pelleas",
+   "alt": "Georges Rochegrosse's poster for the premiere of Pelléas et Mélisande at the Opéra-Comique, 1902",
+   "bridge": false
+  },
+  {
+   "id": "jeux-deau",
+   "lane": "music",
+   "year": 1902,
+   "title": "<em>Jeux d'eau</em>",
+   "text": "Ricardo Viñes plays Ravel's piano piece about fountains for the first time, on 5 April, at the Société nationale.[[ircam-jeuxdeau,henle-jeuxdeau,imslp-jeuxdeau]] The clip is a computer performance: Bernd Krueger's sequenced MIDI of the piece, played back as recorded sound.[[commons-jeuxdeau-krueger]]",
+   "img": "mw-jeux-deau",
+   "alt": "Cover of Ravel's Jeux d'eau, printed from the first edition's plates, with Ravel's note of corrections",
+   "real": {
+    "source": "rec-jeuxdeau-krueger",
+    "start": 1.0,
+    "end": 13.0,
+    "label": "computer performance: Bernd Krueger's sequenced MIDI"
+   },
+   "bridge": false
+  },
+  {
+   "id": "monet-pond",
+   "lane": "painting",
+   "year": 1903,
+   "title": "Monet's pond",
+   "text": "Claude Monet begins to paint the surface of his water-lily pond at Giverny, with no horizon and no sky.[[moma-monet-pdf]]",
+   "img": "mw-monet-pond",
+   "alt": "Claude Monet's painting of his water-lily pond, 1903",
+   "bridge": false
+  },
+  {
+   "id": "domestica",
+   "lane": "music",
+   "year": 1904,
+   "title": "Saxophones in the orchestra",
+   "text": "Richard Strauss's <em>Symphonia domestica</em>, which asks for four saxophones (optional), is first played at Carnegie Hall, New York, on 21 March.[[bso-domestica]]",
+   "bridge": false
+  },
+  {
+   "id": "mahler5",
+   "lane": "music",
+   "year": 1904,
+   "title": "Mahler's Fifth",
+   "text": "Gustav Mahler's Symphony No. 5 is first played in Cologne on 18 October.[[mahler-fdn]]",
+   "bridge": false
+  },
+  {
+   "id": "einstein",
+   "lane": "invention",
+   "year": 1905,
+   "title": "Einstein's year",
+   "text": "Between March and September Albert Einstein sends off his papers on light, on the motion of small particles and on relativity.[[pitt-einstein1905]]",
+   "img": "mw-einstein",
+   "alt": "Albert Einstein at his desk in the Bern patent office",
+   "bridge": false
+  },
+  {
+   "id": "la-mer",
+   "lane": "music",
+   "year": 1905,
+   "title": "<em>La mer</em>",
+   "text": "Debussy's three movements about the sea are first played by the Concerts Lamoureux in Paris on 15 October.[[bnf-lamer]]",
+   "img": "mw-la-mer",
+   "alt": "Cover of the first edition of Debussy's La mer, 1905, with Hokusai's great wave",
+   "hear": "lamer 1.5-15.5",
+   "hear_label": "hear Jeux de vagues begin",
+   "bridge": false
+  },
+  {
+   "id": "salome",
+   "lane": "music",
+   "year": 1905,
+   "title": "<em>Salome</em>",
+   "text": "Richard Strauss's opera is first performed at the Dresden Court Opera on 9 December, conducted by Ernst von Schuch.[[boosey-salome]]",
+   "img": "mw-salome",
+   "alt": "Playbill for the premiere of Richard Strauss's Salome, 1905",
+   "bridge": false
+  },
+  {
+   "id": "demoiselles",
+   "lane": "painting",
+   "year": 1907,
+   "title": "<em>Les Demoiselles d'Avignon</em>",
+   "text": "Pablo Picasso paints his large canvas of five figures in broken, angular planes; it is first shown only in 1916.[[wiki-demoiselles]]",
+   "bridge": false
+  },
+  {
+   "id": "scriabin5",
+   "lane": "music",
+   "year": 1907,
+   "title": "Scriabin's Fifth Sonata",
+   "text": "Alexander Scriabin finishes his Piano Sonata No. 5 by 8 December and publishes it himself the next spring.[[henle-scriabin5]]",
+   "img": "mw-scriabin5",
+   "alt": "Cover of an early edition of Scriabin's Fifth Piano Sonata, Russischer Musikverlag",
+   "bridge": false
+  },
+  {
+   "id": "kiss",
+   "lane": "painting",
+   "year": 1908,
+   "title": "Klimt's <em>The Kiss</em>",
+   "text": "Gustav Klimt's golden painting is first shown at the Kunstschau in Vienna.[[gac-kiss]]",
+   "img": "ce-klimt-kiss",
+   "alt": "Two figures wrapped in one gold robe, kneeling on a meadow of flowers",
+   "bridge": false
+  },
+  {
+   "id": "childrens-corner",
+   "lane": "music",
+   "year": 1908,
+   "title": "<em>Children's Corner</em>",
+   "text": "Durand publishes Debussy's six piano pieces in September, the last of them a cakewalk; Harold Bauer plays the first performance on 18 December.[[henle-childrenscorner]]",
+   "bridge": false
+  },
+  {
+   "id": "monet-1909",
+   "lane": "painting",
+   "year": 1909,
+   "title": "Forty-eight water lilies",
+   "text": "In May, the Galerie Durand-Ruel in Paris shows 48 of Monet's paintings of his pond, with no horizon and no sky.[[moma-monet-pdf,ngv-monet]]",
+   "img": "ce-monet-lilies-1906",
+   "alt": "A pond surface seen from above: lily pads in flat green strokes, pink flowers, reflected sky in lilac and blue",
+   "bridge": true
+  },
+  {
+   "id": "op11",
+   "lane": "music",
+   "year": 1909,
+   "title": "Schoenberg's Op. 11",
+   "text": "Schoenberg writes the first two of his Three Piano Pieces in February and the third in August.[[henle-op11]]",
+   "bridge": false
+  },
+  {
+   "id": "kandinsky",
+   "lane": "painting",
+   "year": 1911,
+   "title": "<em>Impression III (Concert)</em>",
+   "text": "After this site's cutoff: on 2 January Wassily Kandinsky hears a concert of Schoenberg's music in Munich, and then paints <em>Impression III (Concert)</em>.[[finestre-kandinsky,interlude-kandinsky]]",
+   "img": "ce-kandinsky-impression3",
+   "alt": "A large black shape at the top over a field of yellow, small coloured shapes crowded at the left",
+   "bridge": true
+  },
+  {
+   "id": "welte",
+   "lane": "invention",
+   "year": 1912,
+   "title": "Debussy on piano rolls",
+   "text": "After this site's cutoff, at the end of 1912 or early in 1913, Debussy records fourteen of his pieces on six rolls for the Welte reproducing piano.[[henle-welte]]",
+   "bridge": false
+  },
+  {
+   "id": "pierrot",
+   "lane": "music",
+   "year": 1912,
+   "title": "<em>Pierrot lunaire</em>",
+   "text": "After this site's cutoff, Schoenberg's songs for a reciting voice and five players are first performed in Berlin, at the Choralion-Saal, on 16 October.[[imslp-pierrot]]",
+   "img": "mw-pierrot",
+   "alt": "The performers of the premiere of Pierrot lunaire, Berlin, 1912",
+   "bridge": false
+  },
+  {
+   "id": "rite",
+   "lane": "music",
+   "year": 1913,
+   "title": "<em>The Rite of Spring</em>",
+   "text": "After this site's cutoff, Stravinsky's ballet is first performed by Diaghilev's Ballets Russes at the Théâtre des Champs-Élysées in Paris on 29 May.[[nac-rite,bso-rite]]",
+   "img": "ce-rite-dancers-1913",
+   "alt": "Six dancers in long smocks with banded hems, toes turned in, heads resting on their hands, before a painted hill",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Pedal point",
+   "html": "A note held, usually in the bass, while the chords above it change."
+  },
+  {
+   "term": "Whole-tone scale",
+   "html": "A scale of six notes in which every step is the same size, a whole step (two half steps), as in C D E F♯ G♯ A♯; with no half steps, no note stands out as home.[[intmus-nondiatonic]]"
+  },
+  {
+   "term": "Pentatonic scale",
+   "html": "A scale of five notes in the octave; the major pentatonic leaves out the fourth and seventh notes of the major scale (C D E G A)."
+  },
+  {
+   "term": "Parallel harmony",
+   "html": "Chords that move together as one block, every note moving the same way, so the chord keeps its general shape as it slides; also called planing.[[hutchinson-impressionism,feezell-planing]]"
+  },
+  {
+   "term": "Timbre",
+   "html": "Tone colour: what makes a horn and a trumpet sound different on the same note."
+  },
+  {
+   "term": "Orchestration",
+   "html": "Choosing which instruments of the orchestra play which notes, and how: the colouring of music for orchestra."
+  },
+  {
+   "term": "Celesta",
+   "html": "A keyboard instrument whose felt-covered hammers strike steel bars, developed by Auguste Mustel in Paris in 1886.[[vsl-celesta,cmc-celesta]]"
+  },
+  {
+   "term": "Key",
+   "html": "The set of notes a piece is built from, heard around one home note, the tonic; a key is major or minor."
+  },
+  {
+   "term": "Atonality",
+   "html": "Music written without a key, in which no note or chord acts as home; Schoenberg's pieces of 1908-09 were among the first.[[henle-op11,vaisala-op11]]"
+  },
+  {
+   "term": "Chromatic harmony",
+   "html": "Harmony that uses chords with notes from outside the key, often reached by half steps; in Wagner it keeps the music leaning onward."
+  },
+  {
+   "term": "Leitmotif",
+   "html": "A short musical theme tied to a character, place or idea, which comes back when that character, place or idea returns."
+  }
+ ],
+ "sources": [
+  {
+   "id": "bnf-delphes",
+   "text": "Bibliothèque nationale de France, catalogue, Debussy, Préludes, Book I, No. 1, \"Danseuses de Delphes\" (Book I composed December 1909-February 1910; first performed by Debussy, Société musicale indépendante, 25 May 1910).",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb13987776n"
+  },
+  {
+   "id": "djupdal-concerts",
+   "text": "Karstein Djupdal, \"Debussy's concerts\" (25 May 1910: Danseuses de Delphes, Voiles, La cathédrale engloutie, La danse de Puck) (weak: an amateur list).",
+   "url": "https://www.djupdal.org/karstein/debussy/concerts.shtml"
+  },
+  {
+   "id": "ledoux-voiles",
+   "text": "Claude Ledoux, \"Quelques rapports Occident-Orient vus par le petit bout de la lorgnette... (par le biais d'une analyse de « ...Voiles » de Debussy)\", JFREM 2005 (Université Laval, Faculté de musique, REM no. 26, PDF) (Debussy and the Javanese kampong at the Exposition of 1889, with Robert Godet's recollection quoted; \"un chromatisme hirsute\" in the whole-tone section, in the bar it numbers 33).",
+   "url": "https://www.mus.ulaval.ca/sites/mus.ulaval.ca/files/2020-11/REM-26-Ledoux.pdf"
+  },
+  {
+   "id": "alves-gamelan",
+   "text": "Bill Alves, Harvey Mudd College, page on gamelan tuning (\"each gamelan is tuned to what is often a unique version\" of its scales).",
+   "url": "https://pages.hmc.edu/alves/pleng.html"
+  },
+  {
+   "id": "imslp-preludes1",
+   "text": "IMSLP, \"Préludes (Book 1) (Debussy, Claude)\" (first edition Paris: Durand et Cie., 1910, plate D. & F. 7687).",
+   "url": "https://imslp.org/wiki/Pr%C3%A9ludes_(Book_1)_(Debussy,_Claude)"
+  },
+  {
+   "id": "imslp-jeuxdeau",
+   "text": "IMSLP, \"Jeux d'eau (Ravel, Maurice)\" (composed 1901; first edition Paris: E. Demets, 1902; first performed by Viñes, Salle Pleyel, April 1902).",
+   "url": "https://imslp.org/wiki/Jeux_d'eau_(Ravel,_Maurice)"
+  },
+  {
+   "id": "commons-jeuxdeau-krueger",
+   "text": "Wikimedia Commons, \"Ravel's Jeux d'eau, M. 30 - Bernd Krueger.ogg\" (a sequenced MIDI performance by Bernd Krueger, from piano-midi.de; CC BY-SA 3.0 DE).",
+   "url": "https://commons.wikimedia.org/wiki/File:Ravel%27s_Jeux_d%27eau,_M._30_-_Bernd_Krueger.ogg"
+  },
+  {
+   "id": "ircam-jeuxdeau",
+   "text": "IRCAM, Brahms catalogue, \"Jeux d'eau\" (first performance 5 April 1902, Société nationale, Ricardo Viñes).",
+   "url": "https://resources.ircam.fr/work/jeux-d'eau"
+  },
+  {
+   "id": "henle-jeuxdeau",
+   "text": "G. Henle Verlag, preface to Ravel, Jeux d'eau (\"Inspired by the sound of water and the musical sounds emanating from fountains, waterfalls and brooks\"; first performed 5 April 1902, Salle Pleyel, Ricardo Viñes).",
+   "url": "https://www.henle.de/media/1b/61/14/1690886045/0841-1690886044-sync.pdf"
+  },
+  {
+   "id": "henle-scriabin5",
+   "text": "G. Henle Verlag, preface to Scriabin, Piano Sonata No. 5, Op. 53 (finished by 8 December 1907; published by the composer in spring 1908).",
+   "url": "https://www.henle.de/media/c6/da/a2/1697725918/1111-1697725918-sync.pdf"
+  },
+  {
+   "id": "henle-gymnopedies",
+   "text": "G. Henle Verlag, preface to Satie, Gymnopédies (composed February to 2 April 1888; No. 1 printed in La Musique des familles, 18 August 1888, first published on its own in 1895; No. 3 printed in 1888, No. 2 in 1895).",
+   "url": "https://www.henle.de/media/4a/5d/a6/1697725669/1072-1697725669-sync.pdf"
+  },
+  {
+   "id": "bso-faune",
+   "text": "Boston Symphony Orchestra, programme note, Debussy, Prelude to the Afternoon of a Faun (begun 1892, completed October 1894; first performance 22 December 1894, Société Nationale, Paris, Gustave Doret conducting).",
+   "url": "https://bso.org/works/prelude-to-the-afternoon-of-a-faun"
+  },
+  {
+   "id": "imslp-faune",
+   "text": "IMSLP, \"Prélude à l'après-midi d'un faune (Debussy, Claude)\" (first edition Paris: E. Fromont, [1895], plate E. 1091 F.).",
+   "url": "https://imslp.org/wiki/Pr%C3%A9lude_%C3%A0_l'apr%C3%A8s-midi_d'un_faune_(Debussy,_Claude)"
+  },
+  {
+   "id": "henle-op11",
+   "text": "G. Henle Verlag, preface to Schoenberg, Three Piano Pieces, Op. 11 (Nos. 1-2 February 1909, No. 3 August 1909; first performed 14 January 1910, Vienna, Etta Werndorff; Universal Edition, October 1910; the String Quartet No. 2, Op. 10, 1907-08, and Das Buch der hängenden Gärten, Op. 15, 1908-09, \"the two pivotal works\").",
+   "url": "https://www.henle.de/media/0d/54/07/1697725806/1546-1697725805-sync.pdf"
+  },
+  {
+   "id": "vaisala-op11",
+   "text": "Väisälä, article on Schoenberg's Op. 11 No. 1 (Uniarts Helsinki repository, PDF) (among Schoenberg's non-tonal works, Op. 11 No. 1 is \"the first in his list of opus numbers\" and \"the first composed for a purely instrumental medium\"; the first chord spelled G♭–F–B, the second B♭–A).",
+   "url": "https://taju.uniarts.fi/bitstream/10024/8076/1/MTA_vol9_nro2_Vaisala.pdf"
+  },
+  {
+   "id": "imslp-pierrot",
+   "text": "IMSLP, \"Pierrot lunaire, Op. 21 (Schoenberg, Arnold)\" (composed 1912; first performed 16 October 1912, Berlin, Choralion-Saal; for reciting voice, flute/piccolo, clarinet/bass clarinet, violin/viola, cello and piano; Universal Edition, 1914).",
+   "url": "https://imslp.org/wiki/Pierrot_lunaire,_Op.21_(Schoenberg,_Arnold)"
+  },
+  {
+   "id": "imslp-syrinx",
+   "text": "IMSLP, \"Syrinx (Debussy, Claude)\" (Composition Year: 1913).",
+   "url": "https://imslp.org/wiki/Syrinx_(Debussy,_Claude)"
+  },
+  {
+   "id": "nac-rite",
+   "text": "National Arts Centre, Ottawa, \"Countdown to The Rite of Spring, part 3 of 5\" (first performance Thursday 29 May 1913, Théâtre des Champs-Élysées).",
+   "url": "https://nac-cna.ca/stories/story/countdown-to-the-rite-of-spring-part-3-of-5"
+  },
+  {
+   "id": "bso-rite",
+   "text": "Boston Symphony Orchestra, programme note, Stravinsky, The Rite of Spring (first staged by Diaghilev's Ballets Russes, Pierre Monteux conducting, choreography by Vaslav Nijinsky).",
+   "url": "https://bso.org/works/the-rite-of-spring"
+  },
+  {
+   "id": "cmc-celesta",
+   "text": "BBC Music Magazine (classical-music.com), \"Celesta\" (\"invented in 1886 by Auguste Mustel\"; Tchaikovsky first used it in The Voyevoda, late 1891).",
+   "url": "https://www.classical-music.com/features/instruments/celesta"
+  },
+  {
+   "id": "vsl-celesta",
+   "text": "Vienna Symphonic Library Academy, \"Celesta\" (developed in Paris in 1886 by the harmonium maker Auguste Mustel; steel bars struck by felt-covered hammers; range C4 to C8, sounding an octave higher than written).",
+   "url": "https://www.vsl.co.at/academy/percussion/celesta"
+  },
+  {
+   "id": "petipa-nutcracker",
+   "text": "The Marius Petipa Society, \"The Nutcracker\" (first performed 18 December 1892, New Style, Imperial Mariinsky Theatre, St Petersburg).",
+   "url": "https://petipasociety.com/the-nutcracker/"
+  },
+  {
+   "id": "bnf-lamer",
+   "text": "Bibliothèque nationale de France, catalogue, Debussy, La mer (composed August 1903-5 March 1905; first performed by the Concerts Lamoureux, 15 October 1905; Durand, 1905).",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb140051277"
+  },
+  {
+   "id": "henle-childrenscorner",
+   "text": "G. Henle Verlag, preface to Debussy, Children's Corner (composed 1906-08; published by Durand in late September 1908; first performed by Harold Bauer, 18 December 1908).",
+   "url": "https://www.henle.de/media/3f/8c/98/1690886064/0382-1690886064-sync.pdf"
+  },
+  {
+   "id": "bso-dukas",
+   "text": "Michael Steinberg, programme note, Dukas, The Sorcerer's Apprentice, Boston Symphony Orchestra (composed 1897; Dukas conducted the first performance at a concert of the Société Nationale de Musique on 18 May 1897).",
+   "url": "https://www.bso.org/works/the-sorcerers-apprentice"
+  },
+  {
+   "id": "bruzane-dukas",
+   "text": "Palazzetto Bru Zane, Bru Zane Mediabase, \"L'Apprenti sorcier\" (scherzo after a ballad by Goethe, 1896-97; first performed at the Société Nationale de Musique on 18 May 1897, Dukas conducting).",
+   "url": "https://bruzanemediabase.com/en/node/600"
+  },
+  {
+   "id": "sibley-pavane",
+   "text": "Ravel, Pavane pour une infante défunte, for piano (Paris: E. Demets, plate E. 623 D.; catalogue date 1899), scan of the print, Sibley Music Library, Eastman School of Music (bars 26-27: \"un peu plus lent\", accented chords; bar 13: \"Très lointain\").",
+   "url": "https://sibleydigitalscores.lib.rochester.edu/s/sibley-digital-scores/item/435217"
+  },
+  {
+   "id": "commons-pavane-dussaut",
+   "text": "Wikimedia Commons, \"Maurice Ravel - Thérèse Dussaut - Pavane pour une infante défunte.ogg\" (performed in 1976 by Thérèse Dussaut in Seattle, recorded by Glenn White; Pandora Music; CC BY-SA 2.0, the label's EFF Open Audio License recorded as interchangeable).",
+   "url": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg"
+  },
+  {
+   "id": "imslp-pavane",
+   "text": "IMSLP, \"Pavane pour une infante défunte (Ravel, Maurice)\" (1899; Paris: E. Demets, 1899, plate E. 623 D.).",
+   "url": "https://imslp.org/wiki/Pavane_pour_une_infante_d%C3%A9funte_(Ravel,_Maurice)"
+  },
+  {
+   "id": "imslp-verklarte",
+   "text": "IMSLP, \"Verklärte Nacht, Op. 4 (Schoenberg, Arnold)\" (composed 1899; first performed 18 March 1902, Vienna, Rosé Quartet).",
+   "url": "https://imslp.org/wiki/Verkl%C3%A4rte_Nacht,_Op.4_(Schoenberg,_Arnold)"
+  },
+  {
+   "id": "mahler-fdn",
+   "text": "Mahler Foundation, \"Symphony No. 5\" (\"composed in 1901 and 1902, mostly during the summer months at Mahler's cottage at Maiernigg\"; first performed 18 October 1904, Cologne).",
+   "url": "https://mahlerfoundation.org/mahler/compositions/symphony-no-5"
+  },
+  {
+   "id": "boosey-salome",
+   "text": "Boosey & Hawkes, Strauss, Salome, Op. 54 (first performed 9 December 1905, Dresden, Hofoper, conductor Ernst von Schuch).",
+   "url": "https://boosey.com/shop/work-info/Strauss-Salome-Op54/4968"
+  },
+  {
+   "id": "imslp-pelleas",
+   "text": "IMSLP, \"Pelléas et Mélisande (Debussy, Claude)\" (first performed 30 April 1902, Opéra-Comique, André Messager conducting).",
+   "url": "https://imslp.org/wiki/Pell%C3%A9as_et_M%C3%A9lisande_(Debussy,_Claude)"
+  },
+  {
+   "id": "henle-welte",
+   "text": "G. Henle Verlag blog, \"Debussy in urtext, part 3: Debussy's recordings of his piano music\" (fourteen pieces on six Welte rolls, recorded at the end of 1912 or beginning of 1913, in the main text; Paris and summer 1912 come only from Roy Howat's reader comment).",
+   "url": "https://www.henle.de/blog/en/2018/05/21/debussy-in-urtext-%E2%80%93-part-3-debussy%E2%80%99s-recordings-of-his-piano-music/"
+  },
+  {
+   "id": "amscholar-gamelan",
+   "text": "The American Scholar, \"Indonesia and the West\" (the gamelan in the Javanese village of the 1889 Exposition).",
+   "url": "https://theamericanscholar.org/indonesia-and-the-west/"
+  },
+  {
+   "id": "moma-monet-pdf",
+   "text": "Museum of Modern Art, \"Claude Monet, Water Lilies\" (course notes, PDF) (the pond-surface series from 1903; 48 Water Lilies at Durand-Ruel, May 1909).",
+   "url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Monet_WaterLilies.pdf"
+  },
+  {
+   "id": "ngv-monet",
+   "text": "National Gallery of Victoria, Monet timeline (the Water Lilies exhibition at Durand-Ruel, May 1909).",
+   "url": "https://ngv.vic.gov.au/monet-timeline/lightboxesweb/23-1.php"
+  },
+  {
+   "id": "gac-kiss",
+   "text": "Google Arts & Culture (Belvedere, Vienna), \"The Kiss\" (dated 1908-09 by the museum; first shown at the 1908 Kunstschau).",
+   "url": "https://artsandculture.google.com/asset/the-kiss/HQGxUutM_F6ZGg"
+  },
+  {
+   "id": "wiki-traumdeutung",
+   "text": "\"The Interpretation of Dreams\", Wikipedia (published 4 November 1899, dated 1900) (weak).",
+   "url": "https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams"
+  },
+  {
+   "id": "loc-freud",
+   "text": "Library of Congress, exhibition \"Sigmund Freud: Conflict and Culture\" (Die Traumdeutung, 1900).",
+   "url": "https://loc.gov/exhibits/freud/freud02a.html"
+  },
+  {
+   "id": "pitt-einstein1905",
+   "text": "John D. Norton, University of Pittsburgh, \"Einstein's 1905 papers\" (March-September 1905).",
+   "url": "https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/Einstein_1905.html"
+  },
+  {
+   "id": "wiki-demoiselles",
+   "text": "\"Les Demoiselles d'Avignon\", Wikipedia (painted 1907; first exhibited 1916) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon"
+  },
+  {
+   "id": "finestre-kandinsky",
+   "text": "Finestre sull'Arte, \"Art as music: the encounter between Vasily Kandinsky and Arnold Schoenberg\" (Schoenberg concert, Munich, 2 January 1911; Kandinsky's first letter, 18 January 1911) (popular source).",
+   "url": "https://finestresullarte.info/en/works-and-artists/art-as-music-the-encounter-between-vasily-kandinsky-and-arnold-schoenberg"
+  },
+  {
+   "id": "interlude-kandinsky",
+   "text": "Interlude, \"Music and art: Schoenberg and Kandinsky\" (Op. 11 on the programme of that concert) (popular source).",
+   "url": "https://interlude.hk/music-art-schoenberg-kandinsky/"
+  },
+  {
+   "id": "bso-domestica",
+   "text": "Boston Symphony Orchestra, programme note, Strauss, Symphonia domestica (four saxophones, optional; first performance 21 March 1904, Carnegie Hall).",
+   "url": "https://bso.org/works/symphonia-domestica"
+  },
+  {
+   "id": "hutchinson-impressionism",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom, \"Impressionism and Extended Tonality\" (chords moved in parallel, \"also known as 'planing'\"; the \"prohibition against parallel fifths and octaves in traditional voice leading\"; dominant ninths in parallel in Ravel's Pavane, bar 27).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/Impressionism.html"
+  },
+  {
+   "id": "intmus-nondiatonic",
+   "text": "IntMus (intmus.github.io), music theory text, chapter 21, page on non-diatonic scales (whole-tone scales: \"only two unique whole-tone collections\").",
+   "url": "https://intmus.github.io/inttheory/21-advanced-scales-and-meters/a2-tx-nondiatonicscales.html"
+  },
+  {
+   "id": "feezell-planing",
+   "text": "Mark Feezell, learnmusictheory.net, handout 6.6 on parallelism (planing) in Impressionism (PDF) (\"In diatonic planing, all voices follow the pitch classes of a major or minor scale\"; \"In chromatic (or 'real') planing, the voices maintain exact interval relationships\").",
+   "url": "https://learnmusictheory.net/PDFs/pdffiles/06-06-ParallelismPlaningImpressionism.pdf"
+  },
+  {
+   "id": "mutopia-37",
+   "text": "The Mutopia Project, piece 37, Satie, Gymnopédie No. 1, typeset by Evin Robertson from a Dover edition, public domain.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37"
+  },
+  {
+   "id": "mutopia-2207",
+   "text": "The Mutopia Project, piece 2207, Debussy, Préludes, Book I, typeset by Javier Ruiz-Alma (\"Voiles\" by Knute Snortum) from Durand, 1910, CC BY-SA 4.0.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2207"
+  },
+  {
+   "id": "imslp-op11",
+   "text": "IMSLP, \"3 Pieces, Op. 11 (Schoenberg, Arnold)\" (first edition Vienna: Universal Edition, 1910, plate U.E. 2991; public domain).",
+   "url": "https://imslp.org/wiki/3_Pieces,_Op.11_(Schoenberg,_Arnold)"
+  },
+  {
+   "id": "commons-gymnopedie-macleod",
+   "text": "Wikimedia Commons, \"Gymnopedie No. 1 (ISRC USUAN1100787).mp3\" (Kevin MacLeod, arrangement and performance, 2011; CC BY 3.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3"
+  },
+  {
+   "id": "imslp-gymnopedies",
+   "text": "IMSLP, \"3 Gymnopédies (Satie, Erik)\" (recording #724979, Daria Baiocchi, piano, \"Authorpublisher, 2021\", Creative Commons Zero 1.0).",
+   "url": "https://imslp.org/wiki/3_Gymnop%C3%A9dies_(Satie,_Erik)"
+  },
+  {
+   "id": "commons-gymnopedie-baiocchi",
+   "text": "Wikimedia Commons, \"Satie Gymnopèdie n.1 DariaBaiocchi.wav\" (recorded July 2021 on a Steinway model B; own work of Daria Baiocchi; CC BY-SA 4.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Satie_Gymnop%C3%A8die_n.1_DariaBaiocchi.wav"
+  },
+  {
+   "id": "eu-voiles",
+   "text": "Europeana, Debussy, Prelude No. 2, Book I, Andrei Tănăsescu (Romanian Radio tape C 49473, 1976; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_49db00af_6035_42db_8b6e_73588d11e731"
+  },
+  {
+   "id": "eu-lamer",
+   "text": "Europeana, Debussy, La mer, National Radio Orchestra, Valentin Doni (Romanian Radio DVD-FM-1187, Radio Hall, 4 December 2015; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_eb0a3468_814c_4f6c_ba41_00965cfd954f"
+  },
+  {
+   "id": "eu-syrinx",
+   "text": "Europeana, Debussy, Syrinx, Matei Corvin (Romanian Radio tape C 53202, 8 December 1977; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_e9c2c335_5ca2_406f_a94e_a6af4b306137"
+  },
+  {
+   "id": "eu-arabesque",
+   "text": "Europeana, Debussy, Arabesque No. 1, played on the harp, Ion Ivan Roncea (Romanian Radio DVD-FM-794, live, George Enescu Museum, 16 April 2013; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_26a0e3f5_501f_4174_be61_0a1be3ebf970"
+  },
+  {
+   "id": "commons-satie-rusinol",
+   "text": "Wikimedia Commons, \"Santiago Rusiñol - Portrait of Erik Satie Playing the Harmonium\" (1891, a drawing in Conté pencil on paper, Museu Nacional d'Art de Catalunya; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Santiago_Rusi%C3%B1ol_-_Portrait_of_Erik_Satie_Playing_the_Harmonium_-_Google_Art_Project.jpg"
+  },
+  {
+   "id": "commons-expo1889",
+   "text": "Wikimedia Commons, \"Exposition universelle de 1889 vue du village javanais, Paris\" (Hippolyte Blancard, about 1889; Paris Musées, Musée Carnavalet, CC0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Exposition_universelle_de_1889_vue_du_village_javanais,_Paris,_PH76609.jpg"
+  },
+  {
+   "id": "commons-lamer-cover",
+   "text": "Wikimedia Commons, \"Debussy - La Mer - The great wave of Kanaga from Hokusai\" (cover of the first edition of the score, Durand, 1905, after Hokusai's Great Wave; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Debussy_-_La_Mer_-_The_great_wave_of_Kanaga_from_Hokusai.jpg"
+  },
+  {
+   "id": "commons-celesta-mustel",
+   "text": "Wikimedia Commons, \"Célesta - Fénétrange - 20-09-2009\" (Fredamas, own work, CC BY-SA 4.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9lesta_-_F%C3%A9n%C3%A9trange_-_20-09-2009.jpg"
+  },
+  {
+   "id": "commons-rite-dancers",
+   "text": "Wikimedia Commons, \"RiteofSpringDancers\" (dancers of The Rite of Spring, published anonymously in London in The Sketch, 1913; public domain: PD-US on the file page).",
+   "url": "https://commons.wikimedia.org/wiki/File:RiteofSpringDancers.jpg"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "wiki-pedal-harp",
+   "text": "Wikipedia, \"Pedal harp\" (range C♭1 to G♭7; Érard's double-action patents of 1801 and 1802; discs that pinch the strings) (weak).",
+   "url": "https://en.wikipedia.org/wiki/Pedal_harp"
+  },
+  {
+   "id": "wiki-piano",
+   "text": "\"Piano\", Wikipedia (88 keys, A0 to C8).",
+   "url": "https://en.wikipedia.org/wiki/Piano"
+  },
+  {
+   "id": "brit-joplin",
+   "text": "Britannica, \"Scott Joplin\".",
+   "url": "https://www.britannica.com/biography/Scott-Joplin"
+  }
+ ]
+}

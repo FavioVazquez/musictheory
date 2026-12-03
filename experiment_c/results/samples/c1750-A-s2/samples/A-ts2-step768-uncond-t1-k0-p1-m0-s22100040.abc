@@ -1,0 +1,51 @@
+%unseen v2-prereg-0.6 c1750-A-s2
+X:1
+M:4/4
+L:1/8
+K:A
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=alto
+V:4 clef=alto
+[V:1]a3 A d3 d|[V:2]c3 c B3 B|[V:3]F,3 F, B, A, B, C|[V:4]F,3 F, B, A, B, C|
+[V:1]f e z f g c z b|[V:2]A G/2 d/2 c d c E z b|[V:3]D C/2 B,/2 A,2 G,2 D,2|[V:4]D C/2 B,/2 A,2 G,2 D,2|
+[V:1]a g z c' f2 z c'|[V:2]g3 g a c f2-|[V:3]C, C B, C A, G, A, F,|[V:4]C, C B, C A, G, A, F,|
+[V:1]f d e d e3 d|[V:2]f2 g2 c4|[V:3]B, B, C B, A,3 A,,|[V:4]B, B, C B, A,3 A,,|
+[V:1]^c3/2 d/2 e3/2 f/2 f3 d|[V:2]A2 z/2 d/2 c/2 d/2 A/2 B/2 A/2 c/2 d/2 f/2 e/2 f/2|[V:3]F, F, G, D, z D, F, G,|[V:4]F,, F, G, D, z D, F, G,|
+[V:1]e3 e e3 d|[V:2]d3 c c3 c|[V:3]A, B, C A, B,3 B,|[V:4]A, B, C A, B,3 B,|
+[V:1]e3 e a3 f|[V:2]d A c B A4|[V:3]A, B, C E, F,3 D,|[V:4]A, B, C E, F,3 D,|
+[V:1]g3 e a e a2-|[V:2]e3 A e3 A|[V:3]D, E, C, A,, C, C2 D|[V:4]D, E, C, A,, C, C2 D|
+[V:1]a g f4 e3/2 d/2|[V:2]d B d B G e A d|[V:3]G,2 B, B,,|[V:4]E3 B,, E, C A, B,|
+[V:1]e c z e =d f B e|[V:2]B e A2 z =d e2|[V:3]A,2 C2 B, A, G, F,|[V:4]A,2 C2 B, A, G, F,|
+[V:1]c =d/2 c/2 B c B4|[V:2]z3 c =d4|[V:3]=E, F, G, E, F,2 G, E,|[V:4]^E G, G, E, F,2 G, E,|
+[V:1]c3 f =d/2 c/2 B/2 c/2 =d2-|[V:2]c3 A F4|[V:2]F, F2 E =D C/2 G,/2 A, B,|[V:3]F,2 C,2 B,,3 F,|[V:4]F,2 C,2 B,,3 F,|
+[V:1]_d c2 B/2 A/2 G2 z f|[V:2]F3 f/2 c/2 B c2 c|[V:3]E, F, G, A, B, C/2 B,/2 A, F,|[V:5]E, F, G, A, B, C A, F,|
+[V:1]e =d z =d c3 a|[V:2]z B B4 A2-|[V:3]G, A, B, B,, C,3 C|[V:4]G, A, B, B,, C,3 C|
+[V:1]d3 =d e3 a|[V:2]A F B D E e a2-|[V:3]D E F B, C E E2-|[V:4]D E F B, C E E2-|[V:4]D E F B, C E E2-|
+[V:1]b3 e a A b2-|[V:2]a d g3 f g2-|[V:3]E D E B, C D E E,|[V:4]E D E B, C D E E,|
+[V:1]b e a3 d g2-|[V:2]g c2 f2 B2 e-|[V:3]A, B, C A, B, A, B, E,|[V:4]A, B, C A, B, A, B, E,|
+[V:1]g e a4 b2|[V:2]e A d c B3 d|[V:3]A,2 F, G, A, A, B, C|[V:4]A,2 F, G, A, A, B, C|
+[V:1]a3 e c' b c' f|[V:2]e3 c' c'2 z a|[V:3]C B, C C, D, E, F, A,|[V:4]C B, C C, D, E, F, A,|
+[V:1]b3 b c' b c'2-|[V:2]d B e4 a2|[V:3]G, A, B, G, A, G, A, A,,|[V:4]G, A, B, G, A, G, A, A,,|
+[V:1]a2 g4 f b|[V:2]g3 e c'2- e'|[V:3]D, C B, C A, G, A, D,|[V:4]D, C B, C A, G, A, D,|
+[V:1]b2 e'2 d'4|[V:2]e' b c' b a3 f|[V:3]E, G, A, G, F, E, F, D,|[V:4]E, G, A, G, F, E, F, D,|
+[V:1]b3 e a3 f|[V:2]g3 c' a3 b|[V:3]E, F, G, E, F, E, F, D,|[V:4]E, F, G, E, F, E, F, D,|
+[V:1]g3 f g/2 c'/2 b/2 c'/2 d'2-|[V:2]g3 a f e/2 a/2 g/2 a/2 f2|[V:3]E, E E3 A, B,2|[V:4]E, E E3 A, B,2|
+[V:1]d' c' c'4 b2|[V:2]e3 f f3 =d|[V:3]E, E E A, B, C D B,|[V:4]E, E E A, B, C D B,|
+[V:1]e g c'4 b a|[V:2]e2 z A =d c/2 =d/2 e2|[V:3]C B, C A, B, A, G, F,|[V:4]C B, C A, B, A, G, F,|
+[V:1]g a f4 e2-|[V:2]B4 z b ^a b|[V:3]E, E ^D B, C ^D E C|[V:4]E, E ^D B, C ^D E E,|
+|[V:7]e F B B2 ^A B2-|[V:2]a2 b e c3 f|[V:3]^D, F G2 ^E, F, G, A,|[V:4]^D, F G2- ^E, F, G, A,|
+[V:1]B e d3 B e2-|[V:2]B3 g A3 c|[V:3]B,, C B, G, F, B, C D|[V:4]B, C B, G, F, B, C D|
+[V:1]e c f3 B g3|[V:2]^A z z c =d B e2-|[V:3]C B, A, F, B, A, G, C,|[V:4]C B, A, F, B, A, G, C,|
+[V:1]f F B2 ^A4|[V:2]e2 d2 c4|[V:23]B, F, B, F, F,,4|
+[V:1]b2 f2 b2 A2|[V:2]b2 ^d2 =d2 c2|[V:3]B, C ^D B, G, B, C A,|
+[V:1]g2 f2 e2 z2||[V:2]B2 B2 B2 ^A B||[V:3]G,, D, E, B,, C, E, F, D,||[V:4]G/2 E/2 D/2 E/2 B, B,, C, E, F, D,|
+[V:1]f2 e2 a2 c2|[V:2]d2 c2 A3 c|[V:3]G, E, A, A,, D, E, F, D,|[V:4]E, E, A, A,, D, E, F, D,|
+[V:1]B2 c2 A2 G2-|[V:2]d2 c2 B3 d|[V:3]G, E, A, A,, D, E, F, D,|[V:4]G, E, A, A,, D, E, F, D,|
+[V:1]G2 F4 E2|[V:2]G2 F2 G4|[V:3]E, E A, A,, B,, B, C A,|[V:4]E,2 A,,2 B,, B, C A,|
+[V:1]^D e f4 e f|[V:2]f4 B4|[V:3]B, C D B, G, E, G, A,|[V:4]B, C D B, G, E, G, A,|
+[V:1]^d B e4 ^d2-|[V:2]d4 B4|[V:3]B, A, G, E, F, E, F, B,,|[V:4]B, A, G, E, F, E, F, B,,|
+[V:1]^D2 E2 f4-|[V:2]B4 c4|[V:3]G, E, A, A,, F, E, F, D,|[V:4]B,, E, A, A,, F, E, F, D,|
+[V:1]f2 e4 d2|[V:2]B4 c G ^A B|[V:3]E, F, G, E, F, B, ^A, B,|[V:4]E, F, G, E, F, B, ^A, B,|
+[V:1]^e c f4 ^e2|[V:2]c3 ^A B4|[V:3]C C, F, F,, B,,4|[V:4]C C, F, F,, B,,4|
+[V:1]f6||[V:2]^A6||[V:3]F,6||[V:4]F,6||

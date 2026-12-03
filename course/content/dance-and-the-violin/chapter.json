@@ -1,0 +1,2362 @@
+{
+ "id": "dance-and-the-violin",
+ "number": 2,
+ "page": {
+  "outcomes": ["feel the step of a dance in three", "follow a bass that repeats while the tune changes", "hear one note as home, and when music waits away from it"],
+  "title": "Dance, the violin and <em>the major key</em>",
+  "span": [
+   1650,
+   1700
+  ],
+  "kicker": "1650–1700",
+  "description": "A listening chapter on music from 1650 to 1700: feel the steps of the Baroque dances, follow a ground bass, hear the violin take the lead and a key as home, in Lully, Purcell and Corelli rendered from open scores.",
+  "promise": "Feel the step of a minuet and a sarabande, follow a ground bass, hear two violins weave, and hear a key as home.",
+  "hero": {
+   "img": "versailles-patel-1668",
+   "alt": "Bird's-eye painting of the château of Versailles in 1668, its courtyards, gardens and avenues",
+   "caption": "Pierre Patel, <em>View of the château and gardens of Versailles</em>, 1668 (Versailles; Wikimedia Commons, public domain).[[pop-patel]] Look at the coaches and riders on the road leading up to the gates, and the straight avenue of the gardens running away behind the château towards the hills."
+  },
+  "stats": [
+   [
+    4,
+    "guided pieces, 1686–1700, from open scores"
+   ],
+   [
+    5,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1653,
+    "label": "The king dances",
+    "pos": 6.0
+   },
+   {
+    "year": 1657,
+    "label": "Oboes, probably, in a Lully ballet",
+    "pos": 14.0
+   },
+   {
+    "year": 1664,
+    "label": "Molière and Lully",
+    "pos": 28.0
+   },
+   {
+    "year": 1666,
+    "label": "Stradivari's first violin",
+    "pos": 32.0
+   },
+   {
+    "year": 1672,
+    "label": "Paris Opéra",
+    "pos": 44.0
+   },
+   {
+    "year": 1676,
+    "label": "Biber's Rosary Sonatas (c. 1674-76)",
+    "pos": 52.0
+   },
+   {
+    "year": 1681,
+    "label": "Corelli's Op. 1",
+    "pos": 62.0
+   },
+   {
+    "year": 1686,
+    "label": "Armide",
+    "pos": 72.0
+   },
+   {
+    "year": 1688,
+    "label": "Dido and Aeneas, written by 1688",
+    "pos": 76.0
+   },
+   {
+    "year": 1694,
+    "label": "Corelli's Op. 4",
+    "pos": 88.0
+   },
+   {
+    "year": 1700,
+    "label": "Corelli's Op. 5",
+    "pos": 100.0
+   }
+  ],
+  "story_heading": "Five scenes, fifty years",
+  "listen_heading": "Four pieces, 1686–1700",
+  "ideas_heading": "Steps, keys and a falling bass",
+  "ideas_intro": "One idea that shapes this music, played twice with one thing changed. The other two, three steps or two and major or minor, sit in scenes 1 and 5.",
+  "band_heading": "Play a small band of 1690",
+  "meanwhile_heading": "The same years, elsewhere"
+ },
+ "tracks": [
+  {
+   "id": "armide-passacaille",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Flute 1", "short": "Fl. 1"}, {"name": "Flute 2", "short": "Fl. 2"}, {"name": "Flute 3", "short": "Fl. 3"}, {"name": "Violin", "short": "Vl."}, {"name": "Viola 1", "short": "Va. 1"}, {"name": "Viola 2", "short": "Va. 2"}, {"name": "Viola 3", "short": "Va. 3"}, {"name": "Cello", "short": "Vc."}],
+   "source": "score-armide-mutopia",
+   "render": "work/dance-and-the-violin/armide-passacaille",
+   "title": "Passacaille, from <em>Armide</em>, Act V",
+   "performer": "Our render of the score (General MIDI strings and flutes)",
+   "year": "1686",
+   "composer": "Jean-Baptiste Lully",
+   "composed": "1686",
+   "lede": "The great dance near the end of Lully's <em>Armide</em>, first heard at the Opéra in Paris on 15 February 1686, for a five-part string band in the French manner, like the King's Twenty-four Violins, with a trio of flutes taking turns.[[bakers-lully,cmbv-24,score-armide]] Under it a bass of four notes falls from G to D, over and over.[[score-armide]]",
+   "rec": "Our render of the Mutopia Project edition (piece 935, typeset in LilyPond by Nicolas Sceaux from the Ballard print, Paris, 1686; Creative Commons Attribution 3.0): violin, three viola parts and cello for the five string parts, three flutes, General MIDI sounds (MuseScore_General), quarter note = 120. Note names were converted and the eight parts gathered into one file for the renderer; no note was changed.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Strings: the four-note ground",
+     "t0": 0,
+     "t1": 36.0
+    },
+    {
+     "k": "B",
+     "label": "Trio of flutes",
+     "t0": 36.0,
+     "t1": 48.0,
+     "short": "flutes"
+    },
+    {
+     "k": "A",
+     "label": "Strings: the bass climbs",
+     "t0": 48.0,
+     "t1": 66.0
+    },
+    {
+     "k": "B",
+     "label": "Trio of flutes",
+     "t0": 66.0,
+     "t1": 90.0,
+     "short": "flutes"
+    },
+    {
+     "k": "A",
+     "label": "Strings: repeated notes, then running eighths",
+     "t0": 90.0,
+     "t1": 138.0
+    },
+    {
+     "k": "C",
+     "label": "Strings: the ground falls by half steps",
+     "t0": 138.0,
+     "t1": 150.0,
+     "short": "half steps"
+    },
+    {
+     "k": "B",
+     "label": "Trio of flutes",
+     "t0": 150.0,
+     "t1": 165.0,
+     "short": "flutes"
+    },
+    {
+     "k": "A",
+     "label": "Strings",
+     "t0": 165.0,
+     "t1": 174.0
+    },
+    {
+     "k": "B",
+     "label": "Trio of flutes",
+     "t0": 174.0,
+     "t1": 186.0,
+     "short": "flutes"
+    },
+    {
+     "k": "A",
+     "label": "Strings",
+     "t0": 186.0,
+     "t1": 198.0
+    },
+    {
+     "k": "C",
+     "label": "Strings: the half-step ground to the end",
+     "t0": 198.0,
+     "t1": 223.5,
+     "short": "half steps"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Four notes down",
+     "text": "The bass falls G, F, E♭, D, one note to a bar, and starts again at 0:06, 0:12 and 0:18. Count the four bars: that repeating bass is the ground.[[sfcm-ostinato,score-armide]]"
+    },
+    {
+     "t": 12.0,
+     "title": "New tune, same bass",
+     "text": "At 0:12 the violins play a new tune, but the bass under it is the same G-F-E♭-D. The changes happen on top; the ground stays below.[[score-armide]]",
+     "ask": "The violins start a new tune at 0:12. Does the bass change too?"
+    },
+    {
+     "t": 36.0,
+     "title": "The strings stop",
+     "text": "At 0:36 the strings drop out and three flutes play alone for eight bars: two high lines and a lower one, a lighter colour over the same harmony.[[score-armide]]",
+     "ask": "Something changes at 0:36. Who is playing now?"
+    },
+    {
+     "t": 48.0,
+     "title": "The bass climbs",
+     "text": "At 0:48 the strings return and the bass turns round: instead of falling from G to D, it climbs from G up to D, with a little turn on the way. The four-bar plan stays the same.[[score-armide]]"
+    },
+    {
+     "t": 90.0,
+     "title": "Repeated notes, then running",
+     "text": "From 1:30 the bass repeats each note of the ground several times in a bar; from 1:42 it breaks into running eighth notes. The four-bar plan underneath does not change.[[score-armide]]"
+    },
+    {
+     "t": 138.0,
+     "title": "Every half step",
+     "text": "At 2:18 the ground fills its fall with half steps: G, F♯, F, E, E♭, D in four bars. It is the lament bass you will hear under Purcell's Dido.[[score-armide,rosand]]"
+    },
+    {
+     "t": 150.0,
+     "title": "Flutes again",
+     "text": "At 2:30 the flute trio returns for ten bars, then the strings and flutes take turns every six to eight bars.[[score-armide]]"
+    },
+    {
+     "t": 198.0,
+     "title": "To the end",
+     "text": "From 3:18 the strings play the half-step ground again (it starts at 3:18 and at 3:30), and the dance closes on G at 3:42.[[score-armide]]"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the four-note ground starts again on G, during the first 36 seconds (after the very first one).",
+    "targets": [
+     6000,
+     12000,
+     18000,
+     24000,
+     30000
+    ],
+    "tolerance_ms": 500,
+    "label": "Tap where the ground starts again"
+   }
+  },
+  {
+   "id": "dido-lament",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Viola", "short": "Va."}, {"name": "Voice (Dido)", "short": "Dido"}, {"name": "Cello", "short": "Vc."}],
+   "source": "score-dido-commons",
+   "render": "work/dance-and-the-violin/dido-lament",
+   "title": "“When I am laid in earth”, from <em>Dido and Aeneas</em>",
+   "performer": "Our render of the score (strings and voice, General MIDI)",
+   "year": "1688–89",
+   "composer": "Henry Purcell",
+   "composed": "by July 1688",
+   "lede": "Dido's farewell at the end of Purcell's opera, written by July 1688 and first known in a performance at Josias Priest's school for girls in Chelsea, by the end of 1689 and probably earlier.[[white-aleppo,cod-purcell]] A five-bar bass, falling by half steps, plays eleven times under her song.[[score-dido]]",
+   "rec": "Our render of our own encoding, read from the engraved full score on Wikimedia Commons (score printing and references by Andriy Bondarenko, uploaded by user A1, 2014; Creative Commons Attribution-ShareAlike 3.0) and checked against W. H. Cummings's edition (Novello, 1889). Purcell's music and Tate's words are public domain; our encoding and this render follow the engraving's licence, CC BY-SA 3.0, with credit to Andriy Bondarenko. Strings (two violins, viola, cello) and the voice, played by a General MIDI choir sound with the words shown in the score; half note = 50. The first half's repeat is written out; the ground starts on an upbeat, as in Cummings.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "The ground alone",
+     "t0": 0,
+     "t1": 15.6,
+     "short": "ground"
+    },
+    {
+     "k": "A",
+     "label": "“When I am laid in earth”",
+     "t0": 15.6,
+     "t1": 51.6
+    },
+    {
+     "k": "A",
+     "label": "The same words again",
+     "t0": 51.6,
+     "t1": 87.0
+    },
+    {
+     "k": "B",
+     "label": "“Remember me”",
+     "t0": 87.0,
+     "t1": 163.2
+    },
+    {
+     "k": "x",
+     "label": "The strings alone",
+     "t0": 163.2,
+     "t1": 195.6,
+     "short": "strings"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "The ground alone",
+     "text": "Before Dido sings, the cello plays the ground alone: G, then down by half steps, F♯, F, E, E♭, D, then B♭, C, D and home to G. Five bars, 18 seconds.[[score-dido]]"
+    },
+    {
+     "t": 15.6,
+     "title": "Dido enters",
+     "text": "At 0:16 Dido begins, “When I am laid in earth”, and the violins and viola come in very softly. Her phrase does not start with the ground: the ground begins again at 0:18, a moment after her.[[score-dido]]",
+     "ask": "Dido begins at 0:16. Does the ground start again with her first note?"
+    },
+    {
+     "t": 22.8,
+     "title": "A falling “laid”",
+     "text": "At 0:23 the word “laid” sinks through five notes, C, B♭, A, G, F♯: the voice falls the way the bass does.[[score-dido]]"
+    },
+    {
+     "t": 51.6,
+     "title": "The first half again",
+     "text": "At 0:52 Dido starts the same words and music again; under her, the ground is on its fourth time round.[[score-dido]]"
+    },
+    {
+     "t": 87.0,
+     "title": "“Remember me”",
+     "text": "At 1:27 “Remember me” comes on one repeated note, D, a short cry with rests around it, while the ground goes on underneath.[[score-dido]]"
+    },
+    {
+     "t": 112.8,
+     "title": "Up to G",
+     "text": "At 1:53 “remember me” leaps up to the high G, the top of her part, and “but ah!” climbs to F before “forget my fate” falls back.[[score-dido]]"
+    },
+    {
+     "t": 159.6,
+     "title": "Her last note",
+     "text": "At 2:40 her last “fate” lands on G, the home note. She does not sing again.[[score-dido]]"
+    },
+    {
+     "t": 172.8,
+     "title": "The violins fall too",
+     "text": "In the closing bars for strings the second violin starts down by half steps from D at 2:46; at 2:53 the first violin enters on a high G and falls note by note to A, each note held over the bar line before it drops.[[score-dido]]"
+    },
+    {
+     "t": 192.0,
+     "title": "No full stop",
+     "text": "The last bar, at 3:12, stops on a chord of D, not on G. In the opera the chorus that follows begins in G minor.[[score-dido]]",
+     "ask": "Listen to the very last chord. Does the song end on the home note, G?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "The ground starts again every 18 seconds. From 0:18 on, tap each time you hear its first note, the G, come back.",
+    "targets": [
+     18000,
+     36000,
+     54000,
+     72000,
+     90000,
+     108000,
+     126000,
+     144000,
+     162000,
+     180000
+    ],
+    "tolerance_ms": 900,
+    "label": "Tap where the ground starts again"
+   }
+  },
+  {
+   "id": "corelli-grave",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Violone and organ", "short": "B.c."}],
+   "source": "score-corelli-op3-1",
+   "render": "work/dance-and-the-violin/corelli-grave",
+   "title": "Sonata da chiesa Op. 3 No. 1: Grave",
+   "performer": "Our render of the score (two violins, organ bass, General MIDI)",
+   "year": "1689",
+   "composer": "Arcangelo Corelli",
+   "composed": "1689",
+   "lede": "The slow opening of the first church sonata in Corelli's third book of trio sonatas, published in Rome in 1689: two violins and a bass, with the organ filling in the chords.[[bakers-corelli,lumen-sonata]] Listen to the two violins weave around each other.",
+   "rec": "Our render of the MusicXML encoding by Michael Scott Cuthbert in the music21 corpus (2014, Creative Commons Attribution): Violino I, Violino II and the bass (“Violone e Organo”, played here by a General MIDI organ sound); quarter note = 60.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First phrase, to a cadence in F",
+     "t0": 0,
+     "t1": 14.0
+    },
+    {
+     "k": "B",
+     "label": "The violins cross; cadence in D minor",
+     "t0": 14.0,
+     "t1": 46.0
+    },
+    {
+     "k": "x",
+     "label": "Bridge",
+     "t0": 46.0,
+     "t1": 53.0
+    },
+    {
+     "k": "A",
+     "label": "The opening idea returns; home to F",
+     "t0": 53.0,
+     "t1": 76.0
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Two violins, one bass",
+     "text": "Both violins start together a third apart, high C over A, while the bass walks up F, G, A, B♭. Two treble lines over a bass: the trio sonata's texture.[[lumen-sonata,score-corelli-op3]]",
+     "ask": "How many lines of notes do you hear: one, two or three?"
+    },
+    {
+     "t": 12.0,
+     "title": "A clash that melts",
+     "text": "At 0:12 the first violin steps down to G against the second violin's F, a step apart; at 0:14 the first violin slips down to F, and the phrase closes on F, the home key.[[omt-embellish,score-corelli-op3]]"
+    },
+    {
+     "t": 16.0,
+     "title": "They cross",
+     "text": "At 0:16 the second violin jumps above the first, high C over A. The two violins are equals and keep changing places.[[score-corelli-op3]]",
+     "ask": "Listen to the two violins from 0:16. Does the same one stay on top?"
+    },
+    {
+     "t": 32.0,
+     "title": "Second violin on top",
+     "text": "From 0:32 to 0:47 the second violin stays above the first for most of four bars. Listen for held notes that clash and slip down a step at 0:34 and 0:38.[[score-corelli-op3]]"
+    },
+    {
+     "t": 46.0,
+     "title": "A cadence in D minor",
+     "text": "At 0:46 the phrase closes with both violins on the same D over a D in the bass: a cadence in D minor.[[score-corelli-op3]]"
+    },
+    {
+     "t": 53.0,
+     "title": "The opening returns",
+     "text": "At 0:53 the first violin climbs back to the high C of the opening, and the falling figure starts again.[[score-corelli-op3]]"
+    },
+    {
+     "t": 72.0,
+     "title": "Home",
+     "text": "At 1:12 everything lands on F: both violins on the same F over a low F in the bass.[[score-corelli-op3]]"
+    }
+   ]
+  },
+  {
+   "id": "corelli-follia",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Violin", "short": "Vl."}, {"name": "Basso continuo", "short": "B.c."}],
+   "source": "score-folia-1890",
+   "render": "work/dance-and-the-violin/corelli-follia",
+   "title": "Sonata XII, “Follia”, Op. 5: theme and variations 1-3",
+   "performer": "Our render of the score (violin and cello, General MIDI)",
+   "year": "1700",
+   "composer": "Arcangelo Corelli",
+   "composed": "1700",
+   "lede": "The last sonata of Corelli's Op. 5, published in Rome in 1700 (the dedication is dated 1 January): variations for violin and bass on the dance tune <em>La Folia</em>.[[openlearn-op5,hku-corelli]] Here are the theme and the first three variations, each over the same bass.[[score-folia]]",
+   "rec": "Our render of our own encoding (public domain, CC0) of bars 1-64 from the edition by Joseph Joachim and Friedrich Chrysander (Augener, London, c. 1890; public domain), compared with the Werner Icking Music Archive reprint of that text. Violin and the bass line (“Violone e Cimbalo”, played by a General MIDI cello; figures not realised); quarter note = 60 for the theme and variation 1 (Adagio), 112 from variation 2 (Allegro).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Theme (Adagio)",
+     "t0": 0,
+     "t1": 48.0,
+     "short": "theme"
+    },
+    {
+     "k": "B",
+     "label": "Variation 1",
+     "t0": 48.0,
+     "t1": 96.0,
+     "short": "var. 1"
+    },
+    {
+     "k": "C",
+     "label": "Variation 2 (Allegro)",
+     "t0": 96.0,
+     "t1": 121.71,
+     "short": "var. 2"
+    },
+    {
+     "k": "D",
+     "label": "Variation 3",
+     "t0": 121.71,
+     "t1": 147.43,
+     "short": "var. 3"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "The theme: weight on two",
+     "text": "The theme moves in slow threes with the long note on the second beat: D, then a longer D. That stress on beat two is the step of the sarabande, a slow dance in three.[[lumen-suite,score-folia]]",
+     "ask": "Tap along. Where does the long note fall: on the ONE, or on the beat after it?"
+    },
+    {
+     "t": 24.0,
+     "title": "Same bass, second half",
+     "text": "At 0:24 the tune starts again over the same bass, D, A, D, C, F, C; this time it closes on D at 0:45, the home chord.[[score-folia]]"
+    },
+    {
+     "t": 48.0,
+     "title": "Variation 1",
+     "text": "At 0:48 the violin rests on every downbeat and enters on beat two, while the bass walks in quarter notes over the same chords.[[score-folia]]"
+    },
+    {
+     "t": 86.0,
+     "title": "Top note",
+     "text": "At 1:26 the violin reaches high D, the top note of these variations, an octave above the D the theme began on.[[score-folia]]"
+    },
+    {
+     "t": 96.0,
+     "title": "Variation 2: running",
+     "text": "At 1:36 the tempo jumps to Allegro: six even notes a bar, the violin breaking each chord into arpeggios over the theme's long bass notes.[[score-folia]]",
+     "ask": "Something changes at 1:36. What is it?"
+    },
+    {
+     "t": 121.71,
+     "title": "Variation 3: taking turns",
+     "text": "At 2:02 the violin plays a bar of fast sixteenth notes and stops on a long C♯; at 2:03 the cello answers with a run of its own. They take turns for eight bars.[[score-folia]]"
+    },
+    {
+     "t": 134.57,
+     "title": "Triplets",
+     "text": "At 2:15 the rhythm changes to triplets, three notes to each beat, first in the violin and then in the bass.[[score-folia]]"
+    },
+    {
+     "t": 145.82,
+     "title": "Home",
+     "text": "The third variation ends on D at 2:26. Corelli's movement goes on with many more variations over the same bass.[[score-folia]]"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap at the start of each new variation (there are three after the theme).",
+    "targets": [
+     48000,
+     96000,
+     121714
+    ],
+    "tolerance_ms": 1200,
+    "label": "Tap where a variation begins"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "minuet-gavotte",
+   "title": "Three steps or two",
+   "block": "idea-minuet",
+   "changes": "the grouping of the beats: the same notes, of the same lengths, in threes or in fours (the accent and the bass follow the grouping)",
+   "pair": [
+    {
+     "name": "minuet",
+     "label": "Minuet (3 beats a bar)",
+     "tempo": 132,
+     "beats": 27,
+     "beat_group": 3,
+     "program": 40,
+     "melody": [
+      [
+       0,
+       1,
+       74,
+       100
+      ],
+      [
+       1,
+       1,
+       79,
+       80
+      ],
+      [
+       2,
+       1,
+       78,
+       80
+      ],
+      [
+       3,
+       1,
+       76,
+       100
+      ],
+      [
+       4,
+       1,
+       78,
+       80
+      ],
+      [
+       5,
+       1,
+       74,
+       80
+      ],
+      [
+       6,
+       1,
+       71,
+       100
+      ],
+      [
+       7,
+       1,
+       72,
+       80
+      ],
+      [
+       8,
+       1,
+       74,
+       80
+      ],
+      [
+       9,
+       1,
+       76,
+       100
+      ],
+      [
+       10,
+       1,
+       72,
+       80
+      ],
+      [
+       11,
+       1,
+       74,
+       80
+      ],
+      [
+       12,
+       1,
+       71,
+       100
+      ],
+      [
+       13,
+       1,
+       72,
+       80
+      ],
+      [
+       14,
+       1,
+       74,
+       80
+      ],
+      [
+       15,
+       1,
+       69,
+       100
+      ],
+      [
+       16,
+       1,
+       71,
+       80
+      ],
+      [
+       17,
+       1,
+       72,
+       80
+      ],
+      [
+       18,
+       1,
+       69,
+       100
+      ],
+      [
+       19,
+       1,
+       74,
+       80
+      ],
+      [
+       20,
+       1,
+       72,
+       80
+      ],
+      [
+       21,
+       1,
+       71,
+       100
+      ],
+      [
+       22,
+       1,
+       69,
+       80
+      ],
+      [
+       23,
+       1,
+       66,
+       80
+      ],
+      [
+       24,
+       3,
+       67,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       43,
+       70
+      ],
+      [
+       3,
+       3,
+       48,
+       70
+      ],
+      [
+       6,
+       3,
+       43,
+       70
+      ],
+      [
+       9,
+       3,
+       48,
+       70
+      ],
+      [
+       12,
+       3,
+       43,
+       70
+      ],
+      [
+       15,
+       3,
+       50,
+       70
+      ],
+      [
+       18,
+       3,
+       50,
+       70
+      ],
+      [
+       21,
+       3,
+       50,
+       70
+      ],
+      [
+       24,
+       3,
+       43,
+       70
+      ]
+     ]
+    },
+    {
+     "name": "gavotte",
+     "label": "Gavotte (4 quick beats a bar, felt in two)",
+     "tempo": 132,
+     "beats": 27,
+     "beat_group": 4,
+     "program": 40,
+     "melody": [
+      [
+       0,
+       1,
+       74,
+       100
+      ],
+      [
+       1,
+       1,
+       79,
+       80
+      ],
+      [
+       2,
+       1,
+       78,
+       80
+      ],
+      [
+       3,
+       1,
+       76,
+       80
+      ],
+      [
+       4,
+       1,
+       78,
+       100
+      ],
+      [
+       5,
+       1,
+       74,
+       80
+      ],
+      [
+       6,
+       1,
+       71,
+       80
+      ],
+      [
+       7,
+       1,
+       72,
+       80
+      ],
+      [
+       8,
+       1,
+       74,
+       100
+      ],
+      [
+       9,
+       1,
+       76,
+       80
+      ],
+      [
+       10,
+       1,
+       72,
+       80
+      ],
+      [
+       11,
+       1,
+       74,
+       80
+      ],
+      [
+       12,
+       1,
+       71,
+       100
+      ],
+      [
+       13,
+       1,
+       72,
+       80
+      ],
+      [
+       14,
+       1,
+       74,
+       80
+      ],
+      [
+       15,
+       1,
+       69,
+       80
+      ],
+      [
+       16,
+       1,
+       71,
+       100
+      ],
+      [
+       17,
+       1,
+       72,
+       80
+      ],
+      [
+       18,
+       1,
+       69,
+       80
+      ],
+      [
+       19,
+       1,
+       74,
+       80
+      ],
+      [
+       20,
+       1,
+       72,
+       100
+      ],
+      [
+       21,
+       1,
+       71,
+       80
+      ],
+      [
+       22,
+       1,
+       69,
+       80
+      ],
+      [
+       23,
+       1,
+       66,
+       80
+      ],
+      [
+       24,
+       3,
+       67,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       43,
+       70
+      ],
+      [
+       2,
+       2,
+       50,
+       56
+      ],
+      [
+       4,
+       2,
+       50,
+       70
+      ],
+      [
+       6,
+       2,
+       43,
+       56
+      ],
+      [
+       8,
+       2,
+       43,
+       70
+      ],
+      [
+       10,
+       2,
+       50,
+       56
+      ],
+      [
+       12,
+       2,
+       43,
+       70
+      ],
+      [
+       14,
+       2,
+       43,
+       56
+      ],
+      [
+       16,
+       2,
+       43,
+       70
+      ],
+      [
+       18,
+       2,
+       50,
+       56
+      ],
+      [
+       20,
+       2,
+       50,
+       70
+      ],
+      [
+       22,
+       2,
+       50,
+       56
+      ],
+      [
+       24,
+       3,
+       43,
+       70
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "major-minor",
+   "title": "Major or minor",
+   "block": "idea-major-minor",
+   "changes": "the third note of the scale, B or B-flat, in the tune and in the chords; nothing else",
+   "pair": [
+    {
+     "name": "major",
+     "label": "G major (B)",
+     "tempo": 92,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       88
+      ],
+      [
+       1,
+       1,
+       69,
+       88
+      ],
+      [
+       2,
+       1,
+       71,
+       88
+      ],
+      [
+       3,
+       1,
+       72,
+       88
+      ],
+      [
+       4,
+       1,
+       74,
+       88
+      ],
+      [
+       5,
+       1,
+       72,
+       88
+      ],
+      [
+       6,
+       1,
+       71,
+       88
+      ],
+      [
+       7,
+       1,
+       69,
+       88
+      ],
+      [
+       8,
+       1,
+       66,
+       88
+      ],
+      [
+       9,
+       3,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       43,
+       60
+      ],
+      [
+       0,
+       3,
+       55,
+       60
+      ],
+      [
+       0,
+       3,
+       59,
+       60
+      ],
+      [
+       0,
+       3,
+       62,
+       60
+      ],
+      [
+       3,
+       3,
+       48,
+       60
+      ],
+      [
+       3,
+       3,
+       55,
+       60
+      ],
+      [
+       3,
+       3,
+       60,
+       60
+      ],
+      [
+       3,
+       3,
+       64,
+       60
+      ],
+      [
+       6,
+       3,
+       50,
+       60
+      ],
+      [
+       6,
+       3,
+       57,
+       60
+      ],
+      [
+       6,
+       3,
+       62,
+       60
+      ],
+      [
+       6,
+       3,
+       66,
+       60
+      ],
+      [
+       9,
+       3,
+       43,
+       60
+      ],
+      [
+       9,
+       3,
+       55,
+       60
+      ],
+      [
+       9,
+       3,
+       59,
+       60
+      ],
+      [
+       9,
+       3,
+       62,
+       60
+      ]
+     ]
+    },
+    {
+     "name": "minor",
+     "label": "G minor (B♭)",
+     "tempo": 92,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 6,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       88
+      ],
+      [
+       1,
+       1,
+       69,
+       88
+      ],
+      [
+       2,
+       1,
+       70,
+       88
+      ],
+      [
+       3,
+       1,
+       72,
+       88
+      ],
+      [
+       4,
+       1,
+       74,
+       88
+      ],
+      [
+       5,
+       1,
+       72,
+       88
+      ],
+      [
+       6,
+       1,
+       70,
+       88
+      ],
+      [
+       7,
+       1,
+       69,
+       88
+      ],
+      [
+       8,
+       1,
+       66,
+       88
+      ],
+      [
+       9,
+       3,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       3,
+       43,
+       60
+      ],
+      [
+       0,
+       3,
+       55,
+       60
+      ],
+      [
+       0,
+       3,
+       58,
+       60
+      ],
+      [
+       0,
+       3,
+       62,
+       60
+      ],
+      [
+       3,
+       3,
+       48,
+       60
+      ],
+      [
+       3,
+       3,
+       55,
+       60
+      ],
+      [
+       3,
+       3,
+       60,
+       60
+      ],
+      [
+       3,
+       3,
+       64,
+       60
+      ],
+      [
+       6,
+       3,
+       50,
+       60
+      ],
+      [
+       6,
+       3,
+       57,
+       60
+      ],
+      [
+       6,
+       3,
+       62,
+       60
+      ],
+      [
+       6,
+       3,
+       66,
+       60
+      ],
+      [
+       9,
+       3,
+       43,
+       60
+      ],
+      [
+       9,
+       3,
+       55,
+       60
+      ],
+      [
+       9,
+       3,
+       58,
+       60
+      ],
+      [
+       9,
+       3,
+       62,
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lament-bass",
+   "title": "Four steps down, or six",
+   "block": "idea-ground",
+   "changes": "the steps of the fall from G to D: four notes, or every half step (same upbeat and length, same first and last notes)",
+   "pair": [
+    {
+     "name": "diatonic",
+     "label": "Four notes: G-F-E♭-D",
+     "tempo": 66,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 42,
+     "melody": [
+      [
+       2,
+       1,
+       55,
+       92
+      ],
+      [
+       3,
+       3,
+       53,
+       92
+      ],
+      [
+       6,
+       3,
+       51,
+       92
+      ],
+      [
+       9,
+       3,
+       50,
+       92
+      ]
+     ]
+    },
+    {
+     "name": "chromatic",
+     "label": "Six notes: G-F♯-F-E-E♭-D (Purcell)",
+     "tempo": 66,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 42,
+     "melody": [
+      [
+       2,
+       1,
+       55,
+       92
+      ],
+      [
+       3,
+       2,
+       54,
+       92
+      ],
+      [
+       5,
+       1,
+       53,
+       92
+      ],
+      [
+       6,
+       2,
+       52,
+       92
+      ],
+      [
+       8,
+       1,
+       51,
+       92
+      ],
+      [
+       9,
+       3,
+       50,
+       92
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "leaning", "home", "away", "home", "leaning", "leaning", "home", "new_home", "leaning", "new_home", "leaning", "home", "away", "leaning", "home"],
+  "title": "A small band, about 1690",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Treble",
+    "range": [
+     55,
+     93
+    ],
+    "range_text": "G3 to A6 here (the instrument reaches about A7)",
+    "range_cite": "vsl-violin",
+    "role": "The top line: in the court band six violins played the tune together; in a trio sonata or a solo sonata the violin leads.[[cmbv-24,lumen-sonata]]",
+    "more": "The violin grew up in northern Italy between about 1520 and 1550; the earliest that survive were made by Andrea Amati in Cremona.[[vsl-violin]] In Corelli's Op. 5 it climbs to high D, an octave above the Folia's first note.[[score-folia]]",
+    "img": "card-violin",
+    "img_alt": "Colour lithograph of a woman playing the violin, 1888 cigarette card",
+    "real": {
+     "source": "rec-spring-harrison",
+     "start": 177.55,
+     "end": 190.55,
+     "label": "John Harrison: Vivaldi, Spring, the soloist's running notes"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Treble",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "About B♭3 to G6 (modern oboe)",
+    "range_cite": "vsl-oboe",
+    "role": "A second treble voice: in this minuet it runs a third or a sixth under the violin, the way a second violin does in a trio sonata.[[lumen-sonata]]",
+    "more": "The oboe (hautbois) grew out of the shawm in seventeenth-century France, probably through the Hotteterre and Philidor families of instrument makers; Lully presumably used it in a ballet of 1657.[[vsl-oboe]]",
+    "img": "card-oboe",
+    "img_alt": "Colour lithograph of a woman playing the oboe, 1888 cigarette card",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 270.5,
+     "end": 284.5,
+     "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the oboe alone"
+    }
+   },
+   {
+    "id": "viola",
+    "name": "Viola",
+    "family": "strings",
+    "gm_program": 41,
+    "group": "Middle",
+    "range": [
+     48,
+     93
+    ],
+    "range_text": "About C3 to A6",
+    "range_cite": "vsl-viola",
+    "role": "The middle of the chord. Lully's band had three middle parts, all played on violas of different sizes; later orchestras kept one.[[cmbv-24,vsl-viola]]",
+    "more": "In the court's Twenty-four Violins the middle parts were the haute-contre, the taille and the quinte, four players each.[[cmbv-24]]",
+    "real": {
+     "source": "rec-figaro-viola-musopen",
+     "start": 59.5,
+     "end": 75.5,
+     "label": "Musopen session, 2012: Mozart, The Marriage of Figaro, overture (the violas' microphone)"
+    }
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Bass",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "About C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "The bass line and the dancer's step: a long note on each downbeat. With the harpsichord it forms the basso continuo.[[columbia-continuo]]",
+    "more": "In the seventeenth century the large bowed instruments were often all called “violone”; the word violoncello first appears in print in 1665.[[vsl-cello]] The French court band's bass parts were played by six bass violins.[[cmbv-24]]",
+    "img": "card-cello",
+    "img_alt": "Colour lithograph of a woman playing the cello, 1888 cigarette card",
+    "real": {
+     "source": "rec-bach-cello-chris",
+     "start": 0.5,
+     "end": 16.4,
+     "label": "Chris, 2024: Bach, Cello Suite No. 1, Prelude"
+    }
+   },
+   {
+    "id": "harpsichord",
+    "name": "Harpsichord",
+    "family": "keyboard",
+    "gm_program": 6,
+    "group": "Continuo",
+    "range": [
+     31,
+     84
+    ],
+    "range_text": "G1 to C6 (a Paris harpsichord of 1681)",
+    "range_cite": "vam-vaudry",
+    "role": "The continuo: it plays the bass and fills in the chords above it, read from the figures under the bass line.[[columbia-continuo,omt-figured]]",
+    "more": "Each key lifts a jack whose quill plucks a string.[[vam-vaudry]] Our picture shows a harpsichord made in Rome around 1670, part of Michele Todini's gilded “golden harpsichord”.[[met-todini]]",
+    "img": "harpsichord-todini",
+    "img_alt": "A long gilded Italian harpsichord of about 1670 seen from above, lid open",
+    "real": {
+     "source": "rec-siegel-daquin-coucou",
+     "start": 0.95,
+     "end": 15.38,
+     "label": "Richard Siegel plays Daquin, Le Coucou"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full band",
+    "parts": [
+     "violin",
+     "oboe",
+     "viola",
+     "cello",
+     "harpsichord"
+    ]
+   },
+   {
+    "label": "Strings only",
+    "parts": [
+     "violin",
+     "viola",
+     "cello"
+    ]
+   },
+   {
+    "label": "Trio-sonata group",
+    "parts": [
+     "violin",
+     "oboe",
+     "cello",
+     "harpsichord"
+    ]
+   },
+   {
+    "label": "Continuo",
+    "parts": [
+     "cello",
+     "harpsichord"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1653,
+   "title": "The king dances the sun",
+   "text": "Louis XIV dances six parts in the <em>Ballet royal de la Nuit</em>, the last as the rising sun; Lully dances beside him.[[nmch-sun,versailles-lully]]"
+  },
+  {
+   "year": 1672,
+   "title": "The Paris Opéra",
+   "text": "Lully takes over Perrin's privilege of 1669; the academy of opera becomes the Académie royale de musique.[[opera-perrin]]"
+  },
+  {
+   "year": 1688,
+   "title": "<em>Dido and Aeneas</em>",
+   "text": "By July 1688 Purcell's opera has been written; it is performed at Josias Priest's school in Chelsea, probably by then and certainly by the end of 1689. Its lament is built on a ground bass that falls by half steps.[[white-aleppo,cod-purcell,score-dido]]"
+  },
+  {
+   "year": 1700,
+   "title": "Corelli's Op. 5",
+   "text": "Twelve sonatas for violin and bass are published in Rome, the dedication dated 1 January; they appear in about fifty editions by the end of the century that follows.[[openlearn-op5,stowell-violin]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The circle of fifths and a key's home chord",
+   "block": "deeper-keys"
+  },
+  {
+   "title": "Reading a figured bass",
+   "block": "deeper-figures"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "<em>Armide</em>, Passacaille (Act V)",
+   "who": "Jean-Baptiste Lully",
+   "year": "1686",
+   "note": "A long dance over a four-note ground; hear the guide, then the whole last act.",
+   "hear": "armide-passacaille 138-150",
+   "hear_label": "the ground in half steps, from 2:18"
+  },
+  {
+   "work": "<em>Le Bourgeois gentilhomme</em>",
+   "who": "Lully and Molière",
+   "year": "1670",
+   "note": "A comedy with dances; listen for the minuets."
+  },
+  {
+   "work": "<em>Dido and Aeneas</em>, “When I am laid in earth”",
+   "who": "Henry Purcell",
+   "year": "1688–89",
+   "note": "A lament over a falling ground bass, the most famous ground of the age.",
+   "hear": "dido-lament 15.6-30",
+   "hear_label": "Dido begins over the ground"
+  },
+  {
+   "work": "Trio sonatas, Op. 3",
+   "who": "Arcangelo Corelli",
+   "year": "1689",
+   "note": "Church sonatas for two violins and continuo; the Grave of No. 1 is in the guide.",
+   "hear": "corelli-grave 0-14",
+   "hear_label": "two violins and a bass, the Grave's first phrase"
+  },
+  {
+   "work": "Violin Sonatas, Op. 5, including <em>La Folia</em>",
+   "who": "Arcangelo Corelli",
+   "year": "1700",
+   "note": "The model violin sonata for the next century; hear all the Folia variations.",
+   "hear": "corelli-follia 96-108.857",
+   "hear_label": "the Folia's second variation, running"
+  },
+  {
+   "work": "Mystery (Rosary) Sonatas",
+   "who": "Heinrich Ignaz Franz Biber",
+   "year": "c. 1674-76",
+   "note": "Violin sonatas with the strings retuned for most of the pieces."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1686",
+   "title": "One falling bass, two capitals",
+   "block": "bridge-1686"
+  },
+  {
+   "kicker": "Bridge · 1700",
+   "title": "Dances on paper",
+   "block": "bridge-1700"
+  }
+ ],
+ "meanwhile_from": 1650,
+ "meanwhile_to": 1700,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature and stage"
+  },
+  {
+   "id": "invention",
+   "label": "Science and invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "mw-nuit",
+   "lane": "music",
+   "year": 1653,
+   "title": "<em>Ballet royal de la Nuit</em>",
+   "text": "The young Louis XIV dances the rising sun, with Lully in the cast.[[nmch-sun,versailles-lully]]",
+   "img": "ballet-nuit-sun",
+   "alt": "Drawing of a dancer's costume covered in golden sun rays, 1653",
+   "bridge": false,
+   "hear": "armide-passacaille 0-12",
+   "hear_label": "hear a dance by Lully, from 1686"
+  },
+  {
+   "id": "mw-meninas",
+   "lane": "painting",
+   "year": 1656,
+   "title": "Velázquez, <em>Las Meninas</em>",
+   "text": "In Madrid Velázquez paints the Spanish princess and her maids, with himself at the easel.[[gac-meninas]]",
+   "img": "velazquez-meninas",
+   "y": "72%",
+   "alt": "Velázquez's painting of the princess, her maids and the painter in a high room",
+   "bridge": false
+  },
+  {
+   "id": "mw-huygens",
+   "lane": "invention",
+   "year": 1657,
+   "when": "1656-57",
+   "title": "The pendulum clock",
+   "text": "Christiaan Huygens dates his pendulum clock to Christmas 1656 and patents it in 1657.[[lindahall-huygens]]",
+   "img": "mw-huygens",
+   "alt": "Drawing of Christiaan Huygens's pendulum clock from his Horologium oscillatorium",
+   "bridge": false
+  },
+  {
+   "id": "mw-milkmaid",
+   "lane": "painting",
+   "year": 1660,
+   "when": "c. 1660",
+   "title": "Vermeer, <em>The Milkmaid</em>",
+   "text": "In Delft Vermeer paints a kitchen maid pouring milk in the light of a window.[[rijks-milkmaid]]",
+   "img": "vermeer-milkmaid",
+   "alt": "Vermeer's maid pouring milk from a jug at a table by a window",
+   "bridge": false
+  },
+  {
+   "id": "mw-royalsociety",
+   "lane": "invention",
+   "year": 1660,
+   "title": "The Royal Society",
+   "text": "Scholars in London hold the first meeting of what becomes the Royal Society; its charter follows in 1662.[[rs-history]]",
+   "img": "mw-royalsociety",
+   "alt": "Engraved frontispiece of Thomas Sprat's History of the Royal Society",
+   "bridge": false
+  },
+  {
+   "id": "mw-lute",
+   "lane": "painting",
+   "year": 1662,
+   "when": "c. 1662-63",
+   "title": "Vermeer, <em>Young Woman with a Lute</em>",
+   "text": "A woman tunes her lute by a window, a map of Europe on the wall behind her.[[gac-lute]]",
+   "img": "vermeer-lute",
+   "y": "50%",
+   "alt": "Vermeer's young woman tuning a lute by a window, looking out",
+   "bridge": false
+  },
+  {
+   "id": "mw-tartuffe",
+   "lane": "literature",
+   "year": 1664,
+   "title": "Molière, <em>Tartuffe</em>",
+   "text": "Molière's comedy is first played at Versailles in May 1664, then banned after a scandal.[[versailles-1664]]",
+   "img": "moliere-mignard",
+   "alt": "Portrait of Molière by Pierre Mignard",
+   "bridge": false
+  },
+  {
+   "id": "mw-micrographia",
+   "lane": "invention",
+   "year": 1665,
+   "title": "Hooke, <em>Micrographia</em>",
+   "text": "Robert Hooke's book shows what the microscope sees, including a famous engraving of a flea.[[rs-hooke]]",
+   "img": "hooke-flea",
+   "alt": "Engraving of a flea seen through a microscope, 1665",
+   "bridge": false
+  },
+  {
+   "id": "mw-strad",
+   "lane": "music",
+   "year": 1666,
+   "title": "Stradivari's first violin",
+   "text": "The earliest known violin entirely by Antonio Stradivari carries a label dated 1666 in Cremona.[[nmf-strad]]",
+   "bridge": false,
+   "hear": "corelli-grave 0-14",
+   "hear_label": "hear two violins in Corelli's Grave, 1689"
+  },
+  {
+   "id": "mw-milton",
+   "lane": "literature",
+   "year": 1667,
+   "title": "Milton, <em>Paradise Lost</em>",
+   "text": "John Milton's epic poem is first published, in ten books.[[christs-milton]]",
+   "img": "milton-1667",
+   "alt": "Title page of the first edition of Paradise Lost, 1667",
+   "bridge": false
+  },
+  {
+   "id": "mw-versailles",
+   "lane": "painting",
+   "year": 1668,
+   "title": "Patel's Versailles",
+   "text": "Pierre Patel paints the château and gardens of Versailles from the avenue de Paris; in 1682 the king moves his court there.[[pop-patel,versailles-louis]]",
+   "img": "versailles-patel-1668",
+   "alt": "Bird's-eye painting of the château of Versailles with its gardens and avenues",
+   "bridge": false
+  },
+  {
+   "id": "mw-rembrandt",
+   "lane": "painting",
+   "year": 1669,
+   "title": "Rembrandt at 63",
+   "text": "Rembrandt paints one of three self-portraits made just before his death in 1669.[[ng-rembrandt]]",
+   "img": "rembrandt-1669",
+   "alt": "Rembrandt's late self-portrait, an old man with clasped hands",
+   "bridge": false
+  },
+  {
+   "id": "mw-loveletter",
+   "lane": "painting",
+   "year": 1670,
+   "when": "c. 1669-70",
+   "title": "Vermeer, <em>The Love Letter</em>",
+   "text": "A maid hands her mistress a letter; the mistress has stopped playing a plucked string instrument, a cittern.[[frick-loveletter,essential-vermeer]]",
+   "img": "vermeer-loveletter",
+   "y": "55%",
+   "alt": "Vermeer's maid handing a letter to a seated woman holding a cittern",
+   "bridge": false
+  },
+  {
+   "id": "mw-bourgeois",
+   "lane": "literature",
+   "year": 1670,
+   "title": "<em>Le Bourgeois gentilhomme</em>",
+   "text": "Molière and Lully's comedy with dances is first performed at Chambord.[[opera-moliere]]",
+   "img": "mw-bourgeois",
+   "alt": "Frontispiece and title page of a 1688 edition of Molière's Le Bourgeois gentilhomme",
+   "bridge": false
+  },
+  {
+   "id": "mw-romer",
+   "lane": "invention",
+   "year": 1676,
+   "title": "Light takes time",
+   "text": "At the Paris Observatory, Ole Rømer, timing the eclipses of Jupiter's moon Io with Jean-Dominique Cassini, explains the delays by the time light takes to reach us: light travels at a finite speed. Cassini keeps other explanations open.[[obs-romer]]",
+   "bridge": false
+  },
+  {
+   "id": "mw-leeuwenhoek",
+   "lane": "invention",
+   "year": 1676,
+   "title": "Little animals",
+   "text": "On 9 October Antonie van Leeuwenhoek writes to Henry Oldenburg, the Royal Society's secretary, about tiny living creatures he has seen in water through his microscope.[[lens-leeuwenhoek]]",
+   "bridge": false
+  },
+  {
+   "id": "mw-phedre",
+   "lane": "literature",
+   "year": 1677,
+   "title": "Racine, <em>Phèdre</em>",
+   "text": "Racine's tragedy opens in Paris on 1 January 1677.[[ccfs-phedre]]",
+   "bridge": false
+  },
+  {
+   "id": "mw-bunyan",
+   "lane": "literature",
+   "year": 1678,
+   "title": "<em>The Pilgrim's Progress</em>",
+   "text": "John Bunyan publishes the first part of his allegory of a journey.[[ebsco-bunyan]]",
+   "img": "mw-bunyan",
+   "alt": "Title page of the first edition of John Bunyan's The Pilgrim's Progress",
+   "bridge": false
+  },
+  {
+   "id": "mw-mirrors",
+   "lane": "painting",
+   "year": 1678,
+   "when": "1678-84",
+   "title": "The Hall of Mirrors",
+   "text": "Work begins on the Hall of Mirrors at Versailles; it is finished in 1684.[[versailles-mirrors]]",
+   "img": "mw-mirrors",
+   "alt": "Charles Le Brun's ceiling painting for the Hall of Mirrors at Versailles: the capture of Ghent",
+   "bridge": false
+  },
+  {
+   "id": "mw-principia",
+   "lane": "invention",
+   "year": 1687,
+   "title": "Newton's <em>Principia</em>",
+   "text": "Isaac Newton's laws of motion and gravitation are published on 5 July 1687, paid for by Edmond Halley.[[standrews-principia]]",
+   "img": "principia-1687",
+   "alt": "Title page of Newton's Principia, 1687",
+   "bridge": false
+  },
+  {
+   "id": "mw-dido",
+   "lane": "music",
+   "year": 1688,
+   "title": "<em>Dido and Aeneas</em>",
+   "text": "Purcell's opera, written by July 1688, is performed at a girls' boarding school in Chelsea.[[white-aleppo,cod-purcell]]",
+   "img": "purcell-closterman",
+   "alt": "Portrait of Henry Purcell in a long wig",
+   "bridge": true,
+   "when": "1688–89",
+   "hear": "dido-lament 15.6-30",
+   "hear_label": "hear Dido begin her lament"
+  },
+  {
+   "id": "mw-perrault",
+   "lane": "literature",
+   "year": 1697,
+   "title": "Perrault's tales",
+   "text": "Charles Perrault's <em>Histoires ou contes du temps passé</em>, with Cinderella and Little Red Riding Hood, appear in Paris in January 1697.[[bnf-perrault]]",
+   "img": "mw-perrault",
+   "alt": "Title page of the first French edition of Perrault's Histoires ou contes du temps passé, 1697",
+   "bridge": false
+  },
+  {
+   "id": "mw-cristofori",
+   "lane": "invention",
+   "year": 1700,
+   "title": "A harpsichord that plays soft and loud",
+   "text": "A Medici inventory of 1700 lists Bartolomeo Cristofori's new keyboard instrument “che fà il piano e il forte”: the first piano.[[treccani-cristofori]]",
+   "img": "mw-cristofori",
+   "alt": "A piano made by Bartolomeo Cristofori in 1720",
+   "bridge": false
+  },
+  {
+   "id": "mw-feuillet",
+   "lane": "music",
+   "year": 1700,
+   "title": "Dances written down",
+   "text": "Raoul-Auger Feuillet publishes <em>Chorégraphie</em>, a system of signs for dance steps devised in the 1680s by the king's dancing master, Pierre Beauchamp.[[acting-feuillet,wiki-beauchamp-feuillet]]",
+   "img": "feuillet-folie",
+   "alt": "A page of Feuillet's dance notation: the dancers' paths drawn as straight lines, with step signs along them",
+   "bridge": true,
+   "hear": "corelli-follia 0-9",
+   "hear_label": "hear Corelli's Folia of 1700"
+  },
+  {
+   "id": "mw-op5",
+   "lane": "music",
+   "year": 1700,
+   "title": "Corelli's Op. 5",
+   "text": "Corelli's twelve sonatas for violin and bass are published in Rome, the dedication dated 1 January.[[openlearn-op5]]",
+   "img": "corelli-howard",
+   "alt": "Portrait of Arcangelo Corelli holding a sheet of music",
+   "bridge": true,
+   "hear": "corelli-follia 36-48",
+   "hear_label": "hear the Folia's theme come home"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Minuet",
+   "html": "An elegant court dance in triple time, popular at the French court from the 1660s.[[bbc-minuet]]"
+  },
+  {
+   "term": "Sarabande",
+   "html": "A slow dance in triple metre with the weight on the second beat.[[lumen-suite]]"
+  },
+  {
+   "term": "Hemiola",
+   "html": "Two bars of three beats regrouped as three beats of double length.[[rc-courante]]"
+  },
+  {
+   "term": "Upbeat (pickup)",
+   "html": "The light beat just before a downbeat. Notes played on it that lead into the ONE are called a pickup."
+  },
+  {
+   "term": "Ground bass",
+   "html": "A short bass line repeated over and over while the music above it changes.[[sfcm-ostinato]]"
+  },
+  {
+   "term": "Half step",
+   "html": "The smallest step between two notes in this music: from one key of a keyboard to the very next, black or white.[[omt-halfsteps]]"
+  },
+  {
+   "term": "Trio sonata",
+   "html": "A sonata for two treble instruments and basso continuo: three parts, usually played by at least four players.[[lumen-sonata]]"
+  },
+  {
+   "term": "Basso continuo",
+   "html": "The bass line that runs under almost all ensemble music from about 1600 to 1750, with chords filled in by a keyboard or plucked instrument.[[columbia-continuo]]"
+  },
+  {
+   "term": "Figured bass",
+   "html": "A bass line with numbers that show the intervals of the chord to play above each note.[[omt-figured]]"
+  },
+  {
+   "term": "Tonic",
+   "html": "The home note of a key, and the home chord built on it.[[omt-major,omt-cadence]]"
+  },
+  {
+   "term": "Key",
+   "html": "The set of notes a piece is built from, heard around one home note, the tonic; a key is major or minor."
+  },
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Theme and variations",
+   "html": "A tune followed by a series of repeats, each changing something: rhythm, mode, accompaniment, instruments."
+  }
+ ],
+ "sources": [
+  {
+   "id": "nmch-sun",
+   "text": "Swiss National Museum blog, “The dancing Sun King” (2023).",
+   "url": "https://blog.nationalmuseum.ch/en/2023/01/the-dancing-sun-king/"
+  },
+  {
+   "id": "versailles-lully",
+   "text": "Château de Versailles, “Lully”.",
+   "url": "https://en.chateauversailles.fr/discover/history/great-characters/lully"
+  },
+  {
+   "id": "versailles-louis",
+   "text": "Château de Versailles, “Louis XIV”.",
+   "url": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv"
+  },
+  {
+   "id": "versailles-mirrors",
+   "text": "Château de Versailles, “The Hall of Mirrors”.",
+   "url": "https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors"
+  },
+  {
+   "id": "versailles-1664",
+   "text": "Château de Versailles, “The Pleasures of the Enchanted Island” (key dates, 1664).",
+   "url": "https://en.chateauversailles.fr/discover/history/key-dates/party-delights-enchanted-island"
+  },
+  {
+   "id": "bakers-lully",
+   "text": "“Lully, Jean-Baptiste”, Baker's Biographical Dictionary of Musicians, via Encyclopedia.com.",
+   "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/lully-jean-baptiste-originally-giovanni-battista-lulli"
+  },
+  {
+   "id": "cmbv-24",
+   "text": "Centre de musique baroque de Versailles, “Les Vingt-quatre Violons du Roi”.",
+   "url": "https://cmbv.fr/en/node/3241"
+  },
+  {
+   "id": "opera-perrin",
+   "text": "Opéra national de Paris, “Abbé Perrin, director of the Academy from 1669 until 1672”.",
+   "url": "https://operadeparis.fr/en/about/history/abbe-perrin-director-of-the-academy-from-1669-until-1672"
+  },
+  {
+   "id": "opera-17c",
+   "text": "Opéra national de Paris, “The 17th century”.",
+   "url": "https://www.operadeparis.fr/en/about/history/the-17th-century"
+  },
+  {
+   "id": "opera-moliere",
+   "text": "Opéra national de Paris, exhibition “Molière en musiques”: the invention of the comédie-ballet.",
+   "url": "https://www.operadeparis.fr/en/visits/exhibitions/exhibition-moliere-en-musiques/invention-of-comedie-ballet-17th-century"
+  },
+  {
+   "id": "bbc-minuet",
+   "text": "BBC Music Magazine (classical-music.com), “What is a minuet?”.",
+   "url": "https://www.classical-music.com/features/musical-terms/what-minuet"
+  },
+  {
+   "id": "lumen-suite",
+   "text": "Music Appreciation (SUNY / Lumen Learning), “Suite”.",
+   "url": "https://courses.lumenlearning.com/suny-musicappreciationtheory/chapter/suite/"
+  },
+  {
+   "id": "lumen-sonata",
+   "text": "Music Appreciation (SUNY / Lumen Learning), “Sonata” (trio sonata, sonata da chiesa and da camera).",
+   "url": "https://courses.lumenlearning.com/suny-musicappreciationtheory/chapter/sonata/"
+  },
+  {
+   "id": "rc-courante",
+   "text": "Ruenes Rubiales, “The Courante Françoise” (Research Catalogue exposition, 2019).",
+   "url": "https://researchcatalogue.net/view/409098/530718"
+  },
+  {
+   "id": "acting-feuillet",
+   "text": "Acting Archives, catalogue entry: Feuillet, <em>Chorégraphie ou l'art de décrire la dance</em> (Paris, 1700).",
+   "url": "https://actingarchives.it/en/catalogue/consultation/scheda/chorégraphie-ou-l'art-de-décrire-la-dance-par-caracteres-figures-et-signes-démonstratifs.html"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, “Violin” (range G3-A7; history).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-viola",
+   "text": "Vienna Symphonic Library Academy, “Viola” (range C3-A6).",
+   "url": "https://www.vsl.co.at/academy/strings/viola"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, “Cello” (range C2-A5; the name violoncello).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, “Oboe” (range B♭3-G6; history).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vam-vaudry",
+   "text": "Victoria and Albert Museum, harpsichord by Jean-Antoine Vaudry, Paris, 1681 (compass GG/BB-c³).",
+   "url": "https://collections.vam.ac.uk/item/O71019"
+  },
+  {
+   "id": "nmf-strad",
+   "text": "Nippon Music Foundation, “Antonio Stradivari 1666”.",
+   "url": "https://www.s-mf.or.jp/english/instruments/post_696.html"
+  },
+  {
+   "id": "bakers-corelli",
+   "text": "“Arcangelo Corelli”, Encyclopedia.com (entry from Baker's Biographical Dictionary of Musicians).",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/arcangelo-corelli"
+  },
+  {
+   "id": "hku-corelli",
+   "text": "University of Hong Kong Libraries, Rare scores: Corelli, Op. 5.",
+   "url": "https://libguides.lib.hku.hk/PrimarySources/Rarescores/Corelli"
+  },
+  {
+   "id": "cod-purcell",
+   "text": "“Purcell, Henry”, The Concise Oxford Dictionary of Music, via Encyclopedia.com.",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/henry-purcell"
+  },
+  {
+   "id": "white-aleppo",
+   "text": "Bryan White, “Letter from Aleppo: dating the Chelsea School performance of Dido and Aeneas”, <em>Early Music</em> 37/3 (2009), 417-428.",
+   "url": "https://academic.oup.com/em/article/37/3/417/492736"
+  },
+  {
+   "id": "wiki-dido",
+   "text": "“Dido's Lament”, Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Dido%27s_Lament"
+  },
+  {
+   "id": "rosand",
+   "text": "Ellen Rosand, “The Descending Tetrachord: An Emblem of Lament”, <em>The Musical Quarterly</em> 65/3 (1979), 346-359.",
+   "url": "https://academic.oup.com/mq/article/LXV/3/346/1073330"
+  },
+  {
+   "id": "sfcm-ostinato",
+   "text": "San Francisco Conservatory of Music, “Ostinato and Variation”.",
+   "url": "https://sfcm.edu/node/26047"
+  },
+  {
+   "id": "columbia-continuo",
+   "text": "Columbia University CCNMTL, Sonic Glossary, “Basso continuo”.",
+   "url": "https://ccnmtl.columbia.edu/projects/sonicg/terms/basso_continuo.html"
+  },
+  {
+   "id": "omt-major",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.12 “Major Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.12%3A_Major_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "omt-minor",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.13 “Minor Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.13%3A_Minor_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "omt-figured",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.18 “Inversion and Figured Bass”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.18%3A_Inversion_and_Figured_Bass"
+  },
+  {
+   "id": "omt-cadence",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 4.1 “Introduction to Harmony, Cadences, and Phrase Endings”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/04%3A_Diatonic_Harmony_Tonicization_and_Modulation/4.01%3A_Introduction_to_Harmony_Cadences_and_Phrase_Endings"
+  },
+  {
+   "id": "omt-embellish",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 4.4 “Embellishing Tones” (suspensions).",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/04%3A_Diatonic_Harmony_Tonicization_and_Modulation/4.04%3A_Embellishing_Tones"
+  },
+  {
+   "id": "taruskin",
+   "text": "Richard Taruskin, <em>Music in the Seventeenth and Eighteenth Centuries</em> (The Oxford History of Western Music; Oxford University Press, 2010), p. 184, as quoted in Wikipedia, “Circle of fifths”.",
+   "url": "https://global.oup.com/academic/product/music-in-the-seventeenth-and-eighteenth-centuries-9780195384826"
+  },
+  {
+   "id": "score-armide",
+   "text": "Lully, <em>Armide</em> (Ballard, Paris, 1686), LilyPond edition by Nicolas Sceaux, Mutopia Project piece 935 (Creative Commons Attribution 3.0); the Passacaille as read in our render.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=935"
+  },
+  {
+   "id": "score-dido",
+   "text": "Purcell, <em>Dido and Aeneas</em>, full score (engraved edition on Wikimedia Commons, score printing and references by Andriy Bondarenko, CC BY-SA 3.0), No. 35, as read in our render; checked against W. H. Cummings's edition (Novello, 1889).",
+   "url": "https://commons.wikimedia.org/wiki/File:Dido_and_Aeneas_-_ukr_(score).pdf"
+  },
+  {
+   "id": "score-folia",
+   "text": "Corelli, Op. 5 No. 12 “Follia”, in <em>Les oeuvres de Arcangelo Corelli</em>, ed. J. Joachim and F. Chrysander (Augener, c. 1890), as read in our render.",
+   "url": "https://archive.org/details/12-violin-sonatas-op.-5"
+  },
+  {
+   "id": "score-corelli-op3",
+   "text": "Corelli, Sonata Op. 3 No. 1, Grave, encoded by Michael Scott Cuthbert (music21 corpus, CC BY), as read in our render.",
+   "url": "https://github.com/cuthbertLab/music21/blob/v10.5.2/music21/corpus/corelli/opus3no1/1grave.xml"
+  },
+  {
+   "id": "gac-meninas",
+   "text": "Google Arts & Culture, “Las Meninas” (Zentralinstitut für Kunstgeschichte photo record).",
+   "url": "https://artsandculture.google.com/asset/las-meninas/DAHi7BKnzm6teg"
+  },
+  {
+   "id": "lindahall-huygens",
+   "text": "Linda Hall Library, Scientist of the Day: Christiaan Huygens.",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/christian-huygens/"
+  },
+  {
+   "id": "rijks-milkmaid",
+   "text": "Rijksmuseum, Johannes Vermeer, <em>The Milkmaid</em>, SK-A-2344.",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2344"
+  },
+  {
+   "id": "rs-history",
+   "text": "The Royal Society, “History of the Royal Society”.",
+   "url": "https://royalsociety.org/about-us/who-we-are/history/"
+  },
+  {
+   "id": "gac-lute",
+   "text": "Google Arts & Culture, Johannes Vermeer, <em>Young Woman with a Lute</em> (The Metropolitan Museum of Art).",
+   "url": "https://artsandculture.google.com/asset/young-woman-with-a-lute-johannes-vermeer-dutch-delft/hQGQjySKRct1jw"
+  },
+  {
+   "id": "rs-hooke",
+   "text": "Royal Society Picture Library, Robert Hooke, <em>Micrographia</em> (1665): the flea.",
+   "url": "https://pictures.royalsociety.org/image-rs-1869"
+  },
+  {
+   "id": "christs-milton",
+   "text": "Christ's College, Cambridge, “Darkness Visible”: the first edition of <em>Paradise Lost</em>.",
+   "url": "https://darknessvisible.christs.cam.ac.uk/node/103"
+  },
+  {
+   "id": "pop-patel",
+   "text": "Ministère de la Culture, POP (Joconde): Pierre Patel, <em>Vue du château et des jardins de Versailles</em>, 1668.",
+   "url": "https://pop.culture.gouv.fr/notice/joconde/000PE004607"
+  },
+  {
+   "id": "ng-rembrandt",
+   "text": "The National Gallery, London, Rembrandt, <em>Self Portrait at the Age of 63</em>.",
+   "url": "https://www.nationalgallery.org.uk/paintings/rembrandt-self-portrait-at-the-age-of-63"
+  },
+  {
+   "id": "essential-vermeer",
+   "text": "Essential Vermeer, catalogue: <em>The Love Letter</em> (the instrument is a cittern).",
+   "url": "https://www.essentialvermeer.com/catalogue/love_letter.html"
+  },
+  {
+   "id": "obs-romer",
+   "text": "Observatoire de Paris - PSL, “Il y a 340 ans, Rømer démontre que la vitesse de la lumière est finie”.",
+   "url": "https://observatoiredeparis.psl.eu/il-y-a-340-ans-romer-demontre.html"
+  },
+  {
+   "id": "lens-leeuwenhoek",
+   "text": "Lens on Leeuwenhoek, letter of 9 October 1676 “concerning Little Animals”.",
+   "url": "https://lensonleeuwenhoek.net/content/observations-communicated-publisher-mr-antony-van-leewenhoeck-dutch-letter-9th-oct-1676-here"
+  },
+  {
+   "id": "ccfs-phedre",
+   "text": "CCFS-Sorbonne, on Racine's <em>Phèdre</em> (first performed 1 January 1677).",
+   "url": "https://www.ccfs-sorbonne.fr/en/?p=109046"
+  },
+  {
+   "id": "ebsco-bunyan",
+   "text": "EBSCO Research Starters, “Impact of <em>The Pilgrim's Progress</em>”.",
+   "url": "https://www.ebsco.com/research-starters/history/impact-pilgrims-progress"
+  },
+  {
+   "id": "standrews-principia",
+   "text": "University of St Andrews Collections, “Celebrating 330 years of Isaac Newton's Principia” (2017).",
+   "url": "https://university-collections.wp.st-andrews.ac.uk/2017/07/05/celebrating-330-years-of-isaac-newtons-principia/"
+  },
+  {
+   "id": "bnf-perrault",
+   "text": "BnF Essentiels, first edition of Perrault's <em>Contes</em> (1697).",
+   "url": "https://essentiels.bnf.fr/fr/image/e7962e89-aa68-4600-94fb-7e87873b430a-edition-originale-contes-perrault"
+  },
+  {
+   "id": "treccani-cristofori",
+   "text": "Treccani, Dizionario Biografico degli Italiani, “Cristofori, Bartolomeo”.",
+   "url": "https://www.treccani.it/enciclopedia/bartolomeo-cristofori_(Dizionario-Biografico)/"
+  },
+  {
+   "id": "openlearn-op5",
+   "text": "The Open University, OpenLearn, <em>Music and its media</em>, 3.4 “John Walsh, Estienne Roger and Corelli's solo sonatas”.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/music-and-its-media/content-section-3.4"
+  },
+  {
+   "id": "stowell-violin",
+   "text": "Robin Stowell, <em>The Early Violin and Viola: A Practical Guide</em> (Cambridge University Press, 2001), chapter 6.",
+   "url": "https://cambridge.org/core/books/early-violin-and-viola/47BC07AAE4587289022F678133A411CC/listing"
+  },
+  {
+   "id": "frick-loveletter",
+   "text": "The Frick Collection, <em>Vermeer's Love Letters</em>: <em>The Love Letter</em>, about 1669-70.",
+   "url": "https://www.frick.org/exhibitions/vermeer_love_letters/love_letter"
+  },
+  {
+   "id": "met-todini",
+   "text": "The Metropolitan Museum of Art, Harpsichord, Rome, about 1670, from Michele Todini's “golden harpsichord” (89.4.2929).",
+   "url": "https://www.metmuseum.org/art/collection/search/502377"
+  },
+  {
+   "id": "imslp-biber",
+   "text": "IMSLP, “Mystery (Rosary) Sonatas (Biber, Heinrich Ignaz Franz von)” (Year/Date of Composition: 1674 ca.).",
+   "url": "https://imslp.org/wiki/Mystery_(Rosary)_Sonatas_(Biber,_Heinrich_Ignaz_Franz_von)"
+  },
+  {
+   "id": "wiki-rosary",
+   "text": "“Rosary Sonatas”, Wikipedia (completed around 1676; all but the first and last sonatas use scordatura).",
+   "url": "https://en.wikipedia.org/wiki/Rosary_Sonatas"
+  },
+  {
+   "id": "omt-halfsteps",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.5 “Half Steps, Whole Steps, and Accidentals”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+  },
+  {
+   "id": "wiki-beauchamp-feuillet",
+   "text": "“Beauchamp–Feuillet notation”, Wikipedia (devised in the 1680s by Pierre Beauchamp; first described in detail by Feuillet in 1700).",
+   "url": "https://en.wikipedia.org/wiki/Beauchamp-Feuillet_notation"
+  },
+  {
+   "id": "pdr-choregraphie",
+   "text": "The Public Domain Review, “Dances in Beauchamp-Feuillet Notation (1701)”.",
+   "url": "https://publicdomainreview.org/collection/choregraphie-1701"
+  },
+  {
+   "id": "wiki-passacaglia",
+   "text": "Wikipedia, “Passacaglia” (French: passacaille; usually in triple metre; began as a strummed interlude between songs).",
+   "url": "https://en.wikipedia.org/wiki/Passacaglia"
+  },
+  {
+   "id": "wiki-gavotte",
+   "text": "Wikipedia, “Gavotte” (a French dance in 4/4 or 2/2, starting in the middle of the bar).",
+   "url": "https://en.wikipedia.org/wiki/Gavotte"
+  },
+  {
+   "id": "wiki-libretto",
+   "text": "Wikipedia, “Libretto” (the text used in an opera or other long vocal work).",
+   "url": "https://en.wikipedia.org/wiki/Libretto"
+  },
+  {
+   "id": "lilypond-grave",
+   "text": "LilyPond Music Glossary, “grave” (slow, solemn).",
+   "url": "https://lilypond.org/doc/v2.27/Documentation/music-glossary/grave"
+  }
+ ]
+}

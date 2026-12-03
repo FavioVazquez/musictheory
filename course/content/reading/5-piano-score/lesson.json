@@ -1,0 +1,887 @@
+{
+ "id": "reading-5-piano-score",
+ "number": "R5",
+ "page": {
+  "title": "Reading a piano score: <em>Bach's Prelude in C</em>",
+  "kicker": "Reading music · Lesson 5",
+  "description": "Learn to read a piano score by following all 35 bars of Bach's Prelude in C major, BWV 846, on a modern recording, bar by bar.",
+  "promise": "Read a piano score on two staves: middle C and its ledger lines, each bar's broken chord, and notes in the bass clef that you name before you hear them."
+ },
+ "tracks": [
+  {
+   "id": "bwv846",
+   "source": "rec-ishizaka-wtc1-p1",
+   "title": "Prelude in C major, BWV 846",
+   "performer": "Kimiko Ishizaka (piano)",
+   "year": "2014",
+   "composer": "Johann Sebastian Bach",
+   "composed": "by 1722",
+   "start": 0.0,
+   "end": null,
+   "rec": "Kimiko Ishizaka, piano, recorded in 2014, released in 2015 as the Open Well-Tempered Clavier under CC0 1.0 (public domain dedication), via Wikimedia Commons.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Bars 1–4: home, away and back",
+     "t0": 0.0,
+     "t1": 18.63
+    },
+    {
+     "k": "B",
+     "label": "The chords travel",
+     "t0": 18.63,
+     "t1": 101.8
+    },
+    {
+     "k": "x",
+     "short": "pedal",
+     "label": "Waiting over a low G (bars 24–31)",
+     "t0": 101.8,
+     "t1": 137.22
+    },
+    {
+     "k": "x",
+     "short": "home",
+     "label": "Home: a low C to the end (bars 32–35)",
+     "t0": 137.22,
+     "t1": 162.92
+    }
+   ],
+   "score": {
+    "svg": "work/how-to-listen/bwv846/index/score.svg",
+    "sync": "work/how-to-listen/bwv846/sync.json",
+    "source": "score-bwv846-mutopia",
+    "label": "Bach's score (engraving from the Mutopia Project, public domain), synced to Kimiko Ishizaka's recording note by note.",
+    "keys": [
+     [
+      0,
+      "C",
+      "major"
+     ]
+    ]
+   },
+   "lede": "The first prelude of Bach's <em>The Well-Tempered Clavier</em>, Book I (1722), on a grand staff: the right hand above, the left hand below, one chord broken into a pattern in almost every bar.[[wiki-bwv846,mutopia-5]]",
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Find the brace at the left edge, the treble clef on the upper staff and the bass clef on the lower one. Where will the first note be?"
+    },
+    {
+     "t": 1.451,
+     "title": "Bar 1: the left hand starts",
+     "text": "The first note is middle C, on a ledger line above the lower staff. The right hand waits through a rest, then plays G, C, E."
+    },
+    {
+     "t": 5.747,
+     "title": "Bar 2: a new chord",
+     "text": "The bass stays on C; the four notes above it each move one step. Stack them: C, D, A, D, F."
+    },
+    {
+     "t": 18.617,
+     "title": "Bar 5: above the upper staff",
+     "text": "The right hand's top note, A, sits on a ledger line above the upper staff."
+    },
+    {
+     "t": 40.06,
+     "title": "Bar 10: inside the lower staff's lines",
+     "text": "The lowest note drops to a D on the middle line of the lower staff. No more ledger lines for the left hand until bar 32."
+    },
+    {
+     "t": 62.311,
+     "title": "Bar 15: middle C in the right hand",
+     "text": "Middle C again, now on a ledger line below the upper staff: the right hand plays it."
+    },
+    {
+     "t": 79.372,
+     "title": "Bar 19: home, lower",
+     "text": "Bar 19 opens a system. After walking down from bar 11, and a leap to a low G in bar 18, the bass lands on C, an octave below bar 1's."
+    },
+    {
+     "t": 101.802,
+     "title": "Bar 24: the bass holds",
+     "text": "For eight bars the lowest note stays on the G on the bottom line of the lower staff."
+    },
+    {
+     "t": 137.224,
+     "title": "Bar 32: the lowest note",
+     "text": "The bass drops to a low C on two ledger lines below the lower staff, and stays on C to the end."
+    },
+    {
+     "t": 141.816,
+     "title": "Bar 33: the pattern breaks",
+     "text": "The upper staff switches to the bass clef for one bar, and the notes climb and run down instead of repeating."
+    },
+    {
+     "t": 151.911,
+     "title": "Bar 35: one chord, held",
+     "text": "The last chord, played once and held: a fermata in each staff, drawn under the notes. The wavy line before the right hand's chord means: play its notes quickly one after another, from the bottom."
+    }
+   ],
+   "quiz": {
+    "type": "tapalong",
+    "staff": 2,
+    "bars": "1-4",
+    "prompt_html": "Hear bars 1 to 4, then tap the left hand: two taps close together at the start of each half bar (the bass note, then the next note up), then wait while the right hand plays its six quick notes.",
+    "label": "Tap the left hand"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "pattern-or-chord",
+   "title": "A broken chord and a block chord",
+   "block": "idea-pattern-or-chord",
+   "pair": [
+    {
+     "name": "broken",
+     "label": "As written (broken chords)",
+     "tempo": 60,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "envelope": "struck",
+     "melody": [
+      [
+       0,
+       2,
+       60,
+       80
+      ],
+      [
+       0.25,
+       1.75,
+       64,
+       74
+      ],
+      [
+       0.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       0.75,
+       0.25,
+       72,
+       72
+      ],
+      [
+       1.0,
+       0.25,
+       76,
+       72
+      ],
+      [
+       1.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       1.5,
+       0.25,
+       72,
+       72
+      ],
+      [
+       1.75,
+       0.25,
+       76,
+       72
+      ],
+      [
+       2,
+       2,
+       60,
+       80
+      ],
+      [
+       2.25,
+       1.75,
+       64,
+       74
+      ],
+      [
+       2.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       2.75,
+       0.25,
+       72,
+       72
+      ],
+      [
+       3.0,
+       0.25,
+       76,
+       72
+      ],
+      [
+       3.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       3.5,
+       0.25,
+       72,
+       72
+      ],
+      [
+       3.75,
+       0.25,
+       76,
+       72
+      ],
+      [
+       4,
+       2,
+       60,
+       80
+      ],
+      [
+       4.25,
+       1.75,
+       62,
+       74
+      ],
+      [
+       4.5,
+       0.25,
+       69,
+       72
+      ],
+      [
+       4.75,
+       0.25,
+       74,
+       72
+      ],
+      [
+       5.0,
+       0.25,
+       77,
+       72
+      ],
+      [
+       5.25,
+       0.25,
+       69,
+       72
+      ],
+      [
+       5.5,
+       0.25,
+       74,
+       72
+      ],
+      [
+       5.75,
+       0.25,
+       77,
+       72
+      ],
+      [
+       6,
+       2,
+       60,
+       80
+      ],
+      [
+       6.25,
+       1.75,
+       62,
+       74
+      ],
+      [
+       6.5,
+       0.25,
+       69,
+       72
+      ],
+      [
+       6.75,
+       0.25,
+       74,
+       72
+      ],
+      [
+       7.0,
+       0.25,
+       77,
+       72
+      ],
+      [
+       7.25,
+       0.25,
+       69,
+       72
+      ],
+      [
+       7.5,
+       0.25,
+       74,
+       72
+      ],
+      [
+       7.75,
+       0.25,
+       77,
+       72
+      ],
+      [
+       8,
+       2,
+       59,
+       80
+      ],
+      [
+       8.25,
+       1.75,
+       62,
+       74
+      ],
+      [
+       8.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       8.75,
+       0.25,
+       74,
+       72
+      ],
+      [
+       9.0,
+       0.25,
+       77,
+       72
+      ],
+      [
+       9.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       9.5,
+       0.25,
+       74,
+       72
+      ],
+      [
+       9.75,
+       0.25,
+       77,
+       72
+      ],
+      [
+       10,
+       2,
+       59,
+       80
+      ],
+      [
+       10.25,
+       1.75,
+       62,
+       74
+      ],
+      [
+       10.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       10.75,
+       0.25,
+       74,
+       72
+      ],
+      [
+       11.0,
+       0.25,
+       77,
+       72
+      ],
+      [
+       11.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       11.5,
+       0.25,
+       74,
+       72
+      ],
+      [
+       11.75,
+       0.25,
+       77,
+       72
+      ],
+      [
+       12,
+       2,
+       60,
+       80
+      ],
+      [
+       12.25,
+       1.75,
+       64,
+       74
+      ],
+      [
+       12.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       12.75,
+       0.25,
+       72,
+       72
+      ],
+      [
+       13.0,
+       0.25,
+       76,
+       72
+      ],
+      [
+       13.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       13.5,
+       0.25,
+       72,
+       72
+      ],
+      [
+       13.75,
+       0.25,
+       76,
+       72
+      ],
+      [
+       14,
+       2,
+       60,
+       80
+      ],
+      [
+       14.25,
+       1.75,
+       64,
+       74
+      ],
+      [
+       14.5,
+       0.25,
+       67,
+       72
+      ],
+      [
+       14.75,
+       0.25,
+       72,
+       72
+      ],
+      [
+       15.0,
+       0.25,
+       76,
+       72
+      ],
+      [
+       15.25,
+       0.25,
+       67,
+       72
+      ],
+      [
+       15.5,
+       0.25,
+       72,
+       72
+      ],
+      [
+       15.75,
+       0.25,
+       76,
+       72
+      ]
+     ]
+    },
+    {
+     "name": "block",
+     "label": "Block chords",
+     "tempo": 60,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "envelope": "struck",
+     "melody": [
+      [
+       0,
+       2,
+       60,
+       80
+      ],
+      [
+       0,
+       2,
+       64,
+       74
+      ],
+      [
+       0,
+       2,
+       67,
+       72
+      ],
+      [
+       0,
+       2,
+       72,
+       72
+      ],
+      [
+       0,
+       2,
+       76,
+       72
+      ],
+      [
+       2,
+       2,
+       60,
+       80
+      ],
+      [
+       2,
+       2,
+       64,
+       74
+      ],
+      [
+       2,
+       2,
+       67,
+       72
+      ],
+      [
+       2,
+       2,
+       72,
+       72
+      ],
+      [
+       2,
+       2,
+       76,
+       72
+      ],
+      [
+       4,
+       2,
+       60,
+       80
+      ],
+      [
+       4,
+       2,
+       62,
+       74
+      ],
+      [
+       4,
+       2,
+       69,
+       72
+      ],
+      [
+       4,
+       2,
+       74,
+       72
+      ],
+      [
+       4,
+       2,
+       77,
+       72
+      ],
+      [
+       6,
+       2,
+       60,
+       80
+      ],
+      [
+       6,
+       2,
+       62,
+       74
+      ],
+      [
+       6,
+       2,
+       69,
+       72
+      ],
+      [
+       6,
+       2,
+       74,
+       72
+      ],
+      [
+       6,
+       2,
+       77,
+       72
+      ],
+      [
+       8,
+       2,
+       59,
+       80
+      ],
+      [
+       8,
+       2,
+       62,
+       74
+      ],
+      [
+       8,
+       2,
+       67,
+       72
+      ],
+      [
+       8,
+       2,
+       74,
+       72
+      ],
+      [
+       8,
+       2,
+       77,
+       72
+      ],
+      [
+       10,
+       2,
+       59,
+       80
+      ],
+      [
+       10,
+       2,
+       62,
+       74
+      ],
+      [
+       10,
+       2,
+       67,
+       72
+      ],
+      [
+       10,
+       2,
+       74,
+       72
+      ],
+      [
+       10,
+       2,
+       77,
+       72
+      ],
+      [
+       12,
+       2,
+       60,
+       80
+      ],
+      [
+       12,
+       2,
+       64,
+       74
+      ],
+      [
+       12,
+       2,
+       67,
+       72
+      ],
+      [
+       12,
+       2,
+       72,
+       72
+      ],
+      [
+       12,
+       2,
+       76,
+       72
+      ],
+      [
+       14,
+       2,
+       60,
+       80
+      ],
+      [
+       14,
+       2,
+       64,
+       74
+      ],
+      [
+       14,
+       2,
+       67,
+       72
+      ],
+      [
+       14,
+       2,
+       72,
+       72
+      ],
+      [
+       14,
+       2,
+       76,
+       72
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "deeper": [
+  {
+   "title": "How the lower staff writes a held note",
+   "block": "deeper-voices"
+  },
+  {
+   "title": "A bar that is not Bach's, an early version, and a famous tune on top",
+   "block": "deeper-editions"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Grand staff",
+   "html": "The piano's pair of staves: a staff in treble clef above a staff in bass clef, joined by a brace."
+  },
+  {
+   "term": "Brace",
+   "html": "The curly bracket at the left edge that joins the two staves of a grand staff to show that one player, at one instrument, plays both."
+  },
+  {
+   "term": "Ledger line",
+   "html": "A short line added above or below a staff, for a note too high or too low for its five lines."
+  },
+  {
+   "term": "Chord",
+   "html": "Two or more notes sounding together; most chords have three or more."
+  },
+  {
+   "term": "Broken chord",
+   "html": "A chord whose notes are played one after another instead of together."
+  },
+  {
+   "term": "System",
+   "html": "One line of a score: here the two staves of the grand staff, joined by the brace."
+  },
+  {
+   "term": "Bar number",
+   "html": "A number printed above a bar to tell you which bar it is. Many scores, like this one, print one at the start of each system after the first."
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-bwv846",
+   "text": "\"Prelude and Fugue in C major, BWV 846\", Wikipedia (35 bars, mostly broken chords; the Schwencke measure; BWV 846a in the Klavierbüchlein für Wilhelm Friedemann Bach; Gounod's edition).",
+   "url": "https://en.wikipedia.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846"
+  },
+  {
+   "id": "wiki-wtc",
+   "text": "\"The Well-Tempered Clavier\", Wikipedia (circulated in manuscript; first printed in full 1801 by three publishers in Bonn, Leipzig and Zurich; the meaning of \"clavier\").",
+   "url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier"
+  },
+  {
+   "id": "wiki-ave-maria",
+   "text": "\"Ave Maria (Bach/Gounod)\", Wikipedia (Gounod's improvised melody, transcribed by Pierre-Joseph-Guillaume Zimmerman; 1853 Méditation for solo violin, and the same year with words by Lamartine; 1859 Latin version published by Heugel).",
+   "url": "https://en.wikipedia.org/wiki/Ave_Maria_(Bach/Gounod)"
+  },
+  {
+   "id": "owtc-press",
+   "text": "\"Kimiko Ishizaka releases Open Well-Tempered Clavier\", press release, Cologne, 19 March 2015 (a Bösendorfer 280; Teldex Studio, Berlin; Creative Commons Zero).",
+   "url": "https://welltemperedclavier.org/kimiko-ishizaka-releases-open-well-tempered-clavier"
+  },
+  {
+   "id": "mutopia-5",
+   "text": "Mutopia Project no. 5, J. S. Bach, \"Das Wohltemperierte Clavier I, Praeludium I\", BWV 846, typeset by Tobias Erbsland (public domain; Mutopia-2011/09/12-5): the engraving's source (notes, clefs, voices, fermata, arpeggio).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5"
+  },
+  {
+   "id": "omt-grand-staff",
+   "text": "Mark Gotham et al., Open Music Theory, 2nd ed., \"The Keyboard and the Grand Staff\" (CC BY-SA 4.0).",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.04%3A_The_Keyboard_and_the_Grand_Staff"
+  },
+  {
+   "id": "wiki-staff",
+   "text": "\"Staff (music)\", Wikipedia (a brace joins the staves of one instrument, such as a piano).",
+   "url": "https://en.wikipedia.org/wiki/Staff_(music)"
+  },
+  {
+   "id": "wiki-ledger",
+   "text": "\"Ledger line\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Ledger_line"
+  },
+  {
+   "id": "wiki-arpeggio",
+   "text": "\"Arpeggio\", Wikipedia, section \"In musical notation\" (a very rapid arpeggiated chord may be written with a wavy vertical line in front of the chord; typically played from the lowest to the highest note).",
+   "url": "https://en.wikipedia.org/wiki/Arpeggio"
+  },
+  {
+   "id": "wiki-timesig",
+   "text": "\"Time signature\", Wikipedia (common time, written C, for 4/4; cut time, a C with a vertical stroke, for 2/2).",
+   "url": "https://en.wikipedia.org/wiki/Time_signature"
+  },
+  {
+   "id": "hugill-owtc",
+   "text": "Review of Kimiko Ishizaka's Well-Tempered Clavier, Book 1, Planet Hugill (blog), March 2015 (\"Recorded at Teldex Studio in Berlin, Germany, July 2014\").",
+   "url": "https://www.planethugill.com/2015/03/book-1-of-bachs-48-from-kimiko-ishizaka.html"
+  }
+ ]
+}

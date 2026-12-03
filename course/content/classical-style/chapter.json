@@ -1,0 +1,4256 @@
+{
+ "id": "classical-style",
+ "number": 4,
+ "page": {
+  "outcomes": ["hear a phrase that asks and one that answers", "tell a sudden loud chord from a slow swell", "follow a long movement that leaves home and comes back"],
+  "title": "The Classical style: <em>Haydn and Mozart</em>",
+  "span": [
+   1750,
+   1800
+  ],
+  "kicker": "1750–1800",
+  "description": "Listen to the Classical style of Haydn and Mozart: question-and-answer phrases, sonata form in Eine kleine Nachtmusik, the Surprise Symphony, a minuet and trio, an opera duet, and the Classical orchestra, with public-domain recordings from 1906 and 1925, a public-domain 2012 recording and a score-synced render.",
+  "promise": "Hear a tune over its accompaniment, a phrase that asks and one that answers, a movement that leaves home and comes back, a minuet and its trio, and two singers who end together.",
+  "hero": {
+   "img": "cs-mozart-family",
+   "alt": "Painting of the Mozart family: a young woman and a young man at a keyboard, their father holding a violin, a portrait of their mother on the wall",
+   "caption": "The Mozart family, a painting attributed to Johann Nepomuk della Croce, 1780-81: Nannerl and Wolfgang at the keyboard, Leopold with his violin, and a portrait of their mother, who had died in 1778 (Mozart Museums, International Mozarteum Foundation, Salzburg; Wikimedia Commons, public domain).[[wiki-mozart-family]] Look at the four hands on one keyboard, the violin in Leopold's hand, and the oval portrait of their mother on the wall above."
+  },
+  "stats": [
+   [
+    4,
+    "guided tracks, 1906–2012 and a score render"
+   ],
+   [
+    11,
+    "instruments to play"
+   ],
+   [
+    4,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1750,
+    "label": "Bach dies",
+    "pos": 0
+   },
+   {
+    "year": 1756,
+    "label": "Mozart born",
+    "pos": 12
+   },
+   {
+    "year": 1762,
+    "label": "Gluck's Orfeo",
+    "pos": 24
+   },
+   {
+    "year": 1766,
+    "label": "Haydn Kapellmeister",
+    "pos": 32
+   },
+   {
+    "year": 1772,
+    "label": "Farewell Symphony",
+    "pos": 44
+   },
+   {
+    "year": 1778,
+    "label": "If only clarinets!",
+    "pos": 56
+   },
+   {
+    "year": 1781,
+    "label": "Quartets Op. 33",
+    "pos": 62
+   },
+   {
+    "year": 1785,
+    "label": "Quartets for Haydn",
+    "pos": 70
+   },
+   {
+    "year": 1787,
+    "label": "Don Giovanni",
+    "pos": 74
+   },
+   {
+    "year": 1792,
+    "label": "Surprise Symphony",
+    "pos": 84
+   },
+   {
+    "year": 1798,
+    "label": "The Creation",
+    "pos": 96
+   }
+  ],
+  "story_heading": "Six scenes, fifty years",
+  "listen_heading": "Four pieces, 1787–1792",
+  "ideas_heading": "Open, closed, and not yet",
+  "ideas_intro": "Two short pieces written for the course. Each plays twice with exactly one thing changed: listen for what is different. The other two, an Alberti bass and a crescendo, sit in scenes 1 and 3.",
+  "band_heading": "Play a Classical orchestra",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Following a sonata form, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Wolfgang Amadeus Mozart, Joseph Haydn and Christoph Willibald Gluck",
+ "roundel": {
+  "img": "cs-haydn-hardy",
+  "alt": "Portrait of Joseph Haydn, seated, in a grey coat",
+  "caption": "Joseph Haydn, painted by Thomas Hardy in London, 1791 (Royal College of Music)"
+ },
+ "play_label": "Play Eine kleine Nachtmusik",
+ "tracks": [
+  {
+   "id": "nachtmusik",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Viola", "short": "Va."}, {"name": "Cello", "short": "Vc."}],
+   "source": "score-mozart-ekn1",
+   "render": "work/classical-style/ekn-allegro",
+   "title": "Eine kleine Nachtmusik, K. 525: I. Allegro",
+   "performer": "Our render: General MIDI strings",
+   "year": "render",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1787",
+   "lede": "Mozart entered this serenade for strings in his own catalogue on 10 August 1787 in Vienna, as a work in five movements; it was printed only decades after his death.[[kv-525]] Its first movement is the clearest sonata form there is: two themes, a journey through other keys, and a homecoming, here with the engraved score lit up note by note.[[mutopia-900]]",
+   "rec": "Our render of the Mutopia Project edition no. 900 (from the score on IMSLP; typesetting placed in the public domain): studio renderer, General MIDI sounds (violins, viola, cello), one steady tempo of 140 quarter notes a minute, every note at one loudness (the score's dynamics are not played). The exposition repeat is played. For the render the four part files were joined into one file, the written-out trills of LilyPond's playback version were kept, and one two-voice bar was written as chords; no notes were changed (checked against the edition's own MIDI file).",
+   "score": {
+    "source": "score-mozart-ekn1",
+    "label": "Mutopia edition no. 900 (public domain), engraved by the studio."
+   },
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition: first tune, at home",
+     "t0": 0.0,
+     "t1": 17.143
+    },
+    {
+     "k": "x",
+     "short": "bridge",
+     "label": "Transition to a new home key",
+     "t0": 17.143,
+     "t1": 46.286
+    },
+    {
+     "k": "B",
+     "label": "Second tune, in the new key",
+     "t0": 46.286,
+     "t1": 58.286
+    },
+    {
+     "k": "x",
+     "short": "close",
+     "label": "Closing tunes, in the new key",
+     "t0": 58.286,
+     "t1": 94.286
+    },
+    {
+     "k": "A",
+     "label": "Exposition repeated",
+     "t0": 94.286,
+     "t1": 188.571
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 188.571,
+     "t1": 222.857
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation: first tune, back home",
+     "t0": 222.857,
+     "t1": 240.0,
+     "short": "recap"
+    },
+    {
+     "k": "x",
+     "short": "bridge",
+     "label": "Transition, staying at home",
+     "t0": 240.0,
+     "t1": 265.714
+    },
+    {
+     "k": "B",
+     "label": "Second tune, now at home",
+     "t0": 265.714,
+     "t1": 277.714,
+     "short": "B home"
+    },
+    {
+     "k": "x",
+     "short": "close",
+     "label": "Closing tunes, at home",
+     "t0": 277.714,
+     "t1": 318.857
+    },
+    {
+     "k": "x",
+     "short": "coda",
+     "label": "Coda",
+     "t0": 318.857,
+     "t1": 334.2
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Count how often the opening leap up the chord comes back. Is it always in the same key?"
+    },
+    {
+     "t": 0.1,
+     "title": "The rocket: a call and its answer",
+     "text": "All four instruments play the same notes in octaves (the same notes, higher and lower): a leap up the chord of G (bars 1-2), then the same rhythm on the chord of D at 0:03.4, which leaves the music hanging. Our nickname for this theme: the rocket. Fast themes that shoot up a chord were later called \"Mannheim rockets\".[[wiki-mannheim]]"
+    },
+    {
+     "t": 6.857,
+     "title": "Melody and accompaniment",
+     "text": "At 0:06.9 the first violin sings a graceful two-bar phrase with a quick turn, twice, while the cello repeats one low G under it and the middle instruments fill in: one tune on top, company underneath."
+    },
+    {
+     "t": 32.571,
+     "title": "Climbing on repeated notes",
+     "text": "At 0:32.6 the first violin plays fast repeated notes that climb a step every half bar, D, E, F♯, G, A, B, C♯, and arrive on a high D at 0:36.0. Mozart marks a crescendo here; our render plays every note at one loudness, so listen for the climb itself. At 0:44.6 the music stops on an A, at the door of a new key."
+    },
+    {
+     "t": 46.286,
+     "title": "The falling theme, in a new key",
+     "text": "The second theme (0:46.3): a soft tune that falls from A down the scale, now in D major, a fifth above home. Our nickname: the falling theme. In sonata form the second theme arrives in a new key.[[wiki-sonata-form]]"
+    },
+    {
+     "t": 94.286,
+     "title": "From the top",
+     "text": "At 1:34.3 the whole exposition starts again, as the repeat sign in the score asks, and runs to 3:08.6. The second time, listen ahead: you know where it is going."
+    },
+    {
+     "t": 188.571,
+     "title": "Development: the rocket in the wrong key",
+     "text": "At 3:08.6 the rocket returns, but on D, and after four bars it twists aside. From 3:15.4 a short figure from the closing theme is passed through one key after another, then a long scale climbs from 3:32.6 to a high D held at 3:39.4: the road home."
+    },
+    {
+     "t": 222.857,
+     "title": "Recapitulation: home",
+     "text": "At 3:42.9 the rocket comes back in G, exactly as at the start, in the same register. The journey's last stage has begun.[[wiki-sonata-form]]"
+    },
+    {
+     "t": 265.714,
+     "title": "The falling theme, at home",
+     "text": "At 4:25.7 the second theme returns, but this time in G major, the home key: the music that was away now belongs at home."
+    },
+    {
+     "t": 318.857,
+     "title": "Coda",
+     "text": "From 5:18.9 the rocket is broken into short pieces passed between the instruments, and the movement ends on repeated chords of G at 5:25.7."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "The rocket comes back three times after the start. Tap the moment each return begins: once when the exposition repeats, once to open the development (in another key), once to bring the music home.",
+    "targets": [
+     94286,
+     188571,
+     222857
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap when the rocket returns"
+   }
+  },
+  {
+   "id": "surprise",
+   "source": "rec-surprise-wood-1925-moliner",
+   "gate_exception": {"reason": "the owner preferred it to Blech 1924 (3 vs 1 in the blind sitting); no rights-clear modern recording found (owner ruling 2026-11-26: \"Yes, both\")", "owner_heard": "2026-11-26"},
+   "title": "Symphony No. 94 in G, \"Surprise\": II. Andante",
+   "performer": "New Queen's Hall Orchestra, Sir Henry J. Wood",
+   "year": "1925",
+   "composer": "Joseph Haydn",
+   "composed": "1791",
+   "start": 383.5,
+   "end": 674.3,
+   "lede": "Haydn wrote this symphony for his first visit to London; it was first played at the Hanover Square Rooms on 23 March 1792, and its nickname comes from one sudden loud chord in the slow movement, a theme and variations.[[wiki-sym94]] Sir Henry Wood's acoustic recording of 1925 is brisk and plays the movement without repeats.[[archive-wood-1925]]",
+   "rec": "New Queen's Hall Orchestra, conducted by Sir Henry J. Wood. Columbia L 1668-1670 (UK, October 1925; US Masterworks Set 28, September 1925), recorded 25 March 1925, Petty France studios, London; acoustic recording. Internet Archive transfer of the complete symphony. Public domain (US: published before 1926). Excerpt: the second movement (6:23.5 to 11:14.3 of the transfer). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Theme, soft and then softer",
+     "t0": 383.5,
+     "t1": 415.2
+    },
+    {
+     "k": "A",
+     "short": "bang",
+     "label": "The surprise; the theme's second half",
+     "t0": 415.2,
+     "t1": 452.3
+    },
+    {
+     "k": "B",
+     "label": "Variation 1: a new line above",
+     "t0": 452.3,
+     "t1": 484.1
+    },
+    {
+     "k": "C",
+     "label": "Variation 2: minor and loud",
+     "t0": 484.1,
+     "t1": 535.3
+    },
+    {
+     "k": "D",
+     "label": "Variation 3: repeated notes",
+     "t0": 535.3,
+     "t1": 585.1
+    },
+    {
+     "k": "E",
+     "label": "Variation 4: full orchestra",
+     "t0": 585.1,
+     "t1": 645.3,
+     "short": "var 4"
+    },
+    {
+     "k": "x",
+     "short": "coda",
+     "label": "Coda",
+     "t0": 645.3,
+     "t1": 674.3
+    }
+   ],
+   "cues": [
+    {
+     "t": 383.5,
+     "title": "Before you play",
+     "text": "Is the tune simple or complicated? And when does the surprise come? Try to be ready for it."
+    },
+    {
+     "t": 384.67,
+     "title": "A simple tune, softly",
+     "text": "Short, detached notes climb the chord of C, two of each: C, C, E, E, G, G, then E (0:01.2 to 0:04.5). A nursery-rhyme tune, played quietly."
+    },
+    {
+     "t": 388.94,
+     "title": "The answer comes down",
+     "text": "At 0:05.4 the answer walks down, again two of each: F, F, D, D, B, B, landing on G at 0:08.8. A two-bar question and a two-bar answer."
+    },
+    {
+     "t": 399.9,
+     "title": "Again, even softer",
+     "text": "At 0:16.4 the same tune starts once more, about 9 dB quieter on this record. Lean in."
+    },
+    {
+     "t": 415.2,
+     "title": "The surprise",
+     "text": "At 0:31.7 the whole orchestra, timpani and all, crashes in with one loud chord: on this record the level jumps by about 20 dB in a fraction of a second. Haydn said he wanted to surprise the public with something new.[[wiki-sym94]]"
+    },
+    {
+     "t": 452.3,
+     "title": "Variation 1: a new line above",
+     "text": "From 1:08.8 the tune goes on underneath while a new, faster line runs high above it. Same theme, new company."
+    },
+    {
+     "t": 484.1,
+     "title": "Variation 2: minor and loud",
+     "text": "At 1:40.6 the full orchestra plays the tune loudly in C minor (measured: the key fits C minor and E♭ major here). The same melody, darker. At 2:23.5 it breaks off and a single soft line winds down alone."
+    },
+    {
+     "t": 535.3,
+     "title": "Variation 3: repeated notes",
+     "text": "By 2:31.8 the tune is back in major, high up, each note repeated in quick short pulses."
+    },
+    {
+     "t": 585.1,
+     "title": "Variation 4: everyone",
+     "text": "At 3:21.6 the whole orchestra plays the theme loudly; it turns lighter at 3:33.8 and loud again at 4:01.1."
+    },
+    {
+     "t": 645.3,
+     "title": "A pause, then goodbye",
+     "text": "At 4:21.8 the music stops almost to silence. From 4:26.3 soft held chords lead the tune home, quietly, to the end at 4:50.3."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap the instant the surprise comes. The tune plays twice before it, the second time very softly.",
+    "targets": [
+     415200
+    ],
+    "tolerance_ms": 400,
+    "label": "Tap the surprise"
+   }
+  },
+  {
+   "id": "menuetto",
+   "source": "rec-mozart40-menuetto-musopen",
+   "title": "Symphony No. 40 in G minor, K. 550: III. Menuetto",
+   "performer": "Czech National Symphony Orchestra",
+   "year": "2012",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1788",
+   "start": 0.0,
+   "end": null,
+   "lede": "Mozart dated his G minor symphony 25 July 1788, one of three symphonies written that summer.[[kv-550]] Its minuet is a dance in three that refuses to behave: accents that cut across the beat and phrases three bars long. The gentle trio in G major sets strings against winds.[[wiki-sym40]] The recording was released into the public domain by Musopen.[[commons-m40-musopen]]",
+   "rec": "Czech National Symphony Orchestra, recorded for Musopen (Kickstarter sessions), 2012; Public Domain Mark 1.0 (Wikimedia Commons file page). Complete movement, with the repeats in the minuet and the trio and none in the return of the minuet.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Minuet, first part",
+     "t0": 0.0,
+     "t1": 17.59
+    },
+    {
+     "k": "A",
+     "label": "First part again",
+     "t0": 17.59,
+     "t1": 34.74
+    },
+    {
+     "k": "B",
+     "label": "Minuet, second part",
+     "t0": 34.74,
+     "t1": 69.6
+    },
+    {
+     "k": "B",
+     "label": "Second part again",
+     "t0": 69.6,
+     "t1": 105.0
+    },
+    {
+     "k": "C",
+     "label": "Trio, first part",
+     "t0": 105.0,
+     "t1": 128.27
+    },
+    {
+     "k": "C",
+     "label": "Trio, first part again",
+     "t0": 128.27,
+     "t1": 152.0
+    },
+    {
+     "k": "D",
+     "label": "Trio, second part",
+     "t0": 152.0,
+     "t1": 183.8
+    },
+    {
+     "k": "D",
+     "label": "Trio, second part again",
+     "t0": 183.8,
+     "t1": 216.35
+    },
+    {
+     "k": "A",
+     "label": "Minuet again: first part",
+     "t0": 216.35,
+     "t1": 233.74,
+     "short": "Last A"
+    },
+    {
+     "k": "B",
+     "label": "Minuet again: second part",
+     "t0": 233.74,
+     "t1": 272.78,
+     "short": "Last B"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Conduct in three: down, out, up. Does the music let you? And is the middle section louder or softer than the start?"
+    },
+    {
+     "t": 0.44,
+     "title": "A minuet that pushes",
+     "text": "Loud, in G minor, a beat about every 0.41 seconds (146 a minute) and a bar every 1.24 seconds. The accents cut across the bars of three, and the first phrases are three bars long instead of the usual two or four.[[wiki-sym40]] If your conducting stumbles, that is the point."
+    },
+    {
+     "t": 17.59,
+     "title": "The first part again",
+     "text": "At 0:17.6 the first part repeats, note for note: a minuet's two halves are each played twice."
+    },
+    {
+     "t": 34.74,
+     "title": "Second part",
+     "text": "At 0:34.7 the second part starts with the opening idea and takes it through other keys."
+    },
+    {
+     "t": 62.0,
+     "title": "A hush",
+     "text": "At 1:02 the low instruments fall silent (the bass on this recording drops by about 35 dB) and a few higher instruments play softly, until the whole orchestra crashes back at 1:09.6 to play the second part again."
+    },
+    {
+     "t": 105.0,
+     "title": "Trio: G major, gentle",
+     "text": "At 1:45 the trio begins: the key turns to G major (measured from the recording's pitch content) and the music is much softer, about 12 dB below the minuet. Strings first."
+    },
+    {
+     "t": 113.0,
+     "title": "The winds answer",
+     "text": "At 1:53 the strings stop and the woodwinds answer them, high and bright: almost all the sound now lies above 1,000 Hz. The trio alternates the strings with the winds.[[wiki-sym40]]"
+    },
+    {
+     "t": 152.0,
+     "title": "Trio, second part",
+     "text": "At 2:32 the trio's second part begins; at 2:52.5 comes its fullest, loudest moment, a long held phrase, then the whole second part repeats from 3:03.8 (the full moment again at 3:24)."
+    },
+    {
+     "t": 216.35,
+     "title": "The minuet returns",
+     "text": "At 3:36.4 the minuet comes back, this time straight through without repeats: the second part at 3:53.7, the hush again at 4:21, the end at 4:30. Minuet, trio, minuet: A B A.[[wiki-minuet]]"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Follow the form: tap when the trio begins, and tap again when the minuet comes back.",
+    "targets": [
+     105000,
+     216350
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap the trio and the return"
+   }
+  },
+  {
+   "id": "ci-darem",
+   "source": "rec-ci-darem-1906",
+   "title": "Don Giovanni: \"Là ci darem la mano\"",
+   "performer": "Mattia Battistini and Emilia Corsi",
+   "year": "1906",
+   "composer": "Wolfgang Amadeus Mozart (libretto by Lorenzo Da Ponte)",
+   "composed": "1787",
+   "start": 79.0,
+   "end": null,
+   "lede": "In Act 1 of Don Giovanni (Prague, 1787) the nobleman tries to talk the peasant girl Zerlina away from her own wedding. He sings a tune; she answers with the same tune, wavering; their phrases shorten, and they finish singing together in a lilting six.[[kv-527,wiki-ci-darem]] Mattia Battistini and Emilia Corsi recorded it in 1906.[[archive-ci-darem-1906]] Their disc opens with the recitative that comes before it in the opera, \"Alfin siam liberati\", sung speech over held chords; the guide starts where the duet begins.[[marston-battistini]]",
+   "rec": "Mattia Battistini (baritone, Don Giovanni) and Emilia Corsi (soprano, Zerlina), with orchestra. Gramophone 054104, recorded November 1906. Internet Archive, user upload (item mattia-battistini-et-emilia-corsi-wolfgang-amadeus-mozart-don-giovanni-la-ci-dar_202012): a transfer filtered before upload (a noise gate, measured; not stated on the item); the course adds only plain gain. The guide plays the duet, from 1:19 on the disc. Public Domain Mark 1.0 on the item; public domain in the US (published before 1926).",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Don Giovanni begins",
+     "t0": 79.0,
+     "t1": 102.88
+    },
+    {
+     "k": "A",
+     "label": "Zerlina enters",
+     "t0": 102.88,
+     "t1": 128.8
+    },
+    {
+     "k": "B",
+     "short": "talk",
+     "label": "Short phrases, back and forth",
+     "t0": 128.8,
+     "t1": 156.5
+    },
+    {
+     "k": "A",
+     "label": "Don Giovanni again; then both at once",
+     "t0": 156.5,
+     "t1": 208.7
+    },
+    {
+     "k": "C",
+     "label": "\"Andiam!\": in six",
+     "t0": 208.7,
+     "t1": 241.6,
+     "short": "in six"
+    },
+    {
+     "k": "x",
+     "short": "end",
+     "label": "Orchestra closes",
+     "t0": 241.6,
+     "t1": 248.2
+    }
+   ],
+   "cues": [
+    {
+     "t": 79.0,
+     "title": "Before you play",
+     "text": "Who sings first, the low voice or the high one? Does the second singer bring a new tune or the same one?"
+    },
+    {
+     "t": 79.19,
+     "title": "He sings the tune",
+     "text": "Don Giovanni (Battistini, baritone) begins, low: \"Là ci darem la mano\", there we will take each other's hand.[[wiki-ci-darem]] A calm, even tune in short phrases."
+    },
+    {
+     "t": 102.88,
+     "title": "She sings it back",
+     "text": "At 0:23.9 Zerlina (Corsi, soprano) takes the same tune, an octave higher (the passage matches his opening, measured), to new words: \"Vorrei e non vorrei\", I would like to and I would not.[[wiki-ci-darem]] Same question, a hesitant answer.",
+     "ask": "Zerlina comes in at 0:23.9. Is she singing a new tune, or his?"
+    },
+    {
+     "t": 121.9,
+     "title": "Her highest note yet",
+     "text": "At 0:42.9 her line climbs to its highest note so far, then falls back."
+    },
+    {
+     "t": 128.8,
+     "title": "Back and forth",
+     "text": "From 0:49.8 the phrases pass between them: the low voice, then the high one at 0:54.3, softer, the low one again at 1:00.1, a few seconds each. Conversation, in music."
+    },
+    {
+     "t": 156.5,
+     "title": "His tune again",
+     "text": "At 1:17.5 Don Giovanni's opening tune returns (it matches the start, measured), and this time she answers within seconds instead of after a whole verse."
+    },
+    {
+     "t": 178.56,
+     "title": "A long high note",
+     "text": "From 1:39.6 to 1:41.9 Corsi holds a long high note."
+    },
+    {
+     "t": 200.2,
+     "title": "Side by side",
+     "text": "At 2:01.2 both voices sound at once and move together: by 2:04 they sing the same note, an octave apart. They are agreeing."
+    },
+    {
+     "t": 208.7,
+     "title": "\"Andiam!\": in six",
+     "text": "After a short pause the music turns quicker at 2:09.7 (the beat shortens from about 0.70 s to about 0.57 s, measured). Now each beat divides in three, the lilt of 6/8, and the two sing as a duet, \"Andiam, andiam, mio bene\", let's go.[[wiki-ci-darem]]"
+    },
+    {
+     "t": 241.6,
+     "title": "The orchestra closes",
+     "text": "At 2:42.6, after a long note held together, the voices stop and the orchestra plays the last chords."
+    }
+   ]
+  }
+ ],
+ "demos": [
+  {
+   "id": "question-answer",
+   "title": "A question and its answer",
+   "block": "idea-period",
+   "pair": [
+    {
+     "name": "question",
+     "label": "Ends open (a question)",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       88
+      ],
+      [
+       1,
+       1,
+       76,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       76,
+       88
+      ],
+      [
+       4,
+       1,
+       77,
+       88
+      ],
+      [
+       5,
+       1,
+       81,
+       88
+      ],
+      [
+       6,
+       1,
+       79,
+       88
+      ],
+      [
+       7,
+       1,
+       77,
+       88
+      ],
+      [
+       8,
+       1,
+       76,
+       88
+      ],
+      [
+       9,
+       1,
+       79,
+       88
+      ],
+      [
+       10,
+       1,
+       77,
+       88
+      ],
+      [
+       11,
+       1,
+       74,
+       88
+      ],
+      [
+       12,
+       4,
+       74,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       64
+      ],
+      [
+       0,
+       2,
+       52,
+       64
+      ],
+      [
+       0,
+       2,
+       55,
+       64
+      ],
+      [
+       2,
+       2,
+       48,
+       64
+      ],
+      [
+       2,
+       2,
+       52,
+       64
+      ],
+      [
+       2,
+       2,
+       55,
+       64
+      ],
+      [
+       4,
+       2,
+       41,
+       64
+      ],
+      [
+       4,
+       2,
+       48,
+       64
+      ],
+      [
+       4,
+       2,
+       53,
+       64
+      ],
+      [
+       6,
+       2,
+       43,
+       64
+      ],
+      [
+       6,
+       2,
+       50,
+       64
+      ],
+      [
+       6,
+       2,
+       53,
+       64
+      ],
+      [
+       8,
+       2,
+       48,
+       64
+      ],
+      [
+       8,
+       2,
+       52,
+       64
+      ],
+      [
+       8,
+       2,
+       55,
+       64
+      ],
+      [
+       10,
+       2,
+       50,
+       64
+      ],
+      [
+       10,
+       2,
+       53,
+       64
+      ],
+      [
+       10,
+       2,
+       57,
+       64
+      ],
+      [
+       12,
+       4,
+       43,
+       64
+      ],
+      [
+       12,
+       4,
+       50,
+       64
+      ],
+      [
+       12,
+       4,
+       55,
+       64
+      ],
+      [
+       12,
+       4,
+       59,
+       64
+      ]
+     ]
+    },
+    {
+     "name": "answer",
+     "label": "Ends closed (an answer)",
+     "tempo": 100,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       88
+      ],
+      [
+       1,
+       1,
+       76,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       76,
+       88
+      ],
+      [
+       4,
+       1,
+       77,
+       88
+      ],
+      [
+       5,
+       1,
+       81,
+       88
+      ],
+      [
+       6,
+       1,
+       79,
+       88
+      ],
+      [
+       7,
+       1,
+       77,
+       88
+      ],
+      [
+       8,
+       1,
+       76,
+       88
+      ],
+      [
+       9,
+       1,
+       79,
+       88
+      ],
+      [
+       10,
+       1,
+       77,
+       88
+      ],
+      [
+       11,
+       1,
+       74,
+       88
+      ],
+      [
+       12,
+       1,
+       74,
+       88
+      ],
+      [
+       13,
+       1,
+       71,
+       88
+      ],
+      [
+       14,
+       2,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       64
+      ],
+      [
+       0,
+       2,
+       52,
+       64
+      ],
+      [
+       0,
+       2,
+       55,
+       64
+      ],
+      [
+       2,
+       2,
+       48,
+       64
+      ],
+      [
+       2,
+       2,
+       52,
+       64
+      ],
+      [
+       2,
+       2,
+       55,
+       64
+      ],
+      [
+       4,
+       2,
+       41,
+       64
+      ],
+      [
+       4,
+       2,
+       48,
+       64
+      ],
+      [
+       4,
+       2,
+       53,
+       64
+      ],
+      [
+       6,
+       2,
+       43,
+       64
+      ],
+      [
+       6,
+       2,
+       50,
+       64
+      ],
+      [
+       6,
+       2,
+       53,
+       64
+      ],
+      [
+       8,
+       2,
+       48,
+       64
+      ],
+      [
+       8,
+       2,
+       52,
+       64
+      ],
+      [
+       8,
+       2,
+       55,
+       64
+      ],
+      [
+       10,
+       2,
+       50,
+       64
+      ],
+      [
+       10,
+       2,
+       53,
+       64
+      ],
+      [
+       10,
+       2,
+       57,
+       64
+      ],
+      [
+       12,
+       2,
+       43,
+       64
+      ],
+      [
+       12,
+       2,
+       50,
+       64
+      ],
+      [
+       12,
+       2,
+       53,
+       64
+      ],
+      [
+       12,
+       2,
+       59,
+       64
+      ],
+      [
+       14,
+       2,
+       36,
+       64
+      ],
+      [
+       14,
+       2,
+       48,
+       64
+      ],
+      [
+       14,
+       2,
+       52,
+       64
+      ],
+      [
+       14,
+       2,
+       55,
+       64
+      ]
+     ]
+    }
+   ],
+   "changes": "the last bar only: a held note over a chord that leans away, or a step down to the home note over the home chord"
+  },
+  {
+   "id": "alberti",
+   "title": "Block chords or an Alberti bass",
+   "block": "idea-alberti",
+   "pair": [
+    {
+     "name": "block",
+     "label": "Chords struck whole",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       3,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       76,
+       88
+      ],
+      [
+       4,
+       1,
+       77,
+       88
+      ],
+      [
+       5,
+       1,
+       74,
+       88
+      ],
+      [
+       6,
+       2,
+       71,
+       88
+      ],
+      [
+       8,
+       1,
+       72,
+       88
+      ],
+      [
+       9,
+       1,
+       76,
+       88
+      ],
+      [
+       10,
+       1,
+       81,
+       88
+      ],
+      [
+       11,
+       1,
+       79,
+       88
+      ],
+      [
+       12,
+       1,
+       77,
+       88
+      ],
+      [
+       13,
+       1,
+       74,
+       88
+      ],
+      [
+       14,
+       2,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       0.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       0.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       0.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       0.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       0.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       1.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       1.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       1.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       1.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       1.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       1.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       2.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       2.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       2.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       2.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       2.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       2.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       3.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       3.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       3.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       3.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       3.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       3.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       4.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       4.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       4.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       4.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       4.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       4.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       5.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       5.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       5.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       5.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       5.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       5.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       6.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       6.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       6.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       6.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       6.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       6.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       7.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       7.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       7.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       7.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       7.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       7.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       8.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       8.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       8.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       8.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       8.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       8.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       9.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       9.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       9.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       9.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       9.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       9.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       10.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       10.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       10.0,
+       0.45,
+       57,
+       60
+      ],
+      [
+       10.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       10.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       10.5,
+       0.45,
+       57,
+       60
+      ],
+      [
+       11.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       11.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       11.0,
+       0.45,
+       57,
+       60
+      ],
+      [
+       11.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       11.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       11.5,
+       0.45,
+       57,
+       60
+      ],
+      [
+       12.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       12.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       12.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       12.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       12.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       12.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       13.0,
+       0.45,
+       47,
+       60
+      ],
+      [
+       13.0,
+       0.45,
+       53,
+       60
+      ],
+      [
+       13.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       13.5,
+       0.45,
+       47,
+       60
+      ],
+      [
+       13.5,
+       0.45,
+       53,
+       60
+      ],
+      [
+       13.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       14.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       14.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       14.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       14.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       14.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       14.5,
+       0.45,
+       55,
+       60
+      ],
+      [
+       15.0,
+       0.45,
+       48,
+       60
+      ],
+      [
+       15.0,
+       0.45,
+       52,
+       60
+      ],
+      [
+       15.0,
+       0.45,
+       55,
+       60
+      ],
+      [
+       15.5,
+       0.45,
+       48,
+       60
+      ],
+      [
+       15.5,
+       0.45,
+       52,
+       60
+      ],
+      [
+       15.5,
+       0.45,
+       55,
+       60
+      ]
+     ]
+    },
+    {
+     "name": "alberti",
+     "label": "Alberti bass",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       3,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       76,
+       88
+      ],
+      [
+       4,
+       1,
+       77,
+       88
+      ],
+      [
+       5,
+       1,
+       74,
+       88
+      ],
+      [
+       6,
+       2,
+       71,
+       88
+      ],
+      [
+       8,
+       1,
+       72,
+       88
+      ],
+      [
+       9,
+       1,
+       76,
+       88
+      ],
+      [
+       10,
+       1,
+       81,
+       88
+      ],
+      [
+       11,
+       1,
+       79,
+       88
+      ],
+      [
+       12,
+       1,
+       77,
+       88
+      ],
+      [
+       13,
+       1,
+       74,
+       88
+      ],
+      [
+       14,
+       2,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0.0,
+       0.5,
+       48,
+       60
+      ],
+      [
+       0.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       1.0,
+       0.5,
+       52,
+       60
+      ],
+      [
+       1.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       2.0,
+       0.5,
+       48,
+       60
+      ],
+      [
+       2.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       3.0,
+       0.5,
+       52,
+       60
+      ],
+      [
+       3.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       4.0,
+       0.5,
+       47,
+       60
+      ],
+      [
+       4.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       5.0,
+       0.5,
+       53,
+       60
+      ],
+      [
+       5.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       6.0,
+       0.5,
+       47,
+       60
+      ],
+      [
+       6.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       7.0,
+       0.5,
+       53,
+       60
+      ],
+      [
+       7.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       8.0,
+       0.5,
+       48,
+       60
+      ],
+      [
+       8.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       9.0,
+       0.5,
+       52,
+       60
+      ],
+      [
+       9.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       10.0,
+       0.5,
+       48,
+       60
+      ],
+      [
+       10.5,
+       0.5,
+       57,
+       60
+      ],
+      [
+       11.0,
+       0.5,
+       53,
+       60
+      ],
+      [
+       11.5,
+       0.5,
+       57,
+       60
+      ],
+      [
+       12.0,
+       0.5,
+       47,
+       60
+      ],
+      [
+       12.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       13.0,
+       0.5,
+       53,
+       60
+      ],
+      [
+       13.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       14.0,
+       0.5,
+       48,
+       60
+      ],
+      [
+       14.5,
+       0.5,
+       55,
+       60
+      ],
+      [
+       15.0,
+       0.5,
+       52,
+       60
+      ],
+      [
+       15.5,
+       0.5,
+       55,
+       60
+      ]
+     ]
+    }
+   ],
+   "changes": "the accompaniment's shape only: the same chords in the same quick, even notes, struck whole or broken lowest, highest, middle, highest (the tune is identical)"
+  },
+  {
+   "id": "crescendo",
+   "title": "In one step, or a crescendo",
+   "block": "idea-crescendo",
+   "changes": "how the loudness grows from soft to loud: in one step on the last chord, or little by little (same notes, same first and last loudness, tune and bass together)",
+   "pair": [
+    {
+     "name": "sudden",
+     "label": "Loud in one step",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 48,
+     "melody": [
+      [
+       0.0,
+       0.45,
+       74,
+       40
+      ],
+      [
+       0.5,
+       0.45,
+       74,
+       40
+      ],
+      [
+       1.0,
+       0.45,
+       74,
+       40
+      ],
+      [
+       1.5,
+       0.45,
+       74,
+       40
+      ],
+      [
+       2.0,
+       0.45,
+       76,
+       40
+      ],
+      [
+       2.5,
+       0.45,
+       76,
+       40
+      ],
+      [
+       3.0,
+       0.45,
+       76,
+       40
+      ],
+      [
+       3.5,
+       0.45,
+       76,
+       40
+      ],
+      [
+       4.0,
+       0.45,
+       78,
+       40
+      ],
+      [
+       4.5,
+       0.45,
+       78,
+       40
+      ],
+      [
+       5.0,
+       0.45,
+       78,
+       40
+      ],
+      [
+       5.5,
+       0.45,
+       78,
+       40
+      ],
+      [
+       6.0,
+       0.45,
+       79,
+       40
+      ],
+      [
+       6.5,
+       0.45,
+       79,
+       40
+      ],
+      [
+       7.0,
+       0.45,
+       79,
+       40
+      ],
+      [
+       7.5,
+       0.45,
+       79,
+       40
+      ],
+      [
+       8.0,
+       0.45,
+       81,
+       40
+      ],
+      [
+       8.5,
+       0.45,
+       81,
+       40
+      ],
+      [
+       9.0,
+       0.45,
+       81,
+       40
+      ],
+      [
+       9.5,
+       0.45,
+       81,
+       40
+      ],
+      [
+       10.0,
+       0.45,
+       83,
+       40
+      ],
+      [
+       10.5,
+       0.45,
+       83,
+       40
+      ],
+      [
+       11.0,
+       0.45,
+       83,
+       40
+      ],
+      [
+       11.5,
+       0.45,
+       83,
+       40
+      ],
+      [
+       12.0,
+       0.45,
+       85,
+       40
+      ],
+      [
+       12.5,
+       0.45,
+       85,
+       40
+      ],
+      [
+       13.0,
+       0.45,
+       85,
+       40
+      ],
+      [
+       13.5,
+       0.45,
+       85,
+       40
+      ],
+      [
+       14,
+       2,
+       86,
+       112
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.9,
+       45,
+       40
+      ],
+      [
+       1,
+       0.9,
+       45,
+       40
+      ],
+      [
+       2,
+       0.9,
+       45,
+       40
+      ],
+      [
+       3,
+       0.9,
+       45,
+       40
+      ],
+      [
+       4,
+       0.9,
+       45,
+       40
+      ],
+      [
+       5,
+       0.9,
+       45,
+       40
+      ],
+      [
+       6,
+       0.9,
+       45,
+       40
+      ],
+      [
+       7,
+       0.9,
+       45,
+       40
+      ],
+      [
+       8,
+       0.9,
+       45,
+       40
+      ],
+      [
+       9,
+       0.9,
+       45,
+       40
+      ],
+      [
+       10,
+       0.9,
+       45,
+       40
+      ],
+      [
+       11,
+       0.9,
+       45,
+       40
+      ],
+      [
+       12,
+       0.9,
+       45,
+       40
+      ],
+      [
+       13,
+       0.9,
+       45,
+       40
+      ],
+      [
+       14,
+       2,
+       50,
+       112
+      ],
+      [
+       14,
+       2,
+       62,
+       112
+      ],
+      [
+       14,
+       2,
+       66,
+       112
+      ],
+      [
+       14,
+       2,
+       69,
+       112
+      ]
+     ]
+    },
+    {
+     "name": "crescendo",
+     "label": "Growing louder (crescendo)",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 48,
+     "melody": [
+      [
+       0.0,
+       0.45,
+       74,
+       40
+      ],
+      [
+       0.5,
+       0.45,
+       74,
+       43
+      ],
+      [
+       1.0,
+       0.45,
+       74,
+       45
+      ],
+      [
+       1.5,
+       0.45,
+       74,
+       48
+      ],
+      [
+       2.0,
+       0.45,
+       76,
+       50
+      ],
+      [
+       2.5,
+       0.45,
+       76,
+       53
+      ],
+      [
+       3.0,
+       0.45,
+       76,
+       55
+      ],
+      [
+       3.5,
+       0.45,
+       76,
+       58
+      ],
+      [
+       4.0,
+       0.45,
+       78,
+       61
+      ],
+      [
+       4.5,
+       0.45,
+       78,
+       63
+      ],
+      [
+       5.0,
+       0.45,
+       78,
+       66
+      ],
+      [
+       5.5,
+       0.45,
+       78,
+       68
+      ],
+      [
+       6.0,
+       0.45,
+       79,
+       71
+      ],
+      [
+       6.5,
+       0.45,
+       79,
+       73
+      ],
+      [
+       7.0,
+       0.45,
+       79,
+       76
+      ],
+      [
+       7.5,
+       0.45,
+       79,
+       79
+      ],
+      [
+       8.0,
+       0.45,
+       81,
+       81
+      ],
+      [
+       8.5,
+       0.45,
+       81,
+       84
+      ],
+      [
+       9.0,
+       0.45,
+       81,
+       86
+      ],
+      [
+       9.5,
+       0.45,
+       81,
+       89
+      ],
+      [
+       10.0,
+       0.45,
+       83,
+       91
+      ],
+      [
+       10.5,
+       0.45,
+       83,
+       94
+      ],
+      [
+       11.0,
+       0.45,
+       83,
+       97
+      ],
+      [
+       11.5,
+       0.45,
+       83,
+       99
+      ],
+      [
+       12.0,
+       0.45,
+       85,
+       102
+      ],
+      [
+       12.5,
+       0.45,
+       85,
+       104
+      ],
+      [
+       13.0,
+       0.45,
+       85,
+       107
+      ],
+      [
+       13.5,
+       0.45,
+       85,
+       109
+      ],
+      [
+       14,
+       2,
+       86,
+       112
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       0.9,
+       45,
+       40
+      ],
+      [
+       1,
+       0.9,
+       45,
+       45
+      ],
+      [
+       2,
+       0.9,
+       45,
+       50
+      ],
+      [
+       3,
+       0.9,
+       45,
+       55
+      ],
+      [
+       4,
+       0.9,
+       45,
+       61
+      ],
+      [
+       5,
+       0.9,
+       45,
+       66
+      ],
+      [
+       6,
+       0.9,
+       45,
+       71
+      ],
+      [
+       7,
+       0.9,
+       45,
+       76
+      ],
+      [
+       8,
+       0.9,
+       45,
+       81
+      ],
+      [
+       9,
+       0.9,
+       45,
+       86
+      ],
+      [
+       10,
+       0.9,
+       45,
+       91
+      ],
+      [
+       11,
+       0.9,
+       45,
+       97
+      ],
+      [
+       12,
+       0.9,
+       45,
+       102
+      ],
+      [
+       13,
+       0.9,
+       45,
+       107
+      ],
+      [
+       14,
+       2,
+       50,
+       112
+      ],
+      [
+       14,
+       2,
+       62,
+       112
+      ],
+      [
+       14,
+       2,
+       66,
+       112
+      ],
+      [
+       14,
+       2,
+       69,
+       112
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deceptive",
+   "title": "Landing home, or not yet",
+   "block": "idea-deceptive",
+   "pair": [
+    {
+     "name": "home",
+     "label": "Lands home",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       76,
+       88
+      ],
+      [
+       1,
+       1,
+       72,
+       88
+      ],
+      [
+       2,
+       2,
+       79,
+       88
+      ],
+      [
+       4,
+       1,
+       81,
+       88
+      ],
+      [
+       5,
+       1,
+       79,
+       88
+      ],
+      [
+       6,
+       2,
+       77,
+       88
+      ],
+      [
+       8,
+       1,
+       77,
+       88
+      ],
+      [
+       9,
+       1,
+       81,
+       88
+      ],
+      [
+       10,
+       1,
+       74,
+       88
+      ],
+      [
+       11,
+       1,
+       71,
+       88
+      ],
+      [
+       12,
+       4,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       62
+      ],
+      [
+       0,
+       2,
+       52,
+       62
+      ],
+      [
+       0,
+       2,
+       55,
+       62
+      ],
+      [
+       2,
+       2,
+       48,
+       62
+      ],
+      [
+       2,
+       2,
+       52,
+       62
+      ],
+      [
+       2,
+       2,
+       55,
+       62
+      ],
+      [
+       4,
+       2,
+       41,
+       62
+      ],
+      [
+       4,
+       2,
+       48,
+       62
+      ],
+      [
+       4,
+       2,
+       53,
+       62
+      ],
+      [
+       6,
+       2,
+       41,
+       62
+      ],
+      [
+       6,
+       2,
+       48,
+       62
+      ],
+      [
+       6,
+       2,
+       53,
+       62
+      ],
+      [
+       8,
+       2,
+       38,
+       62
+      ],
+      [
+       8,
+       2,
+       53,
+       62
+      ],
+      [
+       8,
+       2,
+       57,
+       62
+      ],
+      [
+       10,
+       2,
+       43,
+       62
+      ],
+      [
+       10,
+       2,
+       53,
+       62
+      ],
+      [
+       10,
+       2,
+       59,
+       62
+      ],
+      [
+       12,
+       4,
+       36,
+       62
+      ],
+      [
+       12,
+       4,
+       48,
+       62
+      ],
+      [
+       12,
+       4,
+       52,
+       62
+      ],
+      [
+       12,
+       4,
+       55,
+       62
+      ]
+     ]
+    },
+    {
+     "name": "deceptive",
+     "label": "Deceptive: not yet home",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       76,
+       88
+      ],
+      [
+       1,
+       1,
+       72,
+       88
+      ],
+      [
+       2,
+       2,
+       79,
+       88
+      ],
+      [
+       4,
+       1,
+       81,
+       88
+      ],
+      [
+       5,
+       1,
+       79,
+       88
+      ],
+      [
+       6,
+       2,
+       77,
+       88
+      ],
+      [
+       8,
+       1,
+       77,
+       88
+      ],
+      [
+       9,
+       1,
+       81,
+       88
+      ],
+      [
+       10,
+       1,
+       74,
+       88
+      ],
+      [
+       11,
+       1,
+       71,
+       88
+      ],
+      [
+       12,
+       4,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       62
+      ],
+      [
+       0,
+       2,
+       52,
+       62
+      ],
+      [
+       0,
+       2,
+       55,
+       62
+      ],
+      [
+       2,
+       2,
+       48,
+       62
+      ],
+      [
+       2,
+       2,
+       52,
+       62
+      ],
+      [
+       2,
+       2,
+       55,
+       62
+      ],
+      [
+       4,
+       2,
+       41,
+       62
+      ],
+      [
+       4,
+       2,
+       48,
+       62
+      ],
+      [
+       4,
+       2,
+       53,
+       62
+      ],
+      [
+       6,
+       2,
+       41,
+       62
+      ],
+      [
+       6,
+       2,
+       48,
+       62
+      ],
+      [
+       6,
+       2,
+       53,
+       62
+      ],
+      [
+       8,
+       2,
+       38,
+       62
+      ],
+      [
+       8,
+       2,
+       53,
+       62
+      ],
+      [
+       8,
+       2,
+       57,
+       62
+      ],
+      [
+       10,
+       2,
+       43,
+       62
+      ],
+      [
+       10,
+       2,
+       53,
+       62
+      ],
+      [
+       10,
+       2,
+       59,
+       62
+      ],
+      [
+       12,
+       4,
+       45,
+       62
+      ],
+      [
+       12,
+       4,
+       48,
+       62
+      ],
+      [
+       12,
+       4,
+       52,
+       62
+      ],
+      [
+       12,
+       4,
+       57,
+       62
+      ]
+     ]
+    }
+   ],
+   "changes": "the last chord only: the home chord, or the chord on the sixth note of the scale (the tune's last note is the same)"
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "leaning", "home", "leaning", "home", "away", "leaning", "home"],
+  "title": "A Classical orchestra, about 1790",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Carries the minuet's tune: the question in bars 1-4, the answer in bars 5-8.",
+    "more": "The leader of the string family, and in a string quartet the first of four equal voices. In Haydn's \"Lark\" quartet the other three set up a chugging accompaniment and the first violin enters high above it, at 0:11 in the excerpt.[[commons-lark-musopen]]",
+    "img": "cs-violin",
+    "img_alt": "A violin seen from the front",
+    "real": {
+     "source": "rec-lark-musopen",
+     "start": 10.8,
+     "end": 28.0,
+     "label": "Musopen String Quartet, 2012: Haydn, \"The Lark\" quartet, opening"
+    }
+   },
+   {
+    "id": "viola",
+    "name": "Viola",
+    "family": "strings",
+    "gm_program": 41,
+    "group": "Strings",
+    "range": [
+     48,
+     93
+    ],
+    "range_text": "C3 to A6",
+    "range_cite": "vsl-viola",
+    "role": "Fills in the second and third beats of each bar with two-note chords: the \"pah-pah\" of the minuet.",
+    "more": "A little larger and lower than the violin, with a darker sound; its lowest string is the C below middle C.[[vsl-viola]] The excerpt is from the violas' own microphone in a 2012 recording of Mozart's overture to The Marriage of Figaro, with the orchestra around them.",
+    "img": "cs-viola",
+    "img_alt": "A viola seen from the front",
+    "real": {
+     "source": "rec-figaro-viola-musopen",
+     "start": 59.5,
+     "end": 75.5,
+     "label": "Musopen session, 2012: Mozart, The Marriage of Figaro, overture (the violas' microphone)"
+    }
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Strings",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Plays the bass: one note on each downbeat, the root of the chord (the note that names it).",
+    "more": "Held between the knees and played with a bow; its lowest string is the C two octaves below middle C.[[vsl-cello]] The excerpt is the opening of Bach's first Cello Suite.",
+    "img": "cs-cello",
+    "img_alt": "An eighteenth-century Austrian cello seen from the front",
+    "real": {
+     "source": "rec-bach-cello-chris",
+     "start": 0.5,
+     "end": 16.4,
+     "label": "Chris, 2024: Bach, Cello Suite No. 1, Prelude"
+    }
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Woodwinds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (the modern flute)",
+    "range_cite": "vsl-flute",
+    "role": "Echoes the end of the question in bar 4, then plays the answer an octave above the violin.",
+    "more": "Blown across a hole, with no reed: soft and hollow low down, bright at the top.[[vsl-flute]] For the Paris version of his Orfeo (1774) Gluck gave it the solo in the \"Dance of the Blessed Spirits\".[[wiki-orfeo]] The excerpt is the opening of Smetana's Vltava (1874), where flutes stand for the river's springs.",
+    "img": "cs-flute",
+    "img_alt": "An eighteenth-century wooden transverse flute",
+    "real": {
+     "source": "rec-vltava-musopen",
+     "start": 2.0,
+     "end": 18.0,
+     "label": "Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, the springs"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Woodwinds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6 (the modern oboe)",
+    "range_cite": "vsl-oboe",
+    "role": "Doubles the violin's tune in the answer, adding a reedy edge.",
+    "more": "A double reed: two blades of cane vibrate against each other.[[vsl-oboe]] By the 1790s symphonies usually called for two each of flute, oboe, clarinet, bassoon, horn and trumpet, with timpani.[[eastman-orchestra]] The excerpt is the oboe's short solo in the first movement of Beethoven's Fifth Symphony.",
+    "img": "cs-oboe",
+    "img_alt": "An eighteenth-century boxwood oboe with brass keys",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 270.5,
+     "end": 284.5,
+     "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the oboe alone"
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Woodwinds",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds D3 to B♭6 (the modern B♭ clarinet)",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "Holds one soft note per bar in the middle of the texture.",
+    "more": "The newest member of the orchestra: the court orchestra at Mannheim was the first to have its own clarinet players, about 1758, and by 1780 most orchestras had a pair.[[niu-clarinet]] Mozart wrote \"Ah, if only we had clarinets too!\" from Mannheim in 1778, and later composed his Clarinet Quintet (1789) and Clarinet Concerto (1791) for his friend Anton Stadler.[[dme-letter-508,wiki-k581,kv-622]] The excerpt is the clarinet's solo near the end of the fourth movement of Berlioz's Symphonie fantastique.",
+    "img": "cs-clarinet",
+    "img_alt": "A boxwood clarinet with brass keys, late eighteenth century",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2410.5,
+     "end": 2424.5,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique IV, the idée fixe on clarinet, then the crash"
+    }
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Woodwinds",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5 (the modern bassoon)",
+    "range_cite": "vsl-bassoon",
+    "role": "Climbs three notes into the answer, then doubles the cello's bass an octave higher.",
+    "more": "The bass of the woodwinds: a double reed on a long tube folded back on itself.[[vsl-bassoon]] The excerpt is the end of the first movement of Mendelssohn's Violin Concerto, where one bassoon holds on.",
+    "img": "cs-bassoon-whole",
+    "img_alt": "An eighteenth-century wooden bassoon",
+    "real": {
+     "source": "rec-mendelssohn-tomescu",
+     "start": 808.5,
+     "end": 822.0,
+     "label": "Romanian Radio, 2015: Mendelssohn, Violin Concerto, end of the first movement: one bassoon holds on"
+    }
+   },
+   {
+    "id": "horn",
+    "name": "Natural horn",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Brass and drums",
+    "range": [
+     35,
+     77
+    ],
+    "range_text": "Built without valves, a natural horn has far fewer notes than a modern one; the modern horn sounds about B1 to F5",
+    "range_cite": "vsl-horn",
+    "role": "Holds the home note D or the A above it: the two pillars of the harmony, the notes a horn crooked in D plays best.",
+    "more": "No valves: a coiled tube whose open notes are one harmonic series. Players changed key by inserting a different length of tubing, a crook, and could bend notes between the harmonics by moving the hand in the bell (hand-stopping), which also changes the tone.[[wiki-natural-horn,palni-horn]] The recording is a modern valved horn: the horn call in the first movement of Beethoven's Fifth Symphony.",
+    "img": "cs-horn",
+    "img_alt": "A brass natural horn with a wide bell and a removable crook",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 42.8,
+     "end": 52.8,
+     "label": "A modern valved horn, standing in for the natural horn. Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the horn call (0:43.6), then the strings"
+    }
+   },
+   {
+    "id": "trumpet",
+    "name": "Natural trumpet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Brass and drums",
+    "range": [
+     54,
+     84
+    ],
+    "range_text": "Built without valves, a natural trumpet has far fewer notes than a modern one; the modern trumpet in C plays F♯3 to C6",
+    "range_cite": "vsl-trumpet",
+    "role": "A call on the first downbeat, the open A that ends the question, and a fanfare into the close: only notes of the harmonic series in D.",
+    "more": "Like the horn, the trumpet of the time had no valves, so it played the notes of one harmonic series; in the Classical orchestra trumpets, when they were used, came in pairs, and with the timpani they added weight to loud, festive passages.[[wiki-orchestra]] The recording is of modern valved trumpets, in Handel's Water Music.",
+    "img": "cs-trumpet-whole",
+    "img_alt": "A long brass natural trumpet with no valves",
+    "real": {
+     "source": "rec-hornpipe-usmc",
+     "start": 15.4,
+     "end": 30.0,
+     "label": "Modern valved trumpets, standing in for natural trumpets. Marine Chamber Orchestra, 2017: Handel, Water Music, Alla hornpipe (trumpets and drums, answered by horns)"
+    }
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Brass and drums",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "About C2 to C♯4 across a set of drums",
+    "range_cite": "vsl-timpani",
+    "role": "Tuned to D and A, the home note and its fifth: strokes on the downbeats of bars 1, 4 and 7, and a roll into the last chord.",
+    "more": "Kettledrums: a skin stretched over a copper bowl, tuned to definite notes.[[vsl-timpani]] In the Classical orchestra they were often joined by trumpets for loud passages; in this minuet they are tuned to D and A.[[wiki-orchestra]] The excerpt is the timpani's distant thunder at the end of the third movement of Berlioz's Symphonie fantastique.",
+    "img": "cs-timpani",
+    "img_alt": "A single copper kettledrum with tuning screws around its rim",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2042.0,
+     "end": 2062.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the end"
+    }
+   },
+   {
+    "id": "fortepiano",
+    "name": "Fortepiano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Keyboard",
+    "range": [
+     29,
+     89
+    ],
+    "range_text": "About five octaves (here F1 to F6; a Walter piano of about 1796 reached G6); the sound is General MIDI's modern piano",
+    "range_cite": "wiki-fortepiano",
+    "role": "Plays an Alberti bass under the answer: each chord broken into lowest, highest, middle, highest.",
+    "more": "The piano of Mozart's day: a light wooden frame, about five octaves, small leather-covered hammers.[[wiki-fortepiano]] A Walter piano of about 1796 reached up to G6.[[anu-walter]] Mozart's own fortepiano, by Anton Walter, is in his birthplace in Salzburg.[[mozarteum-birthplace]] Its dampers were first raised with hand levers; these were converted to knee levers, perhaps at Mozart's wish, like those of the Stein pianos he knew.[[wiki-anton-walter]] The picture shows a later Walter piano, made by Walter & Son about 1810. No public-domain recording of a fortepiano was found, so this instrument has no real excerpt.",
+    "img": "cs-walter-fortepiano",
+    "img_alt": "A later Walter & Son fortepiano, about 1810: a slender wooden grand piano"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full orchestra",
+    "parts": [
+     "violin",
+     "viola",
+     "cello",
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "trumpet",
+     "timpani",
+     "fortepiano"
+    ]
+   },
+   {
+    "label": "Strings only",
+    "parts": [
+     "violin",
+     "viola",
+     "cello"
+    ]
+   },
+   {
+    "label": "Tune and bass",
+    "parts": [
+     "violin",
+     "cello"
+    ]
+   },
+   {
+    "label": "Woodwinds and horn",
+    "parts": [
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn"
+    ]
+   },
+   {
+    "label": "Trumpet and drums",
+    "parts": [
+     "trumpet",
+     "timpani"
+    ]
+   },
+   {
+    "label": "Fortepiano and strings",
+    "parts": [
+     "fortepiano",
+     "violin",
+     "viola",
+     "cello"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1762,
+   "title": "Opera made simple",
+   "text": "Gluck's <em>Orfeo ed Euridice</em> opens at the Burgtheater in Vienna on 5 October, the first of his \"reform\" operas.[[wiki-orfeo]]"
+  },
+  {
+   "year": 1766,
+   "title": "Haydn takes charge",
+   "text": "Haydn becomes Kapellmeister to the Esterházy princes, with an orchestra at hand every day.[[wiki-haydn,ualberta-haydn]]"
+  },
+  {
+   "year": 1781,
+   "title": "Haydn's Op. 33; Mozart in Vienna",
+   "text": "Haydn offers his six Quartets Op. 33 as written in a \"new and special\" manner, and Mozart settles in Vienna as a freelance composer, teacher and pianist.[[clark-op33,mediathek-vienna]]"
+  },
+  {
+   "year": 1787,
+   "title": "Don Giovanni",
+   "text": "Mozart's <em>Don Giovanni</em>, to a libretto by Lorenzo Da Ponte, opens in Prague on 29 October.[[kv-527]]"
+  },
+  {
+   "year": 1792,
+   "title": "The Surprise",
+   "text": "Haydn's Symphony No. 94 is first played in London on 23 March, during his first visit at Johann Peter Salomon's invitation.[[wiki-sym94,ualberta-haydn]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The sonata-form map of Eine kleine Nachtmusik",
+   "block": "deeper-sonata-map"
+  },
+  {
+   "title": "Home key and dominant, and the minuet's hemiola",
+   "block": "deeper-keys"
+  },
+  {
+   "title": "Reading an Alberti bass",
+   "block": "deeper-alberti"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "String Quartets Op. 33",
+   "who": "Joseph Haydn",
+   "year": "1781",
+   "note": "Six quartets in which the four players share the conversation; try the finale of No. 2, nicknamed \"The Joke\", and count the false endings."
+  },
+  {
+   "work": "Symphony No. 94, \"Surprise\" (complete)",
+   "who": "Joseph Haydn",
+   "year": "1791",
+   "note": "After the Andante in the guide, the minuet and the quick finale: a whole London symphony.",
+   "hear": "surprise 20.42-34.85",
+   "hear_label": "the tune very softly, then the loud chord"
+  },
+  {
+   "work": "Piano Concerto No. 21 in C, K. 467",
+   "who": "W. A. Mozart",
+   "year": "1785",
+   "note": "The fortepiano as soloist against the orchestra; the slow movement is a long singing tune over a murmuring accompaniment."
+  },
+  {
+   "work": "Don Giovanni",
+   "who": "W. A. Mozart",
+   "year": "1787",
+   "note": "The whole opera, with the first-act party where three groups of players play three dances at once.",
+   "hear": "ci-darem 0.19-8.95",
+   "hear_label": "\"Là ci darem la mano\", on a disc of 1906"
+  },
+  {
+   "work": "Eine kleine Nachtmusik (complete)",
+   "who": "W. A. Mozart",
+   "year": "1787",
+   "note": "After the first movement: a slow Romance, a minuet and trio, and a rondo finale.",
+   "hear": "nachtmusik 0-6.857",
+   "hear_label": "the opening, in our render"
+  },
+  {
+   "work": "Symphony No. 40 in G minor, K. 550",
+   "who": "W. A. Mozart",
+   "year": "1788",
+   "note": "The first movement starts with the accompaniment alone, before the tune; follow its sonata form with the map from this chapter."
+  },
+  {
+   "work": "Orfeo ed Euridice",
+   "who": "C. W. Gluck",
+   "year": "1762",
+   "note": "The reform opera: hear \"Che farò senza Euridice\" and the Dance of the Blessed Spirits."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1781",
+   "title": "A musician finds a planet",
+   "block": "bridge-herschel"
+  },
+  {
+   "kicker": "Bridge · 1798",
+   "title": "Nature in plain words",
+   "block": "bridge-1798"
+  }
+ ],
+ "meanwhile_from": 1750,
+ "meanwhile_to": 1800,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature and ideas"
+  },
+  {
+   "id": "invention",
+   "label": "Science and events"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "encyclopedie",
+   "lane": "literature",
+   "year": 1751,
+   "title": "The <em>Encyclopédie</em>",
+   "text": "The first volume of Diderot and d'Alembert's <em>Encyclopédie</em> appears in Paris: all human knowledge, arts and trades, in alphabetical order.[[wiki-encyclopedie]]",
+   "img": "cs-encyclopedie",
+   "alt": "Engraved title page of the first volume of the Encyclopédie, 1751",
+   "bridge": false
+  },
+  {
+   "id": "candide",
+   "lane": "literature",
+   "year": 1759,
+   "title": "Voltaire's <em>Candide</em>",
+   "text": "Voltaire's short satirical novel mocks the idea that all is for the best in the best of all possible worlds.[[wiki-candide]]",
+   "img": "cs-candide",
+   "alt": "Title page of a 1759 edition of Candide, ou l'Optimisme",
+   "bridge": false
+  },
+  {
+   "id": "orfeo",
+   "lane": "music",
+   "year": 1762,
+   "title": "Gluck's <em>Orfeo</em>",
+   "text": "<em>Orfeo ed Euridice</em> opens at the Burgtheater in Vienna on 5 October: Gluck's first \"reform\" opera.[[wiki-orfeo]]",
+   "img": "mw-orfeo",
+   "alt": "A page from a manuscript copy of the 1764 Paris edition of Gluck's Orfeo ed Euridice",
+   "bridge": false
+  },
+  {
+   "id": "watt",
+   "lane": "invention",
+   "year": 1769,
+   "title": "Watt's condenser",
+   "text": "James Watt patents a separate condenser that makes the steam engine far more efficient.[[wiki-watt]]",
+   "img": "mw-watt",
+   "alt": "Engraving of James Watt's steam engine from the Encyclopaedia Britannica",
+   "bridge": false
+  },
+  {
+   "id": "blue-boy",
+   "lane": "painting",
+   "year": 1770,
+   "title": "<em>The Blue Boy</em>",
+   "text": "Thomas Gainsborough paints a boy in a shimmering blue satin costume.[[wiki-blue-boy]]",
+   "when": "about 1770",
+   "img": "cs-blue-boy",
+   "alt": "Painting of a boy in a blue satin suit holding a hat, against a landscape",
+   "bridge": false
+  },
+  {
+   "id": "farewell",
+   "lane": "music",
+   "year": 1772,
+   "title": "The \"Farewell\" Symphony",
+   "text": "Haydn dates the autograph of his Symphony No. 45, the \"Farewell\", 1772.[[wiki-sym45]]",
+   "bridge": false
+  },
+  {
+   "id": "werther",
+   "lane": "literature",
+   "year": 1774,
+   "title": "Goethe's <em>Werther</em>",
+   "text": "Goethe's novel in letters, <em>The Sorrows of Young Werther</em>, makes him famous across Europe.[[wiki-werther]]",
+   "img": "mw-werther",
+   "alt": "Oval painting of Lotte at Werther's grave, a scene from Goethe's novel",
+   "bridge": false
+  },
+  {
+   "id": "declaration",
+   "lane": "invention",
+   "year": 1776,
+   "title": "The Declaration of Independence",
+   "text": "On 4 July the Continental Congress adopts the Declaration of Independence of the United States.[[wiki-declaration]]",
+   "img": "mw-declaration",
+   "alt": "The Dunlap broadside, the first printing of the Declaration of Independence, 1776",
+   "bridge": false
+  },
+  {
+   "id": "herschel",
+   "lane": "invention",
+   "year": 1781,
+   "title": "A musician finds Uranus",
+   "text": "On 13 March, in his garden in Bath, the musician and astronomer William Herschel sees the object that turns out to be the planet Uranus.[[rmg-uranus]]",
+   "img": "cs-herschel",
+   "alt": "Portrait of William Herschel holding a paper with a drawing of a planet",
+   "bridge": true
+  },
+  {
+   "id": "balloon",
+   "lane": "invention",
+   "year": 1783,
+   "title": "Balloons",
+   "text": "The Montgolfier brothers' hot-air balloon rises at Versailles on 19 September with a sheep, a duck and a rooster; on 21 November two men fly over Paris.[[wiki-montgolfier]]",
+   "img": "cs-balloon-1783",
+   "alt": "Print of a large decorated balloon rising from a crowded courtyard at Versailles",
+   "bridge": false
+  },
+  {
+   "id": "figaro-play",
+   "lane": "literature",
+   "year": 1784,
+   "title": "Beaumarchais's <em>Figaro</em>",
+   "text": "Beaumarchais's comedy <em>The Marriage of Figaro</em> is staged in Paris; two years later it becomes Mozart's opera.[[wiki-figaro-play,kv-492]]",
+   "img": "cs-beaumarchais",
+   "alt": "Portrait of Pierre-Augustin Caron de Beaumarchais as a young man",
+   "bridge": false
+  },
+  {
+   "id": "horatii",
+   "lane": "painting",
+   "year": 1785,
+   "title": "<em>The Oath of the Horatii</em>",
+   "text": "Jacques-Louis David's severe painting of three brothers swearing an oath, painted in 1784-85.[[wiki-horatii]]",
+   "when": "1784–85",
+   "img": "cs-horatii",
+   "alt": "Painting of three Roman brothers raising their arms to swear an oath before their father",
+   "bridge": false
+  },
+  {
+   "id": "quartets-for-haydn",
+   "lane": "music",
+   "year": 1785,
+   "title": "Six quartets for Haydn",
+   "text": "Mozart publishes six string quartets dedicated to Haydn; that February Haydn tells Leopold Mozart that Wolfgang is the greatest composer he knows.[[wiki-mozart-haydn-quartets]]",
+   "img": "mw-quartets-for-haydn",
+   "alt": "Title page of Artaria's first edition of Mozart's six quartets dedicated to Haydn, Vienna, 1785",
+   "bridge": false
+  },
+  {
+   "id": "figaro",
+   "lane": "music",
+   "year": 1786,
+   "title": "<em>The Marriage of Figaro</em>",
+   "text": "Mozart's opera, after Beaumarchais, opens at the Burgtheater in Vienna on 1 May.[[kv-492]]",
+   "bridge": false
+  },
+  {
+   "id": "constitution",
+   "lane": "invention",
+   "year": 1787,
+   "title": "The US Constitution",
+   "text": "The Constitution of the United States is signed in Philadelphia on 17 September.[[wiki-constitution]]",
+   "img": "cs-constitution",
+   "alt": "Page 1 of the Dunlap & Claypoole broadside printing of the Constitution of the United States, Philadelphia, September 1787, beginning We, the People",
+   "bridge": false
+  },
+  {
+   "id": "don-giovanni",
+   "lane": "music",
+   "year": 1787,
+   "title": "<em>Don Giovanni</em> in Prague",
+   "text": "Mozart's opera opens in Prague on 29 October; Luigi Bassi sings the title role.[[kv-527,wiki-don-giovanni]]",
+   "img": "cs-luigi-bassi",
+   "alt": "Engraving of Luigi Bassi as Don Giovanni, in a plumed hat, playing a mandolin in a street",
+   "bridge": false,
+   "hear": "ci-darem 129.7-139.05",
+   "hear_label": "\"Andiam!\", the duet's last part, on a disc of 1906"
+  },
+  {
+   "id": "bastille",
+   "lane": "invention",
+   "year": 1789,
+   "title": "The Bastille falls",
+   "text": "On 14 July a Paris crowd storms the Bastille fortress: the French Revolution has begun.[[wiki-bastille]]",
+   "img": "cs-bastille",
+   "alt": "Watercolour of smoke rising from the Bastille as crowds attack it",
+   "bridge": false
+  },
+  {
+   "id": "magic-flute",
+   "lane": "music",
+   "year": 1791,
+   "title": "<em>The Magic Flute</em>",
+   "text": "Mozart's last opera opens at the Theater auf der Wieden in Vienna on 30 September; he dies on 5 December.[[kv-620,mozarteum-mozart]]",
+   "img": "mw-magic-flute",
+   "alt": "Stage design for Die Zauberflöte: Sarastro arrives on a chariot",
+   "bridge": false
+  },
+  {
+   "id": "beethoven-vienna",
+   "lane": "music",
+   "year": 1792,
+   "title": "Beethoven goes to Haydn",
+   "text": "In November the young Beethoven travels from Bonn to Vienna to study with Haydn.[[beethoven-haus-1792]]",
+   "img": "mw-beethoven-vienna",
+   "alt": "Joseph Willibrord Mähler's portrait of Beethoven, about 1804-05",
+   "bridge": false
+  },
+  {
+   "id": "jenner",
+   "lane": "invention",
+   "year": 1796,
+   "title": "Vaccination",
+   "text": "Edward Jenner protects a boy, James Phipps, against smallpox with material from cowpox.[[wiki-jenner]]",
+   "img": "mw-jenner",
+   "alt": "James Gillray's 1802 caricature of vaccination, The Cow-Pock",
+   "bridge": false
+  },
+  {
+   "id": "creation",
+   "lane": "music",
+   "year": 1798,
+   "title": "Haydn's <em>The Creation</em>",
+   "text": "Haydn's oratorio is first performed in Vienna, privately, at the end of April; the public premiere follows in March 1799.[[wiki-creation]]",
+   "img": "cs-creation-1808",
+   "alt": "Print of a grand hall filled with an audience and an orchestra and choir, Haydn seated at the front",
+   "bridge": true
+  },
+  {
+   "id": "lyrical-ballads",
+   "lane": "literature",
+   "year": 1798,
+   "title": "<em>Lyrical Ballads</em>",
+   "text": "Wordsworth and Coleridge publish <em>Lyrical Ballads</em>, poems in the plain language of ordinary people.[[wiki-lyrical-ballads]]",
+   "img": "cs-lyrical-ballads",
+   "alt": "Title page of Lyrical Ballads, 1798",
+   "bridge": true
+  },
+  {
+   "id": "caprichos",
+   "lane": "painting",
+   "year": 1799,
+   "title": "Goya's <em>Caprichos</em>",
+   "text": "Francisco Goya publishes <em>Los Caprichos</em>, 80 satirical prints; in plate 43 a man sleeps while owls and bats swarm behind him.[[wiki-caprichos]]",
+   "img": "cs-caprichos",
+   "alt": "Etching of a man asleep at a desk while owls and bats fly up behind him",
+   "bridge": false
+  },
+  {
+   "id": "volta",
+   "lane": "invention",
+   "year": 1800,
+   "title": "The first battery",
+   "text": "Alessandro Volta announces his pile of metal discs, the first electric battery.[[wiki-voltaic-pile]]",
+   "img": "mw-volta",
+   "fit": "page",
+   "alt": "Engraved plate of Volta's pile and crown of cups, 1800",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Melody and accompaniment",
+   "html": "A texture with one leading tune and everything else supporting it."
+  },
+  {
+   "term": "Alberti bass",
+   "html": "An accompaniment that breaks each chord into a repeated pattern: lowest, highest, middle, highest note.[[puget-alberti]]"
+  },
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Period",
+   "html": "A pair of phrases: the first ends open, like a question; the second starts the same way and ends closed, like an answer."
+  },
+  {
+   "term": "Deceptive cadence",
+   "html": "A cadence that seems to head home but lands on another chord instead, usually the one built on the sixth note of the scale."
+  },
+  {
+   "term": "Crescendo",
+   "html": "Italian for \"growing\": a gradual increase in loudness, from soft to loud.[[wiki-dynamics]]"
+  },
+  {
+   "term": "Theme and variations",
+   "html": "A tune followed by a series of repeats, each changing something: rhythm, mode, accompaniment, instruments."
+  },
+  {
+   "term": "Sonata form",
+   "html": "A movement plan in three stages: exposition (two themes, the second in a new key), development, recapitulation (both themes in the home key)."
+  },
+  {
+   "term": "Development",
+   "html": "The middle stage of sonata form, where fragments of the themes travel through many keys."
+  },
+  {
+   "term": "Recapitulation",
+   "html": "The third stage of sonata form: the exposition's themes return, the second now in the home key too."
+  },
+  {
+   "term": "Minuet and trio",
+   "html": "A dance movement in three: a minuet, a contrasting trio, and the minuet again."
+  },
+  {
+   "term": "Rondo",
+   "html": "A form that keeps returning to one tune between contrasting episodes: A B A C A."
+  },
+  {
+   "term": "Duet",
+   "html": "A piece for two performers; in opera, a number for two singers.[[wiki-duet]]"
+  },
+  {
+   "term": "String quartet",
+   "html": "Two violins, a viola and a cello, and a piece written for them."
+  },
+  {
+   "term": "Fortepiano",
+   "html": "The piano of the late eighteenth century: light wooden frame, leather-covered hammers, about five octaves."
+  }
+ ],
+ "sources": [
+  {
+   "id": "brit-bach-facts",
+   "text": "Encyclopaedia Britannica, \"Johann Sebastian Bach Facts\".",
+   "url": "https://www.britannica.com/facts/Johann-Sebastian-Bach"
+  },
+  {
+   "id": "wiki-galant",
+   "text": "\"Galant music\", Wikipedia (the galant style, about 1720s-1770s: simpler, lighter textures, melody with accompaniment).",
+   "url": "https://en.wikipedia.org/wiki/Galant_music"
+  },
+  {
+   "id": "wiki-alberti",
+   "text": "\"Alberti bass\", Wikipedia (broken chord in the order lowest, highest, middle, highest; named after Domenico Alberti).",
+   "url": "https://en.wikipedia.org/wiki/Alberti_bass"
+  },
+  {
+   "id": "wiki-mannheim",
+   "text": "\"Mannheim school\", Wikipedia (Johann Stamitz; the orchestra's discipline; the Mannheim crescendo and rocket).",
+   "url": "https://en.wikipedia.org/wiki/Mannheim_school"
+  },
+  {
+   "id": "dme-letter-508",
+   "text": "Mozart to Leopold Mozart, Mannheim, 3 December 1778 (Bauer/Deutsch no. 508), Digital Mozart Edition transcription (Mozarteum): \"ach, wenn wir nur auch clarinetti hätten!\".",
+   "url": "https://dme.mozarteum.at/DME/objs/raradocs/transcr/pdf/BD_508.pdf"
+  },
+  {
+   "id": "wiki-orfeo",
+   "text": "\"Orfeo ed Euridice\", Wikipedia (Burgtheater, Vienna, 5 October 1762; libretto by Calzabigi; the first \"reform\" opera; the 1774 Paris version and the Dance of the Blessed Spirits with solo flute).",
+   "url": "https://en.wikipedia.org/wiki/Orfeo_ed_Euridice"
+  },
+  {
+   "id": "ualberta-haydn",
+   "text": "Wirth Institute, University of Alberta, \"Franz Joseph Haydn\" (born 31 March 1732, Rohrau; Kapellmeister 1766; London 1791-92 and 1794-95; father of the symphony and the string quartet; died 31 May 1809).",
+   "url": "https://www.ualberta.ca/en/wirth-institute/online-programming/original-series/composers-of-central-europe/franz-joseph-haydn.html"
+  },
+  {
+   "id": "wiki-haydn",
+   "text": "\"Joseph Haydn\", Wikipedia (Vice-Kapellmeister to the Esterházy family from 1761; nearly thirty years in their service; the opera house at Esterháza).",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Haydn"
+  },
+  {
+   "id": "wiki-op33",
+   "text": "\"String Quartets, Op. 33 (Haydn)\", Wikipedia (summer and autumn 1781; the \"Russian\" quartets; No. 2 \"The Joke\").",
+   "url": "https://en.wikipedia.org/wiki/String_Quartets,_Op._33_(Haydn)"
+  },
+  {
+   "id": "clark-op33",
+   "text": "Clark University music research, \"More than a sales pitch? On Haydn's Op. 33 quartets\" (Haydn's letters of December 1781 to prospective patrons: composed in a \"new and special\" manner; Rosen on the pacing of comic opera; Moe on a light, popular touch hiding subtle complexity).",
+   "url": "https://wordpress.clarku.edu/musicresearch/more-than-a-sales-pitch-on-haydns-op-33-quartets/"
+  },
+  {
+   "id": "mozarteum-mozart",
+   "text": "Mozarteum Foundation Salzburg, \"Wolfgang Amadé Mozart\" (born 27 January 1756 in Salzburg; died 5 December 1791, aged 35).",
+   "url": "https://mozarteum.at/en/wolfgang-amade-mozart"
+  },
+  {
+   "id": "eh-mozart-london",
+   "text": "English Heritage, Blue plaques, \"Wolfgang Amadeus Mozart\" (in London from April 1764 for over a year; met Johann Christian Bach).",
+   "url": "https://www.english-heritage.org.uk/visit/blue-plaques/wolfgang-amadeus-mozart/"
+  },
+  {
+   "id": "mediathek-vienna",
+   "text": "Österreichische Mediathek, \"Mozart: the Vienna years 1781-1791\" (settled in Vienna in 1781 as a freelance composer, teacher and performer).",
+   "url": "https://www.mediathek.at/en/mozart/wiener-jahre-1781-1791"
+  },
+  {
+   "id": "wiki-fortepiano",
+   "text": "\"Fortepiano\", Wikipedia (leather-covered hammers; Mozart wrote for instruments of about five octaves).",
+   "url": "https://en.wikipedia.org/wiki/Fortepiano"
+  },
+  {
+   "id": "mozarteum-birthplace",
+   "text": "Mozarteum Foundation Salzburg, \"Mozart's Birthplace\" (Mozart's fortepiano by Anton Walter, about 1782, acquired before 1785 and played at his public concerts in Vienna).",
+   "url": "https://mozarteum.at/en/museums/mozarts-birthplace"
+  },
+  {
+   "id": "wiki-anton-walter",
+   "text": "\"Anton Walter\", Wikipedia (Mozart's Walter piano: hand levers for the sustaining device converted to knee levers, perhaps at Mozart's behest).",
+   "url": "https://en.wikipedia.org/wiki/Anton_Walter"
+  },
+  {
+   "id": "wiki-sonata-form",
+   "text": "\"Sonata form\", Wikipedia (exposition, development, recapitulation; second group in the dominant or, in minor keys, the relative major; both groups in the home key in the recapitulation; optional coda).",
+   "url": "https://en.wikipedia.org/wiki/Sonata_form"
+  },
+  {
+   "id": "kv-525",
+   "text": "Mozarteum, Köchel catalogue online, KV 525, \"Eine kleine Nachtmusik\" (Vienna, 10 August 1787; five movements in Mozart's catalogue; first edition J. André, Offenbach, 1825-1827).",
+   "url": "https://kv.mozarteum.at/de/work/eine-kleine-nachtmusik-6049"
+  },
+  {
+   "id": "wiki-minuet",
+   "text": "\"Minuet\", Wikipedia (usually in 3/4; the trio, once scored for three instruments; minuet-trio-minuet).",
+   "url": "https://en.wikipedia.org/wiki/Minuet"
+  },
+  {
+   "id": "wiki-rondo",
+   "text": "\"Rondo\", Wikipedia (a refrain alternating with contrasting episodes, ABACA and similar).",
+   "url": "https://en.wikipedia.org/wiki/Rondo"
+  },
+  {
+   "id": "wiki-sym94",
+   "text": "\"Symphony No. 94 (Haydn)\", Wikipedia (completed 1791; first performed at the Hanover Square Rooms, London, 23 March 1792; the sudden fortissimo chord in the theme-and-variations Andante; Haydn's reply to Griesinger).",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._94_(Haydn)"
+  },
+  {
+   "id": "kv-492",
+   "text": "Mozarteum, Köchel catalogue online, KV 492, \"Le nozze di Figaro\" (Vienna, Burgtheater, 1 May 1786; after Beaumarchais; libretto by Da Ponte).",
+   "url": "https://kv.mozarteum.at/en/work/le-nozze-di-figaro-5677"
+  },
+  {
+   "id": "kv-527",
+   "text": "Mozarteum, Köchel catalogue online, KV 527, \"Il dissoluto punito o sia il Don Giovanni\" (Prague, Nostitz [Estates] Theatre, 29 October 1787; libretto by Lorenzo Da Ponte).",
+   "url": "https://kv.mozarteum.at/en/work/il-dissoluto-punito-o-sia-il-don-giovanni-6065"
+  },
+  {
+   "id": "wiki-don-giovanni",
+   "text": "\"Don Giovanni\", Wikipedia (Act 1 finale: two onstage ensembles and the pit orchestra each play a dance in its own metre; \"Là ci darem la mano\"; Luigi Bassi created the title role).",
+   "url": "https://en.wikipedia.org/wiki/Don_Giovanni"
+  },
+  {
+   "id": "wiki-ci-darem",
+   "text": "\"Là ci darem la mano\", Wikipedia (duet for Don Giovanni and Zerlina, Act 1; Andante in 2/4, then Allegro in 6/8 where the two sing as a duet; the text).",
+   "url": "https://en.wikipedia.org/wiki/L%C3%A0_ci_darem_la_mano"
+  },
+  {
+   "id": "kv-550",
+   "text": "Mozarteum, Köchel catalogue online, KV 550, Symphony in G minor (Vienna, 25 July 1788; one of three symphonies of summer 1788; a second version with clarinets).",
+   "url": "https://kv.mozarteum.at/en/work/symphony-in-g-minor-11586"
+  },
+  {
+   "id": "wiki-sym40",
+   "text": "\"Symphony No. 40 (Mozart)\", Wikipedia (the minuet's cross-accented hemiola and three-bar phrases; the G major trio alternating strings and winds).",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._40_(Mozart)"
+  },
+  {
+   "id": "wiki-k581",
+   "text": "\"Clarinet Quintet (Mozart)\", Wikipedia (finished 29 September 1789, for Anton Stadler).",
+   "url": "https://en.wikipedia.org/wiki/Clarinet_Quintet_(Mozart)"
+  },
+  {
+   "id": "kv-622",
+   "text": "Mozarteum, Köchel catalogue online, KV 622, Clarinet Concerto in A (7 October 1791; for Anton Stadler).",
+   "url": "https://kv.mozarteum.at/en/work/concerto-in-a-for-clarinet-and-orchestra-7312"
+  },
+  {
+   "id": "wiki-creation",
+   "text": "\"The Creation (Haydn)\", Wikipedia (first performed privately at the Schwarzenberg Palace, Vienna, 30 April 1798; first public performance 19 March 1799).",
+   "url": "https://en.wikipedia.org/wiki/The_Creation_(Haydn)"
+  },
+  {
+   "id": "beethoven-haus-1792",
+   "text": "Beethoven-Haus Bonn, timeline \"Beethoven in Bonn\" (November 1792: Beethoven goes to Vienna to study with Haydn).",
+   "url": "https://www.beethoven.de/en/g/zeittafel-beethoven-in-bonn"
+  },
+  {
+   "id": "wiki-cadence",
+   "text": "\"Cadence\", Wikipedia (half cadence; authentic cadence; the deceptive cadence, usually V to vi).",
+   "url": "https://en.wikipedia.org/wiki/Cadence"
+  },
+  {
+   "id": "wiki-natural-horn",
+   "text": "\"Natural horn\", Wikipedia (crooks change the key; hand-stopping alters pitch and timbre).",
+   "url": "https://en.wikipedia.org/wiki/Natural_horn"
+  },
+  {
+   "id": "wiki-orchestra",
+   "text": "\"Orchestra\", Wikipedia (the Classical orchestra: strings and pairs of oboes, flutes, bassoons and horns, sometimes with percussion and pairs of clarinets and trumpets).",
+   "url": "https://en.wikipedia.org/wiki/Orchestra"
+  },
+  {
+   "id": "wiki-sym45",
+   "text": "\"Symphony No. 45 (Haydn)\", Wikipedia (\"Farewell\"; dated 1772 on the autograph).",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)"
+  },
+  {
+   "id": "wiki-mozart-haydn-quartets",
+   "text": "\"Haydn and Mozart\", Wikipedia (Mozart's six quartets dedicated to Haydn, published 1785; Haydn's words to Leopold Mozart, February 1785).",
+   "url": "https://en.wikipedia.org/wiki/Haydn_and_Mozart"
+  },
+  {
+   "id": "kv-620",
+   "text": "Mozarteum, Köchel catalogue online, KV 620, \"Die Zauberflöte\" (Vienna, Freihaustheater auf der Wieden, 30 September 1791).",
+   "url": "https://kv.mozarteum.at/en/work/die-zauberflote-the-magic-flute-7137"
+  },
+  {
+   "id": "rmg-uranus",
+   "text": "Royal Museums Greenwich, \"How William Herschel discovered Uranus\" (13 March 1781, in his garden in Bath).",
+   "url": "https://www.rmg.co.uk/stories/blog/astronomy/discovery-uranus"
+  },
+  {
+   "id": "wiki-lyrical-ballads",
+   "text": "\"Lyrical Ballads\", Wikipedia (Wordsworth and Coleridge, first published 1798; poems in the language of ordinary people).",
+   "url": "https://en.wikipedia.org/wiki/Lyrical_Ballads"
+  },
+  {
+   "id": "wiki-encyclopedie",
+   "text": "\"Encyclopédie\", Wikipedia (edited by Diderot and d'Alembert; first volume 1751).",
+   "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A9die"
+  },
+  {
+   "id": "wiki-candide",
+   "text": "\"Candide\", Wikipedia (Voltaire, published 1759).",
+   "url": "https://en.wikipedia.org/wiki/Candide"
+  },
+  {
+   "id": "wiki-werther",
+   "text": "\"The Sorrows of Young Werther\", Wikipedia (Goethe, 1774).",
+   "url": "https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther"
+  },
+  {
+   "id": "wiki-figaro-play",
+   "text": "\"The Marriage of Figaro (play)\", Wikipedia (Beaumarchais; first performed in Paris in 1784).",
+   "url": "https://en.wikipedia.org/wiki/The_Marriage_of_Figaro_(play)"
+  },
+  {
+   "id": "wiki-blue-boy",
+   "text": "\"The Blue Boy\", Wikipedia (Thomas Gainsborough, about 1770; Huntington Library).",
+   "url": "https://en.wikipedia.org/wiki/The_Blue_Boy"
+  },
+  {
+   "id": "wiki-horatii",
+   "text": "\"Oath of the Horatii\", Wikipedia (Jacques-Louis David, 1784-85; Louvre).",
+   "url": "https://en.wikipedia.org/wiki/Oath_of_the_Horatii"
+  },
+  {
+   "id": "wiki-caprichos",
+   "text": "\"Los Caprichos\", Wikipedia (Goya's 80 prints, published 1799; plate 43, The sleep of reason produces monsters).",
+   "url": "https://en.wikipedia.org/wiki/Los_Caprichos"
+  },
+  {
+   "id": "wiki-watt",
+   "text": "\"Watt steam engine\", Wikipedia (James Watt's separate condenser, patented 1769).",
+   "url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+  },
+  {
+   "id": "wiki-declaration",
+   "text": "\"United States Declaration of Independence\", Wikipedia (adopted 4 July 1776).",
+   "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+   "id": "wiki-montgolfier",
+   "text": "\"Montgolfier brothers\", Wikipedia (hot-air balloon at Versailles, 19 September 1783; first crewed free flight, Paris, 21 November 1783).",
+   "url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+  },
+  {
+   "id": "wiki-constitution",
+   "text": "\"Constitution of the United States\", Wikipedia (signed in Philadelphia on 17 September 1787).",
+   "url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+  },
+  {
+   "id": "wiki-bastille",
+   "text": "\"Storming of the Bastille\", Wikipedia (Paris, 14 July 1789).",
+   "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille"
+  },
+  {
+   "id": "wiki-jenner",
+   "text": "\"Edward Jenner\", Wikipedia (vaccination of James Phipps with cowpox, 14 May 1796).",
+   "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+   "id": "wiki-voltaic-pile",
+   "text": "\"Voltaic pile\", Wikipedia (Alessandro Volta's first electric battery, announced 1800).",
+   "url": "https://en.wikipedia.org/wiki/Voltaic_pile"
+  },
+  {
+   "id": "archive-wood-1925",
+   "text": "Internet Archive, \"Haydn Surprise Symphony (Sir Henry Wood, 1925)\": Columbia L 1668-1670 (UK, October 1925; US Masterworks Set 28, September 1925), recorded 5 February and 25 March 1925; second movement without repeats.",
+   "url": "https://archive.org/details/l-1668-70-haydn-surprise-symphony"
+  },
+  {
+   "id": "marston-battistini",
+   "text": "MusicWeb International, review of Mattia Battistini: The Complete Recordings (Marston 560022), August 2015, with the track list (Milan, mid-November 1906, recorded by Frederick W. Gaisberg: \"Alfin siam liberati, Zerlinetta gentil ... Là ci darem la mano\", with Emilia Corsi, 882c, 054104).",
+   "url": "https://www.musicweb-international.com/classrev/2015/Aug/Battistini_560022.htm"
+  },
+  {
+   "id": "archive-ci-darem-1906",
+   "text": "Internet Archive: Mattia Battistini and Emilia Corsi, \"Là ci darem la mano\" (Mozart, Don Giovanni), Gramophone 054104, November 1906; user upload, Public Domain Mark 1.0.",
+   "url": "https://archive.org/details/mattia-battistini-et-emilia-corsi-wolfgang-amadeus-mozart-don-giovanni-la-ci-dar_202012"
+  },
+  {
+   "id": "loc-blessed-1913",
+   "text": "Library of Congress, National Jukebox: Georges Barrère, \"Dance of the blessed spirits\" (Gluck, Orfeo), Columbia A1449, 13 November 1913.",
+   "url": "https://www.loc.gov/item/jukebox-649401/"
+  },
+  {
+   "id": "commons-m40-musopen",
+   "text": "Wikimedia Commons, \"Mozart - Symphony No. 40 in G minor, K550 - III. Menuetto. Allegretto (Musopen Symphony).flac\" (2012; Public Domain Mark).",
+   "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_III._Menuetto._Allegretto_(Musopen_Symphony).flac"
+  },
+  {
+   "id": "commons-lark-musopen",
+   "text": "Wikimedia Commons, \"Haydn - String Quartet, Op. 64 No. 5 in D major 'The Lark' - I. Allegro moderato (Musopen String Quartet).flac\" (2012; released into the public domain by Musopen).",
+   "url": "https://commons.wikimedia.org/wiki/File:Haydn_-_String_Quartet,_Op._64_No._5_in_D_major_%27The_Lark%27_-_I._Allegro_moderato_(Musopen_String_Quartet).flac"
+  },
+  {
+   "id": "mutopia-900",
+   "text": "Mutopia Project no. 900, \"Eine kleine Nachtmusik (1st movement)\", KV 525, from the score on IMSLP; public domain.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=900"
+  },
+  {
+   "id": "loc-strings-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Instruments of the Orchestra\", Part I, Strings, Victor 35236, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131973/"
+  },
+  {
+   "id": "loc-woodwinds-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Instruments of the Orchestra\", Part II, Woodwinds, Victor 35236, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131974/"
+  },
+  {
+   "id": "loc-percussion-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Percussion instruments and entire orchestra\" (Instruments of the Orchestra, Part 4), Victor 35237, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131976/"
+  },
+  {
+   "id": "loc-brass-1917",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Brass\" (Instruments of the Orchestra, Part 3), Victor 35671, 5 December 1917.",
+   "url": "https://www.loc.gov/item/jukebox-27084/"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-viola",
+   "text": "Vienna Symphonic Library Academy, \"Viola\" (range C3 to A6).",
+   "url": "https://www.vsl.co.at/academy/strings/viola"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-horn",
+   "text": "Vienna Symphonic Library Academy, \"Horn in F\" (range and transposition).",
+   "url": "https://www.vsl.co.at/academy/brass/horn-f"
+  },
+  {
+   "id": "vsl-trumpet",
+   "text": "Vienna Symphonic Library Academy, \"Trumpet in C\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/trumpet-c"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "puget-alberti",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom, section 14.3.2, \"Alberti Bass\" (the low-high-middle-high pattern).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/ArpeggiatedAccompaniments.html"
+  },
+  {
+   "id": "eastman-orchestra",
+   "text": "Eastman School of Music, \"Beethoven's Classical Inheritance: the Symphony and the Orchestra\" (the late-eighteenth-century orchestra: two each of flute, oboe, clarinet, bassoon, horn and trumpet, along with timpani).",
+   "url": "https://www.esm.rochester.edu/beethoven/?p=13"
+  },
+  {
+   "id": "niu-clarinet",
+   "text": "Gregory Barrett, Northern Illinois University, \"The Clarinet in Music History\" (about 1758: the Mannheim court orchestra the first to have separate clarinet players).",
+   "url": "https://www.niu.edu/gbarrett/resources/history.shtml"
+  },
+  {
+   "id": "palni-horn",
+   "text": "Brian N. Weidner, Brass Techniques and Pedagogy (PALNI Open Press), chapter 12, \"The Horn\" (crooks change the key; the hand in the bell changes pitch and tone).",
+   "url": "https://pressbooks.palni.org/brasstechniquesandpedagogy/chapter/the-horn/"
+  },
+  {
+   "id": "mactutor-herschel",
+   "text": "MacTutor History of Mathematics, \"William Herschel\" (musician in the Hanoverian army; symphonies from 1760; organist of the Octagon Chapel, Bath, 1766; director of the Bath orchestra, 1780).",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_William/"
+  },
+  {
+   "id": "anu-walter",
+   "text": "ANU School of Music, \"McNulty (Walter)\": a copy of a Walter fortepiano of about 1796, compass FF to g''' (F1 to G6).",
+   "url": "https://music.cass.anu.edu.au/instruments/fortepiano/mcnulty-walter"
+  },
+  {
+   "id": "wiki-period",
+   "text": "\"Period (music)\", Wikipedia (two phrases, antecedent and consequent, beginning alike; the first usually ends with a weaker cadence, often a half cadence, the second with a stronger one, often authentic).",
+   "url": "https://en.wikipedia.org/wiki/Period_(music)"
+  },
+  {
+   "id": "wiki-dynamics",
+   "text": "\"Dynamics (music)\", Wikipedia (crescendo: \"increasing\", literally \"growing\").",
+   "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+   "id": "wiki-duet",
+   "text": "\"Duet\", Wikipedia (a composition for two performers; duets in opera).",
+   "url": "https://en.wikipedia.org/wiki/Duet"
+  },
+  {
+   "id": "wiki-mozart-catalog",
+   "text": "\"Mozart's personal catalog of works\", Wikipedia (begun February 1784, last entry 15 November 1791; date, title and opening bars for each work; British Library).",
+   "url": "https://en.wikipedia.org/wiki/Mozart%27s_personal_catalog_of_works"
+  },
+  {
+   "id": "wiki-mozart-family",
+   "text": "\"Portrait of the Mozart Family\", Wikipedia (attributed to Johann Nepomuk della Croce, 1780-81; Nannerl and Wolfgang at the keyboard, Leopold with a violin, the portrait of their mother, who died in 1778; Salzburg).",
+   "url": "https://en.wikipedia.org/wiki/Portrait_of_the_Mozart_Family"
+  },
+  {
+   "id": "christies-eszterhaza",
+   "text": "Christie's, lot 5032119: an opera performance at Eszterháza (gouache), with its identifications (Lo speziale or L'incontro improvviso) and Robbins Landon's objection (the musicians wore red livery only from 1776).",
+   "url": "https://www.christies.com.cn/lot/lot-5032119"
+  }
+ ]
+}

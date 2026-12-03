@@ -1,0 +1,64 @@
+{
+  "tokenizer": "runs/data/v2-calib1890/tok/tokenizer.json",
+  "sha256": "d1c0d8bf085bf5ec7ac822d7737c9c91a3b6354f7dfe442bf5343c432533482f",
+  "vocab_size": 16384,
+  "special_tokens": [
+    "<pad>",
+    "<eos>",
+    "<text>",
+    "<abc>"
+  ],
+  "pretokenize_pattern": " ?\\S+|\\s+?(?= \\S)|\\s+",
+  "experiment": "calib1890",
+  "requested_vocab_size": 16384,
+  "inputs": [
+    {
+      "path": "data/build/v2/calib1890/train.jsonl",
+      "sha256": "7995031fa256596e63d4f109b53dc3194bae7b7eca07a9e77c1710d28e524ebd",
+      "bytes": 96700138,
+      "manifest": "data/build/v2/manifest.json",
+      "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b",
+      "manifest_version": "v2",
+      "manifest_git_head": "a3fff010cb3b377195d66835a43366b1638ff610",
+      "manifest_key": "calib1890/train.jsonl"
+    },
+    {
+      "path": "data/build/v2/calib1890/text_train.jsonl",
+      "sha256": "f8a9ae0059c5539014d59aebd835b4d1f5985c161d0b6466d3443a135ff5defe",
+      "bytes": 16233679451,
+      "manifest": "data/build/v2/manifest.json",
+      "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b",
+      "manifest_version": "v2",
+      "manifest_git_head": "a3fff010cb3b377195d66835a43366b1638ff610",
+      "manifest_key": "calib1890/text_train.jsonl"
+    }
+  ],
+  "mix": {
+    "abc": 0.5,
+    "text": 0.5
+  },
+  "exclude_val_frac": 0.0,
+  "max_record_chars": 200000,
+  "sample": {
+    "records": {
+      "abc": 15778,
+      "text": 4161
+    },
+    "chars_used": {
+      "abc": 85436071,
+      "text": 91673758
+    },
+    "empty_records": {
+      "data/build/v2/calib1890/train.jsonl": 0,
+      "data/build/v2/calib1890/text_train.jsonl": 0
+    },
+    "chars_available": {
+      "abc": 85436071,
+      "text": 15749677524
+    },
+    "keep_prob": {
+      "abc": 1.0,
+      "text": 0.005424623511802641
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+ "cells": [
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    841,
+    19852
+   ]
+  },
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    1120,
+    12242
+   ]
+  },
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    380,
+    16113
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    994,
+    8024
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    1119,
+    19854
+   ]
+  },
+  {
+   "diameter_px": 10.5,
+   "scan_xy": [
+    954,
+    12241
+   ]
+  },
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    883,
+    6373
+   ]
+  },
+  {
+   "diameter_px": 10.5,
+   "scan_xy": [
+    1022,
+    3391
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    883,
+    4104
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    617,
+    14695
+   ]
+  },
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    1022,
+    3346
+   ]
+  },
+  {
+   "diameter_px": 10.5,
+   "scan_xy": [
+    1022,
+    8757
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    618,
+    15243
+   ]
+  },
+  {
+   "diameter_px": 10.5,
+   "scan_xy": [
+    827,
+    8046
+   ]
+  },
+  {
+   "diameter_px": 9.5,
+   "scan_xy": [
+    883,
+    21594
+   ]
+  },
+  {
+   "diameter_px": 10.0,
+   "scan_xy": [
+    1050,
+    3761
+   ]
+  }
+ ],
+ "cell_px": 64,
+ "native_cell_px": 32,
+ "scan_px_per_mm": 5.281,
+ "radial_profile_step_radii": 0.1,
+ "radial_profile": [
+  0.974,
+  0.974,
+  0.953,
+  0.933,
+  0.868,
+  0.781,
+  0.688,
+  0.575,
+  0.453,
+  0.319,
+  0.206,
+  0.129,
+  0.084,
+  0.039,
+  0.023,
+  0.015,
+  0.013,
+  0.012,
+  0.012,
+  0.012,
+  0.011,
+  0.011,
+  0.011,
+  0.012
+ ],
+ "note": "scan width taken as the 11 1/4 in roll width; holes are from RP5194 (archive.org, Public Domain Mark), single isolated punches only"
+}

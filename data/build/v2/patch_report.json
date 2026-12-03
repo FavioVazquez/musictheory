@@ -1,0 +1,431 @@
+{
+ "base": "v1.4.2",
+ "new": "v2",
+ "cap": 0.05,
+ "cap_unit": "characters of kind=general text per experiment",
+ "doc_drops": {
+  "in-text year after 1909 (loc_tail_mark)": 4,
+  "in-text year after 1909 (month_ocr_day)": 7,
+  "empty after cleaning (every line removed)": 19,
+  "in-text year after 1909 (masthead)": 5
+ },
+ "flags": {
+  "ia_music:calib1890_removed": 2,
+  "loc:calib1890_removed": 117,
+  "loc:year_after_cutoff": 5,
+  "blbooks:calib1890_removed": 7,
+  "hmd:empty_after_cleaning": 19,
+  "hmd:year_after_cutoff": 11,
+  "hmd:calib1890_removed": 51
+ },
+ "scrub": {
+  "docs_scrubbed": 0,
+  "by_source": {}
+ },
+ "titles": {
+  "main1909": {
+   "general_chars_before": 22885129563,
+   "general_docs_before": 860797,
+   "general_chars_after_est": 22877992292,
+   "capped": {
+    "the sun": 0.9937
+   },
+   "top_titles": [
+    {
+     "title": "the sun",
+     "chars_share_before": 0.0493,
+     "docs_share_before": 0.1677,
+     "chars_share_after_est": 0.049,
+     "keep_fraction": 0.9937
+    },
+    {
+     "title": "the express",
+     "chars_share_before": 0.0444,
+     "docs_share_before": 0.1568,
+     "chars_share_after_est": 0.0444,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "star",
+     "chars_share_before": 0.0406,
+     "docs_share_before": 0.1496,
+     "chars_share_after_est": 0.0406,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the liverpool standard and general commercial advertiser",
+     "chars_share_before": 0.0361,
+     "docs_share_before": 0.1393,
+     "chars_share_after_est": 0.0361,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the british press or morning literary advertiser",
+     "chars_share_before": 0.0205,
+     "docs_share_before": 0.0671,
+     "chars_share_after_est": 0.0205,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the dorset county express and agricultural gazette",
+     "chars_share_before": 0.0143,
+     "docs_share_before": 0.0654,
+     "chars_share_after_est": 0.0143,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the statesman",
+     "chars_share_before": 0.0112,
+     "docs_share_before": 0.0317,
+     "chars_share_after_est": 0.0112,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the stourbridge observer cradley heath halesowen district chronicle",
+     "chars_share_before": 0.0099,
+     "docs_share_before": 0.0499,
+     "chars_share_after_est": 0.0099,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the national register",
+     "chars_share_before": 0.0059,
+     "docs_share_before": 0.0243,
+     "chars_share_after_est": 0.0059,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "northern times",
+     "chars_share_before": 0.0054,
+     "docs_share_before": 0.0325,
+     "chars_share_after_est": 0.0054,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the northern daily times",
+     "chars_share_before": 0.0042,
+     "docs_share_before": 0.0206,
+     "chars_share_after_est": 0.0042,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the press",
+     "chars_share_before": 0.0041,
+     "docs_share_before": 0.0173,
+     "chars_share_after_est": 0.0041,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the daily times",
+     "chars_share_before": 0.0025,
+     "docs_share_before": 0.0126,
+     "chars_share_after_est": 0.0025,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the poetical works of robert burns",
+     "chars_share_before": 0.0011,
+     "docs_share_before": 0.0,
+     "chars_share_after_est": 0.0011,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "poems",
+     "chars_share_before": 0.0011,
+     "docs_share_before": 0.0002,
+     "chars_share_after_est": 0.0011,
+     "keep_fraction": 1.0
+    }
+   ]
+  },
+  "calib1890": {
+   "general_chars_before": 15604314953,
+   "general_docs_before": 729667,
+   "general_chars_after_est": 15589432915,
+   "capped": {
+    "the sun": 0.9923,
+    "the liverpool standard and general commercial advertiser": 0.9959,
+    "the express": 0.9945,
+    "star": 0.998
+   },
+   "top_titles": [
+    {
+     "title": "the sun",
+     "chars_share_before": 0.0493,
+     "docs_share_before": 0.1351,
+     "chars_share_after_est": 0.049,
+     "keep_fraction": 0.9923
+    },
+    {
+     "title": "the express",
+     "chars_share_before": 0.0492,
+     "docs_share_before": 0.1401,
+     "chars_share_after_est": 0.049,
+     "keep_fraction": 0.9945
+    },
+    {
+     "title": "the liverpool standard and general commercial advertiser",
+     "chars_share_before": 0.0492,
+     "docs_share_before": 0.1526,
+     "chars_share_after_est": 0.049,
+     "keep_fraction": 0.9959
+    },
+    {
+     "title": "star",
+     "chars_share_before": 0.0491,
+     "docs_share_before": 0.1463,
+     "chars_share_after_est": 0.049,
+     "keep_fraction": 0.998
+    },
+    {
+     "title": "the british press or morning literary advertiser",
+     "chars_share_before": 0.0296,
+     "docs_share_before": 0.0786,
+     "chars_share_after_est": 0.0296,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the dorset county express and agricultural gazette",
+     "chars_share_before": 0.0209,
+     "docs_share_before": 0.077,
+     "chars_share_after_est": 0.0209,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the statesman",
+     "chars_share_before": 0.0162,
+     "docs_share_before": 0.0372,
+     "chars_share_after_est": 0.0162,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the stourbridge observer cradley heath halesowen district chronicle",
+     "chars_share_before": 0.0145,
+     "docs_share_before": 0.0588,
+     "chars_share_after_est": 0.0145,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the national register",
+     "chars_share_before": 0.0086,
+     "docs_share_before": 0.0286,
+     "chars_share_after_est": 0.0086,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "northern times",
+     "chars_share_before": 0.0079,
+     "docs_share_before": 0.0383,
+     "chars_share_after_est": 0.008,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the northern daily times",
+     "chars_share_before": 0.0062,
+     "docs_share_before": 0.0243,
+     "chars_share_after_est": 0.0062,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the press",
+     "chars_share_before": 0.0059,
+     "docs_share_before": 0.0204,
+     "chars_share_after_est": 0.0059,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the daily times",
+     "chars_share_before": 0.0037,
+     "docs_share_before": 0.0148,
+     "chars_share_after_est": 0.0037,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the liverpool standard and general advertiser",
+     "chars_share_before": 0.0015,
+     "docs_share_before": 0.0055,
+     "chars_share_after_est": 0.0015,
+     "keep_fraction": 1.0
+    },
+    {
+     "title": "the works of robert burns",
+     "chars_share_before": 0.0013,
+     "docs_share_before": 0.0,
+     "chars_share_after_est": 0.0013,
+     "keep_fraction": 1.0
+    }
+   ]
+  }
+ },
+ "rules": "v2",
+ "date_checks": {
+  "calib1890|year_after_cutoff|ia_music": 2,
+  "calib1890|year_after_cutoff|loc": 117,
+  "main1909|year_after_cutoff|loc": 5,
+  "calib1890|year_after_cutoff|blbooks": 7,
+  "main1909|edition_marker_without_date|hmd|counted_only": 3948,
+  "calib1890|edition_marker_without_date|hmd|counted_only": 3315,
+  "main1909|year_after_cutoff|hmd": 11,
+  "calib1890|year_after_cutoff|hmd": 51
+ },
+ "calib1890_removed": {
+  "ia_music|year_after_cutoff": 2,
+  "loc|year_after_cutoff": 112,
+  "blbooks|year_after_cutoff": 7,
+  "hmd|year_after_cutoff": 41
+ },
+ "remaining_tokens_chars_div_4": {
+  "music_prose:main1909": 83455496,
+  "music_prose:calib1890": 36622045,
+  "general:main1909": 5721282390,
+  "general:calib1890": 3901078738
+ },
+ "music_prose_flag": {
+  "main1909": false,
+  "calib1890": false
+ },
+ "final_shares": {
+  "main1909": {
+   "general_chars": 22885129563,
+   "max_share": 0.0493,
+   "top": [
+    {
+     "title": "the sun",
+     "share": 0.0493
+    },
+    {
+     "title": "the express",
+     "share": 0.0444
+    },
+    {
+     "title": "star",
+     "share": 0.0406
+    },
+    {
+     "title": "the liverpool standard and general commercial advertiser",
+     "share": 0.0361
+    },
+    {
+     "title": "the british press or morning literary advertiser",
+     "share": 0.0205
+    },
+    {
+     "title": "the dorset county express and agricultural gazette",
+     "share": 0.0143
+    },
+    {
+     "title": "the statesman",
+     "share": 0.0112
+    },
+    {
+     "title": "the stourbridge observer cradley heath halesowen district chronicle",
+     "share": 0.0099
+    },
+    {
+     "title": "the national register",
+     "share": 0.0059
+    },
+    {
+     "title": "northern times",
+     "share": 0.0054
+    }
+   ]
+  },
+  "calib1890": {
+   "general_chars": 15604314953,
+   "max_share": 0.0493,
+   "top": [
+    {
+     "title": "the sun",
+     "share": 0.0493
+    },
+    {
+     "title": "the express",
+     "share": 0.0492
+    },
+    {
+     "title": "the liverpool standard and general commercial advertiser",
+     "share": 0.0492
+    },
+    {
+     "title": "star",
+     "share": 0.0491
+    },
+    {
+     "title": "the british press or morning literary advertiser",
+     "share": 0.0296
+    },
+    {
+     "title": "the dorset county express and agricultural gazette",
+     "share": 0.0209
+    },
+    {
+     "title": "the statesman",
+     "share": 0.0162
+    },
+    {
+     "title": "the stourbridge observer cradley heath halesowen district chronicle",
+     "share": 0.0145
+    },
+    {
+     "title": "the national register",
+     "share": 0.0086
+    },
+    {
+     "title": "northern times",
+     "share": 0.0079
+    }
+   ]
+  }
+ },
+ "dw_placeholders": {
+  "records_with_codes": 0,
+  "sentences_removed": 0,
+  "records_dropped_over_20pct": 0
+ },
+ "modern_gate": {
+  "max_lines": 3,
+  "edge_chars": 2000,
+  "counts": {
+   "kept_whitelist|loc|scanned_period_sense": 6246,
+   "kept_whitelist|blbooks|scanned_period_sense": 5210,
+   "kept_whitelist|hmd|scanned_period_sense": 638,
+   "kept_whitelist|loc|gutenberg_the_printer": 475,
+   "kept_whitelist|blbooks|transcriber_period_sense": 423,
+   "kept_whitelist|loc|transcriber_period_sense": 320,
+   "kept_whitelist|blbooks|gutenberg_the_printer": 161,
+   "kept_whitelist|loc|computer_as_person": 123,
+   "kept_whitelist|ia_music|scanned_period_sense": 88,
+   "kept_whitelist|hmd|computer_as_person": 78,
+   "kept_whitelist|ia_music|transcriber_period_sense": 69,
+   "kept_whitelist|hmd|transcriber_period_sense": 45,
+   "kept_whitelist|hmd|gutenberg_the_printer": 37,
+   "kept_whitelist|ia_music|gutenberg_the_printer": 32,
+   "kept_whitelist|blbooks|computer_as_person": 17,
+   "kept_whitelist|ia_music|computer_as_person": 2
+  }
+ },
+ "text_records": {
+  "train:music_prose": 1680,
+  "train:general": 860797,
+  "train:dropped_docs": 35,
+  "val:music_prose": 8,
+  "val:general": 4209
+ },
+ "text_chars": {
+  "train:music_prose:main1909": 333821986,
+  "train:music_prose:calib1890": 146488182,
+  "train:general:main1909": 22885129563,
+  "train:general:calib1890": 15604314953,
+  "val:music_prose:main1909": 2198458,
+  "val:general:main1909": 125670377,
+  "val:general:calib1890": 79163404,
+  "val:music_prose:calib1890": 13189
+ },
+ "score_drops": {
+  "humdrum-tools__foster-songs:kern/fostr17": "Nelly Bly: same work as pdmx:QmWLHK8r2ELKgatkv7Ugwtx8BBT5PwDdVUJbPfCSQQT7ev in train (val/train straddle); the kern copy is dated only by the composer's death",
+  "music21-corpus:oneills1850/1276-1375#71": "Jenny Picking Cockles: same tune as Ryan's 'Maggie Picking Cockles' in train (test/train straddle)",
+  "pl-wnifc__humdrum-polish-scores:pl-gd/kern/pl-gd--ee-1638--006-029_marenzio-luca--il-quinto-libro-de-madrigalia-a-cinque-voci-o-fera-voglia": "Marenzio 'O fera voglia' shares 98% of its 24-note windows with 006-028 'S' io visci cieco' in train"
+ },
+ "score_drop_counts": {}
+}

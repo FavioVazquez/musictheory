@@ -1,0 +1,24 @@
+{
+ "source": "Rijksmuseum RP-P-1938-1383 (Zumbach, Institutiones musicae, Tab. I, Leiden 1743), CC0",
+ "sheet_px": [
+  4414,
+  6426
+ ],
+ "plate_px": [
+  606,
+  605,
+  4046,
+  5581
+ ],
+ "plate_frac": [
+  0.1373,
+  0.0941,
+  0.9166,
+  0.8685
+ ],
+ "margin_luma": 216.9,
+ "plate_tone_luma": 206.0,
+ "tone_ratio": 0.9497,
+ "method": "median luminance profiles across the middle third, first 40 px run 2.5 levels under the margin",
+ "not_measured": "emboss depth and bevel width (a flat scan cannot show them); mask ramp is 2.5 px at 1024 wide"
+}

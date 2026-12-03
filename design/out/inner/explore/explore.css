@@ -1,0 +1,252 @@
+/* Explore, the sky (design lane mock, INNER-SECTIONS.md section 5). Tokens: ../../../tokens.css.
+   Vermilion is the model's ink and does not appear on this page: the corpus is all before the bar. */
+@font-face { font-family: "Newsreader"; font-style: italic; src: url("fonts/newsreader-latin-opsz-italic.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --pad: clamp(18px, 3.2vw, 48px);
+  --ink-1: var(--sky-star);
+  --ink-2: color-mix(in oklab, var(--sky-star) 84%, var(--sky-ground));
+  --ink-3: color-mix(in oklab, var(--sky-star) 76%, var(--sky-ground));   /* no sky text below 0.75 of the star ink */
+  --hair: color-mix(in oklab, var(--sky-star) 30%, transparent);
+  --hair-2: color-mix(in oklab, var(--sky-star) 16%, transparent);
+  --night-deep: oklch(12.5% 0.022 258);
+  --land: oklch(13% 0.018 255);
+  --brass: oklch(76% 0.105 84); --brass-2: oklch(60% 0.09 78); --brass-hi: oklch(90% 0.07 90);
+  --horizon: 800px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--sky-ground); }
+body { margin: 0; color: var(--ink-1); background: var(--sky-ground); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; font-optical-sizing: auto; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: var(--hair); }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 2px; }
+p, h1, h2 { margin: 0; text-wrap: pretty; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: var(--pad); top: -60px; z-index: 50; background: var(--ink-1); color: var(--sky-ground); padding: 8px 14px; }
+.skip:focus { top: 12px; }
+.mono { font-family: var(--font-figure); font-size: var(--text-xs); letter-spacing: 0.04em; line-height: 1.45; }
+
+/* ---- the shared header: the hero's .bar, on the sky ---- */
+.bar { position: absolute; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: clamp(14px, 2vw, 26px) var(--pad); color: var(--ink-1); }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-size: 1.15rem; font-weight: 560; letter-spacing: -0.01em; }
+.mark { width: 28px; height: 20px; }
+.mark-staff { stroke: currentColor; stroke-width: 1; fill: none; opacity: 0.55; }
+.mark-bar { stroke: var(--color-after-on-dark); stroke-width: 1.6; }   /* the site's mark: the one vermilion on Explore (director, round 2) */
+.doors-nav { display: flex; gap: clamp(14px, 2.4vw, 34px); font-size: 1.05rem; }
+.doors-nav a { text-decoration: none; position: relative; padding: 6px 0; }
+.doors-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 380ms var(--ease-out); }
+.doors-nav a:hover::after, .doors-nav a:focus-visible::after, .doors-nav a[aria-current="page"]::after { transform: scaleX(1); }
+.question { position: absolute; left: 50%; top: 50%; translate: -50% -50%; font-size: 1.02rem; font-style: italic; color: var(--ink-2); white-space: nowrap; }
+
+/* ---- the sky ---- */
+.sky { position: relative; height: 900px; overflow: hidden;
+  background:
+    linear-gradient(to bottom, transparent calc(var(--horizon) - 1px), var(--land) var(--horizon)),
+    linear-gradient(to bottom, var(--night-deep) 0, var(--sky-ground) 62%, oklch(18.5% 0.026 252) calc(var(--horizon) - 2px)); }
+.field { position: absolute; inset: 0; pointer-events: none; }
+.field img, .field svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.stars { opacity: 0.58; }                                            /* a filter is on: what it leaves out stays, dimmed */
+.overlay .neb path { fill: none; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.overlay .neb .outer { stroke-width: 0.7; stroke-opacity: 0.42; stroke-dasharray: none; }
+.overlay .neb .inner { stroke-width: 1; stroke-opacity: 0.78; }
+.overlay .n1 { stroke: var(--sky-n1); } .overlay .n2 { stroke: var(--sky-n2); } .overlay .n3 { stroke: var(--sky-n3); } .overlay .n4 { stroke: var(--sky-n4); }
+.overlay .vline path { fill: none; stroke: var(--ink-1); stroke-linecap: round; }
+.overlay .vline-nodes circle { fill: var(--sky-ground); stroke: var(--ink-1); stroke-opacity: 0.55; stroke-width: 0.8; }
+.overlay .lit circle { fill: var(--ink-1); }
+.overlay .mark-ring { fill: none; stroke: var(--ink-1); stroke-width: 1; }
+.overlay .mark-tick { stroke: var(--ink-1); stroke-width: 1; }
+.overlay .leader { stroke: var(--ink-1); stroke-width: 1; stroke-opacity: 0.5; }
+.phone-only, .field .phone-only { display: none; }
+
+.neb-label { position: absolute; z-index: 2; transform: translate(-50%, -100%); margin-top: -6px; white-space: nowrap; font-family: var(--font-figure); font-size: 0.8125rem; letter-spacing: 0.04em; }
+.neb-label.n1 { color: var(--sky-n1); } .neb-label.n2 { color: var(--sky-n2); } .neb-label.n3 { color: var(--sky-n3); } .neb-label.n4 { color: var(--sky-n4); }
+.star-label { position: absolute; z-index: 3; white-space: nowrap; color: var(--ink-1); }
+.star-label b { font-weight: 400; display: block; font-family: var(--font-body); font-style: italic; font-size: 0.95rem; letter-spacing: 0; }
+.line-label { position: absolute; z-index: 2; color: var(--ink-3); white-space: nowrap; font-size: 0.8125rem; }
+.line-label.outlier { color: var(--ink-2); }
+
+/* ---- the atlas header, top left (columns 1 to 6) ---- */
+.atlas-head { position: absolute; z-index: 5; left: var(--pad); top: 104px; width: max-content; max-width: min(560px, 44vw); }
+.atlas-head h1 { font-family: var(--font-display); font-size: var(--text-display); font-variation-settings: "opsz" 72; font-weight: 380; line-height: 1; letter-spacing: -0.02em; color: var(--ink-1); }
+.atlas-head .lede { margin-top: 18px; font-size: var(--text-md); line-height: 1.5; color: var(--ink-2); max-width: 23.5em; }
+.atlas-head .count { margin-top: 16px; color: var(--ink-1); }
+.atlas-head .count span { color: var(--ink-3); }
+.atlas-head .count a { color: var(--ink-1); }
+.subnav { margin-bottom: 18px; display: flex; gap: 20px; text-transform: uppercase; font-size: 0.8125rem; letter-spacing: 0.06em; }
+.subnav a { text-decoration: none; color: var(--ink-3); padding-bottom: 3px; }
+.subnav a[aria-current="true"] { color: var(--ink-1); box-shadow: inset 0 -1px 0 currentColor; }
+.lowleft { position: absolute; z-index: 5; left: var(--pad); bottom: calc(100% - var(--horizon) + 112px); width: max-content; }
+.decade.dock { position: absolute; z-index: 20; right: var(--pad); bottom: calc(100% - var(--horizon) + 60px); margin: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.decade-ring { display: block; overflow: visible; }
+.decade figcaption { display: grid; color: var(--ink-2); line-height: 1.45; text-align: right; padding: 3px 7px 4px; background: color-mix(in oklab, var(--sky-ground) 84%, transparent); }
+.decade figcaption b { font-weight: 400; color: var(--ink-1); }
+.overlay .tether { stroke: var(--brass); stroke-opacity: 0.7; stroke-width: 1; }
+.dr-base { fill: none; stroke: var(--hair); stroke-width: 1; }
+.dr-heard { fill: var(--ink-1); }
+.dr-rest { fill: var(--ink-1); fill-opacity: 0.36; }
+.dr-bound { stroke: var(--brass); stroke-width: 1.5; }
+.dr-piece { fill: var(--sky-ground); stroke: var(--sky-ground); stroke-width: 1; }
+.dr-piece-ring { fill: none; stroke: var(--ink-1); stroke-width: 1; }
+.dr-labels text { font-family: var(--font-figure); font-size: 13px; letter-spacing: 0.02em; fill: var(--ink-2); text-anchor: middle; }
+.dr-centre { font-family: var(--font-body); font-style: italic; font-size: 16px; fill: var(--ink-1); text-anchor: middle; }
+.key { display: grid; gap: 4px; color: var(--ink-2); line-height: 1.45; }
+.key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--ink-1); }
+.key li { display: inline-flex; align-items: center; gap: 7px; }
+.key svg { width: 22px; height: 10px; overflow: visible; }
+.key .k-n1 { stroke: var(--sky-n1); } .key .k-n2 { stroke: var(--sky-n2); } .key .k-n3 { stroke: var(--sky-n3); } .key .k-n4 { stroke: var(--sky-n4); }
+.key path { fill: none; stroke-width: 1; }
+/* lean in: sampling marks, each a hairline ring on one real star and a note on a patch of night */
+.overlay .lean-ring { fill: none; stroke: var(--ink-1); stroke-width: 0.9; }
+.overlay .lean-leader { stroke: var(--ink-1); stroke-opacity: 0.55; stroke-width: 0.8; }
+.lean { position: absolute; z-index: 4; margin: 0; display: grid; padding: 3px 7px 4px; white-space: nowrap; color: var(--ink-2); line-height: 1.42; background: color-mix(in oklab, var(--sky-ground) 84%, transparent); }
+.lean b { font-weight: 400; color: var(--ink-1); }
+.lean.ha-r { text-align: right; }
+
+/* ---- the survey line: the horizon ---- */
+.survey { position: absolute; z-index: 6; left: var(--pad); right: var(--pad); top: calc(var(--horizon) - 94px); }
+.search-row { display: flex; align-items: baseline; gap: 18px; width: min(520px, 40vw); }
+.search { flex: 1; position: relative; display: block; }
+.search input { width: 100%; font: inherit; font-size: 1.0625rem; font-style: italic; color: var(--ink-1); background: transparent; border: 0; padding: 4px 0 7px; outline-offset: 4px; border-radius: 0; }
+.search input::placeholder { color: var(--ink-3); opacity: 1; }
+.search::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--hair); }
+.results { color: var(--ink-1); white-space: nowrap; }
+.results span { color: var(--ink-3); }
+.ruler { position: relative; margin-top: 10px; height: 92px; }
+.ruler svg.hist { position: absolute; left: 0; top: 0; width: 100%; height: 72px; overflow: visible; }
+.hist .out rect { fill: var(--ink-1); fill-opacity: 0.46; }
+.hist .in rect { fill: var(--ink-1); }
+.hist .span-light { fill: var(--ink-1); fill-opacity: 0.07; }
+.hist .base { stroke: var(--ink-1); stroke-opacity: 0.5; stroke-width: 1; }
+.hist .tick { stroke: var(--ink-1); stroke-opacity: 0.4; stroke-width: 1; }
+.hist .tick.big { stroke-opacity: 0.7; }
+.hist .endstop { stroke: var(--ink-1); stroke-width: 1; }
+.hist .endstop.thick { stroke-width: 2.5; }
+.hist .handle-rule { stroke: var(--brass); stroke-width: 1.5; }
+.hist .handle-tab { fill: var(--brass); }
+.hist .handle-hi { fill: var(--brass-hi); }
+.hist .handle-lo { fill: var(--brass-2); }
+.ruler .labels { position: absolute; left: 0; right: 0; top: 57px; height: 16px; color: var(--ink-2); font-size: 0.8125rem; }
+.ruler .labels span { position: absolute; transform: translateX(-50%); }
+.ruler .labels span.end { transform: translateX(calc(-100% - 10px)); color: var(--ink-2); white-space: nowrap; }
+.range { position: absolute; top: 0; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.range input { width: 4.4ch; font: inherit; color: var(--brass-hi); background: transparent; border: 0; padding: 0 0 2px; text-align: center; box-shadow: inset 0 -1px 0 color-mix(in oklab, var(--brass) 60%, transparent); border-radius: 0; }
+.range .what { color: var(--ink-3); margin-right: 10px; }
+.range .what b { font-weight: 400; color: var(--ink-1); }
+.facets { position: absolute; left: 0; right: 0; top: 146px; display: flex; align-items: baseline; justify-content: space-between; }
+.facet-words { display: flex; gap: 30px; align-items: baseline; font-size: 1.0625rem; }
+.facet { display: inline-flex; gap: 8px; align-items: baseline; color: var(--ink-1); text-decoration: none; }
+.facet .v { font-family: var(--font-figure); font-size: var(--text-xs); letter-spacing: 0.04em; color: var(--ink-3); }
+.facet.on { box-shadow: inset 0 -1px 0 currentColor; padding-bottom: 2px; }
+.facet.on .v { color: var(--ink-1); }
+.facet .dot { font-size: 0.85rem; position: relative; top: -0.1em; }
+.facet.off .dot { color: var(--ink-3); }
+.zoom { display: flex; gap: 36px; color: var(--ink-2); }
+.zoom span { display: flex; gap: 20px; }
+.zoom a { text-decoration: none; }
+.zoom a[aria-current="true"] { color: var(--ink-1); box-shadow: inset 0 -1px 0 currentColor; }
+.zoom .sep { color: var(--ink-3); }
+
+/* ---- the piece drawer: a printed sheet lying on the night ---- */
+.drawer { position: absolute; z-index: 20; right: var(--pad); bottom: calc(100% - var(--horizon) + 68px); width: 448px; }
+.sheet { position: relative; padding: 18px 20px 18px; color: var(--era-ink); background: var(--era-paper) url("assets/paper-4.jpg") 0 0 / 512px auto; box-shadow: var(--shadow-lift), 0 0 0 0.5px oklch(10% 0.02 255 / 0.6); border-radius: 1px; animation: rise var(--dur-long) var(--ease-out) both; }
+@keyframes rise { from { transform: translateY(24px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none; } }
+.sheet { --ink-m: color-mix(in oklab, var(--era-ink) 66%, var(--era-paper)); --rule-p: color-mix(in oklab, var(--era-ink) 28%, transparent); --lift: oklch(96% 0.035 82); }
+.card-top { display: flex; justify-content: space-between; align-items: baseline; color: var(--ink-m); }
+.card-top a { color: var(--era-ink); text-decoration: none; box-shadow: inset 0 -1px 0 var(--rule-p); }
+.plate { position: relative; margin-top: 12px; padding: 16px 18px 12px; border: 1px solid color-mix(in oklab, var(--era-ink) 62%, transparent); outline: 1px solid color-mix(in oklab, var(--era-ink) 18%, transparent); outline-offset: 3px; }
+.plate::before { content: ""; position: absolute; inset: 2px 1px 1px 3px; background: url("assets/tint-4.png") center / 100% 100% no-repeat; pointer-events: none; }   /* the buff stone, 2 px out of register with the key */
+.plate > * { position: relative; }
+.plate-sub { font-family: var(--era-caption); font-style: italic; font-size: 0.9375rem; line-height: 1.2; color: var(--ink-m); }
+.plate-title { margin-top: 4px; font-family: var(--era-display); font-weight: 400; font-size: 2.125rem; line-height: 1.02; letter-spacing: 0.005em; color: var(--era-ink); text-shadow: 1.5px 1px 0 color-mix(in oklab, var(--era-accent) 46%, transparent); }
+.engr { display: block; width: 100%; height: auto; margin-top: 10px; }
+.player { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
+.ring { display: inline-flex; align-items: center; gap: 10px; background: none; border: 0; padding: 0; font: inherit; font-size: 1rem; color: var(--era-ink); cursor: pointer; }
+.ring svg { width: 40px; height: 40px; }
+.ring circle { fill: none; stroke: currentColor; stroke-width: 1; }
+.ring rect { fill: currentColor; }
+.strip { flex: none; overflow: visible; }
+.strip .staff path { stroke: var(--era-ink); stroke-opacity: 0.42; stroke-width: 0.6; }
+.strip .barline { stroke: var(--era-ink); stroke-opacity: 0.5; stroke-width: 0.6; }
+.strip .ledger { stroke: var(--era-ink); stroke-opacity: 0.5; stroke-width: 0.6; }
+.strip .n-on { fill: var(--era-ink); }
+.strip .n-off { fill: var(--era-ink); fill-opacity: 0.24; }
+.strip .core { fill: var(--playhead-core); }
+.time { margin-left: auto; color: var(--ink-m); white-space: nowrap; }
+.time b { font-weight: 400; color: var(--era-ink); }
+.meta { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule-p); color: var(--era-ink); }
+.credit { margin-top: 4px; color: var(--ink-m); }
+.credit a { text-decoration-color: var(--rule-p); }
+.acts { margin-top: 12px; display: flex; gap: 22px; }
+.acts a { color: var(--era-ink); text-decoration: none; box-shadow: inset 0 -1px 0 var(--era-ink); padding-bottom: 1px; }
+
+/* restricted: the opening as blind embossing, paper on paper; no Play */
+.sheet.wove { background: var(--era-paper) url("assets/paper-3.jpg") 0 0 / 420px auto; }
+.plate.blind { border: 0; outline: 0; padding: 0; margin-top: 10px; }
+.plate.blind::before { display: none; }
+.plate.blind svg { display: block; width: 100%; height: auto; }
+.blind .hi { stroke: oklch(99.5% 0.004 90); fill: none; }
+.blind .lo { stroke: oklch(62% 0.012 80 / 0.7); fill: none; }
+.blind .hi-f { fill: oklch(99.5% 0.004 90); }
+.blind .lo-f { fill: oklch(62% 0.012 80 / 0.62); }
+.blind .face { fill: var(--era-paper); }
+.blind .face-s { stroke: color-mix(in oklab, var(--era-paper) 96%, black); fill: none; }
+.kept { margin-top: 10px; font-style: italic; font-size: 1rem; line-height: 1.35; color: var(--era-ink); }
+.plate-title.bodoni { margin-top: 12px; font-variation-settings: "opsz" 28; font-weight: 600; font-size: 2.25rem; letter-spacing: 0; text-shadow: none; }
+
+/* ---- footer (shared) ---- */
+.foot { position: relative; padding: 28px var(--pad) 40px; background: var(--land); color: var(--ink-2); }
+.foot .staff-rule { display: block; width: 100%; height: 22px; }
+.foot .staff-rule path { stroke: var(--ink-1); stroke-opacity: 0.4; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.foot .staff-rule .db1 { stroke: var(--color-after-on-dark); stroke-opacity: 1; stroke-width: 1; }
+.foot .staff-rule .db2 { stroke: var(--color-after-on-dark); stroke-opacity: 1; stroke-width: 3; }
+.foot-cols { margin-top: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; font-family: var(--font-figure); font-size: 0.8125rem; letter-spacing: 0.02em; line-height: 1.6; }
+.foot-cols h3 { margin: 0 0 6px; font-family: var(--font-body); font-weight: 400; font-size: 1rem; letter-spacing: 0; color: var(--ink-1); }
+.foot-cols p { margin: 0; }
+.foot .mode { margin-top: 12px; font: inherit; color: var(--ink-1); background: none; border: 0; padding: 0; box-shadow: inset 0 -1px 0 var(--hair); cursor: pointer; }
+
+/* ---- phone ---- */
+@media (max-width: 600px) {
+  :root { --horizon: 1200px; }
+  .sky { height: 844px; min-height: 0; background: linear-gradient(to bottom, var(--night-deep) 0, var(--sky-ground) 60%, oklch(18.5% 0.026 252) 100%); }
+  .question { display: none; }
+  .bar { padding: 14px var(--pad); }
+  .brand { font-size: 1.05rem; gap: 8px; }
+  .mark { width: 24px; height: 17px; }
+  .doors-nav { gap: 14px; font-size: 0.98rem; }
+  .desk-only, .field .desk-only { display: none !important; }
+  .phone-only, .field .phone-only { display: block; }
+  .atlas-head { top: 74px; width: auto; max-width: none; right: var(--pad); }
+  .atlas-head h1 { font-size: 2.375rem; }
+  .atlas-head .lede { margin-top: 10px; font-size: 0.98rem; line-height: 1.45; }
+  .atlas-head .count { margin-top: 10px; font-size: 0.8125rem; }
+  .subnav { display: none; }
+  .key { display: none; }
+  .survey { display: none; }
+  .drawer { left: 0; right: 0; bottom: 0; width: auto; }
+  .sheet { padding: 12px var(--pad) 14px; box-shadow: 0 -18px 30px -24px oklch(8% 0.02 255 / 0.9), 0 0 0 0.5px oklch(10% 0.02 255 / 0.6); }
+  .plate-title { font-size: 1.75rem; }
+  .plate { margin-top: 10px; padding: 12px 14px 10px; }
+  .atlas-head .readout { margin-top: 6px; }
+  .meta, .credit { letter-spacing: 0; }
+  .meta { margin-top: 10px; padding-top: 8px; }
+  .acts { margin-top: 10px; }
+  .plate-title.bodoni { font-size: 2rem; }
+  .player { margin-top: 12px; }
+  .time { font-size: 0.75rem; }
+  .meta, .credit { font-size: 0.75rem; }
+}
+
+/* the form fingerprint, under the player */
+.form { display: flex; gap: 14px; align-items: flex-start; margin-top: 12px; }
+.fingerprint { flex: none; display: block; overflow: visible; }
+.fp-cells path { fill: var(--era-ink); }
+.fp-base, .fp-tick { stroke: var(--era-ink); stroke-opacity: 0.55; stroke-width: 0.7; }
+.fp-labs text { font-family: var(--font-figure); font-size: 12px; fill: var(--era-ink); text-anchor: middle; }
+.form-note { color: var(--ink-m); line-height: 1.42; font-size: 0.75rem; }
+@media (max-width: 600px) {
+  /* the sheet peeks at 404 px so the star stays in view; the form fingerprint is the first thing under the fold */
+  .sheet { display: flex; flex-direction: column; max-height: 404px; overflow: hidden; }
+  .sheet > .form { order: 9; }
+  .strip { width: 150px; height: auto; }
+}

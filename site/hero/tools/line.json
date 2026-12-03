@@ -1,0 +1,171 @@
+{
+ "_note": "The pieces on the line, in date order. Every piece must be 'open' with engraving and audio true in the studio's public-build.json (checked by build-line.mjs). 'atlas' is the atlas index; 'bars' is how many bars of the opening are engraved; 'qbpm' the playback tempo in quarter notes a minute; 'voice' how the parts are played (organ = soft chamber organ for sung parts, strings = string section, continuo organ on the lowest part). 'era' is the art-direction world (1 part-books to 1650, 2 copper plate to 1750, 3 neoclassical to 1820, 4 lithograph to 1880, 5 ragtime cover and roll to 1909, 6 after 1909). Showcase and model entries come from tools/to-musicxml.py.",
+ "pieces": [
+  {
+   "atlas": 12237,
+   "bars": 3,
+   "qbpm": 170,
+   "voice": "organ",
+   "era": 1,
+   "dateNote": "by 1591, the year he died"
+  },
+  {
+   "atlas": 12042,
+   "bars": 2,
+   "qbpm": 170,
+   "voice": "organ",
+   "era": 1,
+   "dateNote": "published 1611"
+  },
+  {
+   "atlas": 10672,
+   "bars": 3,
+   "qbpm": 132,
+   "voice": "strings",
+   "era": 1,
+   "dateNote": "published 1627",
+   "note": "chosen by rule: of the four-voice 1627 pieces with no notes four or more steps beyond the ledger range in eight bars, the busiest"
+  },
+  {
+   "atlas": 10712,
+   "bars": 3,
+   "qbpm": 110,
+   "voice": "organ",
+   "era": 2,
+   "dateNote": "published 1656"
+  },
+  {
+   "atlas": 14933,
+   "bars": 3,
+   "qbpm": 100,
+   "voice": "strings",
+   "era": 2,
+   "dateNote": "published 1668"
+  },
+  {
+   "atlas": 13104,
+   "bars": 3,
+   "qbpm": 140,
+   "voice": "organ",
+   "era": 2,
+   "dateNote": "published 1697"
+  },
+  {
+   "atlas": 0,
+   "own": "bwv269-aus-meines-herzens-grunde-breitkopf.krn",
+   "expectTitle": "Aus meines Herzens Grunde",
+   "licence": "CC BY 4.0 (our encoding, own/bwv269-aus-meines-herzens-grunde-breitkopf.krn); the music and the print are public domain",
+   "source": "musictheory/own: Breitkopf 371 Choralgesänge, No. 1",
+   "sourceUrl": "https://archive.org/details/bach-john-sebastian-371-vierstimmige-choral",
+   "bars": 4,
+   "qbpm": 66,
+   "voice": "organ",
+   "era": 2,
+   "dateNote": "by 1750, the year he died"
+  },
+  {
+   "atlas": 9912,
+   "bars": 6,
+   "qbpm": 108,
+   "voice": "organ",
+   "era": 3,
+   "dateNote": "by 1778, the year he died",
+   "title": "A Favorite Glee",
+   "subtitle": "To Soften Care"
+  },
+  {
+   "atlas": 10478,
+   "bars": 4,
+   "qbpm": 132,
+   "voice": "strings",
+   "era": 3,
+   "dateNote": "by 1791, the year he died",
+   "title": "String Quartet in G major, K. 387",
+   "subtitle": "first movement"
+  },
+  {
+   "atlas": 9923,
+   "bars": 6,
+   "qbpm": 96,
+   "voice": "piano",
+   "era": 4,
+   "dateNote": "by 1827, the year he died"
+  },
+  {
+   "atlas": 9967,
+   "bars": 8,
+   "qbpm": 132,
+   "voice": "piano",
+   "era": 4,
+   "dateNote": "by 1849, the year he died"
+  },
+  {
+   "atlas": 14972,
+   "bars": 8,
+   "qbpm": 96,
+   "voice": "organ",
+   "era": 4,
+   "dateNote": "printed in Slave Songs of the United States, 1867",
+   "scale": 1.7
+  },
+  {
+   "atlas": 9941,
+   "bars": 6,
+   "qbpm": 108,
+   "voice": "piano",
+   "era": 4,
+   "dateNote": "by 1875, the year he died"
+  },
+  {
+   "atlas": 14123,
+   "bars": 6,
+   "qbpm": 112,
+   "voice": "piano",
+   "era": 4,
+   "dateNote": "published 1896"
+  },
+  {
+   "atlas": 10521,
+   "bars": 8,
+   "qbpm": 96,
+   "voice": "piano",
+   "era": 5,
+   "dateNote": "published 1899"
+  },
+  {
+   "showcase": "joplin-solace",
+   "bars": 12,
+   "qbpm": 68,
+   "voice": "piano",
+   "era": 5,
+   "dateNote": "published 1909",
+   "meta": {
+    "title": "Solace",
+    "subtitle": "A Mexican Serenade",
+    "composer": "Joplin, Scott",
+    "year": 1909,
+    "licence": "Public domain (Mutopia)",
+    "source": "Mutopia Project no. 482, from the 1909 edition",
+    "sourceUrl": "https://www.mutopiaproject.org/"
+   }
+  },
+  {
+   "model": "A-ts0-step788-uncond-t1-k0-p1-m0-s100004",
+   "bars": 8,
+   "qbpm": null,
+   "voice": "piano",
+   "era": 6,
+   "dateNote": "one of the first ten coherent pieces from our first model, unselected",
+   "meta": {
+    "title": "What the model wrote",
+    "composer": "the model",
+    "year": null,
+    "licence": "ours",
+    "source": "phase-one model, best checkpoint (step 788), temperature 1, no prompt; the line shows the report's list (a): the first ten coherent pieces, unselected, in order; none picked for quality",
+    "sourceUrl": ""
+   },
+   "scale": 1.7,
+   "samples": true
+  }
+ ]
+}

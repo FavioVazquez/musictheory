@@ -1,0 +1,23 @@
+{
+ "world": "2",
+ "name": "plate-corner",
+ "file": "rijks/RP-P-1938-1383.jpg",
+ "crop": [
+  200,
+  5100,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "plate",
+ "tile": false,
+ "strength": 6,
+ "fine": 0.8,
+ "coarse": 30,
+ "sha256_raw": "d2ad6da6441e4870acd1cf1ff717986b65a7d833faab84deff65e24d12a1d474",
+ "mean_srgb": [
+  0.8819,
+  0.8362,
+  0.7458
+ ]
+}

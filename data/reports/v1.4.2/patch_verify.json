@@ -1,0 +1,27 @@
+{
+ "only_in_base": [],
+ "only_in_new": [],
+ "differ": [
+  "DATA_REPORT.md",
+  "audit_logs/doc_actions.jsonl",
+  "calib1890/text_train.jsonl",
+  "calib1890/text_val.jsonl",
+  "finalize_report.json",
+  "manifest.json",
+  "patch_report.json",
+  "text_docs.parquet",
+  "text_stats.json",
+  "text_train.jsonl"
+ ],
+ "unexpected_differ": [],
+ "removed": {
+  "calib1890/text_train.jsonl": 59,
+  "calib1890/text_val.jsonl": 1,
+  "text_train.jsonl": 24,
+  "text_val.jsonl": 0
+ },
+ "removed_equals_list": true,
+ "new_lines_not_in_base": 0,
+ "ok": true,
+ "identical_count": 13
+}

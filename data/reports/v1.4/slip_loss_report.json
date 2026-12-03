@@ -1,0 +1,70 @@
+{
+ "version": "v1.4",
+ "slip_log_records": 3761,
+ "slip_log_chars": 1752966,
+ "real_slip_records_048f7ca": 49,
+ "files": {
+  "text_train.jsonl": {
+   "records": 862536,
+   "empty": 19,
+   "empty_from_slip": 19,
+   "near_empty_lt100": 4,
+   "near_empty_lt100_from_slip": 4
+  },
+  "text_val.jsonl": {
+   "records": 4217
+  },
+  "calib1890/text_train.jsonl": {
+   "records": 731036,
+   "empty": 12,
+   "empty_from_slip": 12,
+   "near_empty_lt100": 2,
+   "near_empty_lt100_from_slip": 2
+  },
+  "calib1890/text_val.jsonl": {
+   "records": 3585
+  }
+ },
+ "streams": {
+  "calib1890:general": {
+   "records": 733458,
+   "chars": 15743840066,
+   "slip_records": 1527,
+   "slip_chars": 921742,
+   "over_records": 1527,
+   "over_chars": 921742,
+   "share_of_stream_pct": 0.0059,
+   "over_share_pct": 0.0059
+  },
+  "calib1890:music_prose": {
+   "records": 1163,
+   "chars": 147365160,
+   "slip_records": 15,
+   "slip_chars": 12195,
+   "over_records": 4,
+   "over_chars": 5411,
+   "share_of_stream_pct": 0.0083,
+   "over_share_pct": 0.0037
+  },
+  "main1909:general": {
+   "records": 865065,
+   "chars": 23034931364,
+   "slip_records": 1875,
+   "slip_chars": 1153525,
+   "over_records": 1875,
+   "over_chars": 1153525,
+   "share_of_stream_pct": 0.005,
+   "over_share_pct": 0.005
+  },
+  "main1909:music_prose": {
+   "records": 1688,
+   "chars": 336020444,
+   "slip_records": 56,
+   "slip_chars": 29619,
+   "over_records": 9,
+   "over_chars": 8231,
+   "share_of_stream_pct": 0.0088,
+   "over_share_pct": 0.0024
+  }
+ }
+}

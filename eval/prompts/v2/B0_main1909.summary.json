@@ -1,0 +1,157 @@
+{
+ "build": "v2",
+ "experiment": "main1909",
+ "arm": "B0",
+ "inputs_sha256": {
+  "test.jsonl": "69819f3c9a26479efc0b497e356e90f3a54202a56b4a015e5d09c101a8923c61",
+  "train.jsonl": "f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6",
+  "val.jsonl": "e8f93428f4afd7101b922000bff20495f7c6694804ef9b2e2a39efae5c177a83"
+ },
+ "excluded_composers": [
+  "Botsford, George",
+  "Joplin, Scott",
+  "Mills, Kerry"
+ ],
+ "categories": {
+  "nocturne": {
+   "status": "short: 6 prompts",
+   "eligible": 6,
+   "drawn": 6,
+   "sources": {
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "OpenScore/Lieder": 1,
+    "craigsapp/scriabin": 1,
+    "pl-wnifc/humdrum-chopin-first-editions": 1,
+    "pl-wnifc/humdrum-polish-scores": 1
+   },
+   "composers": {
+    "John Field": 2,
+    "Chopin, Fryderyk": 1,
+    "Louise Reichardt": 1,
+    "Scriabin, Alexander": 1,
+    "Wolff, Edward": 1
+   }
+  },
+  "waltz": {
+   "status": "ok",
+   "eligible": 20,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 12,
+    "MutopiaProject/MutopiaProject": 2,
+    "pl-wnifc/humdrum-chopin-first-editions": 2,
+    "WolfgangDrescher/schubert-dances": 1,
+    "ccarh/essen-folksong-collection": 1,
+    "music21-corpus/airdsAirs": 1,
+    "pdmx-v9 (zenodo 15571083)": 1
+   },
+   "composers": {
+    "Szlag\u00f3rski, Walenty": 5,
+    "Wysocki, Kasper Napoleon": 3,
+    "(none)": 2,
+    "Chopin, Fryderyk": 2,
+    "Ferdinando Carulli": 2,
+    "Moniuszko, Stanis\u0142aw": 2,
+    "Danielski, Florian": 1,
+    "Enrique Granados": 1,
+    "Nowakowski, J\u00f3zef": 1,
+    "Schubert, Franz": 1
+   }
+  },
+  "chorale": {
+   "status": "ok",
+   "eligible": 28,
+   "drawn": 20,
+   "sources": {
+    "DDMAL/Flexible_harmonic_chorale_annotations": 18,
+    "WolfgangDrescher/schiorring-choral-bog": 1,
+    "craigsapp/bach-370-chorales": 1
+   },
+   "composers": {
+    "Bach, Johann Sebastian": 19,
+    "Schi\u00f8rring, Niels": 1
+   }
+  },
+  "minuet": {
+   "status": "ok",
+   "eligible": 29,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 8,
+    "MutopiaProject/MutopiaProject": 4,
+    "craigsapp/beethoven-piano-sonatas": 3,
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "craigsapp/haydn-piano-sonatas": 1,
+    "craigsapp/mozart-piano-sonatas": 1,
+    "music21-corpus/airdsAirs": 1
+   },
+   "composers": {
+    "Beethoven, Ludwig van": 3,
+    "Pleyel, Ignace": 2,
+    "(none)": 1,
+    "Dittersdorf, Carl Ditters von": 1,
+    "Dobrzy\u0144ski, Ignacy Feliks": 1,
+    "Fernando Sor (1778-1839)": 1,
+    "Franz Joseph Haydn (1732-1809)": 1,
+    "Georg Philipp Telemann 1681-1767": 1,
+    "Haydn, Franz Joseph": 1,
+    "Holland, Jan Dawid": 1,
+    "Jeric": 1,
+    "Joseph Haydn": 1,
+    "Kreith": 1,
+    "Lessel, Franciszek": 1,
+    "Ludwig Van Beethoven": 1,
+    "Mozart, Wolfgang Amadeus": 1,
+    "Napoleon Coste": 1
+   }
+  },
+  "mazurka": {
+   "status": "ok",
+   "eligible": 29,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 15,
+    "pl-wnifc/humdrum-chopin-first-editions": 4,
+    "craigsapp/chopin-mazurkas": 1
+   },
+   "composers": {
+    "Anonim": 4,
+    "Chopin, Fryderyk": 4,
+    "Szlag\u00f3rski, Walenty": 2,
+    "B\u0105darzewska, Tekla": 1,
+    "Caderski, Piotr": 1,
+    "Chopin, Frederic": 1,
+    "Damse, J\u00f3zef": 1,
+    "Kurpi\u0144ski, Karol Kazimierz": 1,
+    "Morawski, J\u00f3zef Bernard": 1,
+    "M\u0142ynarski, Emil": 1,
+    "Nowakowski, J\u00f3zef": 1,
+    "Stefani, J\u00f3zef": 1,
+    "Tarnowski, Adam": 1
+   }
+  },
+  "lied": {
+   "status": "ok",
+   "eligible": 91,
+   "drawn": 20,
+   "sources": {
+    "OpenScore/Lieder": 16,
+    "pl-wnifc/humdrum-polish-scores": 4
+   },
+   "composers": {
+    "Franz Schubert": 5,
+    "Corona Schr\u00f6ter": 3,
+    "Noskowski, Zygmunt": 3,
+    "Robert Schumann": 3,
+    "Emmanuel Chabrier": 1,
+    "Franz Liszt": 1,
+    "Georges Bizet": 1,
+    "Josephine Lang": 1,
+    "Peter Cornelius": 1,
+    "Tarnowski, Adam": 1
+   }
+  }
+ },
+ "n_prompts": 106,
+ "sha256": "84c885420934b35562682941382eebad726ebd7a5e1362025a70c73b18bd15aa"
+}

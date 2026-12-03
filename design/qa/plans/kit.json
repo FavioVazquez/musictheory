@@ -1,0 +1,97 @@
+{
+ "page": "kit",
+ "url": "http://127.0.0.1:8944/index.html",
+ "source": "studio 45d8428 modules demo (chapter 11 specs)",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 1.0,
+ "settle": 3000,
+ "states": [
+  {
+   "id": "era-none",
+   "hash": "",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": true
+  },
+  {
+   "id": "era-0",
+   "hash": "?era=0",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "era-1",
+   "hash": "?era=1",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "era-2",
+   "hash": "?era=2",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "era-4",
+   "hash": "?era=4",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "era-5",
+   "hash": "?era=5",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*Play"
+    },
+    {
+     "wait": 5000
+    }
+   ],
+   "interact": true
+  }
+ ]
+}

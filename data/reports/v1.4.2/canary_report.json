@@ -1,0 +1,37 @@
+{
+ "canary": "<repo>/data/work/loader/modern_canary.py",
+ "files": {
+  "text_train.jsonl": {
+   "experiment": "main1909",
+   "records": 862512,
+   "hits": 0,
+   "records_with_hits": 0,
+   "by_kind": {},
+   "examples": []
+  },
+  "text_val.jsonl": {
+   "experiment": "main1909",
+   "records": 4217,
+   "hits": 0,
+   "records_with_hits": 0,
+   "by_kind": {},
+   "examples": []
+  },
+  "calib1890/text_train.jsonl": {
+   "experiment": "calib1890",
+   "records": 730886,
+   "hits": 0,
+   "records_with_hits": 0,
+   "by_kind": {},
+   "examples": []
+  },
+  "calib1890/text_val.jsonl": {
+   "experiment": "calib1890",
+   "records": 3583,
+   "hits": 0,
+   "records_with_hits": 0,
+   "by_kind": {},
+   "examples": []
+  }
+ }
+}

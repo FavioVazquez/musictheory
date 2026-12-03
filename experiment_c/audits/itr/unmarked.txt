@@ -1,0 +1,18 @@
+c_train unmarked transposing spines: 44 | a shift fits >0.05 better: 2
+    ('pl-gd--ms-joh-406--007-003_pekiel-bartlomiej--missa-a-15-et-in-terra-pax.krn', 'Cornettino 2do.', 0.842, 0.947, 2)
+    ('pl-gd--ms-joh-406--007-003_pekiel-bartlomiej--missa-a-15-et-in-terra-pax.krn', 'Cornettino 1mo. ad placitum.', 0.867, 1.0, 7)
+c_val unmarked transposing spines: 0 | a shift fits >0.05 better: 0
+c_test unmarked transposing spines: 3 | a shift fits >0.05 better: 0
+target unmarked transposing spines: 116 | a shift fits >0.05 better: 18
+    ('sym101a.krn', 'tromp', 0.776, 1.0, 3)
+    ('sym101a.krn', 'tromp', 0.663, 1.0, 3)
+    ('sym101a.krn', 'cor', 0.816, 1.0, 3)
+    ('sym101a.krn', 'cor', 0.748, 1.0, 3)
+    ('sym101a.krn', 'clars', 0.612, 0.908, 3)
+    ('sym101a.krn', 'clars', 0.662, 0.98, 3)
+    ('sym103b.krn', 'tromp', 0.881, 1.0, 3)
+    ('sym103b.krn', 'tromp', 0.932, 1.0, 3)
+    ('sym103b.krn', 'cor', 0.895, 1.0, 3)
+    ('sym103b.krn', 'cor', 0.908, 1.0, 3)
+    ('sym104a.krn', 'tromp', 0.818, 1.0, 3)
+    ('sym104a.krn', 'tromp', 0.914, 1.0, 3)

@@ -1,0 +1,97 @@
+repo,branch,commit,krn_files,licence_file,decision,reason
+benory/1520s-project-scores,main,6e81bb404ad711cfe6b1ff83f91e47a586c4dfdc,725,LICENSE.txt,on disk,
+benory/AMS-Institute-Scores,main,aab7389ed69d1741649fb694b2d7d9de4a3442b8,15,LICENSE,"fetched, admit to v2 rules",
+benory/humlib,master,79b6177ced841a3717461fc876705c979f025c3f,13,LICENSE.txt,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+benory/Rossi-scores,main,ff0e6bfdbf92d07cd11246747d75e92f7a2a48eb,1,-,"fetched, admit to v2 rules",
+craigsapp/art-of-the-fugue,main,c970eb9e723a81832dc049986a05a1c7421dba1e,20,-,on disk,
+craigsapp/bach-370-chorales,main,a95574f9e93b4d72a96cd390a059df4f8471ddb6,370,LICENSE.txt,on disk,
+craigsapp/bach-musical-offering,main,2487a50d62be23d0bfc2ce48406f28c0550622bd,6,-,on disk,
+craigsapp/beethoven-piano-sonatas,main,2d6627b8a2b085145b2be48e640fbb993771542b,103,-,on disk,
+craigsapp/beethoven-string-quartets,main,1b0a3d999ac32c69cdf03ebacf1f5d431e62c864,71,-,on disk,
+craigsapp/chopin-humdrum-nifc,main,ffa67d049182bc96c007c8abb26d77a1262d31bb,423,-,"fetched, admit to v2 rules",
+craigsapp/chopin-mazurka24-2,master,b63044e9d4f53afe64eaa9b62e5895ccb00f163e,1,-,"fetched, admit to v2 rules",
+craigsapp/chopin-mazurkas,main,fc3a8fb6cba7fdad2183fee67853789bbfadb3a0,52,-,on disk,
+craigsapp/chopin-preludes,main,f8fb01f09d717e84929fb8b2950f96dd6bc05686,24,-,on disk,
+craigsapp/creighton-nova-scotia,main,ea5c34917de5b7f0a53939ca6bacd124532a73fc,152,-,"fetched, admit to v2 rules",
+craigsapp/densmore-teton-sioux,master,7821222674fb55ac87436259ad941cef4d408d24,245,LICENSE.txt,"fetched, admit to v2 rules",
+craigsapp/dissonance,master,057ed2236119bbf6ffe61819d4a24a78bc192152,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+craigsapp/erk-liederschatz,main,7093a93e8a6ca05576751fcad7e5e63e1a259772,232,-,on disk,
+craigsapp/haydn-piano-sonatas,master,299abc8f11eed4982f9fcddf2fc519b7b50b6214,25,LICENSE.txt,on disk,
+craigsapp/hum2ly,master,b60439e637872c25756dee9e4357e0312c2c9a88,1,LICENSE.txt,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+craigsapp/humdrum,master,256daf0e0b8c5bef485cf2de3094f3dcbc3708c4,8,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+craigsapp/humdrum2musicxml,main,fc65d95909032cf0bcedd4d2fc5366c728c514a6,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+craigsapp/humlib,master,b9d67cfe6a2d49b61a866c33b1cf151b06f7352a,13,LICENSE.txt,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+craigsapp/hummel-preludes,main,afdbebf863bc14b98d471ecca83adce22856520e,24,-,on disk,
+craigsapp/joplin,main,ad0840eb97e89fac7e89a94325a3d7526b0dc200,47,LICENSE.txt,on disk,
+craigsapp/knuth-fantasia-apocalyptica,main,a32b2990063147a2f8a38c64f9f0d507645dba39,1,-,"fetched, admit to v2 rules",
+craigsapp/lassus-geistliche-psalmen,master,175d2b8d7f0d040d7a15830661a493cdc5f4bb9c,2,-,"fetched, admit to v2 rules",
+craigsapp/mozart-piano-sonatas,main,0f1f49d914494f8461709b2a2642153bb240c6da,69,LICENSE.txt,on disk,
+craigsapp/Musikalisches-Wuerfelspiel,main,55f93e67ac13b3302116516c638080c9d65223e9,1,-,on disk,
+craigsapp/performance-scores,main,fa83b09554cbc1cc825a73ee51e7780896ab4c4a,2,-,"fetched, admit to v2 rules",
+craigsapp/performances,master,3d95562c13b68c79fc97bf13342b53071acae51a,2,-,"fetched, admit to v2 rules",
+craigsapp/scarlatti-keyboard-sonatas,main,567731b13020802a422bd5aa49347ee3dac3ea25,65,LICENSE.txt,on disk,
+craigsapp/scriabin,main,7daa1136a4edfaf8d2bfadee973c33f3b76b6760,207,-,"fetched, admit to v2 rules",
+craigsapp/vivaldi-op6,main,084329bf3cada3f6e2d042ff44962b34d3b55be4,18,-,"fetched, admit to v2 rules",
+humdrum-tools/bach-wtc,main,0b4f4d84b90b254615e7ac09730ec473c9611cb6,96,-,on disk,
+humdrum-tools/bach-wtc-fugues,master,5095752e0503c63663f28f4b8d21a5b6ea081a08,48,-,"fetched, admit to v2 rules",
+humdrum-tools/barbershop,main,a7c4f23c7446de2d19daa27944c090d0028d9b3b,33,-,"fetched, admit to v2 rules",
+humdrum-tools/child-ballads,main,97ef4032f587a553e27ea4c417d915092f20882a,38,-,on disk,
+humdrum-tools/foster-songs,main,9444582124bdc00a23332dc47b301d20f9718210,38,-,on disk,
+humdrum-tools/gershwin-songs,main,e92d1bf72c6e8f718efc5ee210c18dbb306f94f1,29,-,on disk,
+humdrum-tools/hot,master,5c7fe72baab50f59d45535bae1a3601ce7f6c8c0,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humdrum,main,b9ee3ceda626e839d5c5340d82d9199923d9ef68,3,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humdrum-documentation,master,bb4124352f6d74c33e9df53f6272673c9b36a070,1,licenses/LICENSE,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humdrum-js,master,54c5d3c7dadd6de90503c49ae936e8fb0a987243,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humdrum-notation-plugin,master,38fd3827c83f7f9298216e75dab9a52ef694171d,88,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humlib,master,1f1e6a1281b40a6d6c9fed6666d96221cd619dc0,13,LICENSE.txt,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/humlib-fork,master,ebe88a0abe2b8771767ee799469711630394a8c1,13,LICENSE.txt,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/inventions,main,93183f6fdb9ab7aa1fa601e3aa200b40763469cf,30,-,on disk,
+humdrum-tools/liber-usualis,main,845e831b85378b901a04072ad4e4db50e3363ef2,60,-,on disk,
+humdrum-tools/liber-usualis-ddmal,main,e91b8792b938995b8e7284f455243313b9caa907,1995,-,on disk,
+humdrum-tools/old-website,master,e0decb1ae09be502f1035ef7cf27b013247d4dd6,30,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/schubert-songs,main,dc115578c463af6ace13a784314c86d87047d8ad,35,-,on disk,
+humdrum-tools/verovio-humdrum-viewer,gh-pages,45b838e910e228cfb6a6208c61ec268b3d90ee35,16,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+humdrum-tools/vhv-documentation,master,29885263c3942239d0d60b2790793de07bd442d1,4,licenses/LICENSE,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+musedata/humdrum-bach-brandenburg,main,ec7aa22c9f2748351a9fc2e3015a62a89f157d87,21,LICENSE.txt,on disk,
+musedata/humdrum-bach-chorales-185,main,1ffbbe6e7b9d17bec711160300355fa364ea799e,185,LICENSE.txt,on disk,
+musedata/humdrum-corelli,main,5931c5dbc2a3654335a1b98ed27c9b2b8b389bfd,250,LICENSE.txt,on disk,
+musedata/humdrum-haydn-quartets,main,3047e9958ad0b326890411d21c8b74e54c6a6b6c,210,-,on disk,
+musedata/humdrum-haydn-symphonies,main,fa453a295003bb13d6f75fb920064c1dcdb80be5,24,LICENSE.txt,on disk,
+musedata/humdrum-mozart-quartets,main,a56fda43a1c03a634881bf66d5710d3268c7a17e,82,-,on disk,
+musedata/musedata-website,master,32d8394b4024cbcb97650b48a6ea6813defabfa1,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+musedata/vivaldi,main,597599eaca276f1911ae6386b9474615619d7940,87,LICENSE.txt,on disk,
+pl-wnifc/humdrum-chopin-first-editions,main,95dfb105c1669c72d10b04088566154f12d3dc1c,512,LICENSE.txt,on disk,
+pl-wnifc/humdrum-polish-scores,main,13ac964e0dd8bcd5fffd837169cbf653242c12e8,8918,LICENSE.txt,on disk,
+pl-wnifc/mikolaj-gomolka-psalms,master,4bef97c27a9a523f2a80131b5e61d4de4d2e3308,148,-,"fetched, admit to v2 rules",
+WolfgangDrescher/bach-370-chorales,main,a95574f9e93b4d72a96cd390a059df4f8471ddb6,370,LICENSE.txt,skip,duplicate: same commit as craigsapp/bach-370-chorales (on disk)
+WolfgangDrescher/chaminade-album-des-enfants,main,68fba06a8aa88870238d158c318edeb9b4a2f9f0,12,-,"fetched, admit to v2 rules",
+WolfgangDrescher/chorale-project,master,1c88c580127bc44f95de5001eaf17781aa2b4cb5,8,-,"fetched, format skip","format: test fixtures (copies of the Bach 370 chorales, craigsapp/bach-370-chorales on disk), not whole works; director ruling 2026-11-24"
+WolfgangDrescher/chorale-project-v1,master,ce765ab5123020ffb5ce50c40d35e6e2e67f960c,27797,-,"fetched, format skip","format: phrase/segment fragments of the Bach 370 chorales (craigsapp/bach-370-chorales, on disk), not whole works; director ruling 2026-11-24"
+WolfgangDrescher/converter21,main,9183277295758b43873e03aa42a77ff1441dc706,46,LICENSE,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/corelli-trio-sonatas,master,ba56644f9ed3363cb8647cc1c56cb11d25f95a2a,298,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/debussy-childrens-corner,master,ca3114935c3d7754850f3d965d4cc33514ac5833,1,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/faure-dolly-suite,master,d225e06c8ccf67e9a0e518979e28c08ef3a17e75,6,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/github-humdrum-action,master,a1cda54354048b8add78edab13ccefb35bdef432,2,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/gonzaga-dances,main,fa1811fa11630ba765363703a741b025566bca87,30,-,"fetched, admit to v2 rules",
+WolfgangDrescher/hensel-chorlieder,master,faf474296e3d68316380839afb5d6aa11a7cb1dc,18,-,"fetched, admit to v2 rules",
+WolfgangDrescher/humdrum-documentation,master,3898b2950e03bc3cdf0486edbc2da05bb82c28ec,1,licenses/LICENSE,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/humdrum-figured-bass-filter-demo,master,a89dab41c15839bda800b9517270908701056658,6,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/humlib,master,b9d67cfe6a2d49b61a866c33b1cf151b06f7352a,13,LICENSE.txt,skip,duplicate: same commit as craigsapp/humlib
+WolfgangDrescher/kittel-24-chorales,master,e8377894b2680d1f71db872e8dfb41bc82cdd816,7,-,"fetched, admit to v2 rules",
+WolfgangDrescher/lassus-bicinia,master,311baa1719a295df7ba73738cebb38e30c29fc43,12,-,"fetched, admit to v2 rules",
+WolfgangDrescher/lassus-bicinium-project,main,e8b58082f00a42967217f51a445ada129ad6d37d,137,-,"fetched, admit to v2 rules",
+WolfgangDrescher/lassus-geistliche-psalmen,master,79d88cfedc5710185d657030ecba3cbe5185f748,50,-,on disk,
+WolfgangDrescher/lassus-tricinium-project,master,2ab14abb115c20527522dcd8f2d5518901c65fd6,1426,-,"fetched, admit to v2 rules",
+WolfgangDrescher/mendelssohn-choral-works,master,b79835ced8798a87ae07a27444fa3a1f60e437de,28,-,"fetched, admit to v2 rules",
+WolfgangDrescher/satzmodelle-tool,master,12df2c5a8181c2178bb2e6ca8cc953811b136655,30,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/schiorring-choral-bog,master,d6c9cd527605c8d6c9b1bad1d62f4f5ccae6e668,102,-,"fetched, admit to v2 rules",
+WolfgangDrescher/schubert-dances,master,d2d488762b2a47aecc656499e86bde9dd35b2c1d,62,-,"fetched, admit to v2 rules",
+WolfgangDrescher/schumann-album-fuer-die-jugend,master,818bbc1e56fb24b1ca2f9170bb747eb535cdeadb,1,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/schumann-kinderszenen,master,4df01396959c4461844092549a98b0044a4e96d0,4,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/solmisation-syllable-mapping,master,eaf0a788485a5ca371d8ab828f5953e6f9110121,1,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/tchaikovsky-childrens-album,master,04ad73853533c5c855dd2ecb4d519e7108ac3c13,1,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/tchaikovsky-the-seasons,master,dbe757c388b3db6186953d11c4c65631426b6240,5,LICENSE,"fetched, admit to v2 rules",
+WolfgangDrescher/ulenberg-psalmen-davids,master,30ff0e1a5bcd6bdb1812e69dd5bedc7a1ffedfa0,50,-,on disk,
+WolfgangDrescher/verovio-humdrum-viewer,gh-pages,102cd5bf76b09688f17714b8c57a7ec7f4d26298,16,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/verovio-npm-examples,master,60b3820637b3fdc9dfd1da9ec74c53f3c51fa87c,2,-,"fetched, skip","format: software, documentation or web-app repository; its .krn files are test fixtures, examples or app data, not a score edition"
+WolfgangDrescher/vhv-documentation,master,29885263c3942239d0d60b2790793de07bd442d1,4,licenses/LICENSE,skip,duplicate: same commit as humdrum-tools/vhv-documentation

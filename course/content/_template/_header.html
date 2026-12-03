@@ -1,0 +1,32 @@
+<!-- the one header of every course page (chapter, hub, glossary): filled by i18n.fill_template from
+     {{HEADER|up=...|current=listen|glossary|centre=chapter|years}} in each template -->
+<header class="bar">
+  <a class="brand" href="{{UP}}../" aria-label="{{T:chrome.brand_aria}}">
+    <svg class="mark" viewBox="0 0 28 20" aria-hidden="true"><path d="M1 4H27M1 8H27M1 12H27M1 16H27" class="mark-staff"/><path d="M19 1V19M21.5 1V19" class="mark-bar"/></svg>
+    <span>{{T:chrome.brand}}</span>
+  </a>
+  <p class="centre">{{HEADER_CENTRE}}</p>
+  <div class="bar-r">
+  <nav class="doors-nav" aria-label="{{T:chrome.doors_aria}}">
+    <a href="{{UP}}index.html"{{CUR_LISTEN}}>{{T:chrome.door_listen}}</a>
+    <a href="{{UP}}../explore/">{{T:chrome.door_explore}}</a>
+    <a href="{{UP}}../experiment/">{{T:chrome.door_experiment}}</a>
+    <a class="gl-door" href="{{UP}}glossary/"{{CUR_GLOSSARY}}>{{T:chrome.door_glossary}}</a>
+    {{READING_DOOR}}
+  </nav>
+  {{LANG_NAV}}
+  <button class="menu-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu-sheet">{{T:nav.menu}}</button>
+  {{LANG_ONE}}
+  <button class="mt-theme" type="button" data-mt-theme aria-pressed="false" aria-label="{{T:chrome.theme_switch}}" title="{{T:chrome.theme_switch}}"><svg class="mt-theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="mt-theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+  </div>
+  <div class="menu-sheet" id="menu-sheet" role="dialog" aria-label="{{T:nav.menu_aria}}" hidden>
+    <nav aria-label="{{T:chrome.doors_aria}}">
+    <a href="{{UP}}index.html"{{CUR_LISTEN}}>{{T:chrome.door_listen}}</a>
+    <a href="{{UP}}../explore/">{{T:chrome.door_explore}}</a>
+    <a href="{{UP}}../experiment/">{{T:chrome.door_experiment}}</a>
+    <a href="{{UP}}glossary/"{{CUR_GLOSSARY}}>{{T:chrome.door_glossary}}</a>
+    {{READING_DOOR}}
+    </nav>
+    {{LANG_PAIR}}
+  </div>
+</header>

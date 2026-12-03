@@ -1,0 +1,9 @@
+{
+ "_note": "PLACEHOLDER for the v2 result banner (studio/src/studio/result_banner.py; director 2026-12-01: strongest v2 verdict only, behind MT_RESULT_BANNER, off by default). The real file is studio/site/result-banner.json, written by the writeup lane's emitter (writeup/tools/emit_banner.py) on Thursday 3 December in this shape. The lines are as long as the locked ones will be, so the layout is tested at its real length. Never shipped: only MT_RESULT_BANNER=placeholder reads this file, and the page marks the banner PLACEHOLDER.",
+ "verdict": "post-1909-like",
+ "line_en": "[Placeholder, not a result] Writeup's locked banner line goes here on Thursday 3 December, at about this length: what the project tries, how far v2 got, quoted word for word in its pre-registered wording, that v2 is a second, redesigned attempt after a null first one, the calibration caveat when it applies, and that this does not yet show the model invented jazz.",
+ "line_es": "[Marcador, no es un resultado; texto de prueba con la longitud del peor caso] Aquí va la línea del banner que fije writeup, el jueves 3 de diciembre, con más o menos esta longitud: qué intenta el proyecto, hasta dónde llegó v2, citado palabra por palabra en su redacción prerregistrada en inglés y con su glosa en español entre paréntesis, que v2 es un segundo intento, rediseñado, después de un primero nulo, la salvedad de la calibración de 1890 cuando corresponda, y que esto todavía no muestra que el modelo haya inventado el jazz.",
+ "results_href": "https://github.com/FavioVazquez/musictheory/blob/main/writeup/public/RESULTS-v2.md",
+ "results_href_es": "https://github.com/FavioVazquez/musictheory/blob/main/writeup/public/RESULTS-v2.es.md",
+ "PLACEHOLDER": true
+}

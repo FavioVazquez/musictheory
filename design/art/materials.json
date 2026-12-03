@@ -1,0 +1,260 @@
+[
+ {
+  "world": "5",
+  "name": "cover-paper",
+  "file": "wustl/b89641127_0000.jp2",
+  "crop": [
+   2640,
+   3420,
+   720,
+   720
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "fine": 2.2,
+  "coarse": 36,
+  "strength": 2.5,
+  "notes": "Maple Leaf Rag cover (1899), unprinted paper: wood-pulp stock, foxing, light handling creases",
+  "delattice": true
+ },
+ {
+  "world": "5",
+  "name": "cover-ink-line",
+  "file": "wustl/b88454666_0000.jp2",
+  "crop": [
+   2300,
+   2000,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 5,
+  "notes": "Dill Pickles (1906): green line printing on cream stock, ink spread and squash at the edges, a green screened tint at the lower right",
+  "delattice": true
+ },
+ {
+  "world": "5",
+  "name": "cover-screen",
+  "file": "wustl/b88454630_0000.jp2",
+  "crop": [
+   1200,
+   1800,
+   512,
+   512
+  ],
+  "size": 512,
+  "kind": "print",
+  "tile": false,
+  "strength": 5,
+  "notes": "Wall Street Rag (1909): black key printed over orange stock, coarse grain and broken edges where ink missed the tooth",
+  "delattice": true
+ },
+ {
+  "world": "5",
+  "name": "roll-paper-backlit",
+  "file": "bne/RP_5194_rollo.jpg",
+  "crop": [
+   500,
+   9420,
+   400,
+   400
+  ],
+  "size": 512,
+  "kind": "paper",
+  "inpaint_bright": 28,
+  "fine": 0.7,
+  "coarse": 14,
+  "strength": 4,
+  "notes": "88-note roll paper in transmitted light (perforations filled from the paper around them): the fibre formation that shows when light comes through the roll"
+ },
+ {
+  "world": "1",
+  "name": "typeset-staff",
+  "file": "sgv/VM100_7RES_0010.jp2",
+  "crop": [
+   2200,
+   2050,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 5,
+  "notes": "d'Ath, Douai 1626: movable-type music, lozenge heads and staff lines built from type pieces with visible joins, ink squeezed at the edges of the type",
+  "delattice": true
+ },
+ {
+  "world": "1",
+  "name": "laid-paper",
+  "file": "sgv/VM100_7RES_0029.jp2",
+  "crop": [
+   1700,
+   3050,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "fine": 0.7,
+  "coarse": 20,
+  "strength": 4,
+  "notes": "d'Ath, Douai 1626: the blank verso of the book's last printed leaf, cut at native resolution (1 scan px per texture px): rag fibres and laid lines; faint show-through of the other side is real",
+  "delattice": true
+ },
+ {
+  "world": "1",
+  "name": "binding-marbled",
+  "file": "sgv/VM100_7RES_0002.jp2",
+  "crop": [
+   1900,
+   1400,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "fine": 0.8,
+  "coarse": 20,
+  "strength": 3,
+  "notes": "the volume's marbled-paper board (binding date unknown, likely later than 1626): use only as the book's exterior, not as a 1620s claim",
+  "delattice": true
+ },
+ {
+  "world": "2",
+  "name": "plate-corner",
+  "file": "rijks/RP-P-1938-1383.jpg",
+  "crop": [
+   200,
+   5100,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "plate",
+  "tile": false,
+  "strength": 6,
+  "fine": 0.8,
+  "coarse": 30,
+  "notes": "Zumbach, Leiden 1743, etched music plate Tab. I: the plate's lower-left corner, engraved border, plate tone inside, clean margin outside"
+ },
+ {
+  "world": "2",
+  "name": "engraved-line",
+  "file": "rijks/RP-P-1938-1383.jpg",
+  "crop": [
+   1600,
+   2000,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 5,
+  "notes": "the same plate's engraved keyboard and lettering: burin and etched line, swelling strokes, ink held in the grooves"
+ },
+ {
+  "world": "2",
+  "name": "plate-paper",
+  "file": "rijks/RP-P-1938-1383.jpg",
+  "crop": [
+   3300,
+   5600,
+   700,
+   700
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "fine": 1.2,
+  "coarse": 24,
+  "strength": 3,
+  "notes": "the sheet's margin outside the plate: damp-printed laid paper, no ink",
+  "delattice": true
+ },
+ {
+  "world": "3",
+  "name": "wove-plate-edge",
+  "file": "wustl/b25699623_0000.jp2",
+  "crop": [
+   500,
+   3600,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "tile": false,
+  "fine": 0.8,
+  "coarse": 28,
+  "strength": 6,
+  "notes": "Cappi, Vienna 1822, wrapper (greyscale scan): smooth wove paper with the plate impression's edge pressed into it; tint albedo with the era paper colour"
+ },
+ {
+  "world": "3",
+  "name": "didone-engraving",
+  "file": "wustl/b25669850-pno_0000.jp2",
+  "crop": [
+   3000,
+   3800,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 4,
+  "notes": "Artaria, Vienna 1818, title page (greyscale scan): engraved script and Didone capitals, hairline and full, on wove paper"
+ },
+ {
+  "world": "3",
+  "name": "wove-paper",
+  "file": "wustl/b25699623_0000.jp2",
+  "crop": [
+   2500,
+   4600,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "paper",
+  "fine": 0.8,
+  "coarse": 22,
+  "strength": 4,
+  "notes": "the same wrapper inside the plate: wove paper tooth, no laid lines"
+ },
+ {
+  "world": "4",
+  "name": "tint-stone-edge",
+  "file": "loc/pga-12612u.tif",
+  "crop": [
+   150,
+   200,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 4,
+  "notes": "Sarony & Major, 1852, Metropolitan polkas: buff tint stone with highlights scraped out (the arc), the tint's edge and the key stone's rule"
+ },
+ {
+  "world": "4",
+  "name": "crayon-grain",
+  "file": "loc/pga-08341u.tif",
+  "crop": [
+   2200,
+   900,
+   1024,
+   1024
+  ],
+  "size": 1024,
+  "kind": "print",
+  "tile": false,
+  "strength": 4,
+  "notes": "My cottage home, 1854: black lithographic crayon on the stone's grain, from solid shadow to the lightest touch"
+ }
+]

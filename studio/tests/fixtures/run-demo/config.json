@@ -1,0 +1,19 @@
+{
+ "config": {
+  "run": "runs/run-demo",
+  "preset": "30m",
+  "mix": "abc=0.3,music_prose=0.2,general=0.5"
+ },
+ "model": {
+  "vocab_size": 16384,
+  "block_size": 2048,
+  "n_layer": 8,
+  "n_head": 8,
+  "n_embd": 512
+ },
+ "params": 33564160,
+ "max_steps": 400,
+ "tokens_total": 209715200,
+ "select_metric": "abc",
+ "note": "synthetic fixture for studio tests; not a real run"
+}

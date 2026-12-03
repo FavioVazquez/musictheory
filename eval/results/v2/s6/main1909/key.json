@@ -1,0 +1,4908 @@
+{
+ "tag": "v2:main1909:scored",
+ "n_batches": 181,
+ "runs_per_batch": 5,
+ "invocation": "Batch file: {path}",
+ "codes": {
+  "AGFS": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510048",
+   "group": "base:ckpt10",
+   "batch": "batch_0000",
+   "shift": -2
+  },
+  "FDHG": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410002",
+   "group": "arm:C",
+   "batch": "batch_0000",
+   "shift": 1
+  },
+  "JLPT": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520026",
+   "group": "base:ckpt30",
+   "batch": "batch_0000",
+   "shift": -5
+  },
+  "QWTO": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520022",
+   "group": "base:ckpt30",
+   "batch": "batch_0000",
+   "shift": 5
+  },
+  "AFBD": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100012",
+   "group": "arm:A",
+   "batch": "batch_0001",
+   "shift": 1
+  },
+  "CEVU": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100024",
+   "group": "arm:A",
+   "batch": "batch_0001",
+   "shift": 0
+  },
+  "IRVN": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510064",
+   "group": "base:ckpt10",
+   "batch": "batch_0001",
+   "shift": -5
+  },
+  "RRBM": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520019",
+   "group": "base:ckpt30",
+   "batch": "batch_0001",
+   "shift": 1
+  },
+  "UNDH": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410022",
+   "group": "arm:C",
+   "batch": "batch_0001",
+   "shift": 6
+  },
+  "YIXD": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201168",
+   "group": "arm:B",
+   "batch": "batch_0001",
+   "shift": -5
+  },
+  "ZADR": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710037",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0001",
+   "shift": -2
+  },
+  "CGBU": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520017",
+   "group": "base:ckpt30",
+   "batch": "batch_0002",
+   "shift": -1
+  },
+  "GINF": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710029",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0002",
+   "shift": 6
+  },
+  "KDOY": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410029",
+   "group": "arm:C",
+   "batch": "batch_0002",
+   "shift": -3
+  },
+  "RYED": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410051",
+   "group": "arm:C",
+   "batch": "batch_0002",
+   "shift": -4
+  },
+  "VJTA": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510059",
+   "group": "base:ckpt10",
+   "batch": "batch_0002",
+   "shift": 4
+  },
+  "DVRO": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710005",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0003",
+   "shift": 0
+  },
+  "KOXA": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710031",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0003",
+   "shift": -2
+  },
+  "OMRQ": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510011",
+   "group": "base:ckpt10",
+   "batch": "batch_0003",
+   "shift": 1
+  },
+  "EHKU": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s3200129",
+   "group": "arm:B",
+   "batch": "batch_0004",
+   "shift": 3
+  },
+  "OWVM": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410040",
+   "group": "arm:C",
+   "batch": "batch_0004",
+   "shift": 0
+  },
+  "OZJK": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510096",
+   "group": "base:ckpt10",
+   "batch": "batch_0004",
+   "shift": 6
+  },
+  "QXDD": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410051",
+   "group": "arm:C",
+   "batch": "batch_0004",
+   "shift": -3
+  },
+  "WMVS": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200208",
+   "group": "arm:B",
+   "batch": "batch_0004",
+   "shift": 4
+  },
+  "WSUS": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510074",
+   "group": "base:ckpt10",
+   "batch": "batch_0004",
+   "shift": 5
+  },
+  "NDFK": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100001",
+   "group": "arm:A",
+   "batch": "batch_0005",
+   "shift": -2
+  },
+  "NTEZ": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710016",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0005",
+   "shift": 3
+  },
+  "VCPU": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510079",
+   "group": "base:ckpt10",
+   "batch": "batch_0005",
+   "shift": 5
+  },
+  "MFXW": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710041",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0006",
+   "shift": 2
+  },
+  "NMOA": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100000",
+   "group": "arm:A",
+   "batch": "batch_0006",
+   "shift": -1
+  },
+  "VHXZ": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610017",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0006",
+   "shift": -4
+  },
+  "FETG": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520010",
+   "group": "base:ckpt30",
+   "batch": "batch_0007",
+   "shift": -5
+  },
+  "KZJU": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201248",
+   "group": "arm:B",
+   "batch": "batch_0007",
+   "shift": 5
+  },
+  "XKOU": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610029",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0007",
+   "shift": 0
+  },
+  "GUPR": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520016",
+   "group": "base:ckpt30",
+   "batch": "batch_0008",
+   "shift": 6
+  },
+  "HNNY": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610024",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0008",
+   "shift": 2
+  },
+  "KDMB": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710007",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0008",
+   "shift": 2
+  },
+  "MQGV": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710017",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0008",
+   "shift": -5
+  },
+  "OGTG": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201728",
+   "group": "arm:B",
+   "batch": "batch_0008",
+   "shift": 0
+  },
+  "UKQA": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410017",
+   "group": "arm:C",
+   "batch": "batch_0008",
+   "shift": -2
+  },
+  "XLMC": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410044",
+   "group": "arm:C",
+   "batch": "batch_0008",
+   "shift": -3
+  },
+  "GBAK": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710004",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0009",
+   "shift": 2
+  },
+  "EDAE": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520027",
+   "group": "base:ckpt30",
+   "batch": "batch_0010",
+   "shift": -1
+  },
+  "IYVH": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710014",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0010",
+   "shift": -1
+  },
+  "QPRV": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510051",
+   "group": "base:ckpt10",
+   "batch": "batch_0010",
+   "shift": -1
+  },
+  "SNVT": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510098",
+   "group": "base:ckpt10",
+   "batch": "batch_0010",
+   "shift": 6
+  },
+  "DWOT": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410015",
+   "group": "arm:C",
+   "batch": "batch_0011",
+   "shift": 5
+  },
+  "ROSF": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100023",
+   "group": "arm:A",
+   "batch": "batch_0011",
+   "shift": -2
+  },
+  "XUQG": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710008",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0011",
+   "shift": 1
+  },
+  "YURG": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510064",
+   "group": "base:ckpt10",
+   "batch": "batch_0011",
+   "shift": 3
+  },
+  "CNMU": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610047",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0012",
+   "shift": 3
+  },
+  "LTGO": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201568",
+   "group": "arm:B",
+   "batch": "batch_0012",
+   "shift": -3
+  },
+  "LZZG": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410036",
+   "group": "arm:C",
+   "batch": "batch_0012",
+   "shift": 3
+  },
+  "UYCR": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520032",
+   "group": "base:ckpt30",
+   "batch": "batch_0012",
+   "shift": 6
+  },
+  "XERZ": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201488",
+   "group": "arm:B",
+   "batch": "batch_0012",
+   "shift": 3
+  },
+  "DLOQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710018",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0013",
+   "shift": 0
+  },
+  "KOET": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610075",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0013",
+   "shift": 2
+  },
+  "UQTZ": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100015",
+   "group": "arm:A",
+   "batch": "batch_0013",
+   "shift": -1
+  },
+  "BJOG": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510064",
+   "group": "base:ckpt10",
+   "batch": "batch_0015",
+   "shift": -1
+  },
+  "GYNQ": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410028",
+   "group": "arm:C",
+   "batch": "batch_0015",
+   "shift": 3
+  },
+  "ZGHB": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201088",
+   "group": "arm:B",
+   "batch": "batch_0015",
+   "shift": -1
+  },
+  "ZRTK": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520013",
+   "group": "base:ckpt30",
+   "batch": "batch_0015",
+   "shift": 1
+  },
+  "BQER": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710031",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0016",
+   "shift": 5
+  },
+  "HGIQ": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510004",
+   "group": "base:ckpt10",
+   "batch": "batch_0016",
+   "shift": -4
+  },
+  "VNSG": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100001",
+   "group": "arm:A",
+   "batch": "batch_0016",
+   "shift": -4
+  },
+  "WFLH": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710035",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0016",
+   "shift": 1
+  },
+  "KZCX": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520000",
+   "group": "base:ckpt30",
+   "batch": "batch_0017",
+   "shift": -4
+  },
+  "LVWG": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201968",
+   "group": "arm:B",
+   "batch": "batch_0017",
+   "shift": -1
+  },
+  "PNAG": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520006",
+   "group": "base:ckpt30",
+   "batch": "batch_0017",
+   "shift": 5
+  },
+  "SELP": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510001",
+   "group": "base:ckpt10",
+   "batch": "batch_0017",
+   "shift": 4
+  },
+  "YSSZ": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410001",
+   "group": "arm:C",
+   "batch": "batch_0017",
+   "shift": 2
+  },
+  "FCHH": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201888",
+   "group": "arm:B",
+   "batch": "batch_0018",
+   "shift": -1
+  },
+  "HKZZ": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s200129",
+   "group": "arm:B",
+   "batch": "batch_0018",
+   "shift": -2
+  },
+  "IOBE": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710004",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0018",
+   "shift": -3
+  },
+  "YUIP": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610070",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0018",
+   "shift": -5
+  },
+  "FIWE": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100021",
+   "group": "arm:A",
+   "batch": "batch_0019",
+   "shift": 1
+  },
+  "MKOZ": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710013",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0019",
+   "shift": -1
+  },
+  "XVQH": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100019",
+   "group": "arm:A",
+   "batch": "batch_0019",
+   "shift": 2
+  },
+  "XXFS": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710013",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0019",
+   "shift": -3
+  },
+  "CBEW": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610023",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0020",
+   "shift": 5
+  },
+  "CSQE": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610075",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0020",
+   "shift": 6
+  },
+  "DCWN": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200928",
+   "group": "arm:B",
+   "batch": "batch_0020",
+   "shift": -3
+  },
+  "KADT": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201328",
+   "group": "arm:B",
+   "batch": "batch_0020",
+   "shift": -1
+  },
+  "ULMK": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610048",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0020",
+   "shift": 5
+  },
+  "AADD": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410000",
+   "group": "arm:C",
+   "batch": "batch_0021",
+   "shift": -4
+  },
+  "ALUV": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610008",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0021",
+   "shift": 2
+  },
+  "FXBV": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410030",
+   "group": "arm:C",
+   "batch": "batch_0021",
+   "shift": -4
+  },
+  "HRAE": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410036",
+   "group": "arm:C",
+   "batch": "batch_0021",
+   "shift": -5
+  },
+  "QVNB": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710027",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0021",
+   "shift": -4
+  },
+  "NVQG": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610033",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0022",
+   "shift": 0
+  },
+  "XBSG": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201408",
+   "group": "arm:B",
+   "batch": "batch_0022",
+   "shift": 6
+  },
+  "YKQM": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610076",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0022",
+   "shift": -2
+  },
+  "PLLY": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510023",
+   "group": "base:ckpt10",
+   "batch": "batch_0023",
+   "shift": 4
+  },
+  "RFSD": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100022",
+   "group": "arm:A",
+   "batch": "batch_0023",
+   "shift": -5
+  },
+  "WZFQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710010",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0023",
+   "shift": 4
+  },
+  "SUSF": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410025",
+   "group": "arm:C",
+   "batch": "batch_0024",
+   "shift": -4
+  },
+  "TWCM": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520016",
+   "group": "base:ckpt30",
+   "batch": "batch_0024",
+   "shift": 2
+  },
+  "UPNP": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610026",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0024",
+   "shift": -5
+  },
+  "WNVI": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520017",
+   "group": "base:ckpt30",
+   "batch": "batch_0024",
+   "shift": 0
+  },
+  "YXSN": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410044",
+   "group": "arm:C",
+   "batch": "batch_0024",
+   "shift": -1
+  },
+  "NJPO": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520014",
+   "group": "base:ckpt30",
+   "batch": "batch_0025",
+   "shift": -5
+  },
+  "PSOY": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100018",
+   "group": "arm:A",
+   "batch": "batch_0025",
+   "shift": 0
+  },
+  "OMRW": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710023",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0026",
+   "shift": -1
+  },
+  "OPWK": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410037",
+   "group": "arm:C",
+   "batch": "batch_0026",
+   "shift": 4
+  },
+  "YARX": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510035",
+   "group": "base:ckpt10",
+   "batch": "batch_0026",
+   "shift": 3
+  },
+  "MBGO": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610105",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0027",
+   "shift": 1
+  },
+  "MTKQ": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100026",
+   "group": "arm:A",
+   "batch": "batch_0027",
+   "shift": 6
+  },
+  "PJNE": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520000",
+   "group": "base:ckpt30",
+   "batch": "batch_0027",
+   "shift": 6
+  },
+  "IOND": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200448",
+   "group": "arm:B",
+   "batch": "batch_0028",
+   "shift": 0
+  },
+  "KFLV": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410014",
+   "group": "arm:C",
+   "batch": "batch_0028",
+   "shift": 3
+  },
+  "NYVN": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510090",
+   "group": "base:ckpt10",
+   "batch": "batch_0028",
+   "shift": 0
+  },
+  "HIAH": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520003",
+   "group": "base:ckpt30",
+   "batch": "batch_0029",
+   "shift": -1
+  },
+  "OOAC": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410015",
+   "group": "arm:C",
+   "batch": "batch_0029",
+   "shift": -3
+  },
+  "DDBX": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520014",
+   "group": "base:ckpt30",
+   "batch": "batch_0030",
+   "shift": 4
+  },
+  "EKOU": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520009",
+   "group": "base:ckpt30",
+   "batch": "batch_0030",
+   "shift": 6
+  },
+  "ZCVZ": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520023",
+   "group": "base:ckpt30",
+   "batch": "batch_0030",
+   "shift": 0
+  },
+  "BSTS": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410034",
+   "group": "arm:C",
+   "batch": "batch_0031",
+   "shift": -4
+  },
+  "IASW": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710021",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0031",
+   "shift": -1
+  },
+  "LBQR": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610051",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0031",
+   "shift": -4
+  },
+  "RCXR": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710002",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0031",
+   "shift": -5
+  },
+  "YDJM": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100019",
+   "group": "arm:A",
+   "batch": "batch_0031",
+   "shift": -4
+  },
+  "ENMO": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510060",
+   "group": "base:ckpt10",
+   "batch": "batch_0032",
+   "shift": 5
+  },
+  "XZRH": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520006",
+   "group": "base:ckpt30",
+   "batch": "batch_0032",
+   "shift": -2
+  },
+  "KEKV": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710042",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0033",
+   "shift": 0
+  },
+  "GLGW": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410046",
+   "group": "arm:C",
+   "batch": "batch_0034",
+   "shift": 1
+  },
+  "XTCP": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410010",
+   "group": "arm:C",
+   "batch": "batch_0034",
+   "shift": 1
+  },
+  "XXEH": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610068",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0034",
+   "shift": -5
+  },
+  "YXOX": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410032",
+   "group": "arm:C",
+   "batch": "batch_0034",
+   "shift": 5
+  },
+  "AESL": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610037",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0035",
+   "shift": -1
+  },
+  "HMIN": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100006",
+   "group": "arm:A",
+   "batch": "batch_0035",
+   "shift": 6
+  },
+  "PADW": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410023",
+   "group": "arm:C",
+   "batch": "batch_0035",
+   "shift": 3
+  },
+  "UOJW": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520023",
+   "group": "base:ckpt30",
+   "batch": "batch_0035",
+   "shift": -3
+  },
+  "YKHO": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510010",
+   "group": "base:ckpt10",
+   "batch": "batch_0035",
+   "shift": 3
+  },
+  "KTKT": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610060",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0036",
+   "shift": -1
+  },
+  "MHSZ": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610049",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0037",
+   "shift": -2
+  },
+  "MYNY": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610054",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0037",
+   "shift": -2
+  },
+  "NVJI": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610031",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0037",
+   "shift": -2
+  },
+  "SRVJ": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710003",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0037",
+   "shift": -4
+  },
+  "XHEG": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100015",
+   "group": "arm:A",
+   "batch": "batch_0037",
+   "shift": 4
+  },
+  "ZUVV": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410011",
+   "group": "arm:C",
+   "batch": "batch_0037",
+   "shift": -3
+  },
+  "IWXF": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610027",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0038",
+   "shift": -4
+  },
+  "SFHG": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710010",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0038",
+   "shift": -3
+  },
+  "WYKC": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410034",
+   "group": "arm:C",
+   "batch": "batch_0038",
+   "shift": 6
+  },
+  "ACIS": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610011",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0039",
+   "shift": -3
+  },
+  "VIFT": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710013",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0039",
+   "shift": -2
+  },
+  "XKDI": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520021",
+   "group": "base:ckpt30",
+   "batch": "batch_0039",
+   "shift": 4
+  },
+  "ZDXD": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201008",
+   "group": "arm:B",
+   "batch": "batch_0039",
+   "shift": 4
+  },
+  "ARSQ": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201968",
+   "group": "arm:B",
+   "batch": "batch_0040",
+   "shift": -3
+  },
+  "JIWP": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510017",
+   "group": "base:ckpt10",
+   "batch": "batch_0040",
+   "shift": 4
+  },
+  "VNMW": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520015",
+   "group": "base:ckpt30",
+   "batch": "batch_0040",
+   "shift": 4
+  },
+  "BXAT": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520022",
+   "group": "base:ckpt30",
+   "batch": "batch_0041",
+   "shift": 4
+  },
+  "FCPU": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610033",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0041",
+   "shift": 5
+  },
+  "JSOH": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510022",
+   "group": "base:ckpt10",
+   "batch": "batch_0041",
+   "shift": -4
+  },
+  "TDIF": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100017",
+   "group": "arm:A",
+   "batch": "batch_0041",
+   "shift": 3
+  },
+  "AJHX": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610004",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0042",
+   "shift": -2
+  },
+  "HKBH": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610040",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0042",
+   "shift": 1
+  },
+  "NOWE": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100014",
+   "group": "arm:A",
+   "batch": "batch_0042",
+   "shift": 6
+  },
+  "SXHD": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520007",
+   "group": "base:ckpt30",
+   "batch": "batch_0042",
+   "shift": 0
+  },
+  "TGRA": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100007",
+   "group": "arm:A",
+   "batch": "batch_0042",
+   "shift": 4
+  },
+  "AXSN": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100016",
+   "group": "arm:A",
+   "batch": "batch_0043",
+   "shift": 3
+  },
+  "HBVC": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610039",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0043",
+   "shift": 2
+  },
+  "IHSE": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610044",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0043",
+   "shift": 2
+  },
+  "VVXT": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520025",
+   "group": "base:ckpt30",
+   "batch": "batch_0043",
+   "shift": 5
+  },
+  "QBFY": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610000",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0044",
+   "shift": 5
+  },
+  "VGXP": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s200049",
+   "group": "arm:B",
+   "batch": "batch_0044",
+   "shift": 3
+  },
+  "WGDR": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410025",
+   "group": "arm:C",
+   "batch": "batch_0044",
+   "shift": -5
+  },
+  "DLGL": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201728",
+   "group": "arm:B",
+   "batch": "batch_0045",
+   "shift": -4
+  },
+  "JNQC": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410035",
+   "group": "arm:C",
+   "batch": "batch_0045",
+   "shift": 3
+  },
+  "QGSU": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410023",
+   "group": "arm:C",
+   "batch": "batch_0045",
+   "shift": 5
+  },
+  "TABR": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520006",
+   "group": "base:ckpt30",
+   "batch": "batch_0045",
+   "shift": 5
+  },
+  "TTRN": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520007",
+   "group": "base:ckpt30",
+   "batch": "batch_0045",
+   "shift": -3
+  },
+  "UBUZ": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200048",
+   "group": "arm:B",
+   "batch": "batch_0045",
+   "shift": 3
+  },
+  "BNNZ": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201728",
+   "group": "arm:B",
+   "batch": "batch_0046",
+   "shift": -5
+  },
+  "AHNP": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100009",
+   "group": "arm:A",
+   "batch": "batch_0047",
+   "shift": 3
+  },
+  "BCAW": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510009",
+   "group": "base:ckpt10",
+   "batch": "batch_0047",
+   "shift": -2
+  },
+  "JSFW": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100009",
+   "group": "arm:A",
+   "batch": "batch_0047",
+   "shift": -4
+  },
+  "QCHN": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510083",
+   "group": "base:ckpt10",
+   "batch": "batch_0047",
+   "shift": 2
+  },
+  "VVVG": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610010",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0047",
+   "shift": -4
+  },
+  "XSJY": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610028",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0047",
+   "shift": -1
+  },
+  "BBJN": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100010",
+   "group": "arm:A",
+   "batch": "batch_0048",
+   "shift": 0
+  },
+  "CGCI": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710044",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0048",
+   "shift": 4
+  },
+  "ISWJ": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100020",
+   "group": "arm:A",
+   "batch": "batch_0048",
+   "shift": -1
+  },
+  "LANN": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520017",
+   "group": "base:ckpt30",
+   "batch": "batch_0048",
+   "shift": 3
+  },
+  "PWJA": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100003",
+   "group": "arm:A",
+   "batch": "batch_0048",
+   "shift": 0
+  },
+  "AVDT": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410027",
+   "group": "arm:C",
+   "batch": "batch_0049",
+   "shift": 2
+  },
+  "BGFU": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510020",
+   "group": "base:ckpt10",
+   "batch": "batch_0049",
+   "shift": -3
+  },
+  "FGVJ": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710009",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0049",
+   "shift": -1
+  },
+  "GSFC": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510023",
+   "group": "base:ckpt10",
+   "batch": "batch_0049",
+   "shift": 4
+  },
+  "JYQB": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410040",
+   "group": "arm:C",
+   "batch": "batch_0049",
+   "shift": -4
+  },
+  "LJGI": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201648",
+   "group": "arm:B",
+   "batch": "batch_0049",
+   "shift": 5
+  },
+  "TAXC": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201808",
+   "group": "arm:B",
+   "batch": "batch_0049",
+   "shift": 1
+  },
+  "XGUQ": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610094",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0049",
+   "shift": 2
+  },
+  "IGBQ": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100002",
+   "group": "arm:A",
+   "batch": "batch_0050",
+   "shift": 2
+  },
+  "SCWL": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710025",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0050",
+   "shift": -4
+  },
+  "VSDD": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410010",
+   "group": "arm:C",
+   "batch": "batch_0050",
+   "shift": -2
+  },
+  "BFXO": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201568",
+   "group": "arm:B",
+   "batch": "batch_0051",
+   "shift": 4
+  },
+  "HNUL": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100026",
+   "group": "arm:A",
+   "batch": "batch_0051",
+   "shift": 3
+  },
+  "HZMR": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410032",
+   "group": "arm:C",
+   "batch": "batch_0051",
+   "shift": 3
+  },
+  "NHUG": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510090",
+   "group": "base:ckpt10",
+   "batch": "batch_0051",
+   "shift": 2
+  },
+  "BDPU": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100015",
+   "group": "arm:A",
+   "batch": "batch_0052",
+   "shift": 0
+  },
+  "DRJE": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410018",
+   "group": "arm:C",
+   "batch": "batch_0052",
+   "shift": 2
+  },
+  "EQFB": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610007",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0052",
+   "shift": 4
+  },
+  "KTVA": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200528",
+   "group": "arm:B",
+   "batch": "batch_0052",
+   "shift": -3
+  },
+  "PKYR": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100015",
+   "group": "arm:A",
+   "batch": "batch_0052",
+   "shift": 3
+  },
+  "CVRS": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200368",
+   "group": "arm:B",
+   "batch": "batch_0053",
+   "shift": 6
+  },
+  "JJMV": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710032",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0053",
+   "shift": 4
+  },
+  "ZVNF": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610060",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0053",
+   "shift": -3
+  },
+  "BCQR": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610005",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0054",
+   "shift": 4
+  },
+  "BIVZ": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100007",
+   "group": "arm:A",
+   "batch": "batch_0054",
+   "shift": -4
+  },
+  "BKBI": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410035",
+   "group": "arm:C",
+   "batch": "batch_0054",
+   "shift": 1
+  },
+  "BORZ": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200848",
+   "group": "arm:B",
+   "batch": "batch_0054",
+   "shift": 3
+  },
+  "BWJC": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520020",
+   "group": "base:ckpt30",
+   "batch": "batch_0054",
+   "shift": 3
+  },
+  "EJIR": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200688",
+   "group": "arm:B",
+   "batch": "batch_0054",
+   "shift": -2
+  },
+  "KLFN": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710042",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0054",
+   "shift": 4
+  },
+  "UGTY": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510003",
+   "group": "base:ckpt10",
+   "batch": "batch_0054",
+   "shift": 0
+  },
+  "XKCO": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200608",
+   "group": "arm:B",
+   "batch": "batch_0054",
+   "shift": 1
+  },
+  "CSXJ": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100007",
+   "group": "arm:A",
+   "batch": "batch_0055",
+   "shift": -2
+  },
+  "EMUF": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510100",
+   "group": "base:ckpt10",
+   "batch": "batch_0055",
+   "shift": 0
+  },
+  "IJNK": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100032",
+   "group": "arm:A",
+   "batch": "batch_0055",
+   "shift": 2
+  },
+  "QZKZ": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410046",
+   "group": "arm:C",
+   "batch": "batch_0055",
+   "shift": -3
+  },
+  "UWDB": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100005",
+   "group": "arm:A",
+   "batch": "batch_0055",
+   "shift": -4
+  },
+  "VCPV": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710030",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0055",
+   "shift": -3
+  },
+  "WKVG": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710035",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0055",
+   "shift": -1
+  },
+  "DZVT": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100008",
+   "group": "arm:A",
+   "batch": "batch_0056",
+   "shift": -3
+  },
+  "MKSA": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520019",
+   "group": "base:ckpt30",
+   "batch": "batch_0056",
+   "shift": -4
+  },
+  "NZVV": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410011",
+   "group": "arm:C",
+   "batch": "batch_0056",
+   "shift": 2
+  },
+  "OYYG": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201408",
+   "group": "arm:B",
+   "batch": "batch_0056",
+   "shift": 2
+  },
+  "RBWE": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520018",
+   "group": "base:ckpt30",
+   "batch": "batch_0056",
+   "shift": 1
+  },
+  "ZJVJ": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410033",
+   "group": "arm:C",
+   "batch": "batch_0056",
+   "shift": 5
+  },
+  "OYRK": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100000",
+   "group": "arm:A",
+   "batch": "batch_0057",
+   "shift": 5
+  },
+  "ZIWM": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710014",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0057",
+   "shift": 3
+  },
+  "BDAC": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200688",
+   "group": "arm:B",
+   "batch": "batch_0058",
+   "shift": 5
+  },
+  "FBNX": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410040",
+   "group": "arm:C",
+   "batch": "batch_0058",
+   "shift": 3
+  },
+  "VILT": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100012",
+   "group": "arm:A",
+   "batch": "batch_0058",
+   "shift": -5
+  },
+  "NRQB": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410049",
+   "group": "arm:C",
+   "batch": "batch_0059",
+   "shift": -3
+  },
+  "SHDD": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201328",
+   "group": "arm:B",
+   "batch": "batch_0059",
+   "shift": -5
+  },
+  "UEND": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410002",
+   "group": "arm:C",
+   "batch": "batch_0059",
+   "shift": -2
+  },
+  "UMSE": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610024",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0059",
+   "shift": -2
+  },
+  "FXJA": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520030",
+   "group": "base:ckpt30",
+   "batch": "batch_0060",
+   "shift": 6
+  },
+  "GIXA": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100003",
+   "group": "arm:A",
+   "batch": "batch_0060",
+   "shift": 5
+  },
+  "NBQU": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610034",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0060",
+   "shift": -1
+  },
+  "BWUQ": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410012",
+   "group": "arm:C",
+   "batch": "batch_0061",
+   "shift": -1
+  },
+  "PHIM": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610034",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0061",
+   "shift": 6
+  },
+  "VQAZ": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201888",
+   "group": "arm:B",
+   "batch": "batch_0061",
+   "shift": 6
+  },
+  "CWLU": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710006",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0062",
+   "shift": -1
+  },
+  "RLWS": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410034",
+   "group": "arm:C",
+   "batch": "batch_0062",
+   "shift": -1
+  },
+  "DQXT": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410018",
+   "group": "arm:C",
+   "batch": "batch_0063",
+   "shift": -5
+  },
+  "GAGD": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610019",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0063",
+   "shift": -4
+  },
+  "KMXT": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410050",
+   "group": "arm:C",
+   "batch": "batch_0063",
+   "shift": -2
+  },
+  "YOKK": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510058",
+   "group": "base:ckpt10",
+   "batch": "batch_0063",
+   "shift": 3
+  },
+  "FKSF": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520008",
+   "group": "base:ckpt30",
+   "batch": "batch_0064",
+   "shift": 1
+  },
+  "FMDH": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710020",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0064",
+   "shift": 2
+  },
+  "WHRT": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520007",
+   "group": "base:ckpt30",
+   "batch": "batch_0064",
+   "shift": 6
+  },
+  "YPQR": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100023",
+   "group": "arm:A",
+   "batch": "batch_0064",
+   "shift": -1
+  },
+  "IIXA": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520027",
+   "group": "base:ckpt30",
+   "batch": "batch_0065",
+   "shift": 1
+  },
+  "YXLX": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520026",
+   "group": "base:ckpt30",
+   "batch": "batch_0065",
+   "shift": 1
+  },
+  "JCMI": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520008",
+   "group": "base:ckpt30",
+   "batch": "batch_0066",
+   "shift": 3
+  },
+  "OAPF": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510042",
+   "group": "base:ckpt10",
+   "batch": "batch_0066",
+   "shift": -1
+  },
+  "PEOE": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710026",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0066",
+   "shift": 5
+  },
+  "QLTV": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510013",
+   "group": "base:ckpt10",
+   "batch": "batch_0066",
+   "shift": -3
+  },
+  "KRZO": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610052",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0067",
+   "shift": -1
+  },
+  "GQQU": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710010",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0068",
+   "shift": 4
+  },
+  "ILJH": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520018",
+   "group": "base:ckpt30",
+   "batch": "batch_0068",
+   "shift": -5
+  },
+  "LJZT": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100025",
+   "group": "arm:A",
+   "batch": "batch_0068",
+   "shift": -2
+  },
+  "LUKH": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520018",
+   "group": "base:ckpt30",
+   "batch": "batch_0068",
+   "shift": -2
+  },
+  "XASX": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410026",
+   "group": "arm:C",
+   "batch": "batch_0068",
+   "shift": 2
+  },
+  "XFUD": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410023",
+   "group": "arm:C",
+   "batch": "batch_0068",
+   "shift": 3
+  },
+  "GXQG": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510046",
+   "group": "base:ckpt10",
+   "batch": "batch_0069",
+   "shift": 1
+  },
+  "IVBV": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710022",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0069",
+   "shift": -1
+  },
+  "MFLY": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610036",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0069",
+   "shift": 3
+  },
+  "TJKE": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200048",
+   "group": "arm:B",
+   "batch": "batch_0069",
+   "shift": 4
+  },
+  "WMCY": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710032",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0069",
+   "shift": -5
+  },
+  "ZDOV": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100010",
+   "group": "arm:A",
+   "batch": "batch_0069",
+   "shift": -1
+  },
+  "MKDU": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710031",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0070",
+   "shift": 3
+  },
+  "MUGB": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520007",
+   "group": "base:ckpt30",
+   "batch": "batch_0070",
+   "shift": -1
+  },
+  "YQTR": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200528",
+   "group": "arm:B",
+   "batch": "batch_0070",
+   "shift": -4
+  },
+  "DGHS": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100009",
+   "group": "arm:A",
+   "batch": "batch_0071",
+   "shift": 2
+  },
+  "NKUB": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510072",
+   "group": "base:ckpt10",
+   "batch": "batch_0071",
+   "shift": -4
+  },
+  "UTST": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520011",
+   "group": "base:ckpt30",
+   "batch": "batch_0071",
+   "shift": 4
+  },
+  "VBYW": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710031",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0071",
+   "shift": -4
+  },
+  "XOUM": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100014",
+   "group": "arm:A",
+   "batch": "batch_0071",
+   "shift": 5
+  },
+  "EKRB": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710001",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0072",
+   "shift": 2
+  },
+  "KQKP": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610008",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0072",
+   "shift": -3
+  },
+  "MDCO": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100027",
+   "group": "arm:A",
+   "batch": "batch_0072",
+   "shift": -5
+  },
+  "OZLB": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200608",
+   "group": "arm:B",
+   "batch": "batch_0072",
+   "shift": -2
+  },
+  "VCRV": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520012",
+   "group": "base:ckpt30",
+   "batch": "batch_0072",
+   "shift": 5
+  },
+  "ZYXH": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610035",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0072",
+   "shift": 6
+  },
+  "GWNO": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200288",
+   "group": "arm:B",
+   "batch": "batch_0073",
+   "shift": 1
+  },
+  "MDCT": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410023",
+   "group": "arm:C",
+   "batch": "batch_0073",
+   "shift": -4
+  },
+  "PKXC": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410021",
+   "group": "arm:C",
+   "batch": "batch_0073",
+   "shift": -4
+  },
+  "QHBG": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s4200369",
+   "group": "arm:B",
+   "batch": "batch_0073",
+   "shift": -1
+  },
+  "ZGKM": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520029",
+   "group": "base:ckpt30",
+   "batch": "batch_0073",
+   "shift": -4
+  },
+  "ZYBU": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s3200049",
+   "group": "arm:B",
+   "batch": "batch_0073",
+   "shift": 6
+  },
+  "BTLG": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200768",
+   "group": "arm:B",
+   "batch": "batch_0074",
+   "shift": -5
+  },
+  "LOET": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520009",
+   "group": "base:ckpt30",
+   "batch": "batch_0074",
+   "shift": -3
+  },
+  "PFFS": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510080",
+   "group": "base:ckpt10",
+   "batch": "batch_0074",
+   "shift": -3
+  },
+  "SEME": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710034",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0074",
+   "shift": 6
+  },
+  "KSBH": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520001",
+   "group": "base:ckpt30",
+   "batch": "batch_0075",
+   "shift": 2
+  },
+  "RDMH": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520020",
+   "group": "base:ckpt30",
+   "batch": "batch_0075",
+   "shift": -5
+  },
+  "STEJ": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610095",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0075",
+   "shift": 6
+  },
+  "WNWA": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710010",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0075",
+   "shift": 0
+  },
+  "AHFV": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520020",
+   "group": "base:ckpt30",
+   "batch": "batch_0076",
+   "shift": -1
+  },
+  "ENYU": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520029",
+   "group": "base:ckpt30",
+   "batch": "batch_0076",
+   "shift": -1
+  },
+  "KJTY": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510064",
+   "group": "base:ckpt10",
+   "batch": "batch_0076",
+   "shift": 0
+  },
+  "NSXJ": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100006",
+   "group": "arm:A",
+   "batch": "batch_0076",
+   "shift": 3
+  },
+  "NAVH": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410038",
+   "group": "arm:C",
+   "batch": "batch_0077",
+   "shift": 6
+  },
+  "OBIY": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510084",
+   "group": "base:ckpt10",
+   "batch": "batch_0077",
+   "shift": -2
+  },
+  "NJJS": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510032",
+   "group": "base:ckpt10",
+   "batch": "batch_0078",
+   "shift": -2
+  },
+  "QGFL": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520005",
+   "group": "base:ckpt30",
+   "batch": "batch_0078",
+   "shift": 0
+  },
+  "TEHH": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610006",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0078",
+   "shift": 0
+  },
+  "VSRW": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510036",
+   "group": "base:ckpt10",
+   "batch": "batch_0078",
+   "shift": 0
+  },
+  "YPZR": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410041",
+   "group": "arm:C",
+   "batch": "batch_0078",
+   "shift": -1
+  },
+  "DKFY": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100007",
+   "group": "arm:A",
+   "batch": "batch_0079",
+   "shift": 4
+  },
+  "LGTI": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710020",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0079",
+   "shift": 0
+  },
+  "MIFS": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100021",
+   "group": "arm:A",
+   "batch": "batch_0079",
+   "shift": 4
+  },
+  "UMPW": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410032",
+   "group": "arm:C",
+   "batch": "batch_0079",
+   "shift": 5
+  },
+  "XPWZ": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200848",
+   "group": "arm:B",
+   "batch": "batch_0079",
+   "shift": -4
+  },
+  "JYII": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610044",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0080",
+   "shift": 5
+  },
+  "LTCS": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410062",
+   "group": "arm:C",
+   "batch": "batch_0080",
+   "shift": -1
+  },
+  "XSXR": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710030",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0080",
+   "shift": -5
+  },
+  "YWGF": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200128",
+   "group": "arm:B",
+   "batch": "batch_0080",
+   "shift": 3
+  },
+  "ZAPA": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510039",
+   "group": "base:ckpt10",
+   "batch": "batch_0080",
+   "shift": -5
+  },
+  "COPO": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100018",
+   "group": "arm:A",
+   "batch": "batch_0081",
+   "shift": 0
+  },
+  "ERQC": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410032",
+   "group": "arm:C",
+   "batch": "batch_0081",
+   "shift": -2
+  },
+  "HWSW": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610016",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0081",
+   "shift": 0
+  },
+  "HZKG": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510039",
+   "group": "base:ckpt10",
+   "batch": "batch_0081",
+   "shift": 0
+  },
+  "PJJC": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510059",
+   "group": "base:ckpt10",
+   "batch": "batch_0081",
+   "shift": -3
+  },
+  "RROX": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710039",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0081",
+   "shift": 2
+  },
+  "VAVC": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100004",
+   "group": "arm:A",
+   "batch": "batch_0081",
+   "shift": -5
+  },
+  "ZPUK": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610027",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0081",
+   "shift": 2
+  },
+  "JFPQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710051",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0082",
+   "shift": 0
+  },
+  "JZLH": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520013",
+   "group": "base:ckpt30",
+   "batch": "batch_0082",
+   "shift": 3
+  },
+  "NIDM": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201328",
+   "group": "arm:B",
+   "batch": "batch_0082",
+   "shift": 1
+  },
+  "FKRK": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s2200049",
+   "group": "arm:B",
+   "batch": "batch_0083",
+   "shift": 0
+  },
+  "SVOQ": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610047",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0083",
+   "shift": 2
+  },
+  "XGSA": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510010",
+   "group": "base:ckpt10",
+   "batch": "batch_0083",
+   "shift": 4
+  },
+  "ZTNY": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520006",
+   "group": "base:ckpt30",
+   "batch": "batch_0083",
+   "shift": -1
+  },
+  "DAAC": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510004",
+   "group": "base:ckpt10",
+   "batch": "batch_0084",
+   "shift": 3
+  },
+  "DGZM": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710023",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0084",
+   "shift": -3
+  },
+  "EUMT": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610038",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0084",
+   "shift": -2
+  },
+  "EVXE": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410009",
+   "group": "arm:C",
+   "batch": "batch_0084",
+   "shift": 2
+  },
+  "ZYUL": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710002",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0084",
+   "shift": 5
+  },
+  "OYDV": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201008",
+   "group": "arm:B",
+   "batch": "batch_0085",
+   "shift": 5
+  },
+  "USQT": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510037",
+   "group": "base:ckpt10",
+   "batch": "batch_0085",
+   "shift": 3
+  },
+  "DNCR": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s4200449",
+   "group": "arm:B",
+   "batch": "batch_0086",
+   "shift": 3
+  },
+  "ASQQ": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520018",
+   "group": "base:ckpt30",
+   "batch": "batch_0087",
+   "shift": -1
+  },
+  "FBNE": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201808",
+   "group": "arm:B",
+   "batch": "batch_0087",
+   "shift": -1
+  },
+  "KQMQ": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100003",
+   "group": "arm:A",
+   "batch": "batch_0087",
+   "shift": 0
+  },
+  "SVIA": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520015",
+   "group": "base:ckpt30",
+   "batch": "batch_0087",
+   "shift": 2
+  },
+  "VAZF": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520022",
+   "group": "base:ckpt30",
+   "batch": "batch_0087",
+   "shift": 1
+  },
+  "HXTI": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200528",
+   "group": "arm:B",
+   "batch": "batch_0088",
+   "shift": 0
+  },
+  "RSHB": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410013",
+   "group": "arm:C",
+   "batch": "batch_0088",
+   "shift": 0
+  },
+  "SCAM": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100001",
+   "group": "arm:A",
+   "batch": "batch_0088",
+   "shift": 2
+  },
+  "WCER": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410019",
+   "group": "arm:C",
+   "batch": "batch_0088",
+   "shift": 5
+  },
+  "EDTU": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510020",
+   "group": "base:ckpt10",
+   "batch": "batch_0089",
+   "shift": -4
+  },
+  "KGFG": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201088",
+   "group": "arm:B",
+   "batch": "batch_0089",
+   "shift": -4
+  },
+  "NWBR": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410031",
+   "group": "arm:C",
+   "batch": "batch_0089",
+   "shift": 6
+  },
+  "NWMW": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710005",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0089",
+   "shift": -4
+  },
+  "AMTV": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520031",
+   "group": "base:ckpt30",
+   "batch": "batch_0090",
+   "shift": -2
+  },
+  "DFXW": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410006",
+   "group": "arm:C",
+   "batch": "batch_0090",
+   "shift": -4
+  },
+  "VTLL": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520025",
+   "group": "base:ckpt30",
+   "batch": "batch_0090",
+   "shift": 0
+  },
+  "AGNW": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710017",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0091",
+   "shift": 1
+  },
+  "BIFL": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510021",
+   "group": "base:ckpt10",
+   "batch": "batch_0091",
+   "shift": -3
+  },
+  "DCIL": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610071",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0091",
+   "shift": 3
+  },
+  "HWVG": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510063",
+   "group": "base:ckpt10",
+   "batch": "batch_0091",
+   "shift": 0
+  },
+  "NPXL": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100012",
+   "group": "arm:A",
+   "batch": "batch_0091",
+   "shift": -4
+  },
+  "VPYW": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610014",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0091",
+   "shift": 4
+  },
+  "WBLQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710035",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0091",
+   "shift": 6
+  },
+  "YVRX": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710023",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0092",
+   "shift": 4
+  },
+  "EGBK": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520000",
+   "group": "base:ckpt30",
+   "batch": "batch_0093",
+   "shift": 0
+  },
+  "MGXK": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410036",
+   "group": "arm:C",
+   "batch": "batch_0093",
+   "shift": 3
+  },
+  "MYZA": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510028",
+   "group": "base:ckpt10",
+   "batch": "batch_0093",
+   "shift": 0
+  },
+  "QRMP": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200448",
+   "group": "arm:B",
+   "batch": "batch_0093",
+   "shift": 2
+  },
+  "WJZF": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510083",
+   "group": "base:ckpt10",
+   "batch": "batch_0093",
+   "shift": 5
+  },
+  "YCUJ": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201008",
+   "group": "arm:B",
+   "batch": "batch_0093",
+   "shift": -4
+  },
+  "ZZVL": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710005",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0093",
+   "shift": 1
+  },
+  "SACC": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610038",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0094",
+   "shift": 2
+  },
+  "VNMH": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410014",
+   "group": "arm:C",
+   "batch": "batch_0094",
+   "shift": -4
+  },
+  "YMJO": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610065",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0094",
+   "shift": 5
+  },
+  "CADK": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510024",
+   "group": "base:ckpt10",
+   "batch": "batch_0095",
+   "shift": 1
+  },
+  "CQCO": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520011",
+   "group": "base:ckpt30",
+   "batch": "batch_0095",
+   "shift": 2
+  },
+  "JYDL": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100018",
+   "group": "arm:A",
+   "batch": "batch_0095",
+   "shift": 5
+  },
+  "OJRX": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100005",
+   "group": "arm:A",
+   "batch": "batch_0095",
+   "shift": 4
+  },
+  "ROFY": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710029",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0095",
+   "shift": 1
+  },
+  "OPME": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410027",
+   "group": "arm:C",
+   "batch": "batch_0096",
+   "shift": -3
+  },
+  "PUKH": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610029",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0096",
+   "shift": -2
+  },
+  "ZJOL": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710032",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0096",
+   "shift": -5
+  },
+  "KCVO": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520013",
+   "group": "base:ckpt30",
+   "batch": "batch_0097",
+   "shift": 3
+  },
+  "TOYP": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510020",
+   "group": "base:ckpt10",
+   "batch": "batch_0097",
+   "shift": -4
+  },
+  "WBXV": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s4200209",
+   "group": "arm:B",
+   "batch": "batch_0097",
+   "shift": 5
+  },
+  "FCSY": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710029",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0098",
+   "shift": 1
+  },
+  "ICPO": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520010",
+   "group": "base:ckpt30",
+   "batch": "batch_0098",
+   "shift": -4
+  },
+  "IHDO": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410041",
+   "group": "arm:C",
+   "batch": "batch_0098",
+   "shift": -4
+  },
+  "KBHD": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410021",
+   "group": "arm:C",
+   "batch": "batch_0098",
+   "shift": 2
+  },
+  "MSRK": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100020",
+   "group": "arm:A",
+   "batch": "batch_0098",
+   "shift": 4
+  },
+  "VALO": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520032",
+   "group": "base:ckpt30",
+   "batch": "batch_0098",
+   "shift": 0
+  },
+  "AWAJ": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520023",
+   "group": "base:ckpt30",
+   "batch": "batch_0099",
+   "shift": 2
+  },
+  "GOOU": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710030",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0099",
+   "shift": 1
+  },
+  "YMDO": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610014",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0099",
+   "shift": -4
+  },
+  "ALLE": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100010",
+   "group": "arm:A",
+   "batch": "batch_0101",
+   "shift": 0
+  },
+  "LEOT": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100025",
+   "group": "arm:A",
+   "batch": "batch_0101",
+   "shift": -5
+  },
+  "ZUSZ": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520029",
+   "group": "base:ckpt30",
+   "batch": "batch_0101",
+   "shift": 2
+  },
+  "CEQC": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610067",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0102",
+   "shift": 3
+  },
+  "EWWH": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100023",
+   "group": "arm:A",
+   "batch": "batch_0102",
+   "shift": -2
+  },
+  "GRXH": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510017",
+   "group": "base:ckpt10",
+   "batch": "batch_0102",
+   "shift": -2
+  },
+  "LXCH": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710020",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0102",
+   "shift": -3
+  },
+  "WCXQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710011",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0102",
+   "shift": -4
+  },
+  "YBKC": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510082",
+   "group": "base:ckpt10",
+   "batch": "batch_0102",
+   "shift": -3
+  },
+  "BKOL": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520004",
+   "group": "base:ckpt30",
+   "batch": "batch_0103",
+   "shift": 1
+  },
+  "IMMQ": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610002",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0103",
+   "shift": 3
+  },
+  "NVUK": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201408",
+   "group": "arm:B",
+   "batch": "batch_0103",
+   "shift": -2
+  },
+  "RRBL": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710015",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0103",
+   "shift": -2
+  },
+  "UEMP": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100014",
+   "group": "arm:A",
+   "batch": "batch_0103",
+   "shift": 5
+  },
+  "WRJL": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100008",
+   "group": "arm:A",
+   "batch": "batch_0103",
+   "shift": 0
+  },
+  "EVHW": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200048",
+   "group": "arm:B",
+   "batch": "batch_0104",
+   "shift": -5
+  },
+  "MKDQ": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510006",
+   "group": "base:ckpt10",
+   "batch": "batch_0104",
+   "shift": -2
+  },
+  "NUOO": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201968",
+   "group": "arm:B",
+   "batch": "batch_0104",
+   "shift": 1
+  },
+  "RYKR": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610034",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0104",
+   "shift": -5
+  },
+  "ZIKQ": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610064",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0104",
+   "shift": 2
+  },
+  "CXFW": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710017",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0106",
+   "shift": 5
+  },
+  "EPPD": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520018",
+   "group": "base:ckpt30",
+   "batch": "batch_0106",
+   "shift": -4
+  },
+  "GSWS": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100014",
+   "group": "arm:A",
+   "batch": "batch_0106",
+   "shift": -3
+  },
+  "JVVP": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610018",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0106",
+   "shift": 3
+  },
+  "LHHM": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510065",
+   "group": "base:ckpt10",
+   "batch": "batch_0106",
+   "shift": 2
+  },
+  "NTXN": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410016",
+   "group": "arm:C",
+   "batch": "batch_0106",
+   "shift": 1
+  },
+  "UWFY": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410001",
+   "group": "arm:C",
+   "batch": "batch_0106",
+   "shift": -2
+  },
+  "IYVG": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520004",
+   "group": "base:ckpt30",
+   "batch": "batch_0107",
+   "shift": -2
+  },
+  "WYQV": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510021",
+   "group": "base:ckpt10",
+   "batch": "batch_0107",
+   "shift": 2
+  },
+  "BIAT": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510098",
+   "group": "base:ckpt10",
+   "batch": "batch_0108",
+   "shift": 6
+  },
+  "PGIT": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201248",
+   "group": "arm:B",
+   "batch": "batch_0108",
+   "shift": -3
+  },
+  "PRIW": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410031",
+   "group": "arm:C",
+   "batch": "batch_0108",
+   "shift": -3
+  },
+  "WCFW": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200048",
+   "group": "arm:B",
+   "batch": "batch_0108",
+   "shift": 2
+  },
+  "WDWX": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510022",
+   "group": "base:ckpt10",
+   "batch": "batch_0108",
+   "shift": 1
+  },
+  "YMJF": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410007",
+   "group": "arm:C",
+   "batch": "batch_0108",
+   "shift": -3
+  },
+  "ESBI": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610001",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0109",
+   "shift": 3
+  },
+  "GNQR": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100028",
+   "group": "arm:A",
+   "batch": "batch_0109",
+   "shift": -5
+  },
+  "LTPB": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710019",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0109",
+   "shift": -1
+  },
+  "QZOW": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610042",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0109",
+   "shift": -4
+  },
+  "RNHT": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100013",
+   "group": "arm:A",
+   "batch": "batch_0110",
+   "shift": 0
+  },
+  "XVGI": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610048",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0110",
+   "shift": -5
+  },
+  "ADFL": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520017",
+   "group": "base:ckpt30",
+   "batch": "batch_0111",
+   "shift": 2
+  },
+  "GQOE": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200848",
+   "group": "arm:B",
+   "batch": "batch_0111",
+   "shift": 3
+  },
+  "NRDY": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510002",
+   "group": "base:ckpt10",
+   "batch": "batch_0111",
+   "shift": -4
+  },
+  "EAWO": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710038",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0112",
+   "shift": -3
+  },
+  "GSKC": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100008",
+   "group": "arm:A",
+   "batch": "batch_0112",
+   "shift": 0
+  },
+  "QHNP": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610085",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0112",
+   "shift": 5
+  },
+  "XYMN": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201328",
+   "group": "arm:B",
+   "batch": "batch_0112",
+   "shift": -4
+  },
+  "NTFT": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510043",
+   "group": "base:ckpt10",
+   "batch": "batch_0113",
+   "shift": 0
+  },
+  "PMPZ": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520020",
+   "group": "base:ckpt30",
+   "batch": "batch_0113",
+   "shift": -1
+  },
+  "UFJL": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510082",
+   "group": "base:ckpt10",
+   "batch": "batch_0113",
+   "shift": -5
+  },
+  "UMHH": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710013",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0113",
+   "shift": -4
+  },
+  "XOJD": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200928",
+   "group": "arm:B",
+   "batch": "batch_0113",
+   "shift": -2
+  },
+  "ZEVP": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200448",
+   "group": "arm:B",
+   "batch": "batch_0113",
+   "shift": 1
+  },
+  "KUMI": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710046",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0114",
+   "shift": 1
+  },
+  "NITI": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710032",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0114",
+   "shift": -4
+  },
+  "UGMW": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510031",
+   "group": "base:ckpt10",
+   "batch": "batch_0114",
+   "shift": -3
+  },
+  "GTCI": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510021",
+   "group": "base:ckpt10",
+   "batch": "batch_0115",
+   "shift": 2
+  },
+  "IDQL": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520021",
+   "group": "base:ckpt30",
+   "batch": "batch_0115",
+   "shift": -3
+  },
+  "JXMR": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100004",
+   "group": "arm:A",
+   "batch": "batch_0115",
+   "shift": -3
+  },
+  "TGEG": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520003",
+   "group": "base:ckpt30",
+   "batch": "batch_0115",
+   "shift": 0
+  },
+  "FDIN": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410029",
+   "group": "arm:C",
+   "batch": "batch_0116",
+   "shift": 6
+  },
+  "JBYL": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520014",
+   "group": "base:ckpt30",
+   "batch": "batch_0116",
+   "shift": -1
+  },
+  "QULD": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100011",
+   "group": "arm:A",
+   "batch": "batch_0116",
+   "shift": 0
+  },
+  "UHAW": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100020",
+   "group": "arm:A",
+   "batch": "batch_0116",
+   "shift": 3
+  },
+  "MZKJ": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520016",
+   "group": "base:ckpt30",
+   "batch": "batch_0117",
+   "shift": -3
+  },
+  "CFTU": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710037",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0118",
+   "shift": 5
+  },
+  "NEQX": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520016",
+   "group": "base:ckpt30",
+   "batch": "batch_0118",
+   "shift": 5
+  },
+  "FTWM": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610056",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0119",
+   "shift": -3
+  },
+  "LBWC": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610015",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0119",
+   "shift": 2
+  },
+  "TVHB": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610055",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0119",
+   "shift": 1
+  },
+  "WRAS": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100024",
+   "group": "arm:A",
+   "batch": "batch_0119",
+   "shift": 0
+  },
+  "ILFZ": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610050",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0120",
+   "shift": 3
+  },
+  "UJLO": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100012",
+   "group": "arm:A",
+   "batch": "batch_0120",
+   "shift": 3
+  },
+  "CFIA": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710035",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0121",
+   "shift": -1
+  },
+  "LGXI": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520027",
+   "group": "base:ckpt30",
+   "batch": "batch_0121",
+   "shift": 5
+  },
+  "OSZP": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710036",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0121",
+   "shift": 5
+  },
+  "QGHW": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520008",
+   "group": "base:ckpt30",
+   "batch": "batch_0121",
+   "shift": -2
+  },
+  "OAGK": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710030",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0122",
+   "shift": 3
+  },
+  "UGCF": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410009",
+   "group": "arm:C",
+   "batch": "batch_0122",
+   "shift": -3
+  },
+  "XLAC": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410006",
+   "group": "arm:C",
+   "batch": "batch_0122",
+   "shift": -3
+  },
+  "AMXC": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410058",
+   "group": "arm:C",
+   "batch": "batch_0123",
+   "shift": -2
+  },
+  "GUHA": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100000",
+   "group": "arm:A",
+   "batch": "batch_0123",
+   "shift": 2
+  },
+  "MILK": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201328",
+   "group": "arm:B",
+   "batch": "batch_0123",
+   "shift": 0
+  },
+  "UTNC": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710025",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0123",
+   "shift": -3
+  },
+  "YEHO": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100016",
+   "group": "arm:A",
+   "batch": "batch_0123",
+   "shift": -5
+  },
+  "UZFB": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410004",
+   "group": "arm:C",
+   "batch": "batch_0124",
+   "shift": -5
+  },
+  "DPRP": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610040",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0125",
+   "shift": 4
+  },
+  "EPOB": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710008",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0125",
+   "shift": -5
+  },
+  "JGNV": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410051",
+   "group": "arm:C",
+   "batch": "batch_0125",
+   "shift": 0
+  },
+  "QIEM": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201968",
+   "group": "arm:B",
+   "batch": "batch_0125",
+   "shift": 1
+  },
+  "YREN": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510059",
+   "group": "base:ckpt10",
+   "batch": "batch_0125",
+   "shift": 5
+  },
+  "SILN": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100021",
+   "group": "arm:A",
+   "batch": "batch_0126",
+   "shift": -1
+  },
+  "ALKI": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610052",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0127",
+   "shift": 6
+  },
+  "COXP": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520024",
+   "group": "base:ckpt30",
+   "batch": "batch_0127",
+   "shift": 0
+  },
+  "PPRI": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100021",
+   "group": "arm:A",
+   "batch": "batch_0127",
+   "shift": -4
+  },
+  "RHKA": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410013",
+   "group": "arm:C",
+   "batch": "batch_0127",
+   "shift": 0
+  },
+  "ZJRY": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100019",
+   "group": "arm:A",
+   "batch": "batch_0127",
+   "shift": 3
+  },
+  "AVQK": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710003",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0128",
+   "shift": -3
+  },
+  "GZHF": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410026",
+   "group": "arm:C",
+   "batch": "batch_0128",
+   "shift": -3
+  },
+  "HNSA": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410020",
+   "group": "arm:C",
+   "batch": "batch_0128",
+   "shift": -2
+  },
+  "HUSH": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100009",
+   "group": "arm:A",
+   "batch": "batch_0128",
+   "shift": -2
+  },
+  "SDQI": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510062",
+   "group": "base:ckpt10",
+   "batch": "batch_0128",
+   "shift": 2
+  },
+  "CORU": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610031",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0129",
+   "shift": -1
+  },
+  "HDJI": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520012",
+   "group": "base:ckpt30",
+   "batch": "batch_0129",
+   "shift": -2
+  },
+  "ZMZQ": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520009",
+   "group": "base:ckpt30",
+   "batch": "batch_0129",
+   "shift": -3
+  },
+  "KIQQ": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510007",
+   "group": "base:ckpt10",
+   "batch": "batch_0130",
+   "shift": -5
+  },
+  "RBWL": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201568",
+   "group": "arm:B",
+   "batch": "batch_0130",
+   "shift": 0
+  },
+  "XETG": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200128",
+   "group": "arm:B",
+   "batch": "batch_0130",
+   "shift": 4
+  },
+  "BDBV": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100004",
+   "group": "arm:A",
+   "batch": "batch_0131",
+   "shift": 2
+  },
+  "GPHT": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100010",
+   "group": "arm:A",
+   "batch": "batch_0131",
+   "shift": 6
+  },
+  "KNMP": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710021",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0131",
+   "shift": -4
+  },
+  "UWVC": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100024",
+   "group": "arm:A",
+   "batch": "batch_0131",
+   "shift": 5
+  },
+  "IPLC": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100030",
+   "group": "arm:A",
+   "batch": "batch_0132",
+   "shift": 4
+  },
+  "NRHY": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510008",
+   "group": "base:ckpt10",
+   "batch": "batch_0132",
+   "shift": -5
+  },
+  "TBPU": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201088",
+   "group": "arm:B",
+   "batch": "batch_0132",
+   "shift": -5
+  },
+  "FNBI": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520000",
+   "group": "base:ckpt30",
+   "batch": "batch_0133",
+   "shift": -4
+  },
+  "LWVQ": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201168",
+   "group": "arm:B",
+   "batch": "batch_0133",
+   "shift": -1
+  },
+  "MVPE": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410003",
+   "group": "arm:C",
+   "batch": "batch_0133",
+   "shift": 6
+  },
+  "NIJL": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100001",
+   "group": "arm:A",
+   "batch": "batch_0133",
+   "shift": 0
+  },
+  "SNWM": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510006",
+   "group": "base:ckpt10",
+   "batch": "batch_0133",
+   "shift": -3
+  },
+  "EFVA": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510077",
+   "group": "base:ckpt10",
+   "batch": "batch_0134",
+   "shift": 2
+  },
+  "GSWE": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200688",
+   "group": "arm:B",
+   "batch": "batch_0134",
+   "shift": 5
+  },
+  "JKOE": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710017",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0134",
+   "shift": -2
+  },
+  "TLSK": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510066",
+   "group": "base:ckpt10",
+   "batch": "batch_0134",
+   "shift": -1
+  },
+  "WRFM": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410065",
+   "group": "arm:C",
+   "batch": "batch_0134",
+   "shift": 4
+  },
+  "BRPD": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200128",
+   "group": "arm:B",
+   "batch": "batch_0135",
+   "shift": -3
+  },
+  "CVEY": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200368",
+   "group": "arm:B",
+   "batch": "batch_0135",
+   "shift": 3
+  },
+  "LBRO": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510095",
+   "group": "base:ckpt10",
+   "batch": "batch_0135",
+   "shift": -2
+  },
+  "SDGQ": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520004",
+   "group": "base:ckpt30",
+   "batch": "batch_0135",
+   "shift": 1
+  },
+  "SMON": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610032",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0135",
+   "shift": 1
+  },
+  "PAUO": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610031",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0136",
+   "shift": 0
+  },
+  "RPGP": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610045",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0136",
+   "shift": 5
+  },
+  "HDSY": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100013",
+   "group": "arm:A",
+   "batch": "batch_0137",
+   "shift": -5
+  },
+  "JFWZ": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200768",
+   "group": "arm:B",
+   "batch": "batch_0137",
+   "shift": 6
+  },
+  "OFMG": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s200928",
+   "group": "arm:B",
+   "batch": "batch_0137",
+   "shift": 2
+  },
+  "OLDM": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410031",
+   "group": "arm:C",
+   "batch": "batch_0137",
+   "shift": 2
+  },
+  "VWXV": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410038",
+   "group": "arm:C",
+   "batch": "batch_0137",
+   "shift": 4
+  },
+  "GJTD": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520015",
+   "group": "base:ckpt30",
+   "batch": "batch_0138",
+   "shift": 1
+  },
+  "XWRU": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610040",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0138",
+   "shift": -5
+  },
+  "FSDS": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710028",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0139",
+   "shift": 6
+  },
+  "HEKW": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510020",
+   "group": "base:ckpt10",
+   "batch": "batch_0139",
+   "shift": -4
+  },
+  "PAZT": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100016",
+   "group": "arm:A",
+   "batch": "batch_0139",
+   "shift": 4
+  },
+  "YXOC": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510018",
+   "group": "base:ckpt10",
+   "batch": "batch_0139",
+   "shift": -1
+  },
+  "DLSE": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410036",
+   "group": "arm:C",
+   "batch": "batch_0140",
+   "shift": 5
+  },
+  "OIAL": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610071",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0140",
+   "shift": -5
+  },
+  "WZPV": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201408",
+   "group": "arm:B",
+   "batch": "batch_0140",
+   "shift": -2
+  },
+  "YGRL": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610024",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0140",
+   "shift": -2
+  },
+  "YPCW": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610066",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0140",
+   "shift": -4
+  },
+  "BGOL": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100002",
+   "group": "arm:A",
+   "batch": "batch_0141",
+   "shift": 3
+  },
+  "HXVC": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520033",
+   "group": "base:ckpt30",
+   "batch": "batch_0141",
+   "shift": -5
+  },
+  "NOSF": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100018",
+   "group": "arm:A",
+   "batch": "batch_0141",
+   "shift": 0
+  },
+  "OLRC": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710047",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0142",
+   "shift": -2
+  },
+  "RKWV": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520020",
+   "group": "base:ckpt30",
+   "batch": "batch_0142",
+   "shift": 0
+  },
+  "UCPB": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410002",
+   "group": "arm:C",
+   "batch": "batch_0142",
+   "shift": 4
+  },
+  "XBNH": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s2200289",
+   "group": "arm:B",
+   "batch": "batch_0142",
+   "shift": 0
+  },
+  "ZWXA": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710034",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0142",
+   "shift": 3
+  },
+  "CFZL": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610066",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0143",
+   "shift": -3
+  },
+  "KNWZ": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s2200449",
+   "group": "arm:B",
+   "batch": "batch_0143",
+   "shift": 6
+  },
+  "SJVO": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710010",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0143",
+   "shift": 0
+  },
+  "UPAK": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710040",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0143",
+   "shift": 0
+  },
+  "FACY": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710037",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0144",
+   "shift": 1
+  },
+  "RHKL": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410017",
+   "group": "arm:C",
+   "batch": "batch_0144",
+   "shift": -2
+  },
+  "SLEZ": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410005",
+   "group": "arm:C",
+   "batch": "batch_0144",
+   "shift": -5
+  },
+  "VTKZ": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610003",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0144",
+   "shift": 0
+  },
+  "YPSQ": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201088",
+   "group": "arm:B",
+   "batch": "batch_0144",
+   "shift": 4
+  },
+  "AXOC": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520024",
+   "group": "base:ckpt30",
+   "batch": "batch_0145",
+   "shift": -4
+  },
+  "LAHD": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610003",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0145",
+   "shift": 2
+  },
+  "RNJI": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710028",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0145",
+   "shift": -2
+  },
+  "YGNN": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200448",
+   "group": "arm:B",
+   "batch": "batch_0145",
+   "shift": -1
+  },
+  "APHW": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510077",
+   "group": "base:ckpt10",
+   "batch": "batch_0146",
+   "shift": 6
+  },
+  "BHHF": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510057",
+   "group": "base:ckpt10",
+   "batch": "batch_0146",
+   "shift": -3
+  },
+  "JRQW": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520011",
+   "group": "base:ckpt30",
+   "batch": "batch_0146",
+   "shift": -2
+  },
+  "XRBB": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510027",
+   "group": "base:ckpt10",
+   "batch": "batch_0146",
+   "shift": -4
+  },
+  "BJAV": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100024",
+   "group": "arm:A",
+   "batch": "batch_0147",
+   "shift": -4
+  },
+  "CKPB": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100005",
+   "group": "arm:A",
+   "batch": "batch_0147",
+   "shift": -2
+  },
+  "DOTW": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520005",
+   "group": "base:ckpt30",
+   "batch": "batch_0147",
+   "shift": 1
+  },
+  "FRUD": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100022",
+   "group": "arm:A",
+   "batch": "batch_0147",
+   "shift": -2
+  },
+  "OFKK": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100004",
+   "group": "arm:A",
+   "batch": "batch_0147",
+   "shift": -3
+  },
+  "QSHC": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s4200289",
+   "group": "arm:B",
+   "batch": "batch_0147",
+   "shift": -1
+  },
+  "SBNL": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520005",
+   "group": "base:ckpt30",
+   "batch": "batch_0147",
+   "shift": -2
+  },
+  "VGJR": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520009",
+   "group": "base:ckpt30",
+   "batch": "batch_0147",
+   "shift": -1
+  },
+  "VPEP": {
+   "pool": "gen-v2-main1909-A-s0",
+   "sample_id": "A-ts0-step7442-uncond-t1-k0-p1-m0-s100008",
+   "group": "arm:A",
+   "batch": "batch_0147",
+   "shift": -4
+  },
+  "MKEC": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710005",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0148",
+   "shift": 6
+  },
+  "WIOY": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1201568",
+   "group": "arm:B",
+   "batch": "batch_0148",
+   "shift": -2
+  },
+  "FQLG": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510060",
+   "group": "base:ckpt10",
+   "batch": "batch_0149",
+   "shift": 0
+  },
+  "GXNS": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200208",
+   "group": "arm:B",
+   "batch": "batch_0149",
+   "shift": -4
+  },
+  "QWGE": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100016",
+   "group": "arm:A",
+   "batch": "batch_0149",
+   "shift": 1
+  },
+  "UMFH": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610007",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0149",
+   "shift": -2
+  },
+  "ZYIX": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520021",
+   "group": "base:ckpt30",
+   "batch": "batch_0149",
+   "shift": -1
+  },
+  "LSEX": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610020",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0150",
+   "shift": 5
+  },
+  "MELU": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s200209",
+   "group": "arm:B",
+   "batch": "batch_0150",
+   "shift": -5
+  },
+  "FGFV": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520030",
+   "group": "base:ckpt30",
+   "batch": "batch_0151",
+   "shift": -2
+  },
+  "KPXS": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100018",
+   "group": "arm:A",
+   "batch": "batch_0152",
+   "shift": -4
+  },
+  "WMIB": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100023",
+   "group": "arm:A",
+   "batch": "batch_0152",
+   "shift": 5
+  },
+  "YGUW": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710014",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0152",
+   "shift": 4
+  },
+  "ACWP": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100002",
+   "group": "arm:A",
+   "batch": "batch_0153",
+   "shift": -2
+  },
+  "ARYG": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610023",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0153",
+   "shift": -4
+  },
+  "UCKM": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201888",
+   "group": "arm:B",
+   "batch": "batch_0153",
+   "shift": -5
+  },
+  "WKDI": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100006",
+   "group": "arm:A",
+   "batch": "batch_0153",
+   "shift": 5
+  },
+  "BXNZ": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410045",
+   "group": "arm:C",
+   "batch": "batch_0154",
+   "shift": 1
+  },
+  "CIIV": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520031",
+   "group": "base:ckpt30",
+   "batch": "batch_0154",
+   "shift": 5
+  },
+  "OZAY": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510019",
+   "group": "base:ckpt10",
+   "batch": "batch_0154",
+   "shift": 5
+  },
+  "QQAQ": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200688",
+   "group": "arm:B",
+   "batch": "batch_0154",
+   "shift": -1
+  },
+  "VHNH": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510029",
+   "group": "base:ckpt10",
+   "batch": "batch_0154",
+   "shift": 3
+  },
+  "LPZR": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200208",
+   "group": "arm:B",
+   "batch": "batch_0155",
+   "shift": 6
+  },
+  "OLSH": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610028",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0155",
+   "shift": 5
+  },
+  "PGZI": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520001",
+   "group": "base:ckpt30",
+   "batch": "batch_0155",
+   "shift": -1
+  },
+  "RETR": {
+   "pool": "sel-v2-main1909-C-s3",
+   "sample_id": "C-ts3-step7442-uncond-t0.8-k0-p1-m0.05-s3410007",
+   "group": "arm:C",
+   "batch": "batch_0155",
+   "shift": 1
+  },
+  "CFPE": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510072",
+   "group": "base:ckpt10",
+   "batch": "batch_0156",
+   "shift": -1
+  },
+  "DGXM": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510058",
+   "group": "base:ckpt10",
+   "batch": "batch_0156",
+   "shift": 0
+  },
+  "NFSH": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710048",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0156",
+   "shift": 5
+  },
+  "ZYKA": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410021",
+   "group": "arm:C",
+   "batch": "batch_0156",
+   "shift": -1
+  },
+  "FDPU": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201248",
+   "group": "arm:B",
+   "batch": "batch_0157",
+   "shift": 0
+  },
+  "WZUS": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510053",
+   "group": "base:ckpt10",
+   "batch": "batch_0157",
+   "shift": -5
+  },
+  "ISYS": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510080",
+   "group": "base:ckpt10",
+   "batch": "batch_0158",
+   "shift": -4
+  },
+  "OYWF": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510056",
+   "group": "base:ckpt10",
+   "batch": "batch_0158",
+   "shift": 5
+  },
+  "TMTU": {
+   "pool": "gen-v2-main1909-A-s2",
+   "sample_id": "A-ts2-step7442-uncond-t1-k0-p1-m0-s2100017",
+   "group": "arm:A",
+   "batch": "batch_0158",
+   "shift": 4
+  },
+  "YODN": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610012",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0158",
+   "shift": 6
+  },
+  "BFOQ": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510074",
+   "group": "base:ckpt10",
+   "batch": "batch_0159",
+   "shift": 3
+  },
+  "CILE": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710015",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0159",
+   "shift": 2
+  },
+  "EVCL": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510044",
+   "group": "base:ckpt10",
+   "batch": "batch_0159",
+   "shift": -3
+  },
+  "XQZK": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610053",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0159",
+   "shift": 3
+  },
+  "DUSH": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510005",
+   "group": "base:ckpt10",
+   "batch": "batch_0160",
+   "shift": 6
+  },
+  "GVFL": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710025",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0160",
+   "shift": 5
+  },
+  "YTGK": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610004",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0160",
+   "shift": 6
+  },
+  "FVUK": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710001",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0161",
+   "shift": -5
+  },
+  "LNCY": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200608",
+   "group": "arm:B",
+   "batch": "batch_0161",
+   "shift": 1
+  },
+  "ERMP": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510011",
+   "group": "base:ckpt10",
+   "batch": "batch_0162",
+   "shift": 4
+  },
+  "FOEX": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610018",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0162",
+   "shift": -3
+  },
+  "FPZZ": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510035",
+   "group": "base:ckpt10",
+   "batch": "batch_0162",
+   "shift": -1
+  },
+  "BEBZ": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520030",
+   "group": "base:ckpt30",
+   "batch": "batch_0163",
+   "shift": -3
+  },
+  "IHXN": {
+   "pool": "gen-v2-main1909-ckpt30-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t1-k0-p1-m0-s520003",
+   "group": "base:ckpt30",
+   "batch": "batch_0163",
+   "shift": 4
+  },
+  "LJOI": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201728",
+   "group": "arm:B",
+   "batch": "batch_0163",
+   "shift": 2
+  },
+  "OPPB": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s1200209",
+   "group": "arm:B",
+   "batch": "batch_0163",
+   "shift": 2
+  },
+  "OUXQ": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410039",
+   "group": "arm:C",
+   "batch": "batch_0163",
+   "shift": -1
+  },
+  "YAFP": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610040",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0163",
+   "shift": 1
+  },
+  "HSXR": {
+   "pool": "gen-v2-main1909-ckpt10-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t1-k0-p1-m0-s510004",
+   "group": "base:ckpt10",
+   "batch": "batch_0164",
+   "shift": 0
+  },
+  "HXFZ": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510039",
+   "group": "base:ckpt10",
+   "batch": "batch_0164",
+   "shift": 5
+  },
+  "JXCC": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410067",
+   "group": "arm:C",
+   "batch": "batch_0164",
+   "shift": -3
+  },
+  "KLMA": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610087",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0164",
+   "shift": -5
+  },
+  "HECU": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4200688",
+   "group": "arm:B",
+   "batch": "batch_0165",
+   "shift": 3
+  },
+  "IUGS": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100005",
+   "group": "arm:A",
+   "batch": "batch_0165",
+   "shift": 3
+  },
+  "TDCG": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520023",
+   "group": "base:ckpt30",
+   "batch": "batch_0165",
+   "shift": -2
+  },
+  "JREC": {
+   "pool": "sel-v2-main1909-ckpt10C-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t0.8-k0-p1-m0.05-s4610021",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0166",
+   "shift": -2
+  },
+  "WMZZ": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201248",
+   "group": "arm:B",
+   "batch": "batch_0166",
+   "shift": 6
+  },
+  "LSVL": {
+   "pool": "gen-v2-main1909-ckpt30-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t1-k0-p1-m0-s4520022",
+   "group": "base:ckpt30",
+   "batch": "batch_0167",
+   "shift": -3
+  },
+  "NUUE": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510068",
+   "group": "base:ckpt10",
+   "batch": "batch_0167",
+   "shift": 5
+  },
+  "OBQT": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510071",
+   "group": "base:ckpt10",
+   "batch": "batch_0167",
+   "shift": -5
+  },
+  "ODSB": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610049",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0167",
+   "shift": 1
+  },
+  "QVZA": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510040",
+   "group": "base:ckpt10",
+   "batch": "batch_0167",
+   "shift": 0
+  },
+  "ETKZ": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610051",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0168",
+   "shift": 3
+  },
+  "NNAR": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710033",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0168",
+   "shift": 3
+  },
+  "PZGW": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510004",
+   "group": "base:ckpt10",
+   "batch": "batch_0168",
+   "shift": 2
+  },
+  "XTOL": {
+   "pool": "sel-v2-main1909-ckpt30C-s4",
+   "sample_id": "ckpt30-ts4-step2233-uncond-t0.8-k0-p1-m0.05-s4710029",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0168",
+   "shift": 1
+  },
+  "IKIZ": {
+   "pool": "sel-v2-main1909-ckpt30C-s0",
+   "sample_id": "ckpt30-ts0-step2233-uncond-t0.8-k0-p1-m0.05-s710046",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0169",
+   "shift": 2
+  },
+  "JYMK": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100011",
+   "group": "arm:A",
+   "batch": "batch_0169",
+   "shift": -3
+  },
+  "OZAL": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610008",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0169",
+   "shift": 3
+  },
+  "WVCD": {
+   "pool": "gen-v2-main1909-ckpt30-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t1-k0-p1-m0-s1520003",
+   "group": "base:ckpt30",
+   "batch": "batch_0169",
+   "shift": 3
+  },
+  "EQYG": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410064",
+   "group": "arm:C",
+   "batch": "batch_0170",
+   "shift": 3
+  },
+  "HHHG": {
+   "pool": "gen-v2-main1909-B-s4",
+   "sample_id": "B-ts4-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s4201808",
+   "group": "arm:B",
+   "batch": "batch_0170",
+   "shift": 0
+  },
+  "KFEA": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410052",
+   "group": "arm:C",
+   "batch": "batch_0170",
+   "shift": 2
+  },
+  "XEGT": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710011",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0170",
+   "shift": 2
+  },
+  "DZRK": {
+   "pool": "sel-v2-main1909-ckpt10C-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t0.8-k0-p1-m0.05-s1610070",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0171",
+   "shift": 1
+  },
+  "ISDZ": {
+   "pool": "gen-v2-main1909-A-s3",
+   "sample_id": "A-ts3-step7442-uncond-t1-k0-p1-m0-s3100013",
+   "group": "arm:A",
+   "batch": "batch_0171",
+   "shift": 6
+  },
+  "TUYF": {
+   "pool": "sel-v2-main1909-ckpt10C-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t0.8-k0-p1-m0.05-s2610025",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0171",
+   "shift": 6
+  },
+  "URFT": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710019",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0171",
+   "shift": -4
+  },
+  "XYOY": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3201808",
+   "group": "arm:B",
+   "batch": "batch_0171",
+   "shift": 3
+  },
+  "BWOE": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201408",
+   "group": "arm:B",
+   "batch": "batch_0172",
+   "shift": 4
+  },
+  "EMQR": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410046",
+   "group": "arm:C",
+   "batch": "batch_0172",
+   "shift": 0
+  },
+  "HXKB": {
+   "pool": "gen-v2-main1909-B-s0",
+   "sample_id": "B-ts0-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s201648",
+   "group": "arm:B",
+   "batch": "batch_0172",
+   "shift": 4
+  },
+  "LQDW": {
+   "pool": "sel-v2-main1909-ckpt10C-s0",
+   "sample_id": "ckpt10-ts0-step744-uncond-t0.8-k0-p1-m0.05-s610001",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0172",
+   "shift": 6
+  },
+  "NWXZ": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510007",
+   "group": "base:ckpt10",
+   "batch": "batch_0172",
+   "shift": -5
+  },
+  "TWHQ": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710017",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0172",
+   "shift": -3
+  },
+  "VOAQ": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201808",
+   "group": "arm:B",
+   "batch": "batch_0172",
+   "shift": 0
+  },
+  "DKCC": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-01-t1-k0-p1-m0-s2200129",
+   "group": "arm:B",
+   "batch": "batch_0173",
+   "shift": -5
+  },
+  "GSYR": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510024",
+   "group": "base:ckpt10",
+   "batch": "batch_0173",
+   "shift": 5
+  },
+  "HSMB": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2200368",
+   "group": "arm:B",
+   "batch": "batch_0173",
+   "shift": 3
+  },
+  "OOTI": {
+   "pool": "sel-v2-main1909-ckpt10C-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t0.8-k0-p1-m0.05-s3610055",
+   "group": "base:ckpt10_sel",
+   "batch": "batch_0174",
+   "shift": 3
+  },
+  "QRAU": {
+   "pool": "gen-v2-main1909-ckpt10-s3",
+   "sample_id": "ckpt10-ts3-step744-uncond-t1-k0-p1-m0-s3510087",
+   "group": "base:ckpt10",
+   "batch": "batch_0174",
+   "shift": 3
+  },
+  "SCNV": {
+   "pool": "gen-v2-main1909-ckpt30-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t1-k0-p1-m0-s2520025",
+   "group": "base:ckpt30",
+   "batch": "batch_0174",
+   "shift": -4
+  },
+  "SLSJ": {
+   "pool": "sel-v2-main1909-C-s0",
+   "sample_id": "C-ts0-step7442-uncond-t0.8-k0-p1-m0.05-s410037",
+   "group": "arm:C",
+   "batch": "batch_0174",
+   "shift": 3
+  },
+  "UXVY": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410073",
+   "group": "arm:C",
+   "batch": "batch_0174",
+   "shift": -2
+  },
+  "DWHJ": {
+   "pool": "gen-v2-main1909-B-s3",
+   "sample_id": "B-ts3-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s3200208",
+   "group": "arm:B",
+   "batch": "batch_0175",
+   "shift": 3
+  },
+  "HETD": {
+   "pool": "sel-v2-main1909-ckpt30C-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t0.8-k0-p1-m0.05-s3710009",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0175",
+   "shift": 2
+  },
+  "HXON": {
+   "pool": "sel-v2-main1909-C-s1",
+   "sample_id": "C-ts1-step7442-uncond-t0.8-k0-p1-m0.05-s1410012",
+   "group": "arm:C",
+   "batch": "batch_0175",
+   "shift": 2
+  },
+  "RJGY": {
+   "pool": "sel-v2-main1909-ckpt30C-s2",
+   "sample_id": "ckpt30-ts2-step2233-uncond-t0.8-k0-p1-m0.05-s2710019",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0175",
+   "shift": 6
+  },
+  "YWJW": {
+   "pool": "gen-v2-main1909-B-s2",
+   "sample_id": "B-ts2-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s2201648",
+   "group": "arm:B",
+   "batch": "batch_0175",
+   "shift": -5
+  },
+  "YZEJ": {
+   "pool": "gen-v2-main1909-B-s1",
+   "sample_id": "B-ts1-step7442-B-main1909-hornpipe_reel-00-t1-k0-p1-m0-s1200928",
+   "group": "arm:B",
+   "batch": "batch_0175",
+   "shift": 6
+  },
+  "BVKK": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100013",
+   "group": "arm:A",
+   "batch": "batch_0176",
+   "shift": -2
+  },
+  "FXRP": {
+   "pool": "gen-v2-main1909-ckpt10-s1",
+   "sample_id": "ckpt10-ts1-step744-uncond-t1-k0-p1-m0-s1510007",
+   "group": "base:ckpt10",
+   "batch": "batch_0176",
+   "shift": -1
+  },
+  "JGRS": {
+   "pool": "sel-v2-main1909-ckpt30C-s1",
+   "sample_id": "ckpt30-ts1-step2233-uncond-t0.8-k0-p1-m0.05-s1710018",
+   "group": "base:ckpt30_sel",
+   "batch": "batch_0176",
+   "shift": -3
+  },
+  "QPDT": {
+   "pool": "sel-v2-main1909-C-s4",
+   "sample_id": "C-ts4-step7442-uncond-t0.8-k0-p1-m0.05-s4410063",
+   "group": "arm:C",
+   "batch": "batch_0176",
+   "shift": -1
+  },
+  "ATZH": {
+   "pool": "gen-v2-main1909-ckpt10-s2",
+   "sample_id": "ckpt10-ts2-step744-uncond-t1-k0-p1-m0-s2510029",
+   "group": "base:ckpt10",
+   "batch": "batch_0177",
+   "shift": 6
+  },
+  "DOFT": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100013",
+   "group": "arm:A",
+   "batch": "batch_0177",
+   "shift": 5
+  },
+  "MSBW": {
+   "pool": "gen-v2-main1909-ckpt30-s3",
+   "sample_id": "ckpt30-ts3-step2233-uncond-t1-k0-p1-m0-s3520028",
+   "group": "base:ckpt30",
+   "batch": "batch_0177",
+   "shift": 1
+  },
+  "VILJ": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410035",
+   "group": "arm:C",
+   "batch": "batch_0177",
+   "shift": -1
+  },
+  "MSYQ": {
+   "pool": "sel-v2-main1909-C-s2",
+   "sample_id": "C-ts2-step7442-uncond-t0.8-k0-p1-m0.05-s2410000",
+   "group": "arm:C",
+   "batch": "batch_0178",
+   "shift": 6
+  },
+  "NTGV": {
+   "pool": "gen-v2-main1909-A-s1",
+   "sample_id": "A-ts1-step7442-uncond-t1-k0-p1-m0-s1100002",
+   "group": "arm:A",
+   "batch": "batch_0178",
+   "shift": -3
+  },
+  "RQXO": {
+   "pool": "gen-v2-main1909-ckpt10-s4",
+   "sample_id": "ckpt10-ts4-step744-uncond-t1-k0-p1-m0-s4510054",
+   "group": "base:ckpt10",
+   "batch": "batch_0179",
+   "shift": 1
+  },
+  "WNCS": {
+   "pool": "gen-v2-main1909-A-s4",
+   "sample_id": "A-ts4-step7442-uncond-t1-k0-p1-m0-s4100011",
+   "group": "arm:A",
+   "batch": "batch_0179",
+   "shift": 0
+  }
+ }
+}

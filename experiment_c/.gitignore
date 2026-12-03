@@ -1,0 +1,7 @@
+# derived corpus files (rebuilt by `python3 -I src/expc/split.py --write-build`; hashes in data/build/c1750-v1/manifest.json)
+data/build/c1750-v1/c1750/
+data/build/c1750-v1/eval_only/
+runs/
+__pycache__/
+.pytest_cache/
+vendor/model/.venv/

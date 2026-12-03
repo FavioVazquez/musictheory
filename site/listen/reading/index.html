@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t,s;try{t=localStorage.getItem('mt-theme');s=localStorage.getItem('studio-theme');if(s!==null){if(t!=='dark'&&t!=='light'&&(s==='dark'||s==='light')){t=s;localStorage.setItem('mt-theme',s)}localStorage.removeItem('studio-theme')}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}var r=document.documentElement;r.dataset.theme=t;r.dataset.mode=t;r.style.colorScheme=t})()</script>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<title>Reading music · Listen · musictheory</title>
+<meta name="description" content="Short, optional lessons that teach you to read the scores in the Listen course, by taking famous pieces by Bach, Mozart, Beethoven and Chopin apart, ear first.">
+<link rel="alternate" hreflang="en" href="./">
+<link rel="alternate" hreflang="es" href="../../es/listen/reading/">
+<link rel="alternate" hreflang="x-default" href="./">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<link rel="preload" href="../assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../studio-modules/fonts.css">
+<link rel="stylesheet" href="../studio-modules/tokens.css">
+<link rel="stylesheet" href="../assets/course.css">
+</head>
+<body class="chapter lesson reading-index" data-world="site" data-era="0">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar">
+  <a class="brand" href="../../" aria-label="musictheory, the home page">
+    <svg class="mark" viewBox="0 0 28 20" aria-hidden="true"><path d="M1 4H27M1 8H27M1 12H27M1 16H27" class="mark-staff"/><path d="M19 1V19M21.5 1V19" class="mark-bar"/></svg>
+    <span>musictheory</span>
+  </a>
+  <p class="centre">Listen · optional companion</p>
+  <div class="bar-r">
+  <nav class="doors-nav" aria-label="The parts of the site">
+    <a href="../index.html" aria-current="page">Listen</a>
+    <a href="../../explore/">Explore</a>
+    <a href="../../experiment/">Experiment</a>
+    <a class="gl-door" href="../glossary/">Glossary</a>
+    <a class="rd-door" href="../reading/">Reading music</a>
+  </nav>
+  <nav class="lang-nav" aria-label="Language · Idioma"><span aria-current="true" lang="en">EN</span><span class="dot" aria-hidden="true">·</span><a href="../../es/listen/reading/" hreflang="es" lang="es" data-twin>ES</a></nav>
+  <button class="menu-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu-sheet">Menu</button>
+  <a class="lang-one" href="../../es/listen/reading/" hreflang="es" lang="es" aria-label="Español (Spanish)" data-twin>ES</a>
+  <button class="mt-theme" type="button" data-mt-theme aria-pressed="false" aria-label="Dark theme" title="Dark theme"><svg class="mt-theme-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="mt-theme-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+  </div>
+  <div class="menu-sheet" id="menu-sheet" role="dialog" aria-label="The three parts of the site and the language" hidden>
+    <nav aria-label="The parts of the site">
+    <a href="../index.html" aria-current="page">Listen</a>
+    <a href="../../explore/">Explore</a>
+    <a href="../../experiment/">Experiment</a>
+    <a href="../glossary/">Glossary</a>
+    <a class="rd-door" href="../reading/">Reading music</a>
+    </nav>
+    <nav class="ms-lang" aria-label="Language · Idioma"><span aria-current="true" lang="en">EN</span><span class="dot" aria-hidden="true">·</span><a href="../../es/listen/reading/" hreflang="es" lang="es" data-twin>ES</a></nav>
+  </div>
+</header>
+<script>(function(){var b=document.querySelector('.menu-btn'),s=document.getElementById('menu-sheet');
+document.querySelectorAll('a[data-twin]').forEach(function(a){a.addEventListener('click',function(){if(location.hash)a.href=a.href.split('#')[0]+location.hash;});});
+if(!b||!s)return;function shut(f){s.hidden=true;b.setAttribute('aria-expanded','false');if(f)b.focus();}
+b.addEventListener('click',function(){if(s.hidden){s.hidden=false;b.setAttribute('aria-expanded','true');var a=s.querySelector('a');if(a)a.focus();}else shut(true);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!s.hidden)shut(true);});
+document.addEventListener('click',function(e){if(!s.hidden&&!s.contains(e.target)&&!b.contains(e.target))shut(false);});})();</script>
+
+<main id="main">
+<div class="read">
+  <div class="flow">
+<section class="blk rd-head" id="top" aria-labelledby="rd-title">
+<div class="m blk-head">
+<p class="eyebrow mono">Listen&nbsp;·&nbsp;optional companion</p>
+<h1 id="rd-title" class="rd-title">Reading <em>music</em></h1>
+<div class="prose"><p>You don't need to read music to follow the Listen course: every chapter works by ear, and the score that lights up as the music plays is there to watch, not to study. But if you have ever wondered what those lines and dots say, these short lessons are for you. Each one starts with a sound you already know, gives it a name, and only then shows you its sign on a real score, lit as it plays.</p>
+<p>If a page of music is new to you, start with lesson 0: it draws the beat, the staff, the clef, a note's length, rests, bars and the time signature as labelled diagrams you can hear, then finds each one on a real score. Each lesson takes about ten minutes. They go in order, and lessons 1 to 5 take famous pieces apart: Mozart's variations on the tune you know as "Twinkle, Twinkle", Beethoven's "Ode to Joy", Bach's Prelude in C, the opening of Mozart's <em>Eine kleine Nachtmusik</em> and of Beethoven's Fifth, and Beethoven's <em>Für Elise</em>. Lessons 6 and 7 read one whole piece from first note to last: Chopin's Waltz in C-sharp minor, with every mark a pianist reads. The last lesson gives you a page you have never seen, a short dance from about 1860, to read on your own before you hear it. No score is kept: after you answer, the page shows the right answer and why, and you can tap any note to hear it.</p></div>
+</div>
+</section>
+
+<section class="blk" id="lessons" aria-labelledby="lessons-h">
+<div class="m bs-card-wrap"><a class="splate rd-card bs-card" data-world="site" href="basics/index.html"><span class="pl-k">Reference</span><span class="pl-t">Reading music: the basics</span><span class="rd-card-d">Need a sign? Every one is on one page, with an example to hear.</span><span class="card-go">Open the page</span></a></div>
+<div class="m blk-head"><h2 id="lessons-h">The lessons</h2></div>
+<ul class="m rd-lessons" style="list-style:none;padding-left:0">
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-0-the-page/index.html">Lesson 0: Lines, notes and bars: a first look</a></h3><p class="rd-p">Follow a page of music as it plays, line by line, and know what each kind of sign on it is for.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-1-the-staff/index.html">Lesson 1: Higher is higher: the staff</a></h3><p class="rd-p">Follow a tune on the staff: tell where a note sits, which way the tune moves, a step from a leap, and where each bar begins.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-2-note-names/index.html">Lesson 2: Names for the notes: treble and bass clef</a></h3><p class="rd-p">Name the notes on a treble or bass staff, find middle C on its ledger line, and find each note on a piano.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-3-rhythm/index.html">Lesson 3: Long and short: rhythm and metre</a></h3><p class="rd-p">You will be able to read how long each note lasts, count the beats in a bar from the time signature, and find the rests, ties and fermatas in a real score.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-4-keys/index.html">Lesson 4: Sharps, flats and keys</a></h3><p class="rd-p">Read the sharps, flats and naturals beside the notes, the key signature at the start of each line, and a pickup, and tell a major key from a minor one by its home note.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-5-piano-score/index.html">Lesson 5: Reading a piano score: Bach&#x27;s Prelude in C</a></h3><p class="rd-p">Read a piano score on two staves: middle C and its ledger lines, each bar&#x27;s broken chord, and notes in the bass clef that you name before you hear them.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-6-the-marks/index.html">Lesson 6: The marks around the notes: Chopin&#x27;s Waltz in C-sharp minor</a></h3><p class="rd-p">Read the marks around the notes: how fast, how loud, joined or detached, and when the pedal goes down, and hear the time a player bends on their own.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-7-chopin-waltz/index.html">Lesson 7: Read a whole piece: Chopin&#x27;s Waltz</a></h3><p class="rd-p">Read a whole Romantic piano score: a waltz bass, a double sharp, the octave sign, a key change, a form you can name by letters, and bars you read cold, before you hear them.</p></li>
+<li class="rd-item"><h3 class="rd-t"><a href="../reading-8-unseen-page/index.html">Lesson 8: A page you have never seen</a></h3><p class="rd-p">Read an unseen page on your own: scan it first, count 6/8 in two, follow D.C. and Fine, and read both hands together, before you hear it.</p></li>
+</ul>
+</section>
+
+<section class="blk" id="why" aria-labelledby="why-h">
+<div class="m"><div class="prose"><h3 class="title sub">Why people write music down</h3>
+<p>A score is how a piece travels without its composer. The notes on the page tell a player which sounds to make, how long each one lasts and how loud, so someone who never heard the composer play can play the piece. That is why the music in this course could be performed and recorded long after the people who wrote it had died, and why the Explore atlas can hold more than fifteen thousand pieces. Learning to read a little of it lets you follow along with any of them.</p>
+<h3 class="title sub">Go further</h3>
+<p>Free places to learn to read music, for after these lessons or alongside them:</p>
+<ul><li><a href="https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-0">An introduction to music theory</a>, The Open University (OpenLearn): a free course of about eight hours, from the staff and clefs to note values, rests and time signatures. No sign-up needed to read it; a free account adds quizzes and progress tracking.</li><li><a href="https://www.musictheory.net/lessons">Lessons</a> and <a href="https://www.musictheory.net/exercises">exercises</a>, musictheory.net: short illustrated lessons on the staff, note values, rests and time signatures, and drills for reading notes. Free; the site also sells its apps.</li><li><a href="https://human.libretexts.org/Bookshelves/Music/Music_Theory/Music_Fundamentals_%28Ewell_and_Schmidt-Jones%29">Music Fundamentals</a>, Terry B. Ewell and Catherine Schmidt-Jones (LibreTexts): a free open textbook on pitch, rhythm and metre, scales and keys, for when you want each rule written out.</li><li><a href="https://openmusictheory.github.io/contents.html">Open Music Theory</a> (first edition), edited by Kris Shaffer and Robin Wharton from material by Kris Shaffer, Bryn Hughes and Brian Moseley: a free open textbook whose first chapters cover notation, rhythm and metre.</li></ul></div></div>
+</section>
+  </div>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="foot-rule" aria-hidden="true"><span class="foot-staff"></span><span class="foot-bar"></span></div>
+  <div class="foot-cols">
+    <div>
+      <h2 class="foot-k">Sources and licences</h2>
+      <p>Recordings, scores and images are in the public domain or under free licences, each credited on its lesson&#x27;s page. Every fact in the lessons is checked against its numbered source.</p>
+    </div>
+    <div>
+      <h2 class="foot-k">How it was made</h2>
+      <p>Written for people, and kept apart from the project's experiments: no course text, recording or image is used to train, prompt or judge a model. Scores engraved with Verovio; sounds from FluidSynth and the MuseScore_General SoundFont. Type: Newsreader, IBM Plex Mono and the era faces (SIL OFL). Papers cut from open-access scans of period objects.</p>
+    </div>
+    <div>
+      <h2 class="foot-k">The cutoff</h2>
+      <p>Nothing after 31 December 1909 goes into the model. This course reaches past it; the model does not.</p>
+    </div>
+  </div>
+</footer>
+<script src="../studio-modules/modules.js"></script>
+<script>(function(){   // the bar's sound control, as on every page (design gate on 0fbce50; the same lookup as course.js)
+var barR=document.querySelector('header.bar .bar-r')||document.querySelector('header.bar .doors-nav');
+if(barR&&window.MTSound&&!document.querySelector('.mt-sound'))barR.insertBefore(window.MTSound.control(),barR.querySelector('.mt-theme'));})();</script>
+<script>
+/* mt-theme: the site's one theme switch (design spec 2026-11-30). Load once per page, after the bar (or defer).
+   Stored choice in localStorage 'mt-theme' wins; with nothing stored the page follows prefers-color-scheme, live.
+   Sets data-theme (studio, home) and data-mode (course) on <html>, keeps every [data-mt-theme] button's aria-pressed
+   true in dark, and fires a 'mt-theme' event on document (detail: 'light' | 'dark') for canvases that redraw. */
+(function () {
+  if (window.MTTheme) return;
+  var root = document.documentElement, KEY = 'mt-theme', mq = matchMedia('(prefers-color-scheme: dark)');
+  function stored() { try { var t = localStorage.getItem(KEY); return t === 'dark' || t === 'light' ? t : null; } catch (e) { return null; } }
+  function sync() { var on = String(root.dataset.theme === 'dark'); document.querySelectorAll('[data-mt-theme]').forEach(function (b) { b.setAttribute('aria-pressed', on); }); }
+  function apply(t) {
+    var was = root.dataset.theme; root.dataset.theme = t; root.dataset.mode = t; root.style.colorScheme = t; sync();
+    if (was !== t) document.dispatchEvent(new CustomEvent('mt-theme', { detail: t }));
+  }
+  function set(t) { try { localStorage.setItem(KEY, t); } catch (e) {} apply(t); }
+  apply(stored() || root.dataset.theme || (mq.matches ? 'dark' : 'light'));
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest && e.target.closest('[data-mt-theme]'); if (!b) return;
+    set(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  });
+  if (mq.addEventListener) mq.addEventListener('change', function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); });
+  addEventListener('storage', function (e) { if (e.key === KEY && (e.newValue === 'dark' || e.newValue === 'light')) apply(e.newValue); });
+  addEventListener('pageshow', function (e) { if (e.persisted) apply(stored() || (mq.matches ? 'dark' : 'light')); });   // Back/Forward from the bfcache
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
+  window.MTTheme = { get: function () { return root.dataset.theme; }, set: set, sync: sync };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+ "source": "rec-cubanita-grupo",
+ "file": "assets/raw/upload.wikimedia.org/rec-cubanita-grupo.ogg",
+ "sha256": "2ed44d1f29ec8234c37558738f16df8648a7e8ccd5c39fc5c8f14a80fefaf716",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-27",
+ "events": [
+  {
+   "t": 0.418,
+   "near": 0.36,
+   "step_db": 71.0
+  },
+  {
+   "t": 5.729,
+   "near": 5.68,
+   "step_db": 6.6
+  },
+  {
+   "t": 27.96,
+   "near": 27.98,
+   "step_db": 7.1
+  },
+  {
+   "t": 47.388,
+   "near": 47.35,
+   "step_db": 18.3
+  },
+  {
+   "t": 51.821,
+   "near": 51.83,
+   "step_db": 7.2
+  },
+  {
+   "t": 72.549,
+   "near": 72.5,
+   "step_db": 5.5
+  },
+  {
+   "t": 91.438,
+   "near": 91.4,
+   "step_db": 6.1
+  },
+  {
+   "t": 96.24,
+   "near": 96.26,
+   "step_db": 11.3
+  },
+  {
+   "t": 117.195,
+   "near": 117.14,
+   "step_db": 5.0
+  },
+  {
+   "t": 135.642,
+   "near": 135.68,
+   "step_db": 11.4
+  },
+  {
+   "t": 140.378,
+   "near": 140.34,
+   "step_db": 6.4
+  },
+  {
+   "t": 160.908,
+   "near": 160.87,
+   "step_db": 4.9
+  },
+  {
+   "t": 171.073,
+   "near": 171.03,
+   "step_db": 30.4
+  },
+  {
+   "t": 175.384,
+   "near": 175.37,
+   "step_db": 4.1
+  }
+ ]
+}

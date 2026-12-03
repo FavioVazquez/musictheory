@@ -1,0 +1,87 @@
+{
+ "build": "v1.4.2",
+ "experiment": "main1909",
+ "arm": "B",
+ "inputs_sha256": {
+  "test.jsonl": "7d673bc6c91d0f3e4400207f6819fd5551ebfc180a61b082ec9fefc06d8a94b8",
+  "val.jsonl": "79c0c6f146561dadd74ecb4afd2b5b5a4140aeed50226c39af9a5199b8cb3d18"
+ },
+ "excluded_composers": [],
+ "categories": {
+  "habanera_danza": {
+   "status": "dropped: 0 eligible < 5",
+   "eligible": 0
+  },
+  "rag_cakewalk": {
+   "status": "short: 9 prompts",
+   "eligible": 9,
+   "drawn": 9,
+   "sources": {
+    "craigsapp/joplin": 7,
+    "pdmx-v9 (zenodo 15571083)": 2
+   },
+   "composers": {
+    "Joplin, Scott": 7,
+    "(none)": 1,
+    "Scott, James": 1
+   }
+  },
+  "minstrel_parlour": {
+   "status": "short: 12 prompts",
+   "eligible": 12,
+   "drawn": 12,
+   "sources": {
+    "humdrum-tools/foster-songs": 9,
+    "pdmx-v9 (zenodo 15571083)": 2,
+    "music21-corpus/ryansMammoth": 1
+   },
+   "composers": {
+    "Foster, Stephen Collins": 11,
+    "(none)": 1
+   }
+  },
+  "spiritual": {
+   "status": "ok",
+   "eligible": 24,
+   "drawn": 20,
+   "sources": {
+    "brinkmann/slave-songs-1867": 20
+   },
+   "composers": {
+    "(none)": 20
+   }
+  },
+  "march": {
+   "status": "ok",
+   "eligible": 28,
+   "drawn": 20,
+   "sources": {
+    "music21-corpus/airdsAirs": 14,
+    "pl-wnifc/humdrum-polish-scores": 5,
+    "ccarh/essen-folksong-collection": 1
+   },
+   "composers": {
+    "(none)": 15,
+    "Stefani, J\u00f3zef": 2,
+    "Kasprzykowski, Ignacy": 1,
+    "Schumann, Robert": 1,
+    "Wysocki, Kasper Napoleon": 1
+   }
+  },
+  "hornpipe_reel": {
+   "status": "ok",
+   "eligible": 123,
+   "drawn": 20,
+   "sources": {
+    "music21-corpus/oneills1850": 9,
+    "music21-corpus/ryansMammoth": 9,
+    "music21-corpus/airdsAirs": 2
+   },
+   "composers": {
+    "(none)": 20
+   }
+  }
+ },
+ "n_prompts": 81,
+ "sha256": "9e0512b3d6a7831a4d8dddd3b7db1f396308579bf2e11f864fd7810ba1feba5c"
+}

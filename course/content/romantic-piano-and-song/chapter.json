@@ -1,0 +1,3637 @@
+{
+ "id": "romantic-piano-and-song",
+ "number": 6,
+ "page": {
+  "outcomes": ["hear a tune come back decorated with extra notes", "feel time stretched in one place and given back", "hear a song end without coming to rest"],
+  "title": "Romantic piano <em>and song</em>",
+  "span": [
+   1830,
+   1850
+  ],
+  "kicker": "1830–1850",
+  "description": "Listen to the Romantic piano and song, 1830 to 1850: a Chopin nocturne decorated and stretched in rubato, a mazurka that leans on the wrong beat, the cadenza in Mendelssohn's Violin Concerto, a Schumann song left hanging, and Berlioz's idée fixe following a hero to the scaffold, with five modern recordings.",
+  "promise": "Hear a tune come back decorated, time stretched and given back, a dance that leans on beat two, a soloist alone in a cadenza, a song left unresolved, and a melody that returns changed to tell a story.",
+  "hero": {
+   "img": "rp-liszt-danhauser",
+   "alt": "A pianist at a grand piano facing a large white bust, listeners in armchairs and standing behind him, and a woman seated on the floor",
+   "caption": "<em>Franz Liszt am Flügel phantasierend</em> (Franz Liszt improvising at the piano), painted by Josef Danhauser in 1840 (Alte Nationalgalerie, Berlin; Wikimedia Commons, public domain).[[smb-danhauser,commons-danhauser]] Look at the pianist facing the white bust of Beethoven on the piano, and at the listeners around him, among them George Sand, Alexandre Dumas and Victor Hugo. The museum says he plays Beethoven's funeral march, on a piano by Konrad Graf, the Viennese maker who commissioned the painting.[[smb-danhauser]]"
+  },
+  "stats": [
+   [
+    5,
+    "guided recordings, all modern"
+   ],
+   [
+    14,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1830,
+    "label": "Symphonie fantastique",
+    "pos": 2
+   },
+   {
+    "year": 1832,
+    "label": "Chopin's Paris debut",
+    "pos": 10
+   },
+   {
+    "year": 1835,
+    "label": "The bass tuba",
+    "pos": 25
+   },
+   {
+    "year": 1836,
+    "label": "Ballade No. 1",
+    "pos": 30
+   },
+   {
+    "year": 1838,
+    "label": "Daguerre's boulevard",
+    "pos": 40
+   },
+   {
+    "year": 1840,
+    "label": "Dichterliebe",
+    "pos": 50
+   },
+   {
+    "year": 1841,
+    "label": "Das Jahr",
+    "pos": 55
+   },
+   {
+    "year": 1844,
+    "label": "Morse's telegraph",
+    "pos": 70
+   },
+   {
+    "year": 1845,
+    "label": "Mendelssohn's concerto",
+    "pos": 75
+   },
+   {
+    "year": 1846,
+    "label": "Clara Schumann's Trio",
+    "pos": 80
+   },
+   {
+    "year": 1847,
+    "label": "Jane Eyre",
+    "pos": 85
+   },
+   {
+    "year": 1849,
+    "label": "Chopin dies",
+    "pos": 95
+   }
+  ],
+  "story_heading": "Six scenes, twenty years",
+  "listen_heading": "Five records, 1830–1845",
+  "ideas_heading": "Stolen time, a leaning beat and a chord left hanging",
+  "ideas_intro": "Two short pieces written for the course, each played twice with exactly one thing changed: listen for what is different. The third, strict time or stolen time, sits in scene 2.",
+  "band_heading": "Play a Paris piano, a song and Berlioz's orchestra",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Following a decorated tune, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Frédéric Chopin, Felix Mendelssohn, Robert Schumann and Hector Berlioz",
+ "roundel": {
+  "img": "rp-chopin-delacroix",
+  "alt": "Oil sketch of Chopin's head, turned to the right, against a dark ground",
+  "caption": "Frédéric Chopin, painted by Eugène Delacroix, 1838"
+ },
+ "play_label": "Play Chopin's nocturne",
+ "tracks": [
+  {
+   "id": "nocturne",
+   "score_kind": "piano",
+   "source": "rec-nocturne-levy",
+   "loudness_exception": "peak-limited by its own climax (con forza, about 3:34); plain gain only (as director ruling F, 2026-11-26)",
+   "title": "Nocturne in E♭, Op. 9 No. 2",
+   "performer": "Frank Lévy, piano",
+   "year": "about 2014",
+   "composer": "Frédéric Chopin",
+   "composed": "1830–31",
+   "start": 0.0,
+   "end": null,
+   "lede": "Chopin composed his three Op. 9 nocturnes in 1830-31; they were published in 1832-33 with a dedication to Marie Pleyel.[[imslp-chopin-op9]] A singing tune over a rocking left hand comes back three times, more decorated each time. Musopen commissioned this recording for its \"Set Chopin Free\" project and released it into the public domain.[[ks-set-chopin-free,commons-nocturne-levy]]",
+   "rec": "Frank Lévy, piano. Recorded for Musopen's \"Set Chopin Free\" project (Kickstarter, 2013), about 2014; released into the public domain by Musopen (Wikimedia Commons), as the project promised under the CC0 dedication (Kickstarter). Complete; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The tune",
+     "t0": 0.0,
+     "t1": 30.1
+    },
+    {
+     "k": "A",
+     "label": "The tune again, decorated",
+     "t0": 30.1,
+     "t1": 60.5
+    },
+    {
+     "k": "B",
+     "label": "A second tune",
+     "t0": 60.5,
+     "t1": 88.93
+    },
+    {
+     "k": "A",
+     "label": "The tune, more decorated",
+     "t0": 88.93,
+     "t1": 118.4
+    },
+    {
+     "k": "B",
+     "label": "The second tune again",
+     "t0": 118.4,
+     "t1": 146.17
+    },
+    {
+     "k": "A",
+     "label": "The tune, the last time",
+     "t0": 146.17,
+     "t1": 175.8
+    },
+    {
+     "k": "x",
+     "label": "Coda: building up",
+     "t0": 175.8,
+     "t1": 231.0,
+     "short": "coda"
+    },
+    {
+     "k": "x",
+     "label": "Cadenza: a fast, high figure",
+     "t0": 231.0,
+     "t1": 247.8,
+     "short": "cadenza"
+    },
+    {
+     "k": "x",
+     "label": "The close",
+     "t0": 247.8,
+     "t1": 271.47,
+     "short": "close"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many times does the first tune come back? And is it the same each time?"
+    },
+    {
+     "t": 1.14,
+     "title": "The tune",
+     "text": "A lead-in note at 0:01.1, then the tune's first long note at 0:02.0, over a left hand that rocks: a low note, then two soft chords."
+    },
+    {
+     "t": 30.1,
+     "title": "The tune again",
+     "text": "At 0:30.1 the lead-in note again, and the tune returns with quick extra notes curling around its long ones.",
+     "ask": "Same notes, or something added?"
+    },
+    {
+     "t": 60.5,
+     "title": "A second tune",
+     "text": "At 1:00.5 a different tune begins, still over the rocking left hand."
+    },
+    {
+     "t": 74.94,
+     "title": "Faster, then slower",
+     "text": "From 1:15 the music moves on; from 1:21 it slows, and the same twelve eighth notes (four beats) takes 8.0 seconds instead of 6.0.",
+     "ask": "Do your taps stay with the music?"
+    },
+    {
+     "t": 88.93,
+     "title": "The tune, more decorated",
+     "text": "At 1:28.9 the bass, three quick notes climbing, and at 1:29.8 the tune's first long note. At 1:52.5 a fast run tumbles down."
+    },
+    {
+     "t": 118.4,
+     "title": "The second tune again",
+     "text": "At 1:58.4 the second tune returns."
+    },
+    {
+     "t": 146.17,
+     "title": "The last time",
+     "text": "At 2:26.2 the tune comes back for the last time, crowded with short notes between its long ones."
+    },
+    {
+     "t": 175.8,
+     "title": "Coda",
+     "text": "At 2:55.8 the closing section begins and grows to the nocturne's loudest moment, about 3:34."
+    },
+    {
+     "t": 231.0,
+     "title": "A fast, high figure",
+     "text": "From 3:51 the tune dissolves into a quick figure high on the piano, written without bar lines; then the music slows and fades to the last chord."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the first tune comes back.",
+    "targets": [
+     30120,
+     88930,
+     146170
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap each return of the first tune"
+   },
+   "score": {
+    "svg": "work/romantic-piano-and-song/nocturne/index/score.svg",
+    "sync": "work/romantic-piano-and-song/nocturne/sync.json",
+    "source": "score-nocturne-mutopia",
+    "label": "Chopin's score (engraving from the Mutopia Project, CC BY-SA 3.0), synced to Frank Lévy's recording note by note."
+   }
+  },
+  {
+   "id": "mazurka",
+   "source": "rec-mazurka-sarro",
+   "title": "Mazurka in B♭, Op. 7 No. 1",
+   "performer": "Luis Sarro, piano",
+   "year": "about 2014",
+   "composer": "Frédéric Chopin",
+   "composed": "by 1831",
+   "start": 0.0,
+   "end": null,
+   "lede": "A mazurka is a Polish folk dance in triple time from Mazovia, with its weight often on the second or third beat.[[bphil-mazurka]] Chopin's Op. 7 mazurkas were first published in 1833.[[imslp-chopin-op7]] The first tune keeps coming back between two others; in one of them the bass holds a single low note for ten seconds. Musopen released this recording into the public domain.[[ks-set-chopin-free,commons-mazurka-sarro]]",
+   "rec": "Luis Sarro, piano. Recorded for Musopen's \"Set Chopin Free\" project (Kickstarter, 2013), about 2014; released into the public domain by Musopen (Wikimedia Commons), as the project promised under the CC0 dedication (Kickstarter). Complete; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First tune",
+     "t0": 0.0,
+     "t1": 18.8
+    },
+    {
+     "k": "A",
+     "label": "First tune, repeated",
+     "t0": 18.8,
+     "t1": 36.29
+    },
+    {
+     "k": "B",
+     "label": "Second tune",
+     "t0": 36.29,
+     "t1": 47.65
+    },
+    {
+     "k": "A",
+     "label": "First tune",
+     "t0": 47.65,
+     "t1": 64.92
+    },
+    {
+     "k": "B",
+     "label": "Second tune",
+     "t0": 64.92,
+     "t1": 76.92
+    },
+    {
+     "k": "A",
+     "label": "First tune",
+     "t0": 76.92,
+     "t1": 94.24
+    },
+    {
+     "k": "C",
+     "label": "A drone: one low note held",
+     "t0": 94.24,
+     "t1": 108.31,
+     "short": "drone"
+    },
+    {
+     "k": "A",
+     "label": "First tune",
+     "t0": 108.31,
+     "t1": 125.41
+    },
+    {
+     "k": "C",
+     "label": "The drone again",
+     "t0": 125.41,
+     "t1": 139.51,
+     "short": "drone"
+    },
+    {
+     "k": "A",
+     "label": "First tune, and the end",
+     "t0": 139.51,
+     "t1": 162.37
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Count in threes. Which beat feels heaviest? And how often does the first tune come back?"
+    },
+    {
+     "t": 1.03,
+     "title": "The first tune",
+     "text": "From 0:01.0 the first tune, in threes.",
+     "ask": "One, two or three: which beat pushes?"
+    },
+    {
+     "t": 18.8,
+     "title": "Again",
+     "text": "At 0:18.8 the first tune is played again."
+    },
+    {
+     "t": 36.29,
+     "title": "A second tune",
+     "text": "At 0:36.3 a second tune, with a different shape."
+    },
+    {
+     "t": 47.65,
+     "title": "The first tune returns",
+     "text": "At 0:47.7 the first tune comes back."
+    },
+    {
+     "t": 76.92,
+     "title": "And again",
+     "text": "At 1:16.9 the first tune again."
+    },
+    {
+     "t": 94.24,
+     "title": "A drone",
+     "text": "At 1:34.2 the music changes; from 1:36 to 1:46 the left hand holds one low note while the music above it moves on.",
+     "ask": "What does the lowest note do?"
+    },
+    {
+     "t": 108.31,
+     "title": "The first tune",
+     "text": "At 1:48.3 the first tune returns."
+    },
+    {
+     "t": 125.41,
+     "title": "The drone again",
+     "text": "At 2:05.4 the drone music comes back; the low note is held from 2:07 to 2:16."
+    },
+    {
+     "t": 139.51,
+     "title": "Last time",
+     "text": "At 2:19.5 the first tune for the last time; the sound fades by 2:40."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the first tune comes back.",
+    "targets": [
+     18800,
+     47650,
+     76920,
+     108310,
+     139510
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap each return of the first tune"
+   }
+  },
+  {
+   "id": "mendelssohn",
+   "source": "rec-mendelssohn-tomescu",
+   "title": "Violin Concerto in E minor, Op. 64: I. Allegro molto appassionato",
+   "performer": "Alexandru Tomescu (violin), National Radio Orchestra (Romania), Mihail Agafița",
+   "year": "2015",
+   "composer": "Felix Mendelssohn",
+   "composed": "1844",
+   "start": 0.0,
+   "end": 818.0,
+   "lede": "Mendelssohn wrote the concerto for Ferdinand David, finished it in 1844, and David gave the first performance in Leipzig on 13 March 1845.[[bso-mendelssohn-concerto]] The soloist plays the tune almost at once, the cadenza sits in the middle of the movement, and the movements run on without a break.[[bso-mendelssohn-concerto]] Romanian Radio recorded this concert and published it under a Creative Commons licence.[[europeana-mendelssohn]]",
+   "rec": "Alexandru Tomescu (violin), National Radio Orchestra (Orchestra Națională Radio), conductor Mihail Agafița. Romanian Radio (Societatea Română de Radiodifuziune), live, Radio Hall, Bucharest, 16 October 2015, archive DVD-FM-1143; music director Viorel Ioachimescu, sound engineer Octavian Reu. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Excerpt: the first movement and the bassoon's held note into the second; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "The orchestra: a soft murmur",
+     "t0": 0.0,
+     "t1": 2.8,
+     "short": "murmur"
+    },
+    {
+     "k": "A",
+     "label": "The violin's tune",
+     "t0": 2.8,
+     "t1": 65.5
+    },
+    {
+     "k": "A",
+     "label": "The orchestra takes the tune",
+     "t0": 65.5,
+     "t1": 99.0,
+     "short": "orchestra"
+    },
+    {
+     "k": "x",
+     "label": "Violin and orchestra: new tunes, then the long middle",
+     "t0": 99.0,
+     "t1": 449.5,
+     "short": "together"
+    },
+    {
+     "k": "C",
+     "label": "Cadenza: the violin alone",
+     "t0": 449.5,
+     "t1": 551.8,
+     "short": "cadenza"
+    },
+    {
+     "k": "A",
+     "label": "The first tune returns",
+     "t0": 551.8,
+     "t1": 811.3,
+     "short": "return"
+    },
+    {
+     "k": "x",
+     "label": "One bassoon holds on",
+     "t0": 811.3,
+     "t1": 818.0,
+     "short": "bassoon"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Who plays the tune first: the orchestra or the soloist? And where does the soloist play alone?"
+    },
+    {
+     "t": 0.6,
+     "title": "A murmur",
+     "text": "From 0:00.6 the orchestra plays softly and low, for about two seconds."
+    },
+    {
+     "t": 2.8,
+     "title": "The violin",
+     "text": "At 0:02.8 the solo violin comes in, high, with the tune.",
+     "ask": "Who has the tune?"
+    },
+    {
+     "t": 65.5,
+     "title": "The orchestra",
+     "text": "At 1:05.5 the full orchestra plays the tune, loud."
+    },
+    {
+     "t": 449.5,
+     "title": "Alone",
+     "text": "At 7:29.5 the orchestra stops and the violin plays alone: the cadenza.",
+     "ask": "Who is playing now?"
+    },
+    {
+     "t": 551.8,
+     "title": "The tune returns",
+     "text": "At 9:11.8 the orchestra brings back the opening tune under the violin; the basses join at 9:13."
+    },
+    {
+     "t": 811.3,
+     "title": "One bassoon",
+     "text": "At 13:31.3 the orchestra's last chord ends, but one bassoon holds its note on, into the next movement.[[bso-mendelssohn-concerto]]"
+    }
+   ]
+  },
+  {
+   "id": "dichterliebe",
+   "source": "rec-dichterliebe-harasteanu",
+   "title": "Dichterliebe, Op. 48: No. 1, \"Im wunderschönen Monat Mai\"",
+   "performer": "Pompeiu Hărășteanu (bass), Ilinca Dumitrescu (piano)",
+   "year": "2010",
+   "composer": "Robert Schumann (poem by Heinrich Heine)",
+   "composed": "1840",
+   "start": 0.0,
+   "end": 103.5,
+   "lede": "In 1840, the year of his marriage, Schumann composed songs in great profusion; Dichterliebe sets sixteen poems by Heine and was published in 1844.[[yale-dichterliebe]] Its first song ends on a chord that leans away, against the rule that a piece must resolve before it ends.[[gresham-dominant-seventh]] Romanian Radio recorded this concert and published it under a Creative Commons licence.[[europeana-dichterliebe]]",
+   "rec": "Pompeiu Hărășteanu (bass), Ilinca Dumitrescu (piano). Romanian Radio (Societatea Română de Radiodifuziune), live, Mogoșoaia Palace, 5 September 2010, archive DVD-FM-111. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Musical director Călin Ioachimescu. Excerpt: the first song of the cycle; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Piano alone",
+     "t0": 0.0,
+     "t1": 14.5,
+     "short": "piano"
+    },
+    {
+     "k": "A",
+     "label": "Verse 1",
+     "t0": 14.5,
+     "t1": 39.1
+    },
+    {
+     "k": "x",
+     "label": "Piano: the opening figure again",
+     "t0": 39.1,
+     "t1": 55.5,
+     "short": "piano"
+    },
+    {
+     "k": "A",
+     "label": "Verse 2, to the same music",
+     "t0": 55.5,
+     "t1": 82.0
+    },
+    {
+     "k": "x",
+     "label": "Piano alone again",
+     "t0": 82.0,
+     "t1": 94.0,
+     "short": "piano"
+    },
+    {
+     "k": "x",
+     "label": "The last chord, left hanging",
+     "t0": 94.0,
+     "t1": 103.5,
+     "short": "last chord"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Does the song end at home, or does it leave you waiting?"
+    },
+    {
+     "t": 0.5,
+     "title": "The piano alone",
+     "text": "The piano plays alone for its first fourteen seconds."
+    },
+    {
+     "t": 14.5,
+     "title": "The voice",
+     "text": "At 0:14.5 the voice comes in: \"Im wunderschönen Monat Mai\", in the lovely month of May."
+    },
+    {
+     "t": 39.1,
+     "title": "The piano's figure again",
+     "text": "At 0:39.1 the piano's opening figure returns between the verses."
+    },
+    {
+     "t": 55.5,
+     "title": "Verse 2",
+     "text": "At 0:55.5 the second verse, to the same music as the first.",
+     "ask": "Same music, or new?"
+    },
+    {
+     "t": 82.0,
+     "title": "The piano alone",
+     "text": "At 1:22.0 the voice has finished; the piano plays its figure once more."
+    },
+    {
+     "t": 94.0,
+     "title": "Left hanging",
+     "text": "At 1:34.0 the piano stops on a chord that leans away, and lets it ring until it dies away at about 1:42.",
+     "ask": "Finished, or waiting?"
+    }
+   ]
+  },
+  {
+   "id": "fantastique",
+   "source": "rec-fantastique-soare",
+   "title": "Symphonie fantastique, Op. 14: IV. Marche au supplice, and the start of V. Songe d'une nuit du sabbat",
+   "performer": "National Radio Orchestra (Romania), Tiberiu Soare",
+   "year": "2010",
+   "composer": "Hector Berlioz",
+   "composed": "1830",
+   "start": 2169.5,
+   "end": 2600.0,
+   "lede": "Berlioz's symphony was first played at the Paris Conservatoire on 5 December 1830, conducted by Habeneck.[[berlinphil-fantastique]] Its programme follows a young artist and the melody that stands for the woman he loves, the idée fixe, which returns in every movement.[[lumen-fantastique,berlinphil-fantastique]] The march ends with that melody on one clarinet, cut off by a single crash.[[lumen-fantastique]] Romanian Radio recorded this concert and published it under a Creative Commons licence.[[europeana-fantastique]]",
+   "rec": "National Radio Orchestra (Orchestra Națională Radio), conductor Tiberiu Soare. Romanian Radio (Societatea Română de Radiodifuziune), live, Radio Hall, Bucharest, 12 November 2010, archive DVD-FM-173; musical director Viorel Ioachimescu, sound engineer Octavian Reu. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Excerpt: the fourth movement complete and the first 2:33 of the fifth; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Drums: the march sets off, softly",
+     "t0": 2169.5,
+     "t1": 2194.5,
+     "short": "drums"
+    },
+    {
+     "k": "A",
+     "label": "The falling march tune",
+     "t0": 2194.5,
+     "t1": 2259.1
+    },
+    {
+     "k": "B",
+     "label": "A second march tune, in a major key",
+     "t0": 2259.1,
+     "t1": 2298.8
+    },
+    {
+     "k": "B",
+     "label": "The second march tune again",
+     "t0": 2298.8,
+     "t1": 2330.9
+    },
+    {
+     "k": "x",
+     "label": "The march grows loud and full",
+     "t0": 2330.9,
+     "t1": 2412.4,
+     "short": "loud"
+    },
+    {
+     "k": "D",
+     "label": "The beloved's tune, on one clarinet",
+     "t0": 2412.4,
+     "t1": 2418.42,
+     "short": "clarinet"
+    },
+    {
+     "k": "x",
+     "label": "The crash",
+     "t0": 2418.42,
+     "t1": 2420.26,
+     "short": "crash"
+    },
+    {
+     "k": "x",
+     "label": "Loud chords to the end of the march",
+     "t0": 2420.26,
+     "t1": 2440.0,
+     "short": "end"
+    },
+    {
+     "k": "x",
+     "label": "V. Night sounds",
+     "t0": 2440.0,
+     "t1": 2537.0,
+     "short": "V"
+    },
+    {
+     "k": "x",
+     "label": "An outburst",
+     "t0": 2537.0,
+     "t1": 2549.5,
+     "short": "outburst"
+    },
+    {
+     "k": "D",
+     "label": "The beloved's tune as a witches' dance",
+     "t0": 2549.5,
+     "t1": 2600.0,
+     "short": "dance"
+    }
+   ],
+   "cues": [
+    {
+     "t": 2169.5,
+     "title": "Before you play",
+     "text": "A young man dreams he is marched to his execution. Listen for the tune that stands for the woman he loves: when does it appear, and what happens to it?"
+    },
+    {
+     "t": 2194.5,
+     "title": "The falling tune",
+     "text": "At 0:25.0 a loud stroke, then a tune falls step by step, down two octaves, from 0:26.0 to 0:33.5."
+    },
+    {
+     "t": 2259.1,
+     "title": "A second march",
+     "text": "At 1:29.6 a second march tune, in a major key, loud and bright."
+    },
+    {
+     "t": 2298.8,
+     "title": "The second march again",
+     "text": "At 2:09.3 the second march tune comes round again."
+    },
+    {
+     "t": 2351.0,
+     "title": "Loudest",
+     "text": "Around 3:01.5 the whole orchestra at its loudest."
+    },
+    {
+     "t": 2412.4,
+     "title": "One clarinet",
+     "text": "At 4:02.9 the orchestra drops away and one clarinet plays a tune softly, with nothing low under it: the beloved's melody.[[lumen-fantastique]]",
+     "ask": "Whose tune is this?"
+    },
+    {
+     "t": 2418.42,
+     "title": "The crash",
+     "text": "At 4:08.9 one short, loud chord of the whole orchestra cuts the tune off. Writers hear the blade of the guillotine; soft plucked notes follow.[[lumen-fantastique]]"
+    },
+    {
+     "t": 2420.26,
+     "title": "To the end",
+     "text": "From 4:10.8 loud chords close the march, by 4:27."
+    },
+    {
+     "t": 2537.0,
+     "title": "V: an outburst",
+     "text": "The fifth movement begins at 4:37.5 with quiet sounds; at 6:07.5 the whole orchestra bursts out, then stops."
+    },
+    {
+     "t": 2549.9,
+     "title": "The tune, changed",
+     "text": "At 6:20.4 a small, shrill clarinet plays the beloved's tune again, quick and dancing, with trills.[[lumen-fantastique]]",
+     "ask": "What has changed?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Near the end of the march one clarinet plays the beloved's tune. Tap when the crash cuts it off.",
+    "targets": [
+     2418420
+    ],
+    "tolerance_ms": 600,
+    "label": "Tap the crash"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "rubato",
+   "title": "Strict time, or stolen time",
+   "block": "idea-rubato",
+   "pair": [
+    {
+     "name": "strict",
+     "label": "Tune in strict time",
+     "tempo": 132,
+     "beats": 24,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       3,
+       79,
+       84
+      ],
+      [
+       3,
+       2,
+       82,
+       84
+      ],
+      [
+       5,
+       1,
+       80,
+       84
+      ],
+      [
+       6,
+       3,
+       79,
+       84
+      ],
+      [
+       9,
+       2,
+       77,
+       84
+      ],
+      [
+       11,
+       1,
+       75,
+       84
+      ],
+      [
+       12,
+       2,
+       77,
+       84
+      ],
+      [
+       14,
+       1,
+       79,
+       84
+      ],
+      [
+       15,
+       3,
+       80,
+       84
+      ],
+      [
+       18,
+       2,
+       77,
+       84
+      ],
+      [
+       20,
+       1,
+       74,
+       84
+      ],
+      [
+       21,
+       3,
+       75,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       39,
+       60
+      ],
+      [
+       1,
+       1,
+       55,
+       50
+      ],
+      [
+       1,
+       1,
+       58,
+       50
+      ],
+      [
+       2,
+       1,
+       55,
+       50
+      ],
+      [
+       2,
+       1,
+       58,
+       50
+      ],
+      [
+       3,
+       1,
+       39,
+       60
+      ],
+      [
+       4,
+       1,
+       55,
+       50
+      ],
+      [
+       4,
+       1,
+       58,
+       50
+      ],
+      [
+       5,
+       1,
+       55,
+       50
+      ],
+      [
+       5,
+       1,
+       58,
+       50
+      ],
+      [
+       6,
+       1,
+       44,
+       60
+      ],
+      [
+       7,
+       1,
+       56,
+       50
+      ],
+      [
+       7,
+       1,
+       60,
+       50
+      ],
+      [
+       8,
+       1,
+       56,
+       50
+      ],
+      [
+       8,
+       1,
+       60,
+       50
+      ],
+      [
+       9,
+       1,
+       44,
+       60
+      ],
+      [
+       10,
+       1,
+       56,
+       50
+      ],
+      [
+       10,
+       1,
+       60,
+       50
+      ],
+      [
+       11,
+       1,
+       56,
+       50
+      ],
+      [
+       11,
+       1,
+       60,
+       50
+      ],
+      [
+       12,
+       1,
+       46,
+       60
+      ],
+      [
+       13,
+       1,
+       56,
+       50
+      ],
+      [
+       13,
+       1,
+       62,
+       50
+      ],
+      [
+       14,
+       1,
+       56,
+       50
+      ],
+      [
+       14,
+       1,
+       62,
+       50
+      ],
+      [
+       15,
+       1,
+       46,
+       60
+      ],
+      [
+       16,
+       1,
+       56,
+       50
+      ],
+      [
+       16,
+       1,
+       62,
+       50
+      ],
+      [
+       17,
+       1,
+       56,
+       50
+      ],
+      [
+       17,
+       1,
+       62,
+       50
+      ],
+      [
+       18,
+       1,
+       46,
+       60
+      ],
+      [
+       19,
+       1,
+       56,
+       50
+      ],
+      [
+       19,
+       1,
+       62,
+       50
+      ],
+      [
+       20,
+       1,
+       56,
+       50
+      ],
+      [
+       20,
+       1,
+       62,
+       50
+      ],
+      [
+       21,
+       1,
+       39,
+       60
+      ],
+      [
+       22,
+       1,
+       55,
+       50
+      ],
+      [
+       22,
+       1,
+       58,
+       50
+      ],
+      [
+       23,
+       1,
+       55,
+       50
+      ],
+      [
+       23,
+       1,
+       58,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "rubato",
+     "label": "Tune in rubato (same left hand)",
+     "tempo": 132,
+     "beats": 24,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       2.8,
+       79,
+       84
+      ],
+      [
+       2.8,
+       1.9,
+       82,
+       84
+      ],
+      [
+       4.7,
+       0.9,
+       80,
+       84
+      ],
+      [
+       5.6,
+       3.1,
+       79,
+       84
+      ],
+      [
+       8.7,
+       1.9,
+       77,
+       84
+      ],
+      [
+       10.6,
+       1.0,
+       75,
+       84
+      ],
+      [
+       11.6,
+       2.4,
+       77,
+       84
+      ],
+      [
+       14.0,
+       1.4,
+       79,
+       84
+      ],
+      [
+       15.4,
+       3.1,
+       80,
+       84
+      ],
+      [
+       18.5,
+       2.4,
+       77,
+       84
+      ],
+      [
+       20.9,
+       1.3,
+       74,
+       84
+      ],
+      [
+       22.2,
+       1.8,
+       75,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       39,
+       60
+      ],
+      [
+       1,
+       1,
+       55,
+       50
+      ],
+      [
+       1,
+       1,
+       58,
+       50
+      ],
+      [
+       2,
+       1,
+       55,
+       50
+      ],
+      [
+       2,
+       1,
+       58,
+       50
+      ],
+      [
+       3,
+       1,
+       39,
+       60
+      ],
+      [
+       4,
+       1,
+       55,
+       50
+      ],
+      [
+       4,
+       1,
+       58,
+       50
+      ],
+      [
+       5,
+       1,
+       55,
+       50
+      ],
+      [
+       5,
+       1,
+       58,
+       50
+      ],
+      [
+       6,
+       1,
+       44,
+       60
+      ],
+      [
+       7,
+       1,
+       56,
+       50
+      ],
+      [
+       7,
+       1,
+       60,
+       50
+      ],
+      [
+       8,
+       1,
+       56,
+       50
+      ],
+      [
+       8,
+       1,
+       60,
+       50
+      ],
+      [
+       9,
+       1,
+       44,
+       60
+      ],
+      [
+       10,
+       1,
+       56,
+       50
+      ],
+      [
+       10,
+       1,
+       60,
+       50
+      ],
+      [
+       11,
+       1,
+       56,
+       50
+      ],
+      [
+       11,
+       1,
+       60,
+       50
+      ],
+      [
+       12,
+       1,
+       46,
+       60
+      ],
+      [
+       13,
+       1,
+       56,
+       50
+      ],
+      [
+       13,
+       1,
+       62,
+       50
+      ],
+      [
+       14,
+       1,
+       56,
+       50
+      ],
+      [
+       14,
+       1,
+       62,
+       50
+      ],
+      [
+       15,
+       1,
+       46,
+       60
+      ],
+      [
+       16,
+       1,
+       56,
+       50
+      ],
+      [
+       16,
+       1,
+       62,
+       50
+      ],
+      [
+       17,
+       1,
+       56,
+       50
+      ],
+      [
+       17,
+       1,
+       62,
+       50
+      ],
+      [
+       18,
+       1,
+       46,
+       60
+      ],
+      [
+       19,
+       1,
+       56,
+       50
+      ],
+      [
+       19,
+       1,
+       62,
+       50
+      ],
+      [
+       20,
+       1,
+       56,
+       50
+      ],
+      [
+       20,
+       1,
+       62,
+       50
+      ],
+      [
+       21,
+       1,
+       39,
+       60
+      ],
+      [
+       22,
+       1,
+       55,
+       50
+      ],
+      [
+       22,
+       1,
+       58,
+       50
+      ],
+      [
+       23,
+       1,
+       55,
+       50
+      ],
+      [
+       23,
+       1,
+       58,
+       50
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "accent",
+   "title": "The accent on one, or on two",
+   "block": "idea-accent",
+   "pair": [
+    {
+     "name": "waltz",
+     "label": "Loudest note on beat 1",
+     "tempo": 144,
+     "show_accents": true,
+     "beats": 24,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.75,
+       77,
+       104
+      ],
+      [
+       0.75,
+       0.25,
+       79,
+       64
+      ],
+      [
+       1,
+       1,
+       77,
+       64
+      ],
+      [
+       2,
+       1,
+       74,
+       64
+      ],
+      [
+       3,
+       0.75,
+       75,
+       104
+      ],
+      [
+       3.75,
+       0.25,
+       77,
+       64
+      ],
+      [
+       4,
+       1,
+       75,
+       64
+      ],
+      [
+       5,
+       1,
+       72,
+       64
+      ],
+      [
+       6,
+       0.75,
+       74,
+       104
+      ],
+      [
+       6.75,
+       0.25,
+       75,
+       64
+      ],
+      [
+       7,
+       1,
+       74,
+       64
+      ],
+      [
+       8,
+       1,
+       70,
+       64
+      ],
+      [
+       9,
+       1,
+       72,
+       104
+      ],
+      [
+       10,
+       1,
+       69,
+       64
+      ],
+      [
+       11,
+       1,
+       70,
+       64
+      ],
+      [
+       12,
+       0.75,
+       77,
+       104
+      ],
+      [
+       12.75,
+       0.25,
+       79,
+       64
+      ],
+      [
+       13,
+       1,
+       77,
+       64
+      ],
+      [
+       14,
+       1,
+       74,
+       64
+      ],
+      [
+       15,
+       0.75,
+       75,
+       104
+      ],
+      [
+       15.75,
+       0.25,
+       77,
+       64
+      ],
+      [
+       16,
+       1,
+       75,
+       64
+      ],
+      [
+       17,
+       1,
+       72,
+       64
+      ],
+      [
+       18,
+       0.75,
+       74,
+       104
+      ],
+      [
+       18.75,
+       0.25,
+       75,
+       64
+      ],
+      [
+       19,
+       1,
+       74,
+       64
+      ],
+      [
+       20,
+       1,
+       70,
+       64
+      ],
+      [
+       21,
+       1,
+       72,
+       104
+      ],
+      [
+       22,
+       1,
+       69,
+       64
+      ],
+      [
+       23,
+       1,
+       70,
+       64
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       46,
+       64
+      ],
+      [
+       1,
+       1,
+       62,
+       54
+      ],
+      [
+       1,
+       1,
+       65,
+       54
+      ],
+      [
+       2,
+       1,
+       62,
+       54
+      ],
+      [
+       2,
+       1,
+       65,
+       54
+      ],
+      [
+       3,
+       1,
+       41,
+       64
+      ],
+      [
+       4,
+       1,
+       63,
+       54
+      ],
+      [
+       4,
+       1,
+       69,
+       54
+      ],
+      [
+       5,
+       1,
+       63,
+       54
+      ],
+      [
+       5,
+       1,
+       69,
+       54
+      ],
+      [
+       6,
+       1,
+       46,
+       64
+      ],
+      [
+       7,
+       1,
+       62,
+       54
+      ],
+      [
+       7,
+       1,
+       65,
+       54
+      ],
+      [
+       8,
+       1,
+       62,
+       54
+      ],
+      [
+       8,
+       1,
+       65,
+       54
+      ],
+      [
+       9,
+       1,
+       41,
+       64
+      ],
+      [
+       10,
+       1,
+       63,
+       54
+      ],
+      [
+       10,
+       1,
+       69,
+       54
+      ],
+      [
+       11,
+       1,
+       63,
+       54
+      ],
+      [
+       11,
+       1,
+       69,
+       54
+      ],
+      [
+       12,
+       1,
+       46,
+       64
+      ],
+      [
+       13,
+       1,
+       62,
+       54
+      ],
+      [
+       13,
+       1,
+       65,
+       54
+      ],
+      [
+       14,
+       1,
+       62,
+       54
+      ],
+      [
+       14,
+       1,
+       65,
+       54
+      ],
+      [
+       15,
+       1,
+       41,
+       64
+      ],
+      [
+       16,
+       1,
+       63,
+       54
+      ],
+      [
+       16,
+       1,
+       69,
+       54
+      ],
+      [
+       17,
+       1,
+       63,
+       54
+      ],
+      [
+       17,
+       1,
+       69,
+       54
+      ],
+      [
+       18,
+       1,
+       46,
+       64
+      ],
+      [
+       19,
+       1,
+       62,
+       54
+      ],
+      [
+       19,
+       1,
+       65,
+       54
+      ],
+      [
+       20,
+       1,
+       62,
+       54
+      ],
+      [
+       20,
+       1,
+       65,
+       54
+      ],
+      [
+       21,
+       1,
+       46,
+       64
+      ],
+      [
+       22,
+       1,
+       62,
+       54
+      ],
+      [
+       22,
+       1,
+       65,
+       54
+      ],
+      [
+       23,
+       1,
+       62,
+       54
+      ],
+      [
+       23,
+       1,
+       65,
+       54
+      ]
+     ]
+    },
+    {
+     "name": "mazurka",
+     "label": "Loudest note on beat 2",
+     "tempo": 144,
+     "show_accents": true,
+     "beats": 24,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.75,
+       77,
+       64
+      ],
+      [
+       0.75,
+       0.25,
+       79,
+       64
+      ],
+      [
+       1,
+       1,
+       77,
+       104
+      ],
+      [
+       2,
+       1,
+       74,
+       64
+      ],
+      [
+       3,
+       0.75,
+       75,
+       64
+      ],
+      [
+       3.75,
+       0.25,
+       77,
+       64
+      ],
+      [
+       4,
+       1,
+       75,
+       104
+      ],
+      [
+       5,
+       1,
+       72,
+       64
+      ],
+      [
+       6,
+       0.75,
+       74,
+       64
+      ],
+      [
+       6.75,
+       0.25,
+       75,
+       64
+      ],
+      [
+       7,
+       1,
+       74,
+       104
+      ],
+      [
+       8,
+       1,
+       70,
+       64
+      ],
+      [
+       9,
+       1,
+       72,
+       64
+      ],
+      [
+       10,
+       1,
+       69,
+       104
+      ],
+      [
+       11,
+       1,
+       70,
+       64
+      ],
+      [
+       12,
+       0.75,
+       77,
+       64
+      ],
+      [
+       12.75,
+       0.25,
+       79,
+       64
+      ],
+      [
+       13,
+       1,
+       77,
+       104
+      ],
+      [
+       14,
+       1,
+       74,
+       64
+      ],
+      [
+       15,
+       0.75,
+       75,
+       64
+      ],
+      [
+       15.75,
+       0.25,
+       77,
+       64
+      ],
+      [
+       16,
+       1,
+       75,
+       104
+      ],
+      [
+       17,
+       1,
+       72,
+       64
+      ],
+      [
+       18,
+       0.75,
+       74,
+       64
+      ],
+      [
+       18.75,
+       0.25,
+       75,
+       64
+      ],
+      [
+       19,
+       1,
+       74,
+       104
+      ],
+      [
+       20,
+       1,
+       70,
+       64
+      ],
+      [
+       21,
+       1,
+       72,
+       64
+      ],
+      [
+       22,
+       1,
+       69,
+       104
+      ],
+      [
+       23,
+       1,
+       70,
+       64
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       46,
+       64
+      ],
+      [
+       1,
+       1,
+       62,
+       54
+      ],
+      [
+       1,
+       1,
+       65,
+       54
+      ],
+      [
+       2,
+       1,
+       62,
+       54
+      ],
+      [
+       2,
+       1,
+       65,
+       54
+      ],
+      [
+       3,
+       1,
+       41,
+       64
+      ],
+      [
+       4,
+       1,
+       63,
+       54
+      ],
+      [
+       4,
+       1,
+       69,
+       54
+      ],
+      [
+       5,
+       1,
+       63,
+       54
+      ],
+      [
+       5,
+       1,
+       69,
+       54
+      ],
+      [
+       6,
+       1,
+       46,
+       64
+      ],
+      [
+       7,
+       1,
+       62,
+       54
+      ],
+      [
+       7,
+       1,
+       65,
+       54
+      ],
+      [
+       8,
+       1,
+       62,
+       54
+      ],
+      [
+       8,
+       1,
+       65,
+       54
+      ],
+      [
+       9,
+       1,
+       41,
+       64
+      ],
+      [
+       10,
+       1,
+       63,
+       54
+      ],
+      [
+       10,
+       1,
+       69,
+       54
+      ],
+      [
+       11,
+       1,
+       63,
+       54
+      ],
+      [
+       11,
+       1,
+       69,
+       54
+      ],
+      [
+       12,
+       1,
+       46,
+       64
+      ],
+      [
+       13,
+       1,
+       62,
+       54
+      ],
+      [
+       13,
+       1,
+       65,
+       54
+      ],
+      [
+       14,
+       1,
+       62,
+       54
+      ],
+      [
+       14,
+       1,
+       65,
+       54
+      ],
+      [
+       15,
+       1,
+       41,
+       64
+      ],
+      [
+       16,
+       1,
+       63,
+       54
+      ],
+      [
+       16,
+       1,
+       69,
+       54
+      ],
+      [
+       17,
+       1,
+       63,
+       54
+      ],
+      [
+       17,
+       1,
+       69,
+       54
+      ],
+      [
+       18,
+       1,
+       46,
+       64
+      ],
+      [
+       19,
+       1,
+       62,
+       54
+      ],
+      [
+       19,
+       1,
+       65,
+       54
+      ],
+      [
+       20,
+       1,
+       62,
+       54
+      ],
+      [
+       20,
+       1,
+       65,
+       54
+      ],
+      [
+       21,
+       1,
+       46,
+       64
+      ],
+      [
+       22,
+       1,
+       62,
+       54
+      ],
+      [
+       22,
+       1,
+       65,
+       54
+      ],
+      [
+       23,
+       1,
+       62,
+       54
+      ],
+      [
+       23,
+       1,
+       65,
+       54
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ending",
+   "title": "Left hanging, or home",
+   "block": "idea-ending",
+   "pair": [
+    {
+     "name": "hanging",
+     "label": "Last chord leans away",
+     "tempo": 72,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       73,
+       84
+      ],
+      [
+       1,
+       1,
+       76,
+       84
+      ],
+      [
+       2,
+       1,
+       78,
+       84
+      ],
+      [
+       3,
+       1,
+       76,
+       84
+      ],
+      [
+       4,
+       2,
+       74,
+       84
+      ],
+      [
+       6,
+       1,
+       73,
+       82
+      ],
+      [
+       7,
+       1,
+       71,
+       82
+      ],
+      [
+       8,
+       4,
+       76,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       45,
+       58
+      ],
+      [
+       0,
+       4,
+       57,
+       52
+      ],
+      [
+       0,
+       4,
+       61,
+       52
+      ],
+      [
+       0,
+       4,
+       64,
+       52
+      ],
+      [
+       4,
+       4,
+       50,
+       58
+      ],
+      [
+       4,
+       4,
+       57,
+       52
+      ],
+      [
+       4,
+       4,
+       62,
+       52
+      ],
+      [
+       4,
+       4,
+       66,
+       52
+      ],
+      [
+       8,
+       4,
+       40,
+       58
+      ],
+      [
+       8,
+       4,
+       56,
+       52
+      ],
+      [
+       8,
+       4,
+       59,
+       52
+      ],
+      [
+       8,
+       4,
+       62,
+       52
+      ]
+     ]
+    },
+    {
+     "name": "home",
+     "label": "Last chord at home",
+     "tempo": 72,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       73,
+       84
+      ],
+      [
+       1,
+       1,
+       76,
+       84
+      ],
+      [
+       2,
+       1,
+       78,
+       84
+      ],
+      [
+       3,
+       1,
+       76,
+       84
+      ],
+      [
+       4,
+       2,
+       74,
+       84
+      ],
+      [
+       6,
+       1,
+       73,
+       82
+      ],
+      [
+       7,
+       1,
+       71,
+       82
+      ],
+      [
+       8,
+       4,
+       76,
+       84
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       45,
+       58
+      ],
+      [
+       0,
+       4,
+       57,
+       52
+      ],
+      [
+       0,
+       4,
+       61,
+       52
+      ],
+      [
+       0,
+       4,
+       64,
+       52
+      ],
+      [
+       4,
+       4,
+       50,
+       58
+      ],
+      [
+       4,
+       4,
+       57,
+       52
+      ],
+      [
+       4,
+       4,
+       62,
+       52
+      ],
+      [
+       4,
+       4,
+       66,
+       52
+      ],
+      [
+       8,
+       4,
+       45,
+       58
+      ],
+      [
+       8,
+       4,
+       57,
+       52
+      ],
+      [
+       8,
+       4,
+       61,
+       52
+      ],
+      [
+       8,
+       4,
+       64,
+       52
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "leaning", "home", "leaning", "new_home", "away", "leaning", "new_home", "new_home", "away", "leaning", "new_home"],
+  "title": "A Paris piano of about 1840, a song, and Berlioz's orchestra",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "piano",
+    "name": "Piano (Érard, about 1840)",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Piano and voice",
+    "range": [
+     21,
+     105
+    ],
+    "range_text": "Seven octaves, A0 to A7, the compass of an Érard grand of the 1850s in the Horniman Museum; the sound is General MIDI's modern piano",
+    "range_cite": "horniman-erard",
+    "role": "Plays the dance in bars 1-4, its loudest note on beat two, over a bare low fifth on every downbeat; then accompanies the song.",
+    "more": "Érard patented the double escapement in 1821, an action that lets a note be struck again quickly; Liszt and Mendelssohn favoured Érard's pianos, Chopin those of his Paris rival Pleyel.[[horniman-erard]] The excerpt is the opening of Chopin's nocturne from scene 1.",
+    "img": "rp-erard-1840",
+    "img_alt": "A grand piano with its lid propped open, in golden satinwood on gilded legs",
+    "real": {
+     "source": "rec-nocturne-levy",
+     "start": 1.0,
+     "end": 15.0,
+     "label": "A modern recording, not an Érard of 1840. Frank Lévy, about 2014: Chopin, Nocturne Op. 9 No. 2, opening"
+    }
+   },
+   {
+    "id": "voice",
+    "name": "Voice (bass)",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "Piano and voice",
+    "range": [
+     40,
+     67
+    ],
+    "range_text": "About E2 to G4 (a low male voice)",
+    "role": "Sings a four-bar phrase in bars 5-8 over the piano's bass notes and soft chords.",
+    "more": "Schumann's songs are for one voice and piano. The excerpt is the first verse of Dichterliebe from scene 5.",
+    "real": {
+     "source": "rec-dichterliebe-harasteanu",
+     "start": 14.0,
+     "end": 28.0,
+     "label": "Pompeiu Hărășteanu (bass), Ilinca Dumitrescu (piano), Romanian Radio, 2010: Schumann, Dichterliebe No. 1, verse 1"
+    }
+   },
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Plays the long tune of bars 9-12, with the flute an octave above.",
+    "more": "The leader of the strings; its lowest string is the G below middle C.[[vsl-violin]] The excerpt is the start of Mendelssohn's concerto from scene 4: two seconds of orchestra, then the solo violin.",
+    "img": "cs-violin",
+    "img_alt": "A violin seen from the front",
+    "real": {
+     "source": "rec-mendelssohn-tomescu",
+     "start": 0.5,
+     "end": 14.5,
+     "label": "Alexandru Tomescu, Romanian Radio, 2015: Mendelssohn, Violin Concerto, opening"
+    }
+   },
+   {
+    "id": "viola",
+    "name": "Viola",
+    "family": "strings",
+    "gm_program": 41,
+    "group": "Strings",
+    "range": [
+     48,
+     93
+    ],
+    "range_text": "C3 to A6",
+    "range_cite": "vsl-viola",
+    "role": "Holds soft inner notes under the tune of bars 9-12.",
+    "more": "A little larger and lower than the violin.[[vsl-viola]] No solo viola passage is in this chapter's recordings, so there is no real excerpt.",
+    "img": "cs-viola",
+    "img_alt": "A viola seen from the front"
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Strings",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Holds the drone, a low A, through the dance; long bass notes under the song; the roots of the chords in bars 9-12.",
+    "more": "Held between the knees and played with a bow.[[vsl-cello]] No solo cello passage is in this chapter's recordings, so there is no real excerpt.",
+    "img": "cs-cello",
+    "img_alt": "An eighteenth-century Austrian cello seen from the front"
+   },
+   {
+    "id": "bass",
+    "name": "Double bass",
+    "family": "strings",
+    "gm_program": 43,
+    "group": "Strings",
+    "range": [
+     28,
+     67
+    ],
+    "range_text": "E1 to G4 on the four-string bass, down to B0 on a five-string (sounding)",
+    "range_cite": "vsl-double-bass",
+    "written": "Sounds an octave lower than written",
+    "role": "Doubles the drone an octave below the cello, then the bass of bars 9-12.",
+    "more": "The lowest of the strings.[[vsl-double-bass]] Its lowest notes are lost on most laptop and phone speakers: best on headphones."
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Woodwinds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (the modern flute)",
+    "range_cite": "vsl-flute",
+    "role": "Plays the long tune of bars 9-12 an octave above the violin.",
+    "more": "Blown across a hole, with no reed.[[vsl-flute]] In the excerpt, flute and violins play the idée fixe at its first appearance, in the Symphonie fantastique's first movement.",
+    "img": "cs-flute",
+    "img_alt": "An eighteenth-century wooden transverse flute",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 335.8,
+     "end": 350.3,
+     "label": "National Radio Orchestra, Tiberiu Soare, Romanian Radio, 2010: Berlioz, Symphonie fantastique I, the idée fixe on flute and violins"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Woodwinds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6 (the modern oboe)",
+    "range_cite": "vsl-oboe",
+    "role": "Holds notes in the middle of the chords in bars 9-12.",
+    "more": "A double reed.[[vsl-oboe]] In the excerpt, from the Symphonie fantastique's third movement, an oboe answers the cor anglais from a distance.",
+    "img": "cs-oboe",
+    "img_alt": "An eighteenth-century boxwood oboe with brass keys",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 1228.6,
+     "end": 1240.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the distant oboe's answer"
+    }
+   },
+   {
+    "id": "cor-anglais",
+    "name": "Cor anglais",
+    "family": "woodwind",
+    "gm_program": 69,
+    "group": "Woodwinds",
+    "range": [
+     52,
+     81
+    ],
+    "range_text": "Sounds E3 to A5",
+    "range_cite": "vsl-english-horn",
+    "written": "Sounds a fifth lower than written",
+    "role": "Shadows the falling end of the tune in bars 11-12, below it.",
+    "more": "A lower cousin of the oboe, with a pear-shaped bell; Berlioz did much to give it its place in the orchestra, and wrote for it in the Symphonie fantastique.[[vsl-english-horn]] The excerpt opens the third movement: the cor anglais alone.",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 1217.0,
+     "end": 1228.6,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, opening"
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Woodwinds",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds D3 to B♭6 (the modern B♭ clarinet)",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "Holds one soft middle note in each bar of the dream.",
+    "more": "A single reed on a cylindrical tube.[[vsl-clarinet]] In the excerpt from scene 6 it plays the idée fixe softly until the crash cuts it off.",
+    "img": "cs-clarinet",
+    "img_alt": "A boxwood clarinet with brass keys",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2410.5,
+     "end": 2424.5,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique IV, the idée fixe on clarinet, then the crash"
+    }
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Woodwinds",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5 (the modern bassoon)",
+    "range_cite": "vsl-bassoon",
+    "role": "Holds the drone's upper note through the dance, then doubles the bass of bars 9-12.",
+    "more": "The bass of the woodwinds.[[vsl-bassoon]] In the excerpt Mendelssohn's first movement ends and one bassoon holds its note on alone.[[bso-mendelssohn-concerto]]",
+    "img": "cs-bassoon-whole",
+    "img_alt": "An eighteenth-century wooden bassoon",
+    "real": {
+     "source": "rec-mendelssohn-tomescu",
+     "start": 808.5,
+     "end": 822.0,
+     "label": "Romanian Radio, 2015: Mendelssohn, Violin Concerto, end of the first movement: one bassoon holds on (13:31)"
+    }
+   },
+   {
+    "id": "horn",
+    "name": "Valved horn",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Brass and drums",
+    "range": [
+     35,
+     77
+    ],
+    "range_text": "Sounds about B1 to F5 (the modern horn)",
+    "range_cite": "vsl-horn",
+    "role": "Plays inner notes in bars 9-12, sliding through C♯, a note a natural horn in C could not play open.",
+    "more": "Valves were patented in 1818; they let the horn play every note of the scale instead of one harmonic series.[[wiki-stolzel]] No horn solo is in this chapter's recordings, so there is no real excerpt."
+   },
+   {
+    "id": "ophicleide",
+    "name": "Ophicleide",
+    "family": "brass",
+    "gm_program": 58,
+    "group": "Brass and drums",
+    "range": [
+     26,
+     67
+    ],
+    "range_text": "The course plays a General MIDI tuba as a stand-in; the range shown is the bass tuba's, D1 to G4",
+    "range_cite": "vsl-tuba-ophicleide",
+    "role": "Holds the bass of bars 9-12 (played here by a tuba sound: General MIDI has no ophicleide).",
+    "more": "A brass bass with keys on its side-holes, widely used from 1821 to the end of the century; Berlioz wrote for it, and later replaced it with the new bass tuba, patented in Berlin in 1835.[[vsl-tuba-ophicleide]] No recording of an ophicleide is in the course, so there is no real excerpt.",
+    "img": "rp-ophicleide",
+    "img_alt": "A tall brass ophicleide with a wide bell at the top and a row of keys"
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Brass and drums",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "About C2 to C♯4 across a set of drums",
+    "range_cite": "vsl-timpani",
+    "role": "Tuned to C and G: strokes on the downbeats of bars 9-11, a roll on G, C to end.",
+    "more": "Kettledrums, tuned to definite notes.[[vsl-timpani]] The excerpt ends the Symphonie fantastique's third movement: the cor anglais alone, then a long rumbling roll.",
+    "img": "cs-timpani",
+    "img_alt": "A single copper kettledrum with tuning screws around its rim",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2042.0,
+     "end": 2062.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the end"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Everyone",
+    "parts": [
+     "piano",
+     "voice",
+     "violin",
+     "viola",
+     "cello",
+     "bass",
+     "flute",
+     "oboe",
+     "cor-anglais",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "ophicleide",
+     "timpani"
+    ]
+   },
+   {
+    "label": "The dance and its drone",
+    "parts": [
+     "piano",
+     "cello",
+     "bass",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "A song at the piano",
+    "parts": [
+     "voice",
+     "piano"
+    ]
+   },
+   {
+    "label": "The long tune",
+    "parts": [
+     "flute",
+     "violin",
+     "cor-anglais"
+    ]
+   },
+   {
+    "label": "The low end",
+    "parts": [
+     "ophicleide",
+     "bass",
+     "cello",
+     "bassoon",
+     "timpani"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1830,
+   "title": "A symphony with a story",
+   "text": "On 5 December, at the Paris Conservatoire, Berlioz's <em>Symphonie fantastique</em> is first played: five movements and one returning melody, the idée fixe.[[berlinphil-fantastique]]"
+  },
+  {
+   "year": 1831,
+   "title": "Chopin reaches Paris",
+   "text": "Chopin arrives in Paris in the autumn; in February 1832 he gives his first concert there, at the Salle Pleyel.[[chopin-pl-biography]]"
+  },
+  {
+   "year": 1838,
+   "title": "Pieces with titles",
+   "text": "Schumann writes <em>Kinderszenen</em>, \"Scenes from Childhood\": thirteen short piano pieces, each with its own title; the seventh is \"Träumerei\".[[imslp-kinderszenen]]"
+  },
+  {
+   "year": 1840,
+   "title": "The year of song",
+   "text": "Schumann marries Clara Wieck and composes songs in great numbers, among them <em>Dichterliebe</em>; in London, a solo concert by Liszt is advertised as one of \"Liszt's Pianoforte Recitals\".[[yale-dichterliebe,ou-clara-trio,bbcmusic-liszt-recital]]"
+  },
+  {
+   "year": 1845,
+   "title": "Mendelssohn's concerto",
+   "text": "On 13 March in Leipzig, Ferdinand David plays the first performance of Mendelssohn's Violin Concerto, its cadenza set in the middle of the first movement.[[bso-mendelssohn-concerto]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The map of the Nocturne, Op. 9 No. 2",
+   "block": "deeper-nocturne-map"
+  },
+  {
+   "title": "How Schumann's first song ends",
+   "block": "deeper-dichterliebe"
+  },
+  {
+   "title": "The idée fixe, measured",
+   "block": "deeper-fantastique"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "Nocturne in E♭, Op. 9 No. 2 (complete)",
+   "who": "Frédéric Chopin",
+   "year": "1830–31",
+   "note": "Hear it again and follow only the left hand: does it ever stop rocking?",
+   "hear": "nocturne 1.0-14.0",
+   "hear_label": "the opening"
+  },
+  {
+   "work": "Études, Op. 10",
+   "who": "Frédéric Chopin",
+   "year": "1833",
+   "note": "Twelve studies for the piano, published in 1833 and dedicated to Liszt.[[imslp-chopin-op10]]"
+  },
+  {
+   "work": "Ballade No. 1 in G minor",
+   "who": "Frédéric Chopin",
+   "year": "1836",
+   "note": "A long piano story with no words, published in 1836.[[imslp-chopin-op23]]"
+  },
+  {
+   "work": "Kinderszenen",
+   "who": "Robert Schumann",
+   "year": "1838",
+   "note": "Thirteen short character pieces; the seventh is \"Träumerei\".[[imslp-kinderszenen]]"
+  },
+  {
+   "work": "Dichterliebe (complete)",
+   "who": "Robert Schumann",
+   "year": "1840",
+   "note": "All sixteen songs on Heine's poems: a story of love and disappointment.[[yale-dichterliebe]]",
+   "hear": "dichterliebe 88.5-102.5",
+   "hear_label": "the first song's ending"
+  },
+  {
+   "work": "Das Jahr",
+   "who": "Fanny Hensel",
+   "year": "1841",
+   "note": "Twelve piano pieces for the months of the year, and a postlude.[[imslp-hensel-das-jahr]]"
+  },
+  {
+   "work": "Violin Concerto in E minor (complete)",
+   "who": "Felix Mendelssohn",
+   "year": "1844",
+   "note": "Follow the bassoon's held note into the slow movement, and on into the finale without a break.[[bso-mendelssohn-concerto]]",
+   "hear": "mendelssohn 449.5-463.5",
+   "hear_label": "the cadenza"
+  },
+  {
+   "work": "Piano Trio in G minor",
+   "who": "Clara Schumann",
+   "year": "1846",
+   "note": "Violin, cello and piano, by one of the great pianists of the age.[[imslp-clara-trio,ou-clara-trio]]"
+  },
+  {
+   "work": "Symphonie fantastique (complete)",
+   "who": "Hector Berlioz",
+   "year": "1830",
+   "note": "Find the idée fixe in all five movements: in his reveries, at a ball, in the fields, at the scaffold and among the witches.[[berlinphil-fantastique]]",
+   "hear": "fantastique 380.0-394.0",
+   "hear_label": "the idée fixe as a witches' dance"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1838",
+   "title": "A painter's portrait and a photographer's street",
+   "block": "bridge-1838"
+  },
+  {
+   "kicker": "Bridge · 1840",
+   "title": "Songs to Heine's poems and a painting of a pianist",
+   "block": "bridge-1840"
+  }
+ ],
+ "meanwhile_from": 1830,
+ "meanwhile_to": 1850,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Science and invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "fantastique",
+   "lane": "music",
+   "year": 1830,
+   "title": "<em>Symphonie fantastique</em>",
+   "text": "Berlioz's symphony is first played at the Paris Conservatoire on 5 December.[[berlinphil-fantastique]]",
+   "img": "mw-fantastique",
+   "alt": "Title page of the handwritten score of Berlioz's Symphonie fantastique",
+   "hear": "fantastique 240.5-254.5",
+   "hear_label": "hear the end of its march",
+   "bridge": false
+  },
+  {
+   "id": "chopin-paris",
+   "lane": "music",
+   "year": 1831,
+   "title": "Chopin in Paris",
+   "text": "Chopin arrives in Paris in the autumn; his first concert there, at the Salle Pleyel, follows in February 1832.[[chopin-pl-biography]]",
+   "img": "mw-chopin-paris",
+   "alt": "A letter Chopin wrote in Paris, 18 November 1831",
+   "bridge": false
+  },
+  {
+   "id": "etudes",
+   "lane": "music",
+   "year": 1833,
+   "title": "Études, Op. 10",
+   "text": "Chopin's twelve études are published, dedicated to Liszt.[[imslp-chopin-op10]]",
+   "bridge": false
+  },
+  {
+   "id": "tuba",
+   "lane": "invention",
+   "year": 1835,
+   "title": "The bass tuba",
+   "text": "Wilhelm Wieprecht and Johann Moritz receive a Prussian patent in Berlin for the bass tuba, with five valves.[[vsl-tuba-ophicleide]]",
+   "img": "mw-tuba",
+   "alt": "Portrait of Wilhelm Wieprecht, who patented the bass tuba with Moritz",
+   "bridge": false
+  },
+  {
+   "id": "ballade",
+   "lane": "music",
+   "year": 1836,
+   "title": "Ballade No. 1",
+   "text": "Chopin's first Ballade, in G minor, is published.[[imslp-chopin-op23]]",
+   "bridge": false
+  },
+  {
+   "id": "oliver-twist",
+   "lane": "literature",
+   "year": 1837,
+   "title": "<em>Oliver Twist</em>",
+   "text": "Charles Dickens's novel begins to appear in monthly instalments in <em>Bentley's Miscellany</em>.[[vam-oliver-twist]]",
+   "img": "mw-oliver-twist",
+   "alt": "George Cruikshank's illustration for Oliver Twist: Mr Bumble and Mrs Corney taking tea, 1838",
+   "when": "1837–39",
+   "bridge": false
+  },
+  {
+   "id": "kinderszenen",
+   "lane": "music",
+   "year": 1838,
+   "title": "<em>Kinderszenen</em>",
+   "text": "Schumann writes his thirteen \"Scenes from Childhood\" for piano; the seventh is \"Träumerei\".[[imslp-kinderszenen]]",
+   "bridge": false
+  },
+  {
+   "id": "chopin-delacroix",
+   "lane": "painting",
+   "year": 1838,
+   "title": "Delacroix paints Chopin",
+   "text": "Eugène Delacroix paints Chopin's portrait, now in the Louvre.[[commons-chopin-delacroix]]",
+   "img": "rp-chopin-delacroix",
+   "alt": "Oil sketch of Chopin's head turned to the right against a dark ground",
+   "bridge": true
+  },
+  {
+   "id": "boulevard",
+   "lane": "invention",
+   "year": 1838,
+   "title": "A street in a daguerreotype",
+   "text": "Louis Daguerre photographs the Boulevard du Temple in Paris; the long exposure leaves the busy street almost empty.[[wiki-boulevard-du-temple]]",
+   "when": "1838 (or 1837)",
+   "img": "rp-boulevard-du-temple",
+   "alt": "A tree-lined Paris boulevard seen from above, almost empty",
+   "bridge": true
+  },
+  {
+   "id": "daguerreotype",
+   "lane": "invention",
+   "year": 1839,
+   "title": "Photography announced",
+   "text": "François Arago announces Daguerre's process to the Académie des Sciences in Paris on 7 January.[[mhs-oxford-daguerreotype]]",
+   "img": "mw-daguerreotype",
+   "alt": "Daguerre's photograph of the Boulevard du Temple, Paris, with a man having his boots shined",
+   "bridge": false
+  },
+  {
+   "id": "dichterliebe-1840",
+   "lane": "music",
+   "year": 1840,
+   "title": "The year of song",
+   "text": "Schumann marries Clara Wieck on 12 September and composes songs in great numbers, among them <em>Dichterliebe</em>.[[yale-dichterliebe,ou-clara-trio]]",
+   "img": "mw-dichterliebe-1840",
+   "alt": "Cover of the first edition of Schumann's Dichterliebe, C. F. Peters, 1844",
+   "hear": "dichterliebe 0.5-14.5",
+   "hear_label": "hear its first song begin",
+   "bridge": true
+  },
+  {
+   "id": "danhauser",
+   "lane": "painting",
+   "year": 1840,
+   "title": "Liszt at the piano",
+   "text": "Josef Danhauser paints Liszt at the piano among writers and musicians, a bust of Beethoven on the piano.[[smb-danhauser]]",
+   "img": "rp-liszt-danhauser",
+   "alt": "A pianist at a grand piano surrounded by listeners",
+   "bridge": true
+  },
+  {
+   "id": "recital",
+   "lane": "music",
+   "year": 1840,
+   "title": "\"Recitals\"",
+   "text": "In London on 9 June, Liszt's solo concert at the Hanover Square Rooms is advertised as one of \"Liszt's Pianoforte Recitals\".[[bbcmusic-liszt-recital]]",
+   "img": "mw-recital",
+   "alt": "Lithograph of a musical morning at Liszt's, with Liszt at the piano and Berlioz, Czerny and Ernst",
+   "bridge": false
+  },
+  {
+   "id": "das-jahr",
+   "lane": "music",
+   "year": 1841,
+   "title": "<em>Das Jahr</em>",
+   "text": "Fanny Hensel composes <em>Das Jahr</em>, twelve piano pieces for the months of the year and a postlude.[[imslp-hensel-das-jahr]]",
+   "bridge": false
+  },
+  {
+   "id": "chickering",
+   "lane": "invention",
+   "year": 1843,
+   "title": "An iron frame for the grand",
+   "text": "Jonas Chickering of Boston is granted US patent 3238, an iron frame for the grand piano.[[patent-chickering-1843]]",
+   "bridge": false
+  },
+  {
+   "id": "morse",
+   "lane": "invention",
+   "year": 1844,
+   "title": "\"What hath God wrought\"",
+   "text": "On 24 May Samuel Morse sends the first message on the telegraph line from the Capitol in Washington to Baltimore.[[senate-morse]]",
+   "bridge": false
+  },
+  {
+   "id": "mendelssohn-vc",
+   "lane": "music",
+   "year": 1845,
+   "title": "Mendelssohn's Violin Concerto",
+   "text": "Ferdinand David plays the first performance in Leipzig on 13 March.[[bso-mendelssohn-concerto]]",
+   "hear": "mendelssohn 0.5-14.5",
+   "hear_label": "hear its opening",
+   "bridge": false
+  },
+  {
+   "id": "raven",
+   "lane": "literature",
+   "year": 1845,
+   "title": "\"The Raven\"",
+   "text": "Edgar Allan Poe's poem appears in New York in January.[[eapoe-raven]]",
+   "img": "mw-raven",
+   "alt": "Title page of The American Review, February 1845, which first printed Poe's The Raven",
+   "bridge": false
+  },
+  {
+   "id": "clara-trio",
+   "lane": "music",
+   "year": 1846,
+   "title": "Clara Schumann's Piano Trio",
+   "text": "Clara Schumann composes her Piano Trio in G minor.[[imslp-clara-trio,ou-clara-trio]] The picture shows her in 1838.[[commons-clara-1838]]",
+   "img": "rp-clara-1838",
+   "alt": "Lithograph of the young Clara Wieck with a shawl around her arms",
+   "bridge": false
+  },
+  {
+   "id": "jane-eyre",
+   "lane": "literature",
+   "year": 1847,
+   "title": "<em>Jane Eyre</em>",
+   "text": "Charlotte Brontë's novel is published in London under the name \"Currer Bell\".[[cornell-jane-eyre]]",
+   "img": "mw-jane-eyre",
+   "alt": "Title page of the first edition of Jane Eyre, volume 1, 1847",
+   "bridge": false
+  },
+  {
+   "id": "chopin-bisson",
+   "lane": "invention",
+   "year": 1849,
+   "title": "Chopin photographed",
+   "text": "Louis-Auguste Bisson takes a daguerreotype of Chopin, about 1849 (the date is debated).[[commons-chopin-bisson]]",
+   "when": "about 1849",
+   "img": "rp-chopin-bisson",
+   "alt": "Daguerreotype of Chopin in a heavy coat, hands folded",
+   "bridge": false
+  },
+  {
+   "id": "chopin-death",
+   "lane": "music",
+   "year": 1849,
+   "title": "Chopin dies",
+   "text": "Chopin dies in Paris on 17 October.[[chopin-pl-biography]]",
+   "img": "mw-chopin-death",
+   "alt": "Teofil Kwiatkowski's drawing of Chopin after his death, 1849",
+   "bridge": false
+  },
+  {
+   "id": "courbet-berlioz",
+   "lane": "painting",
+   "year": 1850,
+   "title": "Courbet paints Berlioz",
+   "text": "Gustave Courbet paints Hector Berlioz.[[commons-berlioz-courbet]]",
+   "img": "mw-courbet-berlioz",
+   "alt": "Gustave Courbet's portrait of Hector Berlioz, 1850",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Ornament",
+   "html": "A note or group of notes, such as a trill, a turn or a grace note, added to decorate a melody without changing its main line.[[wiki-ornament]]"
+  },
+  {
+   "term": "Nocturne",
+   "html": "A piece inspired by, or evoking, the night; John Field wrote the first nocturnes for the piano, and Chopin wrote twenty-one.[[wiki-nocturne]]"
+  },
+  {
+   "term": "Rubato",
+   "html": "Italian for \"stolen time\": a slight speeding up and slowing down of the tempo, at the player's choice, for expression.[[wiki-rubato]]"
+  },
+  {
+   "term": "Mazurka",
+   "html": "A Polish folk dance in triple time from Mazovia, whose accent often falls on the second or third beat; also a piano piece in its rhythm.[[bphil-mazurka]]"
+  },
+  {
+   "term": "Character piece",
+   "html": "A piano piece, usually short, built on one mood or idea, often with a title that names it, such as a nocturne.[[wiki-character-piece]]"
+  },
+  {
+   "term": "Concerto",
+   "html": "A piece for one or more soloists and orchestra, in which the soloists and the full group take turns.[[brit-concerto]]"
+  },
+  {
+   "term": "Cadenza",
+   "html": "A passage for the soloist alone, free in rhythm and often a show of skill; in a concerto it usually comes near the end of the first movement.[[wiki-cadenza]]"
+  },
+  {
+   "term": "Resolution",
+   "html": "The move of a tense, unstable note or chord (a dissonance) to a stable one; at a cadence, a chord that leans away moving to the home chord.[[wiki-resolution]]"
+  },
+  {
+   "term": "Programme music",
+   "html": "Instrumental music that tells a story or paints a scene, often from a text the composer supplies.[[lumen-program-music]]"
+  },
+  {
+   "term": "Idée fixe",
+   "html": "French for \"fixed idea\": Berlioz's name for the melody that stands for the beloved in his <em>Symphonie fantastique</em> and returns, changed, in every movement.[[lumen-fantastique,berlinphil-fantastique]]"
+  },
+  {
+   "term": "Pedal point",
+   "html": "A note held, usually in the bass, while the chords above it change."
+  },
+  {
+   "term": "Song cycle",
+   "html": "A group of songs meant to be performed together, in order, so that they tell a story or form one whole.[[lumen-artsong]]"
+  }
+ ],
+ "sources": [
+  {
+   "id": "imslp-chopin-op9",
+   "text": "IMSLP, \"Nocturnes, Op. 9 (Chopin, Frédéric)\" (composed 1830-31; published 1832-33; dedicated to Mme Camille (Marie) Pleyel).",
+   "url": "https://imslp.org/wiki/Nocturnes,_Op.9_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "chopin-pl-biography",
+   "text": "Narodowy Instytut Fryderyka Chopina, \"Biography\" (born 1 March 1810, Żelazowa Wola; in Paris from autumn 1831; Salle Pleyel concert 26 February 1832; died in Paris 17 October 1849).",
+   "url": "https://chopin.pl/biography_chopin.en.html"
+  },
+  {
+   "id": "chopin-pl-teacher",
+   "text": "Narodowy Instytut Fryderyka Chopina, \"Chopin as teacher\" (\"you must sing if you wish to play\"; his style based on the singers Rubini and Pasta; rubato with the freedom of singing).",
+   "url": "https://www.chopin.pl/Chopin_as_teacher.en.html"
+  },
+  {
+   "id": "wiki-ornament",
+   "text": "\"Ornament (music)\", Wikipedia (added notes that decorate a melodic line; trill, turn, grace note).",
+   "url": "https://en.wikipedia.org/wiki/Ornament_(music)"
+  },
+  {
+   "id": "wiki-nocturne",
+   "text": "\"Nocturne\", Wikipedia (a composition inspired by, or evocative of, the night; John Field the originator of the piano nocturne; Chopin's 21).",
+   "url": "https://en.wikipedia.org/wiki/Nocturne"
+  },
+  {
+   "id": "ou-nocturne",
+   "text": "The Open University, A Level Music study guide, Chopin, Nocturne in E minor, Op. 72 No. 1 (PDF) (the piano nocturne came to prominence with John Field, whose first nocturne was published in 1812; Chopin wrote 21).",
+   "url": "https://fass.open.ac.uk/sites/fass.open.ac.uk/files/files/music/A%20Level%20Music%20Chopin%20Nocturne%20Em%20Op72%201.pdf"
+  },
+  {
+   "id": "nifc-mikuli",
+   "text": "Narodowy Instytut Fryderyka Chopina, Great Composers catalogue, \"Karol Mikuli (1819-1897)\" (a pupil of Fryderyk Chopin).",
+   "url": "https://greatcomposers.nifc.pl/en/tellefsen/catalogs/persons/9915_karol-mikuli"
+  },
+  {
+   "id": "bso-fantastique",
+   "text": "Boston Symphony Orchestra, programme note, Berlioz, Symphonie fantastique (first performance 5 December 1830, Paris, François-Antoine Habeneck conducting).",
+   "url": "https://www.bso.org/works/symphonie-fantastique"
+  },
+  {
+   "id": "lumen-program-music",
+   "text": "Lumen Learning, Music Appreciation, \"Program Music\" (music that attempts to depict in music an extra-musical scene or narrative).",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/program-music/"
+  },
+  {
+   "id": "met-erard-5976",
+   "text": "Wikimedia Commons, \"Grand Pianoforte MET DP225545.jpg\": Sébastien Érard (firm), grand pianoforte, British, about 1840, The Metropolitan Museum of Art 59.76 (CC0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Grand_Pianoforte_MET_DP225545.jpg"
+  },
+  {
+   "id": "horniman-erard",
+   "text": "Horniman Museum and Gardens, object M99-1983, Erard grand piano, about 1850s (compass 7 octaves, 85 notes; Érard's double escapement patented 1821; Liszt and Mendelssohn devoted to Érard, Chopin preferred Pleyel).",
+   "url": "https://www.horniman.ac.uk/object/M99-1983"
+  },
+  {
+   "id": "wiki-rubato",
+   "text": "\"Tempo rubato\", Wikipedia (\"stolen time\"; speeding up and slowing down at the soloist's discretion; Carl Mikuli on Chopin: the accompanying hand in strict time).",
+   "url": "https://en.wikipedia.org/wiki/Tempo_rubato"
+  },
+  {
+   "id": "bphil-mazurka",
+   "text": "Berliner Philharmoniker, \"What is a mazurka?\" (from Mazovia; triple time; emphasis on the second or third note of the bar).",
+   "url": "https://www.berliner-philharmoniker.de/en/stories/a-short-piano-lexicon/what-is-a-mazurka/"
+  },
+  {
+   "id": "imslp-chopin-op7",
+   "text": "IMSLP, \"Mazurkas, Op. 7 (Chopin, Frédéric)\" (composed 1824-31; first published 1833).",
+   "url": "https://imslp.org/wiki/Mazurkas,_Op.7_(Chopin,_Frederic)"
+  },
+  {
+   "id": "wiki-resolution",
+   "text": "\"Resolution (music)\", Wikipedia (the move of a note or chord from dissonance, an unstable sound, to a consonance, a more stable one; ending on the tonic resolves strongly).",
+   "url": "https://en.wikipedia.org/wiki/Resolution_(music)"
+  },
+  {
+   "id": "wiki-character-piece",
+   "text": "\"Character piece\", Wikipedia (a composition expressive of a specific mood or non-musical idea; nocturnes, mazurkas).",
+   "url": "https://en.wikipedia.org/wiki/Character_piece"
+  },
+  {
+   "id": "bso-mendelssohn-concerto",
+   "text": "Boston Symphony Orchestra, \"Mendelssohn: Violin Concerto in E minor\" (no orchestral ritornello; cadenza in the heart of the first movement; movements linked; the bassoon's held note; completed 1844; first performance 13 March 1845, Ferdinand David, Gewandhaus Orchestra, Niels Gade).",
+   "url": "https://www.bso.org/works/mendelssohn-violin-concerto"
+  },
+  {
+   "id": "wiki-cadenza",
+   "text": "\"Cadenza\", Wikipedia (a passage for the soloist, usually in free rhythm, often virtuosic; normally near the end of the first movement of a concerto).",
+   "url": "https://en.wikipedia.org/wiki/Cadenza"
+  },
+  {
+   "id": "bbcmusic-liszt-recital",
+   "text": "BBC Music Magazine (classical-music.com), \"Who invented the piano recital?\" (Liszt, Hanover Square Rooms, London, 9 June 1840, \"Liszt's Pianoforte Recitals\") (weak: a magazine).",
+   "url": "https://www.classical-music.com/features/composers/who-invented-the-piano-recital"
+  },
+  {
+   "id": "yale-dichterliebe",
+   "text": "Yale University Music Library, exhibition \"Robert Schumann\": Dichterliebe (1840, the year of his marriage, songs in great profusion; sixteen texts from Heine's Lyrisches Intermezzo; published 1844).",
+   "url": "https://musiclib-exhibits.library.yale.edu/exhibits/schumann/diechterliebe.html"
+  },
+  {
+   "id": "gresham-dominant-seventh",
+   "text": "Marina Frolova-Walker, \"The Dominant Seventh Chord\", Gresham College (Dichterliebe's first song ends on a dominant seventh, against the grammar that requires resolution to the tonic).",
+   "url": "https://www.gresham.ac.uk/node/15353"
+  },
+  {
+   "id": "ou-clara-trio",
+   "text": "The Open University, \"Clara Schumann: Piano Trio in G minor, Op. 17\" (A-level resource: Clara Schumann 1819-1896, a leading concert pianist; married Robert Schumann 12 September 1840; the Trio composed 1846).",
+   "url": "https://fass.open.ac.uk/sites/fass.open.ac.uk/files/files/music/A%20Level%20Music%20C%20Schumann%20Piano%20Trio%2C%20Op_17.pdf"
+  },
+  {
+   "id": "lumen-fantastique",
+   "text": "Music Appreciation (SUNY / Lumen Learning), \"Symphonie fantastique\" (program music; the programme; the idée fixe in all movements; the clarinet's idée fixe and the G minor chord at the end of the March; the E-flat clarinet; first performance December 1830).",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/symphonie-fantastique"
+  },
+  {
+   "id": "berlinphil-fantastique",
+   "text": "Berliner Philharmoniker, programme note, \"Hector Berlioz: Symphonie fantastique, Op. 14\" (first performance 5 December 1830, Paris Conservatoire, Habeneck; the idée fixe in each of the five movements).",
+   "url": "https://www.berliner-philharmoniker.de/en/programme-notes/hector-berlioz-symphonie-fantastique-op-14"
+  },
+  {
+   "id": "commons-schumanns-kaiser",
+   "text": "Wikimedia Commons, \"E Kaiser - Robert + Clara Schumann (Litho 1847).jpg\" (Eduard Kaiser, lithograph, 1847; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:E_Kaiser_-_Robert_%2B_Clara_Schumann_(Litho_1847).jpg"
+  },
+  {
+   "id": "commons-berlioz-courbet",
+   "text": "Wikimedia Commons, \"Gustave Courbet - Portrait of Hector Berlioz - WGA05492.jpg\" (1850, Musée d'Orsay; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Portrait_of_Hector_Berlioz_-_WGA05492.jpg"
+  },
+  {
+   "id": "commons-chopin-delacroix",
+   "text": "Wikimedia Commons, \"Frédéric Chopin - Eugène Delacroix - Musée du Louvre Peintures RF 1717.jpg\" (1838; Louvre RF 1717; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg"
+  },
+  {
+   "id": "commons-chopin-bisson",
+   "text": "Wikimedia Commons, \"Frederic Chopin photo.jpeg\" (Louis-Auguste Bisson, daguerreotype, 1849; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+  },
+  {
+   "id": "commons-clara-1838",
+   "text": "Wikimedia Commons, \"A Kneisel nach C Brand - Clara Schumann geb. Wieck (Lithographie 1838).jpg\" (August Kneisel after Cäcilie Brand, 1838; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:A_Kneisel_nach_C_Brand_-_Clara_Schumann_geb._Wieck_(Lithographie_1838).jpg"
+  },
+  {
+   "id": "commons-danhauser",
+   "text": "Wikimedia Commons, \"Josef Danhauser Liszt am Flügel 1840 01.jpg\" (oil, 1840, Alte Nationalgalerie, Berlin; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Josef_Danhauser_Liszt_am_Fl%C3%BCgel_1840_01.jpg"
+  },
+  {
+   "id": "wiki-boulevard-du-temple",
+   "text": "\"Boulevard du Temple (photograph)\", Wikipedia (Daguerre, 1838; the earliest surviving photograph thought to show a person) (weak: cross-check only).",
+   "url": "https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph)"
+  },
+  {
+   "id": "smb-danhauser",
+   "text": "Staatliche Museen zu Berlin, online collection, Josef Danhauser, \"Franz Liszt am Flügel phantasierend\", 1840, Alte Nationalgalerie (Liszt at a Graf piano, playing Beethoven's Marcia funebre; sitters: Marie d'Agoult, Dumas, Sand, Hugo, Paganini, Rossini; a bust of Beethoven by Anton Dietrich; commissioned by Konrad Graf).",
+   "url": "https://search.smb.museum/object/obj-968187"
+  },
+  {
+   "id": "imslp-chopin-op10",
+   "text": "IMSLP, \"Études, Op. 10 (Chopin, Frédéric)\" (composed 1829-32; published 1833; dedicated to Liszt).",
+   "url": "https://imslp.org/wiki/%C3%89tudes,_Op.10_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "imslp-chopin-op23",
+   "text": "IMSLP, \"Ballade No. 1, Op. 23 (Chopin, Frédéric)\" (published 1836).",
+   "url": "https://imslp.org/wiki/Ballade_No.1,_Op.23_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "imslp-kinderszenen",
+   "text": "IMSLP, \"Kinderszenen, Op. 15 (Schumann, Robert)\" (1838; 13 pieces; No. 7 Träumerei).",
+   "url": "https://imslp.org/wiki/Kinderszenen,_Op.15_(Schumann,_Robert)"
+  },
+  {
+   "id": "imslp-hensel-das-jahr",
+   "text": "IMSLP, \"Das Jahr, H.385 (Hensel, Fanny)\" (composed 1841; twelve months and a postlude).",
+   "url": "https://imslp.org/wiki/Das_Jahr,_H.385_(Hensel,_Fanny)"
+  },
+  {
+   "id": "imslp-clara-trio",
+   "text": "IMSLP, \"Piano Trio in G minor, Op. 17 (Schumann, Clara)\" (composed 1846).",
+   "url": "https://imslp.org/wiki/Piano_Trio_in_G_minor,_Op.17_(Schumann,_Clara)"
+  },
+  {
+   "id": "mhs-oxford-daguerreotype",
+   "text": "History of Science Museum, University of Oxford, \"Daguerreotypes\" (Arago's announcement to the Académie des Sciences, 7 January 1839).",
+   "url": "https://www.mhs.ox.ac.uk/features/ephotos/dtypes.html"
+  },
+  {
+   "id": "senate-morse",
+   "text": "United States Senate, \"Morse's Telegraph in the Capitol\" (24 May 1844, \"What hath God wrought\", Capitol to Baltimore).",
+   "url": "https://www.senate.gov/artandhistory/senate-stories/morses-telegraph-in-the-capitol.htm"
+  },
+  {
+   "id": "patent-chickering-1843",
+   "text": "US Patent 3238, Jonas Chickering, \"Improvement in Piano-Fortes\" (iron frame for the grand), 1 September 1843 (Google Patents).",
+   "url": "https://patents.google.com/patent/US3238A/en"
+  },
+  {
+   "id": "vam-oliver-twist",
+   "text": "Victoria and Albert Museum, collection item O1428127 (Oliver Twist in monthly instalments in Bentley's Miscellany, 1837-39).",
+   "url": "https://collections.vam.ac.uk/item/O1428127"
+  },
+  {
+   "id": "cornell-jane-eyre",
+   "text": "Cornell University Library, \"Jane Eyre\" (\"Currer Bell\", Smith, Elder and Co., London, 1847).",
+   "url": "https://exhibits.library.cornell.edu/womenLit/catalog/136-8848"
+  },
+  {
+   "id": "eapoe-raven",
+   "text": "The Edgar Allan Poe Society of Baltimore, \"The Raven\" (first printed in the Evening Mirror, New York, 29 January 1845).",
+   "url": "https://www.eapoe.org/works/info/pp073.htm"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-viola",
+   "text": "Vienna Symphonic Library Academy, \"Viola\" (range C3 to A6).",
+   "url": "https://www.vsl.co.at/academy/strings/viola"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-double-bass",
+   "text": "Vienna Symphonic Library Academy, \"Double bass\" (four strings tuned E1, A1, D2, G2; the five-string instrument reaches down to B0; range B0 to G4; written an octave higher than it sounds).",
+   "url": "https://www.vsl.co.at/en/academy/strings/double-bass"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-english-horn",
+   "text": "Vienna Symphonic Library Academy, \"English horn\" (range E3-A5, sounds a fifth lower than written; pear-shaped bell; Berlioz and the Symphonie fantastique).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/english-horn"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-horn",
+   "text": "Vienna Symphonic Library Academy, \"Horn in F\" (range and transposition).",
+   "url": "https://www.vsl.co.at/academy/brass/horn-f"
+  },
+  {
+   "id": "vsl-tuba-ophicleide",
+   "text": "Vienna Symphonic Library Academy, \"Bass tuba\" (the keyed ophicleide, used from 1821; Berlioz replaced ophicleides with tubas; Prussian bass tuba patent, Wieprecht and Moritz, 1835; range D1-G4).",
+   "url": "https://www.vsl.co.at/academy/brass/bass-tuba"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "wiki-stolzel",
+   "text": "\"Heinrich Stölzel\", Wikipedia (Stölzel and Blühmel registered a joint valve patent on 12 April 1818).",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_St%C3%B6lzel"
+  },
+  {
+   "id": "brit-concerto",
+   "text": "Encyclopaedia Britannica, \"Concerto\".",
+   "url": "https://www.britannica.com/art/concerto-music"
+  },
+  {
+   "id": "lumen-artsong",
+   "text": "Music Appreciation (SUNY / Lumen Learning), \"Art Song\" (art song; strophic, modified strophic and through-composed; song cycle).",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/art-song/"
+  },
+  {
+   "id": "ks-set-chopin-free",
+   "text": "Musopen, \"Set Chopin Free\", Kickstarter project page, archived by the Wayback Machine on 29 October 2013 (recordings to be released under the CC0 public domain dedication).",
+   "url": "https://web.archive.org/web/20131029192535/http://www.kickstarter.com/projects/Musopen/set-chopin-free"
+  },
+  {
+   "id": "commons-nocturne-levy",
+   "text": "Wikimedia Commons, \"Chopin - Nocturne No. 2 in E-flat major, Op. 9 No. 2 (Frank Levy).flac\" (Set Chopin Free, about 2014; recording public domain, Musopen).",
+   "url": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac"
+  },
+  {
+   "id": "commons-mazurka-sarro",
+   "text": "Wikimedia Commons, \"Chopin - Mazurka No. 5 in B-flat major, Op. 7 No. 1 (Luis Sarro).flac\" (Set Chopin Free, about 2014; recording public domain, Musopen).",
+   "url": "https://commons.wikimedia.org/wiki/File:Chopin_-_Mazurka_No._5_in_B-flat_major,_Op._7_No._1_(Luis_Sarro).flac"
+  },
+  {
+   "id": "europeana-dichterliebe",
+   "text": "Europeana, \"Ciclul de lieduri Dragoste de poet, opus 48\" (Romanian Radio DVD-FM-111, Mogoșoaia Palace, 5 September 2010; Ilinca Dumitrescu, Pompeiu Hărășteanu; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_d670f67f_114d_4858_8253_050aa3572ee8"
+  },
+  {
+   "id": "europeana-fantastique",
+   "text": "Europeana, \"Fantastic Symphony, opus 14\" (Romanian Radio DVD-FM-173, Radio Hall, 12 November 2010; National Radio Orchestra, Tiberiu Soare; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_5824d0b8_e71d_4caa_8f92_264ed6298cc3"
+  },
+  {
+   "id": "europeana-mendelssohn",
+   "text": "Europeana, \"Concert in mi minor, opus 64 for violin and orchestra\" (Romanian Radio DVD-FM-1143, Radio Hall, 16 October 2015; Alexandru Tomescu, National Radio Orchestra, Mihail Agafița; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_327d2900_501e_4f06_8cd8_00ce90dc9df1"
+  },
+  {
+   "id": "mutopia-1590",
+   "text": "The Mutopia Project, piece 1590, Chopin, Nocturne Op. 9 No. 2, typeset by Renato Biolcati Rinaldi from G. Schirmer (1881), CC BY-SA 3.0.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590"
+  }
+ ]
+}

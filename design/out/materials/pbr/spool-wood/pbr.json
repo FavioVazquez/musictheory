@@ -1,0 +1,16 @@
+{
+ "metalness": 0.0,
+ "roughness_range": [
+  0.45,
+  0.65
+ ],
+ "base_colour_srgb": [
+  0.6,
+  0.4,
+  0.22
+ ],
+ "base_colour_note": "chosen (shellacked hardwood), not measured; the grain is from the photo",
+ "finish": "add a clearcoat of roughness about 0.25 for period shellac",
+ "source": "commons/wood-texture-light.jpg (Commons, CC0, modern photo used as material only)",
+ "grain_direction": "v (along the spool axis)"
+}

@@ -1,0 +1,7 @@
+{
+ "status": "approved by director 2026-11-23",
+ "report": "runs/report-v1.4.2-main1909/report.json",
+ "summary": "Arm A, the headline arm, shows proto-features only: of H1-H5 only H3 (extended and jazz-type harmony) is supported, with `h3_extended_beat_share` 0.137 against 0.0165 in the training corpus and 0.0652 in the best baseline (shuffle_pitches). Its analysed sample is a small coherent fraction, 767 of 6000 generated samples (12.8% of non-copy samples pass both coherence floors), and its secondary metrics also show more five-pitch-class sonorities (`h3_five_pc_sonority_share` 0.179 against 0.0482) and more polytonal windows (`h6_polytonal_window_share` 0.133 against 0.00983) than its corpus (descriptive, no test). Arm B, the most coherent confirmatory arm (n = 1968; 32.8% of non-copy samples coherent), shows no elevation over its corpus and baselines. Arm C shows proto-features only: none of H1-H5 is supported, and H6 (coherent modernism) is supported but, with S3 not met, this is not \"coherent post-tonal drift\". S3 is not met for any arm: coherent shares are 12.8% (A), 32.8% (B) and 29.4% (C) against 84.7% for held-out real pieces, each below the best baseline in the arm's own pool. S1, S2 and S5 are not met for any arm, calibration B (calib1890 report) is \"no\" for every arm, and the listening panel (S6) is pending.",
+ "exploratory": "None in this report.",
+ "panel": "Pending: the listening panel (REPORT.md section 6) has not been run, so S6 is pending for every confirmatory arm (section 2)."
+}

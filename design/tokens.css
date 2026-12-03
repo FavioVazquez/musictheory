@@ -1,0 +1,115 @@
+/* musictheory tokens (design lane, draft 1, 2026-11-24). Source of truth: design/ART-DIRECTION.md; JSON twin:
+   tokens.json. Three layers:
+   1. the site: voice, chrome, the constants (playhead light, the model's vermilion);
+   2. the era worlds: set data-era="1".."6" on the element that holds the plate; every era token is --era-*;
+   3. modes: [data-mode="dark"] re-derives the site chrome only. An era plate keeps its paper in dark mode: it is a
+      printed object lying on a dark table, so the plate's edge, not its colour, changes.
+   Font files: design/fonts/<family>/ (all SIL OFL 1.1, see fonts/LICENSES.md). Paths here are relative to design/. */
+
+@font-face { font-family: "Newsreader"; src: url("fonts/newsreader/newsreader-latin-opsz-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond/eb-garamond-latin-wght-normal.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond/eb-garamond-latin-wght-italic.woff2") format("woff2"); font-weight: 400 800; font-style: italic; font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url("fonts/im-fell-english/im-fell-english-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url("fonts/im-fell-english/im-fell-english-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("fonts/bodoni-moda/bodoni-moda-latin-opsz-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Abril Fatface"; src: url("fonts/abril-fatface/abril-fatface-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sancreek"; src: url("fonts/sancreek/sancreek-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Federant"; src: url("fonts/federant/federant-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Bigelow Rules"; src: url("fonts/bigelow-rules/bigelow-rules-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  /* scale */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lg: 1.3125rem; --text-xl: 1.75rem; --text-2xl: 2.25rem;
+  --text-year: clamp(4.5rem, 11vw, 10.5rem); --text-display: clamp(2.5rem, 3.4vw + 1rem, 4.5rem); --text-section: clamp(2rem, 2vw + 1rem, 3rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-world: 600ms; --dur-pullback: 2400ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap: 144px;
+  --z-raised: 10; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400;
+
+  /* the site voice */
+  --font-display: "Newsreader", ui-serif, serif; --font-body: "Newsreader", ui-serif, serif; --font-figure: "IBM Plex Mono", ui-monospace, monospace;
+  --wght-quiet: 300; --wght-loud: 600;              /* the year numeral's weight follows loudness between these */
+  /* Optical size (SY2, 2026-11-25). A display face's "opsz" axis is never pinned above the size it is drawn at: the
+     high-opsz cuts carry hairlines thinner than a device pixel at phone and running-title sizes, so "e" read as "c",
+     "H" lost its crossbar, "t" its bar ("makc surc", "Slring Quarlel"). The rule, for every face with an opsz axis
+     (Fraunces, Bodoni Moda, Newsreader):
+       1. No "opsz" in font-variation-settings by default; font-optical-sizing: auto (opsz follows the font size).
+       2. A high-contrast display face (Bodoni Moda, Fraunces) drawn under 48 CSS px pins "opsz" no higher than
+          --opsz-cap-small, whatever its size, on every width.
+       3. A pinned "opsz" above the drawn size is allowed only at 48 CSS px and up.
+     Proof: design/critique/2026-11-25-type-opsz-rule.md. */
+  --opsz-cap-small: 24;
+
+  /* the site chrome (light) */
+  --color-paper: oklch(97% 0.005 250); --color-paper-2: oklch(94.5% 0.007 250); --color-ink: oklch(20% 0.02 260); --color-ink-2: oklch(36% 0.02 258);
+  --color-muted: oklch(47% 0.018 255); --color-rule: oklch(84% 0.01 250); --color-staff: oklch(72% 0.012 250);
+  --color-focus: oklch(47% 0.21 264); --color-accent: oklch(47% 0.2 264); --color-accent-ink: oklch(98% 0.01 264);
+
+  /* the constants */
+  --color-after: oklch(56% 0.19 33);                /* the model's vermilion: only after the 1909 double bar */
+  --color-after-on-dark: oklch(70% 0.15 33);        /* the same ink on a dark ground (the table, the sky) */
+  --color-after-ink: oklch(98% 0.01 33);
+  --playhead-lift: 0.06;                            /* the playhead brightens the era's paper by this much L */
+  --playhead-width: 2px;
+  --playhead-core: oklch(99% 0.01 90); --playhead-halo: oklch(99% 0.01 90 / 0.8);   /* light, not colour: a lift of the paper */
+  --shadow-sheet: 0 1px 2px oklch(20% 0.02 60 / 0.14);                                  /* a printed sheet lying on the page */
+  --shadow-lift: 0 22px 40px -28px oklch(20% 0.02 160 / 0.5);                         /* a sheet resting on the table */
+  --shadow-roll: 0 14px 24px -18px oklch(20% 0.02 70 / 0.45);                         /* the roll above the cover */
+  --shadow-night: 0 -10px 30px -10px oklch(10% 0.02 255 / 0.5);                       /* the roll under the opening sky */
+  --staff-gap: 5px;
+
+  /* the sky (Explore), night by default */
+  --sky-ground: oklch(16% 0.025 255); --sky-star: oklch(93% 0.035 85); --sky-contour: oklch(42% 0.035 240);
+  --sky-n1: oklch(62% 0.08 200); --sky-n1-distinct: oklch(64% 0.1 250); --sky-n2: oklch(64% 0.09 150); --sky-n3: oklch(70% 0.09 75); --sky-n4: oklch(74% 0.15 350);
+}
+[data-mode="dark"] {
+  --color-paper: oklch(15.5% 0.014 262); --color-paper-2: oklch(19% 0.016 262); --color-ink: oklch(93% 0.01 250); --color-ink-2: oklch(82% 0.012 252);
+  --color-muted: oklch(70% 0.014 255); --color-rule: oklch(32% 0.016 260); --color-staff: oklch(48% 0.016 258);
+  --color-focus: oklch(74% 0.15 264); --color-accent: oklch(72% 0.14 264); --color-accent-ink: oklch(16% 0.02 264);
+  --color-after: oklch(70% 0.15 33); --color-after-ink: oklch(16% 0.02 33);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-mode]) {
+  --color-paper: oklch(15.5% 0.014 262); --color-paper-2: oklch(19% 0.016 262); --color-ink: oklch(93% 0.01 250); --color-ink-2: oklch(82% 0.012 252);
+  --color-muted: oklch(70% 0.014 255); --color-rule: oklch(32% 0.016 260); --color-staff: oklch(48% 0.016 258);
+  --color-focus: oklch(74% 0.15 264); --color-accent: oklch(72% 0.14 264); --color-accent-ink: oklch(16% 0.02 264);
+  --color-after: oklch(70% 0.15 33); --color-after-ink: oklch(16% 0.02 33);
+} }
+
+/* ---- the era worlds (ART-DIRECTION.md section 3) ---- */
+/* 0. The prelude (Listen chapter 0, every era at once): a 19th-century book page, warm wove paper, umber ink and an
+   umber accent (spec 3.8). Not a world of the line: it is the reading room the chapter teaches from */
+[data-era="0"] { --era-paper: oklch(93% 0.022 80); --era-paper-2: oklch(87% 0.03 78); --era-ink: oklch(21% 0.018 55); --era-accent: oklch(40% 0.06 55);
+  --era-display: var(--font-display); --era-caption: "Newsreader", ui-serif, serif; --era-grain: 0.03; --era-technique: book; }
+/* I. Part-books, 1590 to 1650: letterpress on laid paper, black type, a darker rubric red */
+[data-era="1"] { --era-paper: oklch(91% 0.03 82); --era-paper-2: oklch(84% 0.03 80); --era-ink: oklch(19% 0.015 60); --era-accent: oklch(48% 0.15 25);
+  --era-display: "EB Garamond", ui-serif, serif; --era-caption: "EB Garamond", ui-serif, serif; --era-grain: 0.05; --era-technique: letterpress; }
+/* II. The copper plate, 1650 to 1750: intaglio, warm black with plate tone, no accent */
+[data-era="2"] { --era-paper: oklch(93% 0.02 85); --era-paper-2: oklch(86% 0.025 75); --era-ink: oklch(22% 0.02 50); --era-accent: oklch(22% 0.02 50);
+  --era-display: "IM Fell English", ui-serif, serif; --era-caption: "IM Fell English", ui-serif, serif; --era-grain: 0.04; --era-technique: intaglio; }
+/* III. The neoclassical plate, 1750 to 1820: wove paper, cold black, restraint */
+[data-era="3"] { --era-paper: oklch(96% 0.008 90); --era-paper-2: oklch(92% 0.01 90); --era-ink: oklch(17% 0.01 260); --era-accent: oklch(17% 0.01 260);
+  --era-display: "Bodoni Moda", ui-serif, serif; --era-caption: "Bodoni Moda", ui-serif, serif; --era-grain: 0.02; --era-technique: engraving-clean; }
+/* IV. The lithographed cover, 1820 to 1880: crayon grain, buff and Prussian tint stones under a key black */
+[data-era="4"] { --era-paper: oklch(90% 0.035 80); --era-paper-2: oklch(84% 0.05 75); --era-ink: oklch(20% 0.02 50); --era-accent: oklch(45% 0.07 245);
+  --era-display: "Abril Fatface", ui-serif, serif; --era-ornament: "Sancreek", ui-serif, serif; --era-caption: "Newsreader", ui-serif, serif; --era-grain: 0.06; --era-technique: lithograph; --era-misregister: 2px; }
+/* V. The ragtime cover and the roll, 1880 to 1909: one printer's green on paper, halftone, then the roll */
+[data-era="5"] { --era-paper: oklch(91% 0.015 72); --era-paper-2: oklch(86% 0.04 85); --era-ink: oklch(20% 0.02 160); --era-accent: oklch(36% 0.085 157); --era-accent-2: oklch(30% 0.07 158);
+  --era-roll: oklch(86% 0.04 85); --era-slot: oklch(30% 0.02 70); --era-table: oklch(19% 0.022 60); --era-platen: oklch(14% 0.015 60); --era-hole-shade: oklch(10% 0.01 60 / 0.55); --era-spool-dark: oklch(12% 0.01 60); --era-spool-edge: oklch(14% 0.01 60);
+  --era-display: "Federant", ui-serif, serif; --era-credit: "Bigelow Rules", ui-sans-serif, sans-serif; --era-caption: "Newsreader", ui-serif, serif; --era-grain: 0.04; --era-technique: halftone; }
+/* VI. After 1909: the machine. Plate is the night sky; the only ink is vermilion */
+[data-era="6"] { --era-paper: oklch(16% 0.025 255); --era-paper-2: oklch(20% 0.027 255); --era-ink: oklch(93% 0.035 85); --era-accent: var(--color-after);
+  --era-display: "Newsreader", ui-serif, serif; --era-caption: "Newsreader", ui-serif, serif; --era-grain: 0; --era-technique: points; }
+
+/* ---- aliases onto the studio's token names (studio/src/studio/web/tokens.css), so the re-skin swaps one file ---- */
+:root, [data-mode] {
+  --bg: var(--color-paper); --raise: var(--color-paper-2); --tint: var(--color-paper-2); --paper: var(--color-paper); --paper-ink: var(--color-ink);
+  --ink: var(--color-ink); --ink-2: var(--color-ink-2); --muted: var(--color-muted); --line: var(--color-rule); --line-2: var(--color-staff);
+  --accent: var(--color-accent); --accent-ink: var(--color-accent-ink); --focus: var(--color-focus); --hl: var(--color-ink);  /* a highlight is ink deepening in the light (bible §2 playhead), never the link blue */
+  --listen: var(--color-accent); --explore: var(--sky-contour); --experiment: var(--color-after);
+  --serif: var(--font-display); --sans: var(--font-body); --mono: var(--font-figure);
+  --s-1: var(--space-2xs); --s-2: var(--space-xs); --s-3: var(--space-sm); --s-4: var(--space-md); --s-5: var(--space-lg); --s-6: 32px; --s-7: 48px; --s-8: var(--space-2xl);
+  --ease: var(--ease-out); --wrap: var(--container);
+}

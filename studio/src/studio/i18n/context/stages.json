@@ -1,0 +1,16 @@
+{
+ "stages.date": "A date on the 'where it stands' block's dated 'now' line: {day} = day of the month without a leading zero, {month} = a stages.month.N text, {year} = four-digit year. Reorder as the language writes dates (e.g. Spanish '{day} de {month} de {year}').",
+ "stages.fact.source": "'Where the experiment stands' block (Experiment landing, showcase story, results story): link label after a fact, used when the fact names no source of its own. None of this namespace's own texts quote writeup/public/STATUS.md; the block's quoted texts are the c_stages content keys. Max ~12 characters.",
+ "stages.month.1": "Month 1 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.10": "Month 10 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.11": "Month 11 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.12": "Month 12 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.2": "Month 2 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.3": "Month 3 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.4": "Month 4 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.5": "Month 5 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.6": "Month 6 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.7": "Month 7 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.8": "Month 8 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block).",
+ "stages.month.9": "Month 9 of the year, full name, as it appears inside stages.date (the dated 'now' line of the 'where it stands' block)."
+}

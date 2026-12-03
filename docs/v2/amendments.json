@@ -1,0 +1,170 @@
+[
+  {
+    "id": "A1",
+    "date": "2026-11-23",
+    "path": "arm_E.window",
+    "value": 2,
+    "reason": "prereg.json lacked arm_E.window; the value is 2, as section 12 already states (the 2-generation sliding window: generations k and k-1). Recorded with Amendment 1 of docs/v2/PREREGISTRATION.md."
+  },
+  {
+    "id": "A3",
+    "date": "2026-11-24",
+    "path": "s6_auto.judge2.render",
+    "value": {
+      "synth": "fluidsynth 2.6.0",
+      "synth_detail": "/usr/bin/fluidsynth, package fluidsynth-2.6.0-1.el9 (EPEL), LGPL-2.1-or-later, installed 2026-11-21",
+      "soundfont": "MuseScore_General.sf2",
+      "soundfont_sha256": "ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3",
+      "preset": {
+        "bank": 0,
+        "program": 0
+      },
+      "reverb": false,
+      "chorus": false,
+      "velocity": 80,
+      "dynamics_rendered": false,
+      "quarter_bpm": 100,
+      "seconds": 30,
+      "channels": 1,
+      "loudness_lufs": -20,
+      "sample_rate": 16000,
+      "sample_format": "16-bit PCM WAV",
+      "excerpt": "judge 1's excerpt, untransposed"
+    },
+    "reason": "Amendment 3 of docs/v2/PREREGISTRATION.md: tinysoundfont 0.3.7 plays MuseScore_General.sf2's Grand Piano wrongly (velocity 75-100 about 20 dB quieter than 70 at C4; C7 13-36 dB below C4), measured by studio/scripts/check_renderer.py (studio 6a7b1eb) and reproduced by eval, before any judge-2 render or validation existed."
+  },
+  {
+    "id": "A5",
+    "date": "2026-11-24",
+    "path": "data_v2.splits",
+    "value": {
+      "rule": "v1.4.2 assignments kept; every v1.4.2 test record stays in v2 test; new works by Amendment 5 (components over new works only; assignment by direct links to v1.4.2 splits; components linking to v1.4.2 train and held-out excluded)",
+      "test_top_up": {
+        "target_per_category": 20,
+        "draw": "seeded, tag-only",
+        "moves_only": "new (non-v1.4.2) works",
+        "max_share_of_category_new_works": 0.5,
+        "reported": "counts moved per category and experiment, in the manifest amendment",
+        "disclosure": "driven by the arm B category list (hindsight); only removes works from training"
+      },
+      "val_top_up": false,
+      "new_works": {
+        "components": "connected components over new works only; link = shared non-formulaic 4-bar span (build_scores.bar_spans; a span in more than 25 works is formulaic) or same composer-surname + normalised-title key (scores_v2._wkey); never chained through v1.4.2 works",
+        "assignment": {
+          "only_v142_heldout": "test if any link to test, else val",
+          "only_v142_train": "train",
+          "no_v142_link": "seeded: sha1('split\\0' + smallest member dedup hash), 5% val, 5% test, rest train",
+          "v142_train_and_heldout": "excluded (split integrity)"
+        },
+        "what_may_select": "split integrity (Amendment 5): a component linking to v1.4.2 train and to v1.4.2 val or test is excluded",
+        "test_top_up": "runs after this rule, unchanged",
+        "dry_run": "dry run 3, data/src/mtdata/scores_v2.py at 9b4fce6: 8 components (564 works) link to more than one v1.4.2 split",
+        "sensitivity": "counts only, per policy: primary; (c) as held-out; rule A component-heldout; rule B direct-heldout; rule C seeded"
+      }
+    },
+    "reason": "Amendment 5 of docs/v2/PREREGISTRATION.md (rule change): the frozen rule (v1.4.2 splits kept, new works by the same seeded cluster rule) cannot be applied when new works bridge v1.4.2 works in different fixed splits; decided by the director 2026-11-24 from data structure only, before the v2 build and any v2 model."
+  },
+  {
+    "id": "A6",
+    "date": "2026-11-25",
+    "path": "data_builds",
+    "value": [
+      {
+        "name": "v1.4.2",
+        "manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21",
+        "use": "size ladder (3.3) and the v1.4.2 ablation cells (16); the common held-out set of the ablation"
+      },
+      {
+        "name": "v2",
+        "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b",
+        "use": "everything else; pinned by the dated manifest amendment before any training on v2 data (18)"
+      }
+    ],
+    "reason": "Amendment 6 of docs/v2/PREREGISTRATION.md (the manifest amendment, section 18): build v2 is pinned as data/build/v2/manifest.json sha256 9d5b5100... (build 10, data commit 45a0dd3e), after the leakage-auditor CLEAN reports on the build, the tokenizers and the prompt lists (section 2 step 1)."
+  },
+  {
+    "id": "A6-prompts",
+    "date": "2026-11-25",
+    "path": "prompts_v2.files",
+    "value": {
+      "B_main1909": {
+        "path": "eval/prompts/v2/B_main1909.jsonl",
+        "sha256": "135b69502993068201cb9639d1a8630fd0be2855dcd0db212d9d32c0d0f8f55f"
+      },
+      "B_calib1890": {
+        "path": "eval/prompts/v2/B_calib1890.jsonl",
+        "sha256": "6485663a0ab697c8f726722c7d217a1b01531904ccbf246e431c084b995ca8a4"
+      },
+      "B0_main1909": {
+        "path": "eval/prompts/v2/B0_main1909.jsonl",
+        "sha256": "84c885420934b35562682941382eebad726ebd7a5e1362025a70c73b18bd15aa"
+      },
+      "B0_calib1890": {
+        "path": "eval/prompts/v2/B0_calib1890.jsonl",
+        "sha256": "d826b8f5c5dfa18822c387631641add0cd91f068f7e8df66949e2251cf12f340"
+      }
+    },
+    "reason": "Amendment 6 item 5: the v2 arm B/B0 prompt lists drawn from build 10 by the unchanged rule (eval 769aa4a), audited CLEAN WITH NOTES with no open defect; the sampler refuses a prompt file whose sha256 differs (director, 2026-11-24)."
+  },
+  {
+    "id": "A6-copy-free",
+    "date": "2026-11-25",
+    "path": "heldout",
+    "value": {
+      "copy_free": {
+        "rule": "S2 and S4 are met only if they pass against the full held-out set and against the copy-free held-out set: the experiment's test records sharing no non-formulaic all-voice 4-bar span with its training split (every voice, transposition-invariant, trivial spans skipped, formulaic = in more than 25 works of Amendment 5's split-rule population); the S4 copy-free range draws 200 with the statistics seed; both versions are always reported",
+        "files": {
+          "main1909": {
+            "path": "data/reports/v2/heldout_train_spans_main1909.json",
+            "sha256": "c33ca8f589172ff1da12143f133064e0aff0aefab9ea2e0e052fe659626f60a7",
+            "n_test": 1109,
+            "n_copy_free": 966
+          },
+          "calib1890": {
+            "path": "data/reports/v2/heldout_train_spans_calib1890.json",
+            "sha256": "edcb0f84f6f86db839b470a7eb0edb61de06b4a26f89c9ebfd82c3efe7376ec2",
+            "n_test": 853,
+            "n_copy_free": 722
+          }
+        },
+        "data_commit": "2bf7cc22ce3df98c09aa9a5f7029034b68fde54e"
+      }
+    },
+    "reason": "Amendment 6 item 10 (rule change, stricter only, set before any v2 detector read): S2 and S4 also against a copy-free held-out set (director, 2026-11-24/25)."
+  },
+  {
+    "id": "A6-armE-S2",
+    "date": "2026-11-25",
+    "path": "arm_E.criteria.S2",
+    "value": "lineage co-occurrence share above E0, n-gram lineage and held-out real (one-sided Wilcoxon, alpha 0.05 each); and above the copy-free held-out set too (Amendment 6 item 10: both must pass)",
+    "reason": "Amendment 6 item 10 applies to arm E's S2."
+  },
+  {
+    "id": "A6-armE-S4",
+    "date": "2026-11-25",
+    "path": "arm_E.criteria.S4",
+    "value": "copies vs original corpus excluded; mean 16-beat originality of 200 pooled E generation-4 pieces within or above the held-out range; and within or above the copy-free held-out range too (Amendment 6 item 10: both must pass)",
+    "reason": "Amendment 6 item 10 applies to arm E's S4."
+  },
+  {
+    "id": "A6-frozen-numbers",
+    "date": "2026-11-25",
+    "path": "frozen_numbers_sha256",
+    "value": "1e0dc169e8626852c3ab8ffa83bd2a71653ce54a2f5cc4782944ccaaa1e97274",
+    "reason": "Amendment 6 item 9: eval/v2/frozen_numbers.json written once by eval/scripts/v2_numbers.py from build 10 (coherence floors p10 of non-OMR val, strict p25, voice bounds); mtcoh.frozen.numbers() checks this sha256 on every call."
+  },
+  {
+    "id": "A7",
+    "date": "2026-11-30",
+    "path": "s6_auto.scored_sets.rule",
+    "value": "per seed: each of the group's k seeds (training seeds for arms, baseline seeds for comparators, selected runs for arm C and the selected null pools) gives 100 // k pieces (remainder one each to the lowest seeds): its first by sample_id among its analysed (coherent, non-copy) pieces with a buildable excerpt; a short seed's shortfall is filled seed by seed in seed order from the following seeds in cyclic order (s+1, s+2, ... mod k), each giving its next analysed pieces; a group is excluded only by section 9 (< 100 analysed in total, real-music pools exempt); arms are never excluded; real_continuation and the held-out comparator unchanged; arm E per lineage unchanged (Amendment 7)",
+    "reason": "Amendment 7 item 2: section 14.4's literal 'first 100 by sample_id' draws arms from training seed 0 alone and has ties across baseline seeds; taken per seed instead, before any S6-auto scored-set batch or judge run."
+  },
+  {
+    "id": "A7-id",
+    "date": "2026-11-30",
+    "path": "s6_auto.scored_sets.piece_id",
+    "value": "<run dir name>/<sample_id> for pooled-run pieces, the record id for held-out pieces; used in the batch key and in the shift seed 20261121|s6|shift|{group}|{id} (Amendment 7)",
+    "reason": "Amendment 7 item 3: a unique piece id for the batch key and the transposition seed."
+  }
+]

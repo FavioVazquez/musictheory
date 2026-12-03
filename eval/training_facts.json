@@ -1,0 +1,86 @@
+{
+ "source": "director (local_19a03ce2), messages to the eval lane 2026-11-22, from the model lane's training results; descriptive only, no rule changes (the results existed before this was written)",
+ "experiment_scope": "main runs: main1909 s0-s2, calib1890 s0-s2, score-only control s2 (and earlier seeds)",
+ "items": [
+  {
+   "id": "pre_freeze_syntax_proxy",
+   "kind": "deviation",
+   "title": "A syntax check was run on seed-0 pools before they were frozen",
+   "text": "Section 3 freezes pools after generation and before any scoring. Around 08:00 UTC on 2026-11-22, before the freeze, the model lane ran a syntax proxy (model/scripts/pool_stats.py: share of whole samples passing its canonical-ABC check) on the seed-0 pools: main1909 C-s0 61/64/64/56% and calib1890 C-s0 60/63/60/50% at T 0.8/1.0/1.2/1.5; main1909 A-s0 25% canonical, 72% ending at <eos>. It used no detector, no H1-H6 quantity and no NLL. According to the model lane and the director, no setting, seed or pool was changed because of it, and from then on only sample counts were measured before the freeze.",
+   "source": "director message to the eval lane, 2026-11-22"
+  },
+  {
+   "id": "empty_selected_pool_handling",
+   "kind": "implementation_note",
+   "title": "How an empty or very small selected arm C pool is handled (decided after the selection counts were seen)",
+   "text": "After the arm C selection counts were known (eval commit 0061735, 2026-11-22) and before any detector ran on a generated or selected pool, the report code was changed in two ways. (1) A selected baseline dir with 0 pieces (the uniform-random null kept none under the NLL floor) is recorded as 0 pieces and excluded under the section 9 rule (fewer than 100 coherent pieces), instead of stopping the report with an error. (2) The report refuses any baseline dir whose manifest is not committed (before, only the model runs were checked). Section 3's rule 'if any [selected pool] is missing the report marks arm C as not evaluable' is applied to a pre-registered pool that was not given; a pool that was given but kept too few coherent pieces is excluded from the comparison and listed below with its n. No threshold, selection rule or pool changed.",
+   "source": "eval lane, 2026-11-22; listed here at the director's request"
+  },
+  {
+   "id": "piece_length_cap",
+   "kind": "implementation_note",
+   "title": "Per-piece length cap of 100,000 quarter notes (decided 2026-11-22, during the first feature pass on the frozen pools)",
+   "text": "The first feature pass on the frozen pools (a cache warm-up for this report, started about 15:08 UTC on 2026-11-22) stalled for 2.5 hours on one malformed generated piece, main1909 arm A seed 0 sample A-ts0-step788-uncond-t1-k0-p1-m0-s101465, in which a note carries a duration of 8,775,551,493 eighths, so one bar lasts about 2.9e9 quarter notes. Several features step through a piece on its beat or 1/16-quarter grid (written swing, syncopation, beat chords), so their cost grows with notated length rather than with note count; this piece would have taken days and the grid would not fit in memory. The pass was stopped before it wrote any feature table; no feature value or result of any pool was seen (only this piece's size counts, in a stack dump). A parse-only scan (eval/scripts/length_scan.py) of every real-music input (the corpus splits; test.jsonl is also the source of heldout_pool and real_continuation) found the longest real piece at 6,165 quarter notes (train; val 2,327, test 4,387, post-1911 reference 1,052); the generated pools it covered before it was stopped hold pieces up to about 6e116 quarter notes. The cap was set at 100,000 quarter notes as scored, about 16 times the longest real piece, so no corpus feature row changes (feature version unchanged) and a piece just under the cap costs about 25 s. A piece over the cap becomes an extraction error, the existing path that excludes it from the analysed population like a piece that fails to parse; originality skips it the same way. The cap is applied identically to every model pool, baseline and selected pool, and every capped piece is listed below with its pool and length. No pre-registered threshold, selection rule or pool changed.",
+   "source": "eval lane, 2026-11-22; decided with the director (message of about 17:37 UTC)"
+  },
+  {
+   "id": "texts_by_run_and_id",
+   "kind": "implementation_note",
+   "title": "Classifier and originality inputs matched by run dir and sample id (bug fix, decided 2026-11-22 after the first main1909 report run stopped)",
+   "text": "The first main1909 report run (17:44 to 21:15 UTC on 2026-11-22) stopped with an error in the sequence-classifier step and wrote no report; the calib1890 run, on the same code, was stopped before it finished. Cause: the step that collects a group's pieces for the style classifiers (section 12) and the originality subset matched sample ids across every run and baseline dir of the report, while baseline sample ids do not encode the seed (the three seed dirs of a baseline share their 2,000 ids) and a selected null pool shares ids with the pool it was drawn from (19,350 colliding ids in main1909, 19,320 in calib1890). For baseline groups that step would have scored a different, larger set of pieces, including non-coherent ones, and it reached an empty piece on which the chord step raised. Model arm ids are unique, and the feature, copy and coherence steps and all hypothesis tests read each dir on its own, so they were not affected. Fix: pieces are matched by (run dir, sample id), as the examples list already was; a piece with no beats now yields no chords instead of an error (no feature row in any table or cache had raised it, so no feature value changes). No threshold, rule or pool changed.",
+   "source": "eval lane, 2026-11-22; found when the first main1909 report run stopped"
+  },
+  {
+   "id": "experiment_selection",
+   "kind": "implementation_note",
+   "title": "calib1890 compared against its own records (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+   "text": "The first complete calib1890 report (code dd2e8c7, finished 22:36 UTC on 2026-11-22) was produced and read by the eval lane and the director before this fix. It compared its arms against main1909's inputs: the main1909 training corpus (15,044 pieces instead of the 10,764 calib1890 ones), the main1909 held-out test pieces (825 instead of 585, also used for the held-out originality range of S4) and coherence floors from all 691 val pieces instead of the 454 calib1890 ones (bar validity 0.875 where section 5 states 0.866 for calib1890). The protocol defines the training corpus as the experiment's train split and held-out real pieces as its val and test (section 2), and tests calibration B 'against the calib1890 corpus' (section 10.2). Fix (commits 47d7587 and the next): the calib1890 report reads its own split files (build calib1890/{train,val,test}.jsonl, record for record identical to the build's records tagged calib1890, checked 2026-11-22) and feature tables computed from them with the same code and feature version, and the report itself keeps only the experiment's rows of every feature table and of the held-out file (report.json `experiment_selection` records both counts). Every other calib1890 input already read calib1890 records: the n-gram, shuffle and random baselines and the arm C null pools (train, filtered to calib1890: 10,764), real_continuation (72, calib1890 val + test), heldout_pool (585, calib1890 test), the copy index (10,764 documents), the originality corpus and the prompt lists. The style classifiers are trained once on the main1909 training split as negatives, as section 12 states, and are shared by both reports. main1909 is unaffected (every record of the build belongs to it). The superseded calib1890 report is kept as runs/old-report-v1.4.2-calib1890-dd2e8c7. Nothing else changed: no threshold, rule, pool or model output.",
+   "source": "eval lane, 2026-11-22; found by the eval lane and the director when the calib1890 report showed main1909's corpus values"
+  },
+  {
+   "id": "calibration_rag_source",
+   "kind": "implementation_note",
+   "title": "Calibration B direction check on the main corpus's held-out rags (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+   "text": "Section 10.2 checks each ragtime target on 'the held-out 1895-1909 rags (tag rag) of the main corpus'; held-out real pieces are the val and test splits (section 2), and section 14 counts the build's held-out rags the same way. The superseded calib1890 report (dd2e8c7) read the main training split instead: 20 rag-tagged 1895-1909 pieces. Fix: the check reads the main corpus's val and test feature tables (build v1.4.2: 2 + 7 = 9 such rags). No target, year range or tag changed.",
+   "source": "eval lane, 2026-11-22; found while auditing calib1890 inputs at the director's request"
+  },
+  {
+   "id": "calibration_baseline_scope",
+   "kind": "implementation_note",
+   "title": "Calibration B best baseline taken from each arm's section 8 pool (decided 2026-11-22 by the director, after the superseded numbers were seen)",
+   "text": "The calibration B code chose each target's 'best baseline' from every baseline pool given to the report, ignoring the per-arm scopes of section 8 that the H1-H6 tests use. In the superseded calib1890 report (dd2e8c7) every arm (A, B, B0, C) was compared, per target, with `random` (h2_vdh_untied_per_bar), `ckpt30_sel` (h2_lhl_melody_per_bar; an arm C selected pool) and `heldout_sel` (h5_multistrain; real held-out music, which section 8 never allows as a baseline for arm A, and which is arm C's reference, not a baseline). The director decided that 'the best baseline' in section 10.2 means the best of the arm's own section 8 comparison pool, exactly as for H1-H6; the report now takes it from that pool and lists the pool under each arm. The reference stays the calib1890 corpus, as section 10.2 states. No target, test or threshold changed.",
+   "source": "director (local_19a03ce2), message to the eval lane 2026-11-22, option (a)"
+  },
+  {
+   "id": "s3_baseline_scope",
+   "kind": "implementation_note",
+   "title": "S3 best baseline taken from each arm's comparison pool (decided 2026-11-23 by the director, after the numbers were seen)",
+   "text": "S3 (coherence-floor pass share not below the best baseline's) took its best baseline from every pool scoped to the arm, including pools the section 9 rule excludes from comparisons (fewer than 100 coherent pieces) and, for arm C, its reference heldout_sel. The director decided that S3 uses the arm's own section 8 comparison pool, with the section 9 exclusion applied and never the arm's reference, as H1-H6 and calibration B do. In the reports read before this change (main1909 and control at code 47d7587, calib1890 at 013ebd9) the only best baseline this changes is calib1890 arm C's: ngram3_sel (98.9% coherent, an excluded pool) becomes ckpt10_sel (94.0%). No S3 result and no verdict changed: every arm's coherent share is below the best baseline of its own pool (main1909 A 12.8% vs shuffle_pitches 79.6%, B 32.8% vs real_continuation 82.1%, C 29.4% vs ngram4_sel 98.3%; calib1890 A 14.9% vs shuffle_pitches 78.3%, B 26.1% vs real_continuation 78.9%, C 23.8% vs ckpt10_sel 94.0%). Section 4 still lists the other scoped pools, marked as not used by S3.",
+   "source": "director (local_19a03ce2), message to the eval lane 2026-11-23, option (a)"
+  },
+  {
+   "id": "size_choice",
+   "title": "Model size chosen after a config correction (Amendments 3-5)",
+   "text": "The pre-registered size rule (Amendments 1 and 3) chose the ~30M model on abc validation bits per byte: corrected 30M 0.6121, 100M 0.6364, 250M 0.7139. The original 30M rung, run by mistake at twice the documented tokens per optimizer step (524,288 instead of 262,144), scored 1.1239 and is superseded. Amendment 4 fixed that config after the 30M and 100M results were known; the fix changed the choice from 100M to 30M. Both 30M runs are reported.",
+   "kind": "limitation"
+  },
+  {
+   "id": "control_updates",
+   "title": "The score-only control had 3.6x fewer optimizer updates",
+   "text": "Trained for the same number of score epochs, the score-only control took 218 optimizer steps (57M tokens) against 788 for main1909. Any main1909-versus-control contrast therefore mixes \"no prose\" with \"3.6x fewer updates\" and is descriptive only (as section 8 already states for that contrast); it cannot attribute a difference to the prose.",
+   "kind": "limitation"
+  },
+  {
+   "id": "undertrained",
+   "title": "All main models are under-trained by design",
+   "text": "Every main run's best checkpoint (lowest validation loss, the pre-registered rule) is its final step: validation loss was still falling at the end of the 4 abc epochs. Generations come from models that had not converged; a longer schedule might change any result in either direction.",
+   "kind": "limitation"
+  },
+  {
+   "id": "seed_spread",
+   "title": "Wide spread between training seeds",
+   "text": "abc validation bits per byte across the main1909 seeds range from 0.624 to 0.698. Results are reported per training seed and pooled as pre-registered (training seed is the outer cluster of the statistics, section 4); read the pooled numbers with that spread in mind.",
+   "kind": "limitation"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "source": "rec-percheros-romeu-moliner-lp",
+ "file": "assets/processed/rec-percheros-romeu-moliner-lp.flac",
+ "sha256": "bfda92903802c31d5cd613828898ea2d30f6b2156473550a47f72ba629244623",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); nearest onset to each section start, cue and quiz target of chapter.json",
+ "measured": "2026-11-28",
+ "events": [
+  {
+   "t": 0.052,
+   "near": 0.0,
+   "step_db": -0.2
+  },
+  {
+   "t": 2.017,
+   "near": 2.02,
+   "step_db": 60.6
+  },
+  {
+   "t": 24.451,
+   "near": 24.46,
+   "step_db": -7.2
+  },
+  {
+   "t": 47.091,
+   "near": 47.1,
+   "step_db": -0.7
+  },
+  {
+   "t": 69.877,
+   "near": 69.88,
+   "step_db": 0.7
+  },
+  {
+   "t": 92.083,
+   "near": 92.08,
+   "step_db": 3.2
+  },
+  {
+   "t": 114.497,
+   "near": 114.5,
+   "step_db": 2.1
+  },
+  {
+   "t": 147.095,
+   "near": 147.11,
+   "step_db": 2.5
+  }
+ ]
+}

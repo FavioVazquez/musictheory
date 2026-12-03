@@ -1,0 +1,37 @@
+%unseen v2-prereg-0.6 c1750-C-s2
+X:1
+M:3/4
+L:1/8
+K:F
+V:1 clef=treble
+V:2 clef=alto
+V:3 clef=alto
+V:4 clef=alto
+[V:1]z d =B c d =B|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:7]z6|
+[V:1]c G c3 d|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:7]z6|
+[V:1]G4 d2|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]G G G F G|[V:7]z6|
+[V:1]e c g3 c|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]C c c3 B|[V:7]z6|
+[V:1]e g a3 c'|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]c e f3 e|[V:7]z6|
+[V:1]b2 c'6|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]d2 c d e f|[V:7]z6|
+[V:1]c'2 b3 B|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]e2 d3 e|[V:7]z6|
+[V:1]c'3 c' d'2|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]A,3 a b2-|[V:10]z6|
+[V:1]b2 a g c'2|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]g2 f e e2|[V:7]z6|
+[V:1]d c d B c A|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]d2 c3 B|[V:7]z6|
+[V:1]G4 d2|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]c4 =B2|[V:7]z6|[V:7]z6|
+[V:1]z2 e4|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]c2 c3 c|[V:7]z6|
+[V:1]z e c3 =B|[V:2]z6|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]G G G F G G,|[V:7]z6|
+[V:1]c3 B d G|[V:2]z6|[V:3]z6|[V:4]G,2 =B,3 =B,|[V:5]z2 g4|[V:6]C2 d3 d|[V:7]z6|
+[V:1]G G c3 c|[V:2]z6|[V:3]z6|[V:4]C2 C4|[V:5]g2 g4|[V:6]e2 c4|[V:7]C2 C4|
+[V:1]=B3 A =B c|[V:2]z6|[V:3]z6|[V:4]D3 D =B, G,|[V:5]g8|[V:6]d2 =B3 =B|[V:7]D3 D =B, G,|
+[V:1]c3 =B c g|[V:2]z6|[V:3]z6|[V:4]C2 G,2 C,2|[V:5]=e4 c'2|[V:6]G4 G2|[V:7]C2 G,2 C,2|
+[V:1]f e d4|[V:2]c2 =B4|[V:3]z6|[V:4]D2 G,4|[V:5]c'2 d4|[V:6]A2 G4|[V:7]D2 G,4|
+[V:1]c3 d =B2|[V:2]c3 =B c2|[V:3]z6|[V:4]E3 D C2|[V:5]c'3 d' e2|[V:6]E4 E2|[V:7]C3 D E2|
+[V:1]c2 g3 f|[V:2]e2 c3 =B|[V:3]z6|[V:4]z6|[V:5]f2 d3 d|[V:6]F2 G3 G|[V:7]D2 G,2 z2|
+[V:1]e3 e f d|[V:2]c4 d2|[V:3]z6|[V:4]z6|[V:5]e3 e f d|[V:6]c4 =B2|[V:7]z8|
+[V:1]c A c3 =B|[V:2]e2 d3 d|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]c4 G2|[V:7]z8|
+[V:1]c4 d2|[V:2]d4 d2|[V:3]z6|[V:4]G4 G2|[V:5]z6|[V:6]G2 G4|[V:7]z6|[V:7]z6|
+[V:1]e2 f3 f|[V:2]e2 d3 d|[V:3]z6|[V:4]z6|[V:5]E2 A3 =B|[V:6]G2 D3 G|[V:7]z6|
+[V:1]g2 g3 g|[V:2]e2 d3 d|[V:3]z6|[V:4]z6|[V:5]e2 d3 d|[V:6]B2 G3 G|[V:7]z6|
+[V:1]e3 d e f|[V:2]e3 =B c d|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]G4 G2|[V:7]z6|
+[V:1]g f e3 d|[V:2]d c c3 =B|[V:3]z6|[V:4]z6|[V:5]z6|[V:6]G3 G G2|[V:7]z6|
+[V:1]c6||[V:2]c6||[V:3]G,6||[V:4]C3 G, F, E,||[V:5]e6||[V:6]E6||[V:7]C6||

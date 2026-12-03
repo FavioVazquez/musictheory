@@ -1,0 +1,16 @@
+{
+ "metalness": 1.0,
+ "roughness_range": [
+  0.25,
+  0.5
+ ],
+ "F0_linear": [
+  0.91,
+  0.778,
+  0.423
+ ],
+ "F0_source": "commonly published PBR chart value for polished brass (not measured)",
+ "brushing": "streaks run along u (the bar length)",
+ "source": "commons/Trackerbar.jpg (Commons, public domain): luminance detail of the bar face only",
+ "ports": "88-note bars: holes at 9 to the inch (2.82 mm), the Buffalo convention of 1908 (art-direction bible)"
+}

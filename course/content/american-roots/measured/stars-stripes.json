@@ -1,0 +1,100 @@
+{
+ "source": "rec-sousa-ssf-moliner-lp",
+ "file": "assets/processed/rec-sousa-ssf-moliner-lp.flac",
+ "sha256": "db7dac595a19735638495af842cebcf856bf7b0a5823f5c4b91f30c6843ca502",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); nearest onset to each section start, cue and quiz target of chapter.json",
+ "measured": "2026-11-28",
+ "events": [
+  {
+   "t": 1.283,
+   "near": 1.3,
+   "step_db": 45.7
+  },
+  {
+   "t": 4.928,
+   "near": 4.96,
+   "step_db": 2.2
+  },
+  {
+   "t": 19.084,
+   "near": 19.11,
+   "step_db": 4.0
+  },
+  {
+   "t": 33.196,
+   "near": 33.1,
+   "step_db": 2.9
+  },
+  {
+   "t": 61.616,
+   "near": 61.619,
+   "step_db": 7.3
+  },
+  {
+   "t": 61.845,
+   "near": 61.86,
+   "step_db": 6.3
+  },
+  {
+   "t": 82.828,
+   "near": 82.93,
+   "step_db": -3.2
+  },
+  {
+   "t": 110.693,
+   "near": 110.696,
+   "step_db": 7.5
+  },
+  {
+   "t": 110.939,
+   "near": 110.93,
+   "step_db": 5.9
+  },
+  {
+   "t": 131.814,
+   "near": 131.84,
+   "step_db": 4.0
+  },
+  {
+   "t": 160.062,
+   "near": 160.1,
+   "step_db": 9.8
+  },
+  {
+   "t": 163.668,
+   "near": 163.7,
+   "step_db": 2.3
+  },
+  {
+   "t": 177.713,
+   "near": 177.71,
+   "step_db": 3.7
+  },
+  {
+   "t": 191.76,
+   "near": 191.67,
+   "step_db": 5.0
+  },
+  {
+   "t": 220.03,
+   "near": 220.021,
+   "step_db": 11.2
+  },
+  {
+   "t": 220.266,
+   "near": 220.24,
+   "step_db": 8.0
+  },
+  {
+   "t": 241.338,
+   "near": 241.37,
+   "step_db": 5.3
+  },
+  {
+   "t": 268.866,
+   "near": 268.91,
+   "step_db": -36.9
+  }
+ ]
+}

@@ -1,0 +1,2656 @@
+{
+ "id": "how-to-listen",
+ "number": 0,
+ "page": {
+  "outcomes": ["feel the beat and tell a march from a waltz", "hear when chords lean away, then come to rest", "tell instruments apart by the colour of their sound"],
+  "title": "How to <em>listen</em>",
+  "span": [
+   1600,
+   1925
+  ],
+  "kicker": "Prelude",
+  "description": "A first listening lesson: find the beat, tell two from three, follow a tune's shape, hear chords move and rest, and name instruments by their sound, on public-domain recordings from 1909 to 1917 and a CC0 Bach recording.",
+  "promise": "Find the beat and the downbeat, tell a march from a waltz, follow a tune's shape, hear harmony move and rest, and name the instruments of a small orchestra.",
+  "hero": {
+   "img": "htl-hero-liszt-at-the-piano",
+   "alt": "Painting of a salon: a pianist at a grand piano, surrounded by listeners sitting and standing",
+   "caption": "Josef Danhauser, <em>Liszt at the Piano</em>, 1840: a room full of people listening (Staatliche Museen zu Berlin; Wikimedia Commons, public domain). Look at the ways of listening: one woman leans against the piano, others sit or stand quite still, and the pianist gazes up at a bust of Beethoven."
+  },
+  "stats": [
+   [
+    4,
+    "guided recordings, 1909–2015"
+   ],
+   [
+    10,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1602,
+    "label": "Le nuove musiche",
+    "pos": 1
+   },
+   {
+    "year": 1637,
+    "label": "First public opera house",
+    "pos": 11.4
+   },
+   {
+    "year": 1672,
+    "label": "Paid concerts, London",
+    "pos": 22.2
+   },
+   {
+    "year": 1700,
+    "label": "The first pianos",
+    "pos": 30.8
+   },
+   {
+    "year": 1722,
+    "label": "Well-Tempered Clavier",
+    "pos": 37.5
+   },
+   {
+    "year": 1743,
+    "label": "Leipzig concerts begin",
+    "pos": 44.0
+   },
+   {
+    "year": 1787,
+    "label": "Eine kleine Nachtmusik",
+    "pos": 57.5
+   },
+   {
+    "year": 1808,
+    "label": "Beethoven's Fifth",
+    "pos": 64.0
+   },
+   {
+    "year": 1815,
+    "label": "Metronome",
+    "pos": 66.2
+   },
+   {
+    "year": 1843,
+    "label": "Minstrel stage",
+    "pos": 74.8
+   },
+   {
+    "year": 1870,
+    "label": "Musikverein, Vienna",
+    "pos": 83.1
+   },
+   {
+    "year": 1877,
+    "label": "Phonograph",
+    "pos": 85.2
+   },
+   {
+    "year": 1887,
+    "label": "Gramophone disc",
+    "pos": 88.3
+   },
+   {
+    "year": 1920,
+    "label": "Radio",
+    "pos": 98.5
+   },
+   {
+    "year": 1925,
+    "label": "Electrical recording",
+    "pos": 99
+   }
+  ],
+  "story_heading": "Six skills you already have",
+  "listen_heading": "Four recordings and a score",
+  "ideas_heading": "Two or three, one or many, major or minor",
+  "ideas_intro": "Three short pieces written for the course. Each plays twice with exactly one thing changed: listen for what is different.",
+  "band_heading": "Play a small orchestra",
+  "meanwhile_heading": "How people heard music, 1600–1925"
+ },
+ "tracks": [
+  {
+   "id": "stars-and-stripes",
+   "form_label": "strains",
+   "source": "rec-sousa-stars-1914-moliner",
+   "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"},
+   "title": "The Stars and Stripes Forever",
+   "performer": "Arthur Pryor's Band",
+   "year": "1914",
+   "composer": "John Philip Sousa",
+   "composed": "1896",
+   "start": 0.0,
+   "end": 127.81,
+   "lede": "Sousa dated his draft of the march Christmas Day 1896; it was premiered and published in 1897. Here a studio band led by Arthur Pryor, from 1892 to 1903 the star trombone soloist of Sousa's own band, plays it in 1914: the clearest two-beat pulse you will ever tap to.[[wiki-stars-stripes,wiki-pryor,loc-stars-1914]]",
+   "rec": "Arthur Pryor's Band, conducted by Arthur Pryor. Victor 35389, matrix C-14955-2, recorded 12 June 1914. Library of Congress, National Jukebox. Public domain (US: published before 1926). Excerpt: the first 2:08 of 4:08. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki).",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction (4 bars)",
+     "t0": 0.0,
+     "t1": 5.34
+    },
+    {
+     "k": "A",
+     "label": "First strain",
+     "t0": 5.34,
+     "t1": 21.91
+    },
+    {
+     "k": "A",
+     "label": "First strain again",
+     "t0": 21.91,
+     "t1": 38.39
+    },
+    {
+     "k": "B",
+     "label": "Second strain",
+     "t0": 38.39,
+     "t1": 54.97
+    },
+    {
+     "k": "B",
+     "label": "Second strain again",
+     "t0": 54.97,
+     "t1": 71.48
+    },
+    {
+     "k": "C",
+     "label": "Trio, in a new key",
+     "t0": 71.48,
+     "t1": 103.94
+    },
+    {
+     "k": "x",
+     "short": "break",
+     "label": "Break strain",
+     "t0": 103.94,
+     "t1": 127.81
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Does the beat go in twos or threes? Tap along and find the heavy beat."
+    },
+    {
+     "t": 1.02,
+     "title": "Twos: ONE two",
+     "text": "The band plays four bars of introduction. Tap along: the beats come about every half second (116 a minute) and fall into pairs, ONE two, ONE two. A march is in duple metre.[[wiki-march]]"
+    },
+    {
+     "t": 4.75,
+     "title": "The upbeat trap",
+     "text": "After a short gap, three quick notes at 0:04.8 run into the tune. They are an upbeat. Do not tap ONE on them: the ONE is the full band's crash at 0:05.3.",
+     "ask": "Three quick notes are coming. Is the first of them the ONE?"
+    },
+    {
+     "t": 5.34,
+     "title": "First strain: count the bars",
+     "text": "Sixteen bars of ONE two, each about a second long. The strain is played twice: the second time starts at 0:21.9. Marches are built from such strains of 16 bars.[[wiki-march]]"
+    },
+    {
+     "t": 38.39,
+     "title": "Second strain",
+     "text": "A new tune, again 16 bars, again played twice (from 0:55). New tune, same pulse: contrast inside repetition."
+    },
+    {
+     "t": 70.92,
+     "title": "Another upbeat",
+     "text": "Listen for the single note at 1:10.9 after a short gap: an upbeat into the trio, which begins on the ONE at 1:11.5."
+    },
+    {
+     "t": 71.48,
+     "title": "The trio: a new key",
+     "text": "The music settles into a new key, a fourth higher than the first strain, as in almost every Sousa march (measured from the recording's pitch content). The trio runs 32 bars; its second half starts at 1:27.9.[[wiki-march,warfield-sousa]]"
+    },
+    {
+     "t": 103.94,
+     "title": "The break strain",
+     "text": "Restless runs and exchanges between groups of the band, with no settled tune: the contrast before the trio returns. Marches often have such a strain, nicknamed the \"dogfight\".[[wiki-march,wiki-stars-stripes]]"
+    },
+    {
+     "t": 127.0,
+     "title": "Here the trio returns",
+     "text": "At 2:07.8 the trio tune comes back; on Sousa's march it returns with the famous piccolo part above it. The excerpt stops here.[[warfield-sousa]]"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap on every ONE for the first eight bars of the first strain, starting with the full band's crash after the three upbeat notes. Each bar lasts about a second.",
+    "targets": [
+     5341,
+     6444,
+     7500,
+     8522,
+     9567,
+     10600,
+     11610,
+     12643
+    ],
+    "tolerance_ms": 200,
+    "label": "Tap the downbeats"
+   }
+  },
+  {
+   "id": "blue-danube",
+   "source": "rec-danube-1909-moliner-lp",
+   "title": "The Blue Danube (opening waltz)",
+   "performer": "Victor Dance Orchestra",
+   "year": "1909",
+   "composer": "Johann Strauss II",
+   "composed": "1866–67",
+   "start": 0.0,
+   "end": 40.2,
+   "lede": "Strauss's waltz was first performed in Vienna in February 1867, as a choral waltz; this orchestral version is how the world came to know it. This dance-orchestra arrangement skips the long introduction and starts straight on the famous tune.[[wiki-blue-danube,loc-danube-1909]]",
+   "rec": "Victor Dance Orchestra, conducted by Walter B. Rogers. Victor 31415, matrix C-6894-1, recorded 18 March 1909. Library of Congress, National Jukebox. Public domain (US: published before 1926). Excerpt: the first 40 seconds (the opening waltz tune). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 4.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The climbing tune, twice",
+     "t0": 0.0,
+     "t1": 10.2
+    },
+    {
+     "k": "B",
+     "label": "The climb, higher, twice",
+     "t0": 10.2,
+     "t1": 20.0
+    },
+    {
+     "k": "A",
+     "label": "The climbing tune returns",
+     "t0": 20.0,
+     "t1": 40.2
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Twos or threes this time? And does the tune climb or fall?"
+    },
+    {
+     "t": 0.67,
+     "title": "The tune climbs",
+     "text": "Three notes going up, D, F♯ and A, the notes of one chord, then a long note at the top at 0:02.4. Strauss's tune rises through the chord of D major.[[wiki-blue-danube]]"
+    },
+    {
+     "t": 2.37,
+     "title": "ONE two three",
+     "text": "The long note lands on ONE, with a low note in the bass under it. Then two short chords answer, at 0:02.8 and 0:03.2: ONE two three, oom-pah-pah. A waltz is in triple metre.[[wiki-waltz]]",
+     "ask": "Twos or threes?"
+    },
+    {
+     "t": 5.75,
+     "title": "The climb again",
+     "text": "The same three rising notes start the second phrase: the tune repeats."
+    },
+    {
+     "t": 7.36,
+     "title": "Count with the bass",
+     "text": "The deepest notes now come clearly on each ONE: at 0:07.4, 0:08.6, 0:09.8 and 0:11.0, a bar about every 1.2 seconds. Each bar holds three beats."
+    },
+    {
+     "t": 10.58,
+     "title": "The climb, from a new note",
+     "text": "The third phrase starts on a new note (C♯, twice) and climbs higher than before, to B at 0:12.5. The shape is the same, the notes are new, and the harmony underneath has changed with it."
+    },
+    {
+     "t": 14.62,
+     "title": "And again",
+     "text": "The higher climb is played a second time."
+    },
+    {
+     "t": 20.05,
+     "title": "The climb returns",
+     "text": "Back to the opening climb, D, F♯, A. The first idea twice, a variation of it twice, the first idea again: repetition and contrast, the root of musical form. The excerpt ends where the next tune begins."
+    }
+   ]
+  },
+  {
+   "id": "bach-prelude",
+   "score_kind": "piano",
+   "source": "rec-ishizaka-wtc1-p1",
+   "title": "Prelude in C major, BWV 846",
+   "performer": "Kimiko Ishizaka (piano)",
+   "year": "2014",
+   "composer": "Johann Sebastian Bach",
+   "composed": "1722",
+   "start": 0.0,
+   "end": null,
+   "lede": "The first prelude of Bach's The Well-Tempered Clavier, Book I (1722): 35 bars of broken chords. Because every bar repeats one pattern, the only thing that changes is the chord, so you can hear harmony move and rest.[[wiki-bwv846,imslp-bwv846]]",
+   "rec": "Kimiko Ishizaka, piano. Open Well-Tempered Clavier (recorded 2014, released 2015), released under CC0 1.0 (public domain dedication), via Wikimedia Commons.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Bars 1–4: home, away and back",
+     "t0": 0.0,
+     "t1": 18.63
+    },
+    {
+     "k": "B",
+     "label": "The chords travel",
+     "t0": 18.63,
+     "t1": 101.8
+    },
+    {
+     "k": "x",
+     "short": "pedal",
+     "label": "Waiting over a low G (bars 24–31)",
+     "t0": 101.8,
+     "t1": 137.22
+    },
+    {
+     "k": "x",
+     "short": "home",
+     "label": "Home: a low C to the end (bars 32–35)",
+     "t0": 137.22,
+     "t1": 162.92
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How often does the chord change? Every note, every bar, or every few seconds?"
+    },
+    {
+     "t": 1.47,
+     "title": "One chord, spread out",
+     "text": "A bass note, then the notes above it rising one by one: the chord of C major, broken into a pattern of eight notes, played twice in each bar.[[imslp-bwv846]]"
+    },
+    {
+     "t": 5.76,
+     "title": "Bar 2: a new chord",
+     "text": "The bass stays on the same C, but the notes above change: a new chord, a little tense. Each bar lasts about 4.3 seconds and has one chord. That is how fast the harmony moves here."
+    },
+    {
+     "t": 10.0,
+     "title": "Bar 3: further away",
+     "text": "The bass steps down to B. Can you feel the chord leaning, wanting to move on?"
+    },
+    {
+     "t": 14.32,
+     "title": "Bar 4: home",
+     "text": "Back to the first chord. Four bars: home, away, further away, home. The music has made a small journey and rested.",
+     "ask": "Bar 4: somewhere new, or back where the piece started?"
+    },
+    {
+     "t": 79.39,
+     "title": "The home chord, lower",
+     "text": "Bar 19: the opening chord of C returns, with the bass an octave lower than in bar 1. The middle of the piece touches home."
+    },
+    {
+     "t": 101.8,
+     "title": "The bass holds still",
+     "text": "Bar 24: the bass settles on a low G and stays on it for eight bars, to 2:17, while the chords above keep changing. A held bass note like this is a pedal point: the music waits.[[wiki-pedal,imslp-bwv846]]"
+    },
+    {
+     "t": 137.22,
+     "title": "Home in the bass",
+     "text": "Bar 32: the bass drops to a low C, the home note, and stays there to the end."
+    },
+    {
+     "t": 141.82,
+     "title": "The pattern breaks",
+     "text": "Bar 33: for the first time the eight-note pattern changes, and the notes run up and down above the held C.[[imslp-bwv846]]"
+    },
+    {
+     "t": 151.91,
+     "title": "Rest",
+     "text": "The last chord, C major, held. Nothing moves any more: the harmony is at rest."
+    }
+   ],
+   "score": {
+    "svg": "work/how-to-listen/bwv846/index/score.svg",
+    "sync": "work/how-to-listen/bwv846/sync.json",
+    "source": "score-bwv846-mutopia",
+    "label": "Bach's score (engraving from the Mutopia Project, public domain), synced to Kimiko Ishizaka's recording note by note.",
+    "keys": [
+     [
+      0,
+      "C",
+      "major"
+     ]
+    ]
+   },
+   "quiz": {
+    "prompt_html": "Every bar of this prelude begins with a low note, and with it a new chord. Tap when each new bar begins, from bar 2 to bar 9: about every four seconds.",
+    "targets": [
+     5747,
+     9979,
+     14298,
+     18617,
+     22866,
+     27138,
+     31440,
+     35712
+    ],
+    "tolerance_ms": 250,
+    "label": "Tap each new bar"
+   }
+  },
+  {
+   "id": "brass-1917",
+   "source": "rec-brass-1917-moliner-lp",
+   "title": "Instruments of the Orchestra, Part 3: Brass",
+   "performer": "Victor Orchestra, Josef Pasternack",
+   "year": "1917",
+   "composer": "Ambroise Thomas, Daniel Auber, Richard Wagner, J. S. Bach (excerpts)",
+   "composed": "various",
+   "start": 0.0,
+   "end": null,
+   "lede": "Victor's 1917 remake of its record teaching the instruments: French horn, trumpet, trombone and tuba each play a famous excerpt alone, then all join in a chorale. One family, four colours, and at the end one line becomes many.[[loc-brass-1917]]",
+   "rec": "Victor Orchestra, conducted by Josef Pasternack; R. Cras (French horn), Emil Keneke (trumpet), Fred Schrader (trombone), Herman Conrad (tuba). Victor 35671, matrix C-21207-4, recorded 5 December 1917. Library of Congress, National Jukebox. Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 4.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "short": "horn",
+     "label": "French horn",
+     "t0": 0.0,
+     "t1": 47.5
+    },
+    {
+     "k": "B",
+     "short": "trumpet",
+     "label": "Trumpet",
+     "t0": 47.5,
+     "t1": 63.8
+    },
+    {
+     "k": "C",
+     "short": "trombone",
+     "label": "Trombone",
+     "t0": 63.8,
+     "t1": 94.2
+    },
+    {
+     "k": "D",
+     "short": "tuba",
+     "label": "Tuba",
+     "t0": 94.2,
+     "t1": 109.0
+    },
+    {
+     "k": "E",
+     "short": "all",
+     "label": "All together: a chorale",
+     "t0": 109.0,
+     "t1": 155.16
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Which of the four sounds brightest, and which lowest? Is the end one line or many?"
+    },
+    {
+     "t": 0.8,
+     "title": "French horn: warm and round",
+     "text": "A singing melody from the overture to Ambroise Thomas's opera Mignon, with soft accompaniment. Notice how round and a little veiled the horn sounds; it pauses for breath at 0:08 and 0:24.[[loc-brass-1917]]"
+    },
+    {
+     "t": 48.0,
+     "title": "Trumpet: bright and ringing",
+     "text": "After a short silence: quick repeated notes like a call, from the overture to Auber's Fra Diavolo. The trumpet's sound is the brightest of the four and cuts through.[[loc-brass-1917]]"
+    },
+    {
+     "t": 64.6,
+     "title": "Trombone: broad and lower",
+     "text": "A slow hymn-like tune, the Pilgrims' Chorus from Wagner's Tannhäuser. The trombone sits lower than the trumpet and sounds broader.[[loc-brass-1917]]"
+    },
+    {
+     "t": 94.8,
+     "title": "Tuba: the lowest",
+     "text": "Wagner's dragon motive from Siegfried, slow and heavy. On the recording the energy below 250 Hz rises by about 10 dB here: the deepest sound on the record so far.[[loc-brass-1917]]"
+    },
+    {
+     "t": 109.6,
+     "title": "One line becomes many",
+     "text": "All the brass together in a chorale (by Bach, says the label): several lines at once, moving together as chords. The texture has changed from one line to many.[[loc-brass-1917]]",
+     "ask": "One line or many?"
+    },
+    {
+     "t": 122.5,
+     "title": "A line ends: the harmony rests",
+     "text": "Each line of the chorale ends on a held chord and a breath: here at 2:02.5, then at 2:10.4, 2:17.7 and 2:24.5. Those held chords are cadences, places where the harmony comes to rest."
+    },
+    {
+     "t": 154.1,
+     "title": "The last chord",
+     "text": "Four colours, then one blended sound. Try naming each brass instrument in the explorer below."
+    }
+   ]
+  },
+ {
+  "id": "k265",
+  "score_kind": "piano",
+  "render": "work/reading/k265-theme",
+  "source": "score-k265-theme",
+  "title": "Ah, vous dirai-je, Maman: theme of the 12 Variations, K. 265",
+  "performer": "Score played by computer",
+  "year": "",
+  "composer": "Wolfgang Amadeus Mozart",
+  "composed": "1781–82",
+  "lede": "The theme of Mozart's twelve variations on a song known in France as \"Ah, vous dirai-je, maman\", the tune many people know as \"Twinkle, Twinkle, Little Star\". He wrote them in 1781 or 1782, probably in Vienna;[[henle-hn165,nma-ba4779]] Christoph Torricella printed them in Vienna in 1785.[[henle-hn165]] Here it is played by computer from the score shown, so the page and the sound match exactly (scene 7).",
+  "rec": "Score played by computer: our setting of the theme (24 bars, both repeats played) from the Peters edition, Leipzig, plate 6695, checked against a manuscript copy in the Bibliothèque nationale de France; General MIDI piano.",
+  "sections": [
+   {
+    "k": "A",
+    "label": "Bars 1–8, played twice",
+    "t0": 0.0,
+    "t1": 20.87
+   },
+   {
+    "k": "B",
+    "label": "Bars 9–16: a new part, stepping down",
+    "t0": 20.87,
+    "t1": 31.304
+   },
+   {
+    "k": "A",
+    "label": "Bars 17–24: the opening again",
+    "t0": 31.304,
+    "t1": 41.739
+   },
+   {
+    "k": "x",
+    "short": "again",
+    "label": "Bars 9–24 again",
+    "t0": 41.739,
+    "t1": 62.609
+   }
+  ],
+  "cues": [
+   {
+    "t": 0.0,
+    "title": "Before you play",
+    "text": "Twos: ONE two, ONE two. The 2 over 4 at the start of the score says the same: two beats in every bar.",
+    "ask": "Twos or threes?"
+   },
+   {
+    "t": 1.304,
+    "title": "The jump",
+    "text": "The third note sits much higher than the first two: the jump you hear is a jump you can see. (If you read music, the top staff shows it.)"
+   },
+   {
+    "t": 9.13,
+    "title": "A long note, then again",
+    "text": "Bar 8 is one hollow note that lasts both beats. The double bar line after it, with two dots on its left, sends the music back to bar 1."
+   },
+   {
+    "t": 20.87,
+    "title": "A new part, stepping down",
+    "text": "The new part starts on the high note of bar 2 and comes down a step at a time. (If you read music, it walks down the staff.)"
+   },
+   {
+    "t": 30.0,
+    "title": "Three notes at once",
+    "text": "In bar 16 three notes start together, written one above the other. Notes stacked like that sound as a chord. (If you read music, one is in the top staff and two in the bottom.)"
+   },
+   {
+    "t": 31.304,
+    "title": "The opening again",
+    "text": "Bars 17 to 24 are bars 1 to 8 again, note for note. Then bars 9 to 24 are played a second time."
+   }
+  ]
+ }
+ ],
+ "demos": [
+  {
+   "id": "two-or-three",
+   "title": "Two or three",
+   "block": "idea-metre",
+   "pair": [
+    {
+     "name": "duple",
+     "label": "In twos (a march)",
+     "tempo": 112,
+     "beats": 12,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       104
+      ],
+      [
+       1,
+       1,
+       74,
+       70
+      ],
+      [
+       2,
+       1,
+       76,
+       104
+      ],
+      [
+       3,
+       1,
+       77,
+       70
+      ],
+      [
+       4,
+       1,
+       79,
+       104
+      ],
+      [
+       5,
+       1,
+       77,
+       70
+      ],
+      [
+       6,
+       1,
+       76,
+       104
+      ],
+      [
+       7,
+       1,
+       74,
+       70
+      ],
+      [
+       8,
+       1,
+       72,
+       104
+      ],
+      [
+       9,
+       1,
+       74,
+       70
+      ],
+      [
+       10,
+       1,
+       76,
+       104
+      ],
+      [
+       11,
+       1,
+       72,
+       70
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       48,
+       74
+      ],
+      [
+       1,
+       0.9,
+       52,
+       58
+      ],
+      [
+       1,
+       0.9,
+       55,
+       58
+      ],
+      [
+       1,
+       0.9,
+       60,
+       58
+      ],
+      [
+       2,
+       1,
+       48,
+       74
+      ],
+      [
+       3,
+       0.9,
+       52,
+       58
+      ],
+      [
+       3,
+       0.9,
+       55,
+       58
+      ],
+      [
+       3,
+       0.9,
+       60,
+       58
+      ],
+      [
+       4,
+       1,
+       43,
+       74
+      ],
+      [
+       5,
+       0.9,
+       53,
+       58
+      ],
+      [
+       5,
+       0.9,
+       55,
+       58
+      ],
+      [
+       5,
+       0.9,
+       59,
+       58
+      ],
+      [
+       6,
+       1,
+       48,
+       74
+      ],
+      [
+       7,
+       0.9,
+       52,
+       58
+      ],
+      [
+       7,
+       0.9,
+       55,
+       58
+      ],
+      [
+       7,
+       0.9,
+       60,
+       58
+      ],
+      [
+       8,
+       1,
+       48,
+       74
+      ],
+      [
+       9,
+       0.9,
+       52,
+       58
+      ],
+      [
+       9,
+       0.9,
+       55,
+       58
+      ],
+      [
+       9,
+       0.9,
+       60,
+       58
+      ],
+      [
+       10,
+       1,
+       48,
+       74
+      ],
+      [
+       11,
+       0.9,
+       52,
+       58
+      ],
+      [
+       11,
+       0.9,
+       55,
+       58
+      ],
+      [
+       11,
+       0.9,
+       60,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "triple",
+     "label": "In threes (a waltz)",
+     "tempo": 112,
+     "beats": 12,
+     "beat_group": 3,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       104
+      ],
+      [
+       1,
+       1,
+       74,
+       70
+      ],
+      [
+       2,
+       1,
+       76,
+       70
+      ],
+      [
+       3,
+       1,
+       77,
+       104
+      ],
+      [
+       4,
+       1,
+       79,
+       70
+      ],
+      [
+       5,
+       1,
+       77,
+       70
+      ],
+      [
+       6,
+       1,
+       76,
+       104
+      ],
+      [
+       7,
+       1,
+       74,
+       70
+      ],
+      [
+       8,
+       1,
+       72,
+       70
+      ],
+      [
+       9,
+       1,
+       74,
+       104
+      ],
+      [
+       10,
+       1,
+       76,
+       70
+      ],
+      [
+       11,
+       1,
+       72,
+       70
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       48,
+       74
+      ],
+      [
+       1,
+       0.9,
+       52,
+       58
+      ],
+      [
+       1,
+       0.9,
+       55,
+       58
+      ],
+      [
+       1,
+       0.9,
+       60,
+       58
+      ],
+      [
+       2,
+       0.9,
+       52,
+       58
+      ],
+      [
+       2,
+       0.9,
+       55,
+       58
+      ],
+      [
+       2,
+       0.9,
+       60,
+       58
+      ],
+      [
+       3,
+       1,
+       43,
+       74
+      ],
+      [
+       4,
+       0.9,
+       53,
+       58
+      ],
+      [
+       4,
+       0.9,
+       55,
+       58
+      ],
+      [
+       4,
+       0.9,
+       59,
+       58
+      ],
+      [
+       5,
+       0.9,
+       53,
+       58
+      ],
+      [
+       5,
+       0.9,
+       55,
+       58
+      ],
+      [
+       5,
+       0.9,
+       59,
+       58
+      ],
+      [
+       6,
+       1,
+       48,
+       74
+      ],
+      [
+       7,
+       0.9,
+       52,
+       58
+      ],
+      [
+       7,
+       0.9,
+       55,
+       58
+      ],
+      [
+       7,
+       0.9,
+       60,
+       58
+      ],
+      [
+       8,
+       0.9,
+       52,
+       58
+      ],
+      [
+       8,
+       0.9,
+       55,
+       58
+      ],
+      [
+       8,
+       0.9,
+       60,
+       58
+      ],
+      [
+       9,
+       1,
+       48,
+       74
+      ],
+      [
+       10,
+       0.9,
+       52,
+       58
+      ],
+      [
+       10,
+       0.9,
+       55,
+       58
+      ],
+      [
+       10,
+       0.9,
+       60,
+       58
+      ],
+      [
+       11,
+       0.9,
+       52,
+       58
+      ],
+      [
+       11,
+       0.9,
+       55,
+       58
+      ],
+      [
+       11,
+       0.9,
+       60,
+       58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "one-or-many",
+   "title": "A tune alone, a tune with chords",
+   "block": "idea-texture",
+   "pair": [
+    {
+     "name": "alone",
+     "label": "The tune alone",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       64,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       1,
+       72,
+       92
+      ],
+      [
+       3,
+       1,
+       71,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       88
+      ],
+      [
+       5,
+       1,
+       72,
+       90
+      ],
+      [
+       6,
+       2,
+       67,
+       88
+      ],
+      [
+       8,
+       1,
+       65,
+       88
+      ],
+      [
+       9,
+       1,
+       69,
+       88
+      ],
+      [
+       10,
+       1,
+       72,
+       92
+      ],
+      [
+       11,
+       1,
+       74,
+       90
+      ],
+      [
+       12,
+       1,
+       71,
+       88
+      ],
+      [
+       13,
+       1,
+       67,
+       86
+      ],
+      [
+       14,
+       2,
+       72,
+       92
+      ]
+     ]
+    },
+    {
+     "name": "chords",
+     "label": "With chords",
+     "tempo": 84,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       64,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       1,
+       72,
+       92
+      ],
+      [
+       3,
+       1,
+       71,
+       86
+      ],
+      [
+       4,
+       1,
+       69,
+       88
+      ],
+      [
+       5,
+       1,
+       72,
+       90
+      ],
+      [
+       6,
+       2,
+       67,
+       88
+      ],
+      [
+       8,
+       1,
+       65,
+       88
+      ],
+      [
+       9,
+       1,
+       69,
+       88
+      ],
+      [
+       10,
+       1,
+       72,
+       92
+      ],
+      [
+       11,
+       1,
+       74,
+       90
+      ],
+      [
+       12,
+       1,
+       71,
+       88
+      ],
+      [
+       13,
+       1,
+       67,
+       86
+      ],
+      [
+       14,
+       2,
+       72,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       2,
+       48,
+       64
+      ],
+      [
+       0,
+       2,
+       52,
+       64
+      ],
+      [
+       0,
+       2,
+       55,
+       64
+      ],
+      [
+       2,
+       2,
+       43,
+       64
+      ],
+      [
+       2,
+       2,
+       50,
+       64
+      ],
+      [
+       2,
+       2,
+       55,
+       64
+      ],
+      [
+       4,
+       2,
+       41,
+       64
+      ],
+      [
+       4,
+       2,
+       48,
+       64
+      ],
+      [
+       4,
+       2,
+       53,
+       64
+      ],
+      [
+       6,
+       2,
+       48,
+       64
+      ],
+      [
+       6,
+       2,
+       52,
+       64
+      ],
+      [
+       6,
+       2,
+       55,
+       64
+      ],
+      [
+       8,
+       2,
+       41,
+       64
+      ],
+      [
+       8,
+       2,
+       48,
+       64
+      ],
+      [
+       8,
+       2,
+       53,
+       64
+      ],
+      [
+       10,
+       2,
+       38,
+       64
+      ],
+      [
+       10,
+       2,
+       50,
+       64
+      ],
+      [
+       10,
+       2,
+       53,
+       64
+      ],
+      [
+       12,
+       2,
+       43,
+       64
+      ],
+      [
+       12,
+       2,
+       50,
+       64
+      ],
+      [
+       12,
+       2,
+       55,
+       64
+      ],
+      [
+       14,
+       2,
+       36,
+       64
+      ],
+      [
+       14,
+       2,
+       48,
+       64
+      ],
+      [
+       14,
+       2,
+       52,
+       64
+      ],
+      [
+       14,
+       2,
+       55,
+       64
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "major-minor",
+   "title": "Major and minor",
+   "block": "idea-mode",
+   "pair": [
+    {
+     "name": "major",
+     "label": "Major (E)",
+     "tempo": 80,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       60,
+       88
+      ],
+      [
+       1,
+       1,
+       62,
+       86
+      ],
+      [
+       2,
+       1,
+       64,
+       90
+      ],
+      [
+       3,
+       1,
+       65,
+       86
+      ],
+      [
+       4,
+       2,
+       67,
+       92
+      ],
+      [
+       6,
+       2,
+       64,
+       88
+      ],
+      [
+       8,
+       1,
+       62,
+       86
+      ],
+      [
+       9,
+       1,
+       64,
+       88
+      ],
+      [
+       10,
+       2,
+       60,
+       90
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       60
+      ],
+      [
+       0,
+       4,
+       55,
+       56
+      ],
+      [
+       0,
+       4,
+       52,
+       56
+      ],
+      [
+       4,
+       4,
+       48,
+       60
+      ],
+      [
+       4,
+       4,
+       55,
+       56
+      ],
+      [
+       4,
+       4,
+       52,
+       56
+      ],
+      [
+       8,
+       2,
+       43,
+       60
+      ],
+      [
+       8,
+       2,
+       50,
+       56
+      ],
+      [
+       8,
+       2,
+       55,
+       56
+      ],
+      [
+       10,
+       2,
+       48,
+       60
+      ],
+      [
+       10,
+       2,
+       52,
+       56
+      ],
+      [
+       10,
+       2,
+       55,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "minor",
+     "label": "Minor (E♭)",
+     "tempo": 80,
+     "beats": 12,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       60,
+       88
+      ],
+      [
+       1,
+       1,
+       62,
+       86
+      ],
+      [
+       2,
+       1,
+       63,
+       90
+      ],
+      [
+       3,
+       1,
+       65,
+       86
+      ],
+      [
+       4,
+       2,
+       67,
+       92
+      ],
+      [
+       6,
+       2,
+       63,
+       88
+      ],
+      [
+       8,
+       1,
+       62,
+       86
+      ],
+      [
+       9,
+       1,
+       63,
+       88
+      ],
+      [
+       10,
+       2,
+       60,
+       90
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       48,
+       60
+      ],
+      [
+       0,
+       4,
+       55,
+       56
+      ],
+      [
+       0,
+       4,
+       51,
+       56
+      ],
+      [
+       4,
+       4,
+       48,
+       60
+      ],
+      [
+       4,
+       4,
+       55,
+       56
+      ],
+      [
+       4,
+       4,
+       51,
+       56
+      ],
+      [
+       8,
+       2,
+       43,
+       60
+      ],
+      [
+       8,
+       2,
+       50,
+       56
+      ],
+      [
+       8,
+       2,
+       55,
+       56
+      ],
+      [
+       10,
+       2,
+       48,
+       60
+      ],
+      [
+       10,
+       2,
+       51,
+       56
+      ],
+      [
+       10,
+       2,
+       55,
+       56
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "away", "leaning", "home", "away", "away", "leaning", "home"],
+  "title": "A small orchestra",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Plays the first phrase of the tune (bars 1–4), then rests while the oboe answers.",
+    "more": "Four strings, played with a bow; the highest of the violin family. Its range starts at the G below middle C and climbs about four octaves.[[vsl-violin]]",
+    "img": "card-violin",
+    "img_alt": "Colour lithograph of a woman playing the violin, 1888 cigarette card",
+    "real": {
+     "source": "rec-lark-musopen",
+     "start": 10.8,
+     "end": 28.0,
+     "label": "Musopen String Quartet, 2012: Haydn, \"The Lark\" quartet, opening"
+    }
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Strings",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Plays the bass line: the lowest note of each chord on the strong beats.",
+    "more": "The violin's big relative, held between the knees. Its lowest string is the C two octaves below middle C.[[vsl-cello]]",
+    "img": "card-cello",
+    "img_alt": "Colour lithograph of a woman playing the cello, 1888 cigarette card",
+    "real": {
+     "source": "rec-bach-cello-chris",
+     "start": 0.5,
+     "end": 16.4,
+     "label": "Chris, 2024: Bach, Cello Suite No. 1, Prelude"
+    }
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Woodwinds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7",
+    "range_cite": "vsl-flute",
+    "role": "Adds a quick run at the end of the first phrase and a high line above the oboe.",
+    "more": "Played by blowing across a hole, with no reed: its low notes are soft and hollow, with few overtones, its high notes bright.[[vsl-flute]]",
+    "img": "card-flute",
+    "img_alt": "Colour lithograph of a woman playing the flute, 1888 cigarette card",
+    "real": {
+     "source": "rec-vltava-musopen",
+     "start": 2.0,
+     "end": 18.0,
+     "label": "Czech National Symphony Orchestra (Musopen), 2012: Smetana, Vltava, the springs"
+    }
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Woodwinds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6",
+    "range_cite": "vsl-oboe",
+    "role": "Plays the answering phrase (bars 5–8): the same kind of tune as the violin's, in a reedier colour.",
+    "more": "A double-reed instrument: two thin blades of cane vibrate against each other, which gives its penetrating, slightly nasal sound.[[vsl-oboe]]",
+    "img": "card-oboe",
+    "img_alt": "Colour lithograph of a woman playing the oboe, 1888 cigarette card",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 270.5,
+     "end": 284.5,
+     "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the oboe alone"
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Woodwinds",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds D3 to B♭6 (a B♭ instrument)",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "Murmurs soft broken chords in the middle of the texture: the accompaniment.",
+    "more": "A single-reed woodwind with a wide range, dark at the bottom and bright at the top.[[vsl-clarinet]]",
+    "img": "card-clarinet",
+    "img_alt": "Colour lithograph of a woman playing a clarinet, 1888 cigarette card",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2410.5,
+     "end": 2424.5,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique IV, the idée fixe on clarinet, then the crash"
+    }
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Woodwinds",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5",
+    "range_cite": "vsl-bassoon",
+    "role": "Climbs into the second phrase and then doubles the cello's bass.",
+    "more": "The bass of the woodwinds: a double reed on a long folded tube.[[vsl-bassoon]]",
+    "img": "card-bassoon",
+    "img_alt": "Colour lithograph of a woman playing the bassoon, 1888 cigarette card",
+    "real": {
+     "source": "rec-mendelssohn-tomescu",
+     "start": 808.5,
+     "end": 822.0,
+     "label": "Romanian Radio, 2015: Mendelssohn, Violin Concerto, end of the first movement: one bassoon holds on"
+    }
+   },
+   {
+    "id": "horn",
+    "name": "French horn",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Brass",
+    "range": [
+     35,
+     77
+    ],
+    "range_text": "Sounds B1 to F5 (horn in F)",
+    "range_cite": "vsl-horn",
+    "written": "Horn in F: written a fifth higher than it sounds",
+    "role": "Holds one soft note per bar, filling in the middle of the harmony.",
+    "more": "A long coiled tube with a wide bell; its tone is full and warm.[[vsl-horn]]",
+    "img": "card-horn",
+    "img_alt": "Colour lithograph of a woman playing the French horn, 1888 cigarette card",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 42.8,
+     "end": 52.8,
+     "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the horn call (0:43.6), then the strings"
+    }
+   },
+   {
+    "id": "trumpet",
+    "name": "Trumpet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Brass",
+    "range": [
+     54,
+     84
+    ],
+    "range_text": "F♯3 to C6 (trumpet in C)",
+    "range_cite": "vsl-trumpet",
+    "role": "Sounds a call in the first bar and leads the close.",
+    "more": "The brightest brass voice; valves let it play every semitone in its range, which the natural trumpet could not.[[vsl-trumpet]]",
+    "img": "htl-valve-trumpet",
+    "img_alt": "A silver-plated valve trumpet with three piston valves and a set of loose crooks",
+    "real": {
+     "source": "rec-hornpipe-usmc",
+     "start": 15.4,
+     "end": 30.0,
+     "label": "Marine Chamber Orchestra, 2017: Handel, Water Music, Alla hornpipe (trumpets and drums, answered by horns)"
+    }
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Percussion and keyboard",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "About C2 to C♯4 across a set of drums",
+    "range_cite": "vsl-timpani",
+    "role": "Marks the strong beats with the home note and the fifth below it, and rolls into the last chord.",
+    "more": "Kettledrums: copper bowls with a skin head that can be tuned to a definite pitch. A standard set covers about two octaves.[[vsl-timpani]]",
+    "img": "card-kettledrum",
+    "img_alt": "Colour lithograph of a woman playing a kettledrum, 1888 cigarette card",
+    "real": {
+     "source": "rec-fantastique-soare",
+     "start": 2042.0,
+     "end": 2062.0,
+     "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the end"
+    }
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Percussion and keyboard",
+    "range": [
+     21,
+     108
+    ],
+    "range_text": "A0 to C8 (88 keys)",
+    "range_cite": "wiki-piano",
+    "role": "Plays the off-beat chords on beats 2 and 4.",
+    "more": "Invented around 1700 by Bartolomeo Cristofori in Florence: its hammers let the player play soft or loud by touch, which the harpsichord could not.[[wiki-cristofori]]",
+    "img": "card-piano",
+    "img_alt": "Colour lithograph of a woman seated at a piano, 1888 cigarette card",
+    "real": {
+     "source": "rec-ishizaka-wtc1-p1",
+     "start": 1.3,
+     "end": 18.6,
+     "label": "Kimiko Ishizaka, 2014: Bach, Prelude in C"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full orchestra",
+    "parts": [
+     "violin",
+     "cello",
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "trumpet",
+     "timpani",
+     "piano"
+    ]
+   },
+   {
+    "label": "Tune and bass",
+    "parts": [
+     "violin",
+     "oboe",
+     "cello"
+    ]
+   },
+   {
+    "label": "Strings",
+    "parts": [
+     "violin",
+     "cello"
+    ]
+   },
+   {
+    "label": "Woodwinds",
+    "parts": [
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "Brass and timpani",
+    "parts": [
+     "horn",
+     "trumpet",
+     "timpani"
+    ]
+   },
+   {
+    "label": "Accompaniment only",
+    "parts": [
+     "clarinet",
+     "horn",
+     "piano",
+     "cello",
+     "bassoon",
+     "timpani"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+ {
+  "year": 1637,
+  "title": "Opera for a paying public",
+  "text": "The Teatro San Cassiano in Venice opens as the first public opera house: anyone with a ticket can hear what had been a spectacle for courts.[[wiki-san-cassiano]]"
+ },
+ {
+  "year": 1700,
+  "title": "The first piano",
+  "text": "In Florence Bartolomeo Cristofori builds the first piano. The oldest that survives, from 1720, is in New York.[[wiki-cristofori]]"
+ },
+ {
+  "year": 1781,
+  "title": "A hall built for concerts",
+  "text": "Leipzig's concert series, begun in 1743, moves into a hall built inside the cloth merchants' Gewandhaus.[[gewandhaus-history]]"
+ },
+ {
+  "year": 1877,
+  "title": "Sound is recorded",
+  "text": "Thomas Edison announces the phonograph, which records sound on tinfoil and plays it back.[[wiki-phonograph]]"
+ },
+ {
+  "year": 1887,
+  "title": "The flat disc",
+  "text": "Emile Berliner patents the gramophone. Within three years flat discs are being stamped out from a master, so one performance can be sold in quantity.[[loc-sound-timeline,loc-berliner-gramophone]]"
+ },
+ {
+  "year": 1925,
+  "title": "Electrical recording",
+  "text": "Victor and Columbia start recording with microphones: soft and distant sounds can be captured, with a fuller, clearer sound.[[wiki-electrical]]"
+ }
+],
+ "deeper": [
+  {
+   "title": "Reading a simple rhythm",
+   "block": "deeper-rhythm"
+  },
+  {
+   "title": "Intervals on a keyboard",
+   "block": "deeper-intervals"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "The Stars and Stripes Forever (complete)", "hear": "stars-and-stripes 71.48-83.4", "hear_label": "the trio's tune",
+   "who": "John Philip Sousa",
+   "year": "1896",
+   "note": "Hear the whole march, with the trio's piccolo part, and tap the two-beat pulse from start to finish. Chapter 8."
+  },
+  {
+   "work": "The Blue Danube (complete, with the introduction)", "hear": "blue-danube 0-10.2", "hear_label": "the waltz's climb",
+   "who": "Johann Strauss II",
+   "year": "1866–67",
+   "note": "Five waltzes in a row, each with its own tune: practise finding ONE two three in each. Chapter 7."
+  },
+  {
+   "work": "The Well-Tempered Clavier, Book I", "hear": "bach-prelude 0-14.32", "hear_label": "the first prelude's opening",
+   "who": "J. S. Bach",
+   "year": "1722",
+   "note": "After the C major Prelude comes its fugue: several lines at once, the counterpoint of chapter 3."
+  },
+  {
+   "work": "Eine kleine Nachtmusik",
+   "who": "W. A. Mozart",
+   "year": "1787",
+   "note": "Tunes in clear question-and-answer phrases, and a minuet in three. Chapter 4."
+  },
+  {
+   "work": "Symphony No. 5",
+   "who": "Ludwig van Beethoven",
+   "year": "1808",
+   "note": "A four-note idea built into a whole movement, and an orchestra to name instrument by instrument. Chapter 5."
+  },
+  {
+   "work": "The Carnival of the Animals",
+   "who": "Camille Saint-Saëns",
+   "year": "1886",
+   "note": "Short portraits, each built on the colour of one or two instruments: the swan's cello, the elephant's double bass."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1877",
+   "title": "Two inventors of recorded sound",
+   "block": "bridge-1877"
+  },
+  {
+   "kicker": "Bridge · 1920",
+   "title": "Radio begins to broadcast",
+   "block": "bridge-1920"
+  }
+ ],
+ "meanwhile_from": 1600,
+ "meanwhile_to": 1925,
+ "meanwhile_lanes": [
+  {
+   "id": "halls",
+   "label": "Halls and opera houses"
+  },
+  {
+   "id": "print",
+   "label": "Printed music"
+  },
+  {
+   "id": "home",
+   "label": "Music at home"
+  },
+  {
+   "id": "machines",
+   "label": "Machines"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "nuove-musiche",
+   "lane": "print",
+   "year": 1602,
+   "title": "<em>Le nuove musiche</em>", "hear": "ch:new-music-1600/amarilli 1.83-14.72", "hear_label": "hear a song from it (chapter 1)",
+   "text": "Giulio Caccini's book of songs for solo voice and bass is printed in Florence.[[wiki-nuove-musiche]]",
+   "img": "htl-caccini-nuove-musiche",
+   "alt": "Engraved title page of Le nuove musiche by Giulio Caccini"
+  },
+  {
+   "id": "san-cassiano",
+   "lane": "halls",
+   "year": 1637,
+   "title": "The first public opera house",
+   "text": "The Teatro San Cassiano opens in Venice, and each spectator buys a ticket.[[wiki-san-cassiano]]",
+   "img": "htl-venice-opera-house",
+   "alt": "Engraving of a Venetian opera house interior, 1709, with tiers of boxes around the stage"
+  },
+  {
+   "id": "banister",
+   "lane": "halls",
+   "year": 1672,
+   "title": "Concerts for money in London",
+   "text": "From 30 December 1672 John Banister holds concerts at his house, the first in London to charge admission.[[wiki-banister]]"
+  },
+  {
+   "id": "cristofori",
+   "lane": "home",
+   "year": 1700,
+   "when": "about 1700",
+   "title": "A keyboard that plays soft and loud",
+   "text": "In Florence Bartolomeo Cristofori builds the first piano. The oldest that survives, from 1720, is in New York.[[wiki-cristofori]]",
+   "img": "htl-cristofori-piano",
+   "alt": "Bartolomeo Cristofori's grand piano of 1720, a long wooden case on a stand"
+  },
+  {
+   "id": "gewandhaus",
+   "lane": "halls",
+   "year": 1781,
+   "title": "A concert hall in a cloth hall",
+   "text": "Leipzig's concert series, begun in 1743, moves into a hall built inside the cloth merchants' Gewandhaus.[[gewandhaus-history]]",
+   "img": "htl-gewandhaus-hall",
+   "alt": "Watercolour of the old Gewandhaus concert hall in Leipzig with an orchestra and audience"
+  },
+  {
+   "id": "lithography",
+   "lane": "print",
+   "year": 1796,
+   "title": "Lithography",
+   "text": "Alois Senefelder invents printing from stone. At first it is used mostly for music and maps.[[wiki-lithography]]",
+   "img": "htl-senefelder",
+   "alt": "Tinted lithograph portrait of Alois Senefelder"
+  },
+  {
+   "id": "metronome",
+   "lane": "machines",
+   "year": 1815,
+   "title": "The metronome",
+   "text": "Johann Maelzel patents his metronome; that December Beethoven marks his first metronome numbers.[[wiki-metronome]]",
+   "img": "htl-metronome",
+   "alt": "Maelzel metronome in a wooden pyramid case"
+  },
+  {
+   "id": "musikverein",
+   "lane": "halls",
+   "year": 1870,
+   "title": "The Musikverein, Vienna",
+   "text": "Its Great Hall opens on 6 January 1870 and becomes famous for its sound.[[wiki-musikverein]]",
+   "img": "htl-musikverein",
+   "alt": "Wood engraving of the Musikverein building in Vienna, 1870"
+  },
+  {
+   "id": "phonograph",
+   "lane": "machines",
+   "year": 1877,
+   "title": "Edison's phonograph",
+   "text": "Announced on 21 November 1877, it records on tinfoil wrapped around a grooved cylinder.[[wiki-phonograph]]",
+   "img": "htl-edison-phonograph",
+   "alt": "Thomas Edison sitting beside his tinfoil phonograph"
+  },
+  {
+   "id": "gramophone",
+   "lane": "machines",
+   "year": 1887,
+   "title": "Berliner's gramophone",
+   "text": "Patented in 1887. By 1890 a German licensee sells toy gramophones with discs stamped from zinc masters.[[loc-berliner-gramophone]]",
+   "img": "htl-berliner-gramophone",
+   "fit": "page",
+   "alt": "Small hand-cranked gramophone with a horn, about 1890"
+  },
+  {
+   "id": "carnegie",
+   "lane": "halls",
+   "year": 1891,
+   "title": "Carnegie Hall",
+   "text": "New York's hall opens on 5 May 1891; Tchaikovsky conducts at the opening festival.[[wiki-carnegie]]",
+   "img": "htl-carnegie-hall",
+   "alt": "Photograph of Carnegie Hall's brick exterior, 1899"
+  },
+  {
+   "id": "renoir",
+   "lane": "home",
+   "year": 1892,
+   "title": "The piano at home",
+   "text": "Renoir paints two girls at the piano at home, one playing, one following the music.[[commons-renoir]]",
+   "img": "htl-parlour-piano",
+   "alt": "Renoir painting of two girls at a piano, one seated playing, one leaning over the music"
+  },
+  {
+   "id": "sousa-paris",
+   "lane": "halls",
+   "year": 1900,
+   "title": "Sousa's band in Paris", "hear": "stars-and-stripes 5.34-12.64", "hear_label": "hear the march",
+   "text": "Sousa's band plays at the Paris Exposition.[[loc-sousa-paris]]",
+   "img": "htl-sousa-band",
+   "alt": "Sousa's band seated outdoors at the Paris Exposition"
+  },
+  {
+   "id": "victor-1912",
+   "lane": "machines",
+   "year": 1912,
+   "title": "Records that teach the orchestra", "hear": "brass-1917 0.8-15.5", "hear_label": "hear one of these records: brass, 1917",
+   "text": "Victor records \"Instruments of the Orchestra\" in four parts: each instrument plays alone.[[loc-strings-1912,loc-woodwinds-1912,loc-brass-1912,loc-percussion-1912]]"
+  },
+  {
+   "id": "victrola-shop",
+   "lane": "home",
+   "year": 1913,
+   "title": "Listening rooms",
+   "text": "A Toledo department store advertises its Victrola department with sound-proof hearing rooms for trying records.[[commons-victrola]]",
+   "img": "htl-victrola",
+   "alt": "Postcard of a record department with glass-walled listening booths"
+  },
+  {
+   "id": "acoustic-session",
+   "lane": "machines",
+   "year": 1916,
+   "title": "Into the horn", "hear": "stars-and-stripes 0-5.34", "hear_label": "hear the disc, then the band",
+   "text": "At Edison's New York studio, a singer and players crowd in front of a recording horn.[[commons-edison-1916]]"
+  },
+  {
+   "id": "kdka",
+   "lane": "machines",
+   "year": 1920,
+   "title": "Radio",
+   "text": "On 2 November 1920 KDKA in Pittsburgh broadcasts the presidential election returns, often called the start of commercial radio broadcasting.[[wiki-kdka]]",
+   "img": "htl-kdka-studio",
+   "alt": "Early radio transmitting room at KDKA, about 1921"
+  },
+  {
+   "id": "electrical",
+   "lane": "machines",
+   "year": 1925,
+   "title": "Electrical recording",
+   "text": "Victor and Columbia record with microphones from spring 1925; Victor shows its new Orthophonic Victrola on 6 October.[[wiki-electrical]]",
+   "img": "htl-orthophonic-credenza",
+   "alt": "A tall wooden Victrola Credenza cabinet of 1925 with its doors open"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Beat (pulse)",
+   "html": "The steady series of regular pulses the music sets going, which you tap your foot to; also called the pulse."
+  },
+  {
+   "term": "Tempo",
+   "html": "How fast the beats come, often counted in beats per minute."
+  },
+  {
+   "term": "Downbeat",
+   "html": "The first, strongest beat of a bar (one group of beats; also called a measure): \"ONE\"."
+  },
+  {
+   "term": "Metre",
+   "html": "The grouping of beats into a repeating pattern of strong and weak: in twos (duple), threes (triple) or fours."
+  },
+  {
+   "term": "Upbeat (pickup)",
+   "html": "The light beat just before a downbeat. Notes played on it that lead into the ONE are called a pickup."
+  },
+  {
+   "term": "Rhythm",
+   "html": "The pattern of long and short sounds and silences laid over the beat."
+  },
+  {
+   "term": "Pitch",
+   "html": "How high or low a note sounds."
+  },
+  {
+   "term": "Melody",
+   "html": "A line of pitches in a rhythm that the ear follows as one tune."
+  },
+  {
+   "term": "Phrase",
+   "html": "A unit of a melody, like a sentence, that ends at a point of rest, often with a breath or a long note."
+  },
+  {
+   "term": "Harmony",
+   "html": "The chords under a tune; a chord is several notes sounding together."
+  },
+  {
+   "term": "Cadence",
+   "html": "The chords at the end of a phrase that bring the music to rest, most often a chord that leans away moving onto the home chord."
+  },
+  {
+   "term": "Major and minor",
+   "html": "The two main kinds of chord and key in this music. Lowering the middle note of a major chord by a half step makes it minor; minor keys often lower other notes of the scale as well."
+  },
+  {
+   "term": "Pedal point",
+   "html": "A note held, usually in the bass, while the chords above it change."
+  },
+  {
+   "term": "Texture",
+   "html": "How many lines sound at once and how they relate: one line, melody and accompaniment, or counterpoint."
+  },
+  {
+   "term": "Timbre",
+   "html": "Tone colour: what makes a horn and a trumpet sound different on the same note."
+  },
+  {"term": "Bar line", "html": "A vertical line across the staff that divides the music into bars."},
+  {"term": "Time signature", "html": "The sign at the start of the music that counts the beats: most often two numbers stacked, the top for how many beats fill a bar, the bottom for which note gets one beat (4 means a quarter note; in 6/8 the eighth is counted, and the beat is three eighths together); a large C means 4/4."},
+  {"term": "Staff", "html": "The five lines, with the four spaces between them, on which notes are written: the higher a note sits on the staff, the higher its pitch."},
+  {"term": "Stem", "html": "The thin line attached to a notehead, standing up or hanging down."},
+  {"term": "Beam", "html": "A thick line across the stems of quick notes that replaces their flags and groups them, usually one beat at a time."},
+  {"term": "clef", "html": "A sign at the start of a staff that gives one line its note name, and with it every other line and space."},
+  {"term": "Grand staff", "html": "The piano's pair of staves: a staff in treble clef above a staff in bass clef, joined by a brace."}
+ ],
+ "sources": [
+  {
+   "id": "wiki-march",
+   "text": "\"March (music)\", Wikipedia (tempo of about 120 steps a minute; strains of 16 or 32 bars; the trio; the \"dogfight\" strain).",
+   "url": "https://en.wikipedia.org/wiki/March_(music)"
+  },
+  {
+   "id": "wiki-waltz",
+   "text": "\"Waltz\", Wikipedia (triple, 3/4 time; from German <em>walzen</em>, to revolve).",
+   "url": "https://en.wikipedia.org/wiki/Waltz"
+  },
+  {
+   "id": "wiki-metronome",
+   "text": "\"Metronome\", Wikipedia (Maelzel's patent, 1815; Beethoven's first metronome marks, December 1815).",
+   "url": "https://en.wikipedia.org/wiki/Metronome"
+  },
+  {
+   "id": "wiki-stars-stripes",
+   "text": "\"The Stars and Stripes Forever\", Wikipedia (composed 25 December 1896; first performed and published 1897; form).",
+   "url": "https://en.wikipedia.org/wiki/The_Stars_and_Stripes_Forever"
+  },
+  {
+   "id": "wiki-blue-danube",
+   "text": "\"The Blue Danube\", Wikipedia (composed 1866, first performed 15 February 1867; the rising D major triad).",
+   "url": "https://en.wikipedia.org/wiki/The_Blue_Danube"
+  },
+  {
+   "id": "wiki-bwv846",
+   "text": "\"Prelude and Fugue in C major, BWV 846\", Wikipedia (Book I autograph 1722; the prelude's 35 bars of broken chords).",
+   "url": "https://en.wikipedia.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846"
+  },
+  {
+   "id": "imslp-bwv846",
+   "text": "J. S. Bach, Prelude and Fugue in C major, BWV 846, scores at IMSLP (the bass notes and chords bar by bar).",
+   "url": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)"
+  },
+  {
+   "id": "wiki-pedal",
+   "text": "\"Pedal point\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Pedal_point"
+  },
+  {
+   "id": "wiki-timbre",
+   "text": "\"Timbre\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Timbre"
+  },
+  {
+   "id": "wiki-phonograph",
+   "text": "\"Phonograph\", Wikipedia (Edison's announcement of 21 November 1877; tinfoil on a grooved cylinder).",
+   "url": "https://en.wikipedia.org/wiki/Phonograph"
+  },
+  {
+   "id": "wiki-electrical",
+   "text": "\"Electrical recording\", Wikipedia (acoustic recording; Victor and Columbia go electrical in spring 1925; the Orthophonic Victrola, 6 October 1925).",
+   "url": "https://en.wikipedia.org/wiki/Electrical_recording"
+  },
+  {
+   "id": "wiki-san-cassiano",
+   "text": "\"Teatro San Cassiano\", Wikipedia (first public opera house, 1637).",
+   "url": "https://en.wikipedia.org/wiki/Teatro_San_Cassiano"
+  },
+  {
+   "id": "wiki-banister",
+   "text": "\"John Banister (composer)\", Wikipedia (concerts from 30 December 1672).",
+   "url": "https://en.wikipedia.org/wiki/John_Banister_(composer)"
+  },
+  {
+   "id": "wiki-cristofori",
+   "text": "\"Bartolomeo Cristofori\", Wikipedia (the piano around 1700; the 1720 instrument at the Metropolitan Museum of Art).",
+   "url": "https://en.wikipedia.org/wiki/Bartolomeo_Cristofori"
+  },
+  {
+   "id": "wiki-lithography",
+   "text": "\"Lithography\", Wikipedia (invented by Alois Senefelder, 1796; first used mostly for music and maps).",
+   "url": "https://en.wikipedia.org/wiki/Lithography"
+  },
+  {
+   "id": "wiki-musikverein",
+   "text": "\"Musikverein\", Wikipedia (inaugurated 6 January 1870).",
+   "url": "https://en.wikipedia.org/wiki/Musikverein"
+  },
+  {
+   "id": "wiki-carnegie",
+   "text": "\"Carnegie Hall\", Wikipedia (opened 5 May 1891; Tchaikovsky).",
+   "url": "https://en.wikipedia.org/wiki/Carnegie_Hall"
+  },
+  {
+   "id": "wiki-kdka",
+   "text": "\"KDKA (AM)\", Wikipedia (election broadcast of 2 November 1920).",
+   "url": "https://en.wikipedia.org/wiki/KDKA_(AM)"
+  },
+  {
+   "id": "wiki-nuove-musiche",
+   "text": "\"Le nuove musiche\", Wikipedia (Florence, July 1602).",
+   "url": "https://en.wikipedia.org/wiki/Le_nuove_musiche"
+  },
+  {
+   "id": "commons-renoir",
+   "text": "Pierre-Auguste Renoir, <em>Two Young Girls at the Piano</em>, 1892, The Metropolitan Museum of Art (Wikimedia Commons file page).",
+   "url": "https://commons.wikimedia.org/wiki/File:Two_Young_Girls_at_the_Piano_MET_DT720.jpg"
+  },
+  {
+   "id": "commons-victrola",
+   "text": "\"Victrola Sales Department, Showing Sound Proof Hearing Rooms, The J. W. Greene Company, Toledo, Ohio\", postcard, 1913 (Wikimedia Commons, via DPLA).",
+   "url": "https://commons.wikimedia.org/wiki/File:Victrola_Sales_Department,_Showing_Sound_Proof_Hearing_Rooms,_The_J._W._Greene_Company,_Toledo,_Ohio_-_DPLA_-_390a92e85485c09dfa99c2051519a711_(page_1).jpg"
+  },
+  {
+   "id": "commons-edison-1916",
+   "text": "Recording session at Edison's New York studio, March 1916, Thomas Edison National Historical Park (Wikimedia Commons file page).",
+   "url": "https://commons.wikimedia.org/wiki/File:Edison_Recording_Studio_New_York_1916.jpg"
+  },
+  {
+   "id": "loc-sousa-paris",
+   "text": "Library of Congress, \"Paris Exposition 1900: Sousa's band, 'Stars & Stripes forever'\", photograph by William H. Rau.",
+   "url": "https://www.loc.gov/item/98507175/"
+  },
+  {
+   "id": "loc-stars-1914",
+   "text": "Library of Congress, National Jukebox: Arthur Pryor's Band, \"The Stars and Stripes Forever\", Victor 35389, 12 June 1914.",
+   "url": "https://www.loc.gov/item/jukebox-190459/"
+  },
+  {
+   "id": "loc-danube-1909",
+   "text": "Library of Congress, National Jukebox: Victor Dance Orchestra, \"Blue Danube Waltz\", Victor 31415, 18 March 1909.",
+   "url": "https://www.loc.gov/item/jukebox-316780/"
+  },
+  {
+   "id": "loc-brass-1917",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Brass\" (Instruments of the Orchestra, Part 3: horn, <em>Mignon</em> overture; trumpet, <em>Fra Diavolo</em> overture; trombone, <em>Tannhäuser</em> Pilgrims' Chorus; tuba, <em>Siegfried</em> dragon motive; ensemble, chorale), Victor 35671, 5 December 1917.",
+   "url": "https://www.loc.gov/item/jukebox-27084/"
+  },
+  {
+   "id": "loc-strings-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Instruments of the Orchestra\", Part I, Strings, Victor 35236, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131973/"
+  },
+  {
+   "id": "loc-woodwinds-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Instruments of the Orchestra\", Part II, Woodwinds, Victor 35236, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131974/"
+  },
+  {
+   "id": "loc-brass-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Brass\" (Instruments of the Orchestra, Part III), Victor 35237, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131975/"
+  },
+  {
+   "id": "loc-percussion-1912",
+   "text": "Library of Congress, National Jukebox: Victor Orchestra, \"Percussion instruments and entire orchestra\" (Instruments of the Orchestra, Part 4), Victor 35237, 27 June 1912.",
+   "url": "https://www.loc.gov/item/jukebox-131976/"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-horn",
+   "text": "Vienna Symphonic Library Academy, \"Horn in F\" (range and transposition).",
+   "url": "https://www.vsl.co.at/academy/brass/horn-f"
+  },
+  {
+   "id": "vsl-trumpet",
+   "text": "Vienna Symphonic Library Academy, \"Trumpet in C\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/trumpet-c"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "wiki-pryor",
+   "text": "\"Arthur Pryor\", Wikipedia (twelve years with the Sousa Band; assistant conductor 1895–1903; Victor staff conductor).",
+   "url": "https://en.wikipedia.org/wiki/Arthur_Pryor"
+  },
+  {
+   "id": "wiki-piano",
+   "text": "\"Piano\", Wikipedia (88 keys, A0 to C8).",
+   "url": "https://en.wikipedia.org/wiki/Piano"
+  },
+  {
+   "id": "plos-metronome",
+   "text": "Martin-Castro and Ucar, \"Conductors' tempo choices shed light over Beethoven's metronome\", <em>PLoS ONE</em> 15(12), 2020.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7743971"
+  },
+  {
+   "id": "beethoven-haus-op112",
+   "text": "Beethoven-Haus Bonn, digital archive: <em>Meeresstille und glückliche Fahrt</em>, op. 112, copy with Beethoven's metronome mark.",
+   "url": "https://www.beethoven.de/en/media/view/5557540670668800"
+  },
+  {
+   "id": "smit-major-minor",
+   "text": "Smit, Milne, Sarvasy and Dean, \"Emotional responses in Papua New Guinea show negligible evidence for a universal effect of major versus minor music\", <em>PLoS ONE</em> 17(6), 2022.",
+   "url": "https://researchportalplus.anu.edu.au/en/publications/emotional-responses-in-papua-new-guinea-show-negligible-evidence-/"
+  },
+  {
+   "id": "unsw-timbre",
+   "text": "UNSW Physics, Music Acoustics: \"Pitch, loudness and timbre\".",
+   "url": "https://animations.physics.unsw.edu.au/jw/sound-pitch-loudness-timbre.htm"
+  },
+  {
+   "id": "nps-edison",
+   "text": "National Park Service, Thomas Edison National Historical Park, \"Origins of Sound Recording: Thomas Edison\".",
+   "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-thomas-edison.htm"
+  },
+  {
+   "id": "loc-sound-timeline",
+   "text": "Library of Congress, Recorded Sound Section, \"A Recorded Sound Timeline\" (2013).",
+   "url": "https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf"
+  },
+  {
+   "id": "loc-berliner-gramophone",
+   "text": "Library of Congress, Emile Berliner and the Birth of the Recording Industry, \"Gramophone\".",
+   "url": "https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/"
+  },
+  {
+   "id": "loc-acoustical-era",
+   "text": "Library of Congress, <em>Information Bulletin</em>, \"Making Records in the Acoustical Era\".",
+   "url": "https://www.loc.gov/loc/lcib/1106/records.html"
+  },
+  {
+   "id": "warfield-sousa",
+   "text": "Patrick Warfield, \"The March as Musical Drama and the Spectacle of John Philip Sousa\", <em>Journal of the American Musicological Society</em> 64/2 (2011), pp. 289–318.",
+   "url": "https://doi.org/10.1525/jams.2011.64.2.289"
+  },
+  {
+   "id": "gewandhaus-history",
+   "text": "Gewandhausorchester Leipzig, \"History\".",
+   "url": "https://gewandhausorchester.de/en/orchester/history"
+  },
+  {
+   "id": "nps-cros",
+   "text": "National Park Service, Thomas Edison National Historical Park, \"Origins of Sound Recording: Charles Cros\".",
+   "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-charles-cros.htm"
+  },
+  {
+   "id": "cros-patent-1878",
+   "text": "Charles Cros, French patent no. 124,213 (1878), on his sealed note of 30 April 1877 (text at phonozoic.net).",
+   "url": "https://phonozoic.net/primtexts/n0135.htm"
+  },
+  {
+   "id": "sciam-1877",
+   "text": "<em>Scientific American</em>, 17 November 1877, \"A Wonderful Invention\" (text at phonozoic.net).",
+   "url": "https://phonozoic.net/primtexts/n0028.htm"
+  },
+  {
+   "id": "nps-edison-faq",
+   "text": "National Park Service, Thomas Edison National Historical Park, \"Origins of Sound Recording: Frequently Asked Questions\".",
+   "url": "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-frequently-asked-questions.htm"
+  },
+  {
+   "id": "radio-melba-1920",
+   "text": "<em>Telephony</em>, 10 July 1920, on the Daily Mail's Melba broadcast (text at earlyradiohistory.us).",
+   "url": "https://www.earlyradiohistory.us/1920melb.htm"
+  },
+  {
+   "id": "radio-kdka-1920",
+   "text": "Early Radio History, \"KDKA\" (licence of 27 October 1920; the election broadcast as 8ZZ from East Pittsburgh).",
+   "url": "https://earlyradiohistory.us/KDKA_l1.htm"
+  },
+  {"id": "henle-hn165", "text": "Ulrich Konrad, preface to W. A. Mozart, <em>12 Variations on \"Ah, vous dirai-je, Maman\" K. 265 (300e)</em>, G. Henle Verlag, HN 165 (Würzburg, autumn 2005): the tune traced to the 1760s; the French words; Jane Taylor's \"Twinkle, twinkle, little star\"; composed 1781/82 (Köchel's 1776 and Einstein's 1778 datings superseded); first edition Vienna, Christoph Torricella, 1785, titled \"Airs variés pour le Clavecin, ou Forte Piano\", no plate number, two incomplete copies known; Artaria's reprint of 1787 the first titled \"Ah! vous dirai-je Maman\"; the autograph's fragments.", "url": "https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf"},
+  {"id": "nma-ba4779", "text": "Kurt von Fischer, preface to W. A. Mozart, \"Ah, vous dirai-je Maman\" KV 265 (300e), urtext of the Neue Mozart-Ausgabe IX/26 (Bärenreiter BA 4779, 1961).", "url": "https://www.barenreiter.co.uk/prefaces/9790006456352_Innenansicht.pdf"}
+ ]
+}

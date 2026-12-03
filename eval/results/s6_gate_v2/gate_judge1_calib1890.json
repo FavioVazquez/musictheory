@@ -1,0 +1,67 @@
+{
+ "experiment": "calib1890",
+ "keys": "b-451af4cdfc6e2df1.key.json",
+ "judge1": {
+  "model_ids": [
+   "claude-opus-5-5"
+  ],
+  "n_recognised": 1,
+  "recognised": [
+   "craigsapp__joplin:kern/entertainer"
+  ],
+  "gate": {
+   "judge": "judge1",
+   "experiment": "calib1890",
+   "sets": [
+    "V1",
+    "V2",
+    "Vcalib"
+   ],
+   "V1": {
+    "auc": 0.9878205128205129,
+    "ci_lo": 0.9640945512820513,
+    "ci_hi": 1.0,
+    "n_pos": 26,
+    "n_neg": 60,
+    "n_recognised_excluded": 0,
+    "passed": true,
+    "rule": {
+     "auc_min": 0.85,
+     "lo_min": 0.75,
+     "lo_strict": false
+    }
+   },
+   "V2": {
+    "auc": 0.9117647058823529,
+    "ci_lo": 0.773109243697479,
+    "ci_hi": 1.0,
+    "n_pos": 17,
+    "n_neg": 7,
+    "n_recognised_excluded": 1,
+    "passed": true,
+    "rule": {
+     "auc_min": 0.7,
+     "lo_min": 0.5,
+     "lo_strict": true
+    }
+   },
+   "Vcalib": {
+    "auc": 0.9738095238095238,
+    "ci_lo": 0.9130654761904762,
+    "ci_hi": 1.0,
+    "n_pos": 7,
+    "n_neg": 60,
+    "n_recognised_excluded": 1,
+    "passed": true,
+    "rule": {
+     "auc_min": 0.7,
+     "lo_min": 0.5,
+     "lo_strict": true
+    }
+   },
+   "passed": true
+  },
+  "year_mae": 33.112994350282484,
+  "year_mae_n": 177
+ }
+}

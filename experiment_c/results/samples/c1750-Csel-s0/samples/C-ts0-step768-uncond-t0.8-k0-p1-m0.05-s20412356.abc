@@ -1,0 +1,31 @@
+%unseen v2-prereg-0.6 c1750-C-s0
+X:1
+M:4/4
+L:1/8
+K:Ab
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=alto
+V:4 clef=treble
+V:5 clef=treble
+V:6 clef=treble
+V:7 clef=alto
+[V:1]b4 z2 b2|[V:2]=d4 z2 =g2|[V:3]F4 z2 E2|[V:4]B4 z2 b2|[V:5]f4 z2 _g2|[V:6]d4 z2 e2|[V:7]B,4 z2 E2|
+[V:1]c'4 z2 b2|[V:2]f4 z2 g2|[V:3]=A,4 z2 E2|[V:4]=a4 z2 =g2|[V:5]f4 z2 e2|[V:6]c4 z2 B2|[V:7]=A,4 z2 E2|
+[V:1]=a4 z2 =a2|[V:2]e4 z2 e2|[V:3]C4 z2 C2|[V:4]=a4 z2 =a2|[V:5]e4 z2 e2|[V:6]c4 z2 c2|[V:7]C4 z2 C2|
+[V:1]=a4 z2 b2|[V:2]f4 z2 f2|[V:3]=D4 z2 =D2|[V:4]=a4 z2 b2|[V:5]f4 z2 f2|[V:6]=d4 z2 B2|[V:7]=D4 z2 =D2|
+[V:1]=a4 z2 =g2|[V:2]e4 z2 e2|[V:3]=D4 z2 B,2|[V:4]=a4 z2 =g2|[V:5]f4 z2 e2|[V:6]c4 z2 B2|[V:7]=D4 z2 B,2|
+[V:1]=a4 z2 =g2|[V:2]f4 z2 e2|[V:3]=A,4 z2 =G,2|[V:4]=a4 z2 =g2|[V:5]f4 z2 e2|[V:6]c4 z2 B2|[V:7]=A,4 z2 =G,2|
+[V:1]=a4 z2 =a2|[V:2]c4 z2 f2|[V:3]F,4 z2 F,2|[V:4]=a4 z2 =a2|[V:5]c4 z2 f2|[V:6]F4 z2 c2|[V:7]F,4 z2 F,2|
+[V:1]=a4 z2 _g2|[V:2]f4 z2 e2-|[V:3]=E,4 z2 C2|[V:4]=a4 z2 _g2|[V:5]f4 z2 e2-|[V:6]c4 z2 c2|[V:7]=E,4 z2 C2|
+[V:1]=a4 z2 =g2|[V:2]e4 z2 e2-|[V:3]F,4 z2 =G,2|[V:4]=a4 z2 =g2|[V:5]e4 z2 e2-|[V:6]c4 z2 B2|[V:7]F,4 z2 =G,2|
+[V:1]=A4 z2 b2|[V:2]e4 z2 e2|[V:3]=A,4 z2 =G,2|[V:4]=A4 z2 =g2|[V:5]e4 z2 e2|[V:6]c4 z2 =G2|[V:7]=A,4 z2 =G,2|
+[V:1]=a4 z2 =g2|[V:2]e4 z2 e2|[V:3]=A,4 z2 =A,2|[V:4]=a4 z2 =g2|[V:5]c4 z2 e2|[V:6]=A4 z2 =A2|[V:7]=A,4 z2 =A,2|
+[V:1]=g4 z2 =g2|[V:2]e4 z2 e2|[V:3]=G,4 z2 =G,2|[V:4]=g4 z2 =g2|[V:5]e4 z2 e2|[V:6]B4 z2 =G2|[V:7]=G,4 z2 =G,2|
+[V:1]=a4 z2 =g2|[V:2]e4 z2 e2-|[V:3]=A,4 z2 =G,2|[V:4]=a4 z2 =g2|[V:5]c4 z2 e2-|[V:6]c4 z2 =G2|[V:7]=A,4 z2 =G,2|
+[V:1]=g4 z2 =g2|[V:2]e4 z2 e2-|[V:3]=G,4 z2 =A,2|[V:4]=g4 z2 =g2|[V:5]e4 z2 e2-|[V:6]B4 z2 c2|[V:7]=G,4 z2 =A,2|
+[V:1]=a4 z2 _g2|[V:2]e4 z2 e2-|[V:3]=A,4 z2 =G,2|[V:4]=a4 z2 _g2|[V:5]e4 z2 e2-|[V:6]A4 z2 =G2|[V:7]=A,4 z2 =G,2|
+[V:1]=g4 z2 _g2|[V:2]e4 z2 e2-|[V:3]=G,4 z2 =A,2|[V:4]=e4 z2 _g2|[V:5]e4 z2 e2-|[V:6]E4 z2 =A2|[V:7]=A,4 z2 =A,2|
+[V:1]=g4 z2 =a2|[V:2]e4 z2 f2-|[V:3]B,4 z2 =A,2|[V:4]=e4 z2 =a2|[V:5]e4 z2 f2-|[V:6]G4 z2 F2|[V:7]B,4 z2 =A,2|
+[V:1]b4 z2 =a2|[V:2]f2 e4 d2|[V:3]B,2 E,2 F,2 F,,2|[V:4]b4 z2 =a2|[V:5]f2 e4 d2|[V:6]D2 E2 F2 F2|[V:7]B,2 E,2 F,2 F,,2|
+[V:1]b8||[V:2]d8||[V:3]B,,8||[V:4]b8||[V:5]d8||[V:6]D8||[V:7]B,8||[V:8]B,,8||

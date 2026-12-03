@@ -1,0 +1,1169 @@
+{
+ "v2 build 10": {
+  "main1909/train": {
+   "rows": 20314,
+   "kern_rows": 11699,
+   "itr_declared_rows": 1234,
+   "itr_rows": 1093,
+   "notes_all_rows": 15127383,
+   "notes_itr_rows": 3198232,
+   "itr_rows_by_verdict": {
+    "written": 11,
+    "sounding": 1063,
+    "untested": 19
+   },
+   "itr_octave_only": 76,
+   "itr_with_an_octave_part": 90,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 1092,
+    "musedata/humdrum-bach-brandenburg": 1
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     362,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     207,
+     "down major 2nd"
+    ],
+    "d5c9": [
+     172,
+     "up major 6th"
+    ],
+    "d6c10": [
+     164,
+     "up minor 7th"
+    ],
+    "d4c7": [
+     160,
+     "up perfect 5th"
+    ],
+    "d2c3": [
+     100,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     91,
+     "up perfect 4th"
+    ],
+    "d-2c-3": [
+     73,
+     "down minor 3rd"
+    ],
+    "d8c12": [
+     60,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     28,
+     "up perfect octave"
+    ],
+    "d-3c-5": [
+     21,
+     "down perfect 4th"
+    ],
+    "d5c8": [
+     19,
+     "up minor 6th"
+    ],
+    "d-2c-4": [
+     12,
+     "down major 3rd"
+    ],
+    "d1c1": [
+     9,
+     "up minor 2nd"
+    ],
+    "d-4c-7": [
+     8,
+     "down perfect 5th"
+    ],
+    "d2c4": [
+     5,
+     "up major 3rd"
+    ],
+    "d-1c-1": [
+     2,
+     "down minor 2nd"
+    ],
+    "d-7c-12": [
+     2,
+     "down perfect octave"
+    ],
+    "d6c9": [
+     1,
+     "up diminished 7th"
+    ],
+    "d-6c-10": [
+     1,
+     "down minor 7th"
+    ],
+    "d5c7": [
+     1,
+     "up diminished 6th"
+    ],
+    "d8c13": [
+     1,
+     "up minor 9th"
+    ],
+    "d-8c-12": [
+     1,
+     "down diminished 9th"
+    ],
+    "d6c11": [
+     1,
+     "up major 7th"
+    ]
+   }
+  },
+  "main1909/val": {
+   "rows": 932,
+   "kern_rows": 471,
+   "itr_declared_rows": 45,
+   "itr_rows": 39,
+   "notes_all_rows": 584169,
+   "notes_itr_rows": 83393,
+   "itr_rows_by_verdict": {
+    "sounding": 38,
+    "written": 1
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 8,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 39
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     14,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     10,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     5,
+     "up minor 7th"
+    ],
+    "d5c9": [
+     5,
+     "up major 6th"
+    ],
+    "d2c3": [
+     4,
+     "up minor 3rd"
+    ],
+    "d4c7": [
+     4,
+     "up perfect 5th"
+    ],
+    "d8c12": [
+     4,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     4,
+     "up perfect octave"
+    ],
+    "d-2c-3": [
+     3,
+     "down minor 3rd"
+    ],
+    "d-3c-5": [
+     1,
+     "down perfect 4th"
+    ]
+   }
+  },
+  "main1909/test": {
+   "rows": 1109,
+   "kern_rows": 578,
+   "itr_declared_rows": 45,
+   "itr_rows": 42,
+   "notes_all_rows": 623489,
+   "notes_itr_rows": 59338,
+   "itr_rows_by_verdict": {
+    "sounding": 40,
+    "untested": 2
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 7,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 42
+   },
+   "itr_rows_by_interval": {
+    "d-1c-2": [
+     12,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     10,
+     "up minor 7th"
+    ],
+    "d1c2": [
+     9,
+     "up major 2nd"
+    ],
+    "d2c3": [
+     8,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     5,
+     "up perfect 4th"
+    ],
+    "d8c12": [
+     5,
+     "up diminished 9th"
+    ],
+    "d5c9": [
+     3,
+     "up major 6th"
+    ],
+    "d4c7": [
+     3,
+     "up perfect 5th"
+    ],
+    "d7c12": [
+     2,
+     "up perfect octave"
+    ],
+    "d-4c-7": [
+     1,
+     "down perfect 5th"
+    ],
+    "d-2c-4": [
+     1,
+     "down major 3rd"
+    ],
+    "d2c4": [
+     1,
+     "up major 3rd"
+    ],
+    "d-2c-3": [
+     1,
+     "down minor 3rd"
+    ],
+    "d5c8": [
+     1,
+     "up minor 6th"
+    ]
+   }
+  },
+  "calib1890/train": {
+   "rows": 15778,
+   "kern_rows": 9124,
+   "itr_declared_rows": 1214,
+   "itr_rows": 1073,
+   "notes_all_rows": 14067003,
+   "notes_itr_rows": 3145635,
+   "itr_rows_by_verdict": {
+    "written": 11,
+    "sounding": 1044,
+    "untested": 18
+   },
+   "itr_octave_only": 72,
+   "itr_with_an_octave_part": 86,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 1072,
+    "musedata/humdrum-bach-brandenburg": 1
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     355,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     207,
+     "down major 2nd"
+    ],
+    "d5c9": [
+     172,
+     "up major 6th"
+    ],
+    "d6c10": [
+     164,
+     "up minor 7th"
+    ],
+    "d4c7": [
+     150,
+     "up perfect 5th"
+    ],
+    "d2c3": [
+     100,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     91,
+     "up perfect 4th"
+    ],
+    "d-2c-3": [
+     72,
+     "down minor 3rd"
+    ],
+    "d8c12": [
+     59,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     25,
+     "up perfect octave"
+    ],
+    "d5c8": [
+     19,
+     "up minor 6th"
+    ],
+    "d-3c-5": [
+     15,
+     "down perfect 4th"
+    ],
+    "d-2c-4": [
+     12,
+     "down major 3rd"
+    ],
+    "d-4c-7": [
+     8,
+     "down perfect 5th"
+    ],
+    "d1c1": [
+     8,
+     "up minor 2nd"
+    ],
+    "d2c4": [
+     5,
+     "up major 3rd"
+    ],
+    "d-1c-1": [
+     2,
+     "down minor 2nd"
+    ],
+    "d-7c-12": [
+     2,
+     "down perfect octave"
+    ],
+    "d6c9": [
+     1,
+     "up diminished 7th"
+    ],
+    "d-6c-10": [
+     1,
+     "down minor 7th"
+    ],
+    "d5c7": [
+     1,
+     "up diminished 6th"
+    ],
+    "d8c13": [
+     1,
+     "up minor 9th"
+    ],
+    "d-8c-12": [
+     1,
+     "down diminished 9th"
+    ],
+    "d6c11": [
+     1,
+     "up major 7th"
+    ]
+   }
+  },
+  "calib1890/val": {
+   "rows": 679,
+   "kern_rows": 331,
+   "itr_declared_rows": 45,
+   "itr_rows": 39,
+   "notes_all_rows": 541097,
+   "notes_itr_rows": 83393,
+   "itr_rows_by_verdict": {
+    "sounding": 38,
+    "written": 1
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 8,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 39
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     14,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     10,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     5,
+     "up minor 7th"
+    ],
+    "d5c9": [
+     5,
+     "up major 6th"
+    ],
+    "d2c3": [
+     4,
+     "up minor 3rd"
+    ],
+    "d4c7": [
+     4,
+     "up perfect 5th"
+    ],
+    "d8c12": [
+     4,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     4,
+     "up perfect octave"
+    ],
+    "d-2c-3": [
+     3,
+     "down minor 3rd"
+    ],
+    "d-3c-5": [
+     1,
+     "down perfect 4th"
+    ]
+   }
+  },
+  "calib1890/test": {
+   "rows": 853,
+   "kern_rows": 437,
+   "itr_declared_rows": 45,
+   "itr_rows": 42,
+   "notes_all_rows": 565583,
+   "notes_itr_rows": 59338,
+   "itr_rows_by_verdict": {
+    "sounding": 40,
+    "untested": 2
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 7,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 42
+   },
+   "itr_rows_by_interval": {
+    "d-1c-2": [
+     12,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     10,
+     "up minor 7th"
+    ],
+    "d1c2": [
+     9,
+     "up major 2nd"
+    ],
+    "d2c3": [
+     8,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     5,
+     "up perfect 4th"
+    ],
+    "d8c12": [
+     5,
+     "up diminished 9th"
+    ],
+    "d5c9": [
+     3,
+     "up major 6th"
+    ],
+    "d4c7": [
+     3,
+     "up perfect 5th"
+    ],
+    "d7c12": [
+     2,
+     "up perfect octave"
+    ],
+    "d-4c-7": [
+     1,
+     "down perfect 5th"
+    ],
+    "d-2c-4": [
+     1,
+     "down major 3rd"
+    ],
+    "d2c4": [
+     1,
+     "up major 3rd"
+    ],
+    "d-2c-3": [
+     1,
+     "down minor 3rd"
+    ],
+    "d5c8": [
+     1,
+     "up minor 6th"
+    ]
+   }
+  },
+  "eval_only/reference_post1911": {
+   "rows": 578,
+   "kern_rows": 541,
+   "itr_declared_rows": 0,
+   "itr_rows": 0,
+   "notes_all_rows": 111794,
+   "notes_itr_rows": 0,
+   "itr_rows_by_verdict": {},
+   "itr_octave_only": 0,
+   "itr_with_an_octave_part": 0,
+   "itr_by_source": {},
+   "itr_rows_by_interval": {}
+  }
+ },
+ "v1.4.2": {
+  "main1909/train": {
+   "rows": 15044,
+   "kern_rows": 10705,
+   "itr_declared_rows": 1234,
+   "itr_rows": 1093,
+   "notes_all_rows": 11667069,
+   "notes_itr_rows": 3198232,
+   "itr_rows_by_verdict": {
+    "written": 11,
+    "sounding": 1063,
+    "untested": 19
+   },
+   "itr_octave_only": 76,
+   "itr_with_an_octave_part": 90,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 1092,
+    "musedata/humdrum-bach-brandenburg": 1
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     362,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     207,
+     "down major 2nd"
+    ],
+    "d5c9": [
+     172,
+     "up major 6th"
+    ],
+    "d6c10": [
+     164,
+     "up minor 7th"
+    ],
+    "d4c7": [
+     160,
+     "up perfect 5th"
+    ],
+    "d2c3": [
+     100,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     91,
+     "up perfect 4th"
+    ],
+    "d-2c-3": [
+     73,
+     "down minor 3rd"
+    ],
+    "d8c12": [
+     60,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     28,
+     "up perfect octave"
+    ],
+    "d-3c-5": [
+     21,
+     "down perfect 4th"
+    ],
+    "d5c8": [
+     19,
+     "up minor 6th"
+    ],
+    "d-2c-4": [
+     12,
+     "down major 3rd"
+    ],
+    "d1c1": [
+     9,
+     "up minor 2nd"
+    ],
+    "d-4c-7": [
+     8,
+     "down perfect 5th"
+    ],
+    "d2c4": [
+     5,
+     "up major 3rd"
+    ],
+    "d-1c-1": [
+     2,
+     "down minor 2nd"
+    ],
+    "d-7c-12": [
+     2,
+     "down perfect octave"
+    ],
+    "d6c9": [
+     1,
+     "up diminished 7th"
+    ],
+    "d-6c-10": [
+     1,
+     "down minor 7th"
+    ],
+    "d5c7": [
+     1,
+     "up diminished 6th"
+    ],
+    "d8c13": [
+     1,
+     "up minor 9th"
+    ],
+    "d-8c-12": [
+     1,
+     "down diminished 9th"
+    ],
+    "d6c11": [
+     1,
+     "up major 7th"
+    ]
+   }
+  },
+  "main1909/val": {
+   "rows": 691,
+   "kern_rows": 440,
+   "itr_declared_rows": 45,
+   "itr_rows": 39,
+   "notes_all_rows": 404549,
+   "notes_itr_rows": 83393,
+   "itr_rows_by_verdict": {
+    "sounding": 38,
+    "written": 1
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 8,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 39
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     14,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     10,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     5,
+     "up minor 7th"
+    ],
+    "d5c9": [
+     5,
+     "up major 6th"
+    ],
+    "d2c3": [
+     4,
+     "up minor 3rd"
+    ],
+    "d4c7": [
+     4,
+     "up perfect 5th"
+    ],
+    "d8c12": [
+     4,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     4,
+     "up perfect octave"
+    ],
+    "d-2c-3": [
+     3,
+     "down minor 3rd"
+    ],
+    "d-3c-5": [
+     1,
+     "down perfect 4th"
+    ]
+   }
+  },
+  "main1909/test": {
+   "rows": 825,
+   "kern_rows": 537,
+   "itr_declared_rows": 45,
+   "itr_rows": 42,
+   "notes_all_rows": 432000,
+   "notes_itr_rows": 59338,
+   "itr_rows_by_verdict": {
+    "sounding": 40,
+    "untested": 2
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 7,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 42
+   },
+   "itr_rows_by_interval": {
+    "d-1c-2": [
+     12,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     10,
+     "up minor 7th"
+    ],
+    "d1c2": [
+     9,
+     "up major 2nd"
+    ],
+    "d2c3": [
+     8,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     5,
+     "up perfect 4th"
+    ],
+    "d8c12": [
+     5,
+     "up diminished 9th"
+    ],
+    "d5c9": [
+     3,
+     "up major 6th"
+    ],
+    "d4c7": [
+     3,
+     "up perfect 5th"
+    ],
+    "d7c12": [
+     2,
+     "up perfect octave"
+    ],
+    "d-4c-7": [
+     1,
+     "down perfect 5th"
+    ],
+    "d-2c-4": [
+     1,
+     "down major 3rd"
+    ],
+    "d2c4": [
+     1,
+     "up major 3rd"
+    ],
+    "d-2c-3": [
+     1,
+     "down minor 3rd"
+    ],
+    "d5c8": [
+     1,
+     "up minor 6th"
+    ]
+   }
+  },
+  "calib1890/train": {
+   "rows": 10764,
+   "kern_rows": 8157,
+   "itr_declared_rows": 1214,
+   "itr_rows": 1073,
+   "notes_all_rows": 10869685,
+   "notes_itr_rows": 3145635,
+   "itr_rows_by_verdict": {
+    "written": 11,
+    "sounding": 1044,
+    "untested": 18
+   },
+   "itr_octave_only": 72,
+   "itr_with_an_octave_part": 86,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 1072,
+    "musedata/humdrum-bach-brandenburg": 1
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     355,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     207,
+     "down major 2nd"
+    ],
+    "d5c9": [
+     172,
+     "up major 6th"
+    ],
+    "d6c10": [
+     164,
+     "up minor 7th"
+    ],
+    "d4c7": [
+     150,
+     "up perfect 5th"
+    ],
+    "d2c3": [
+     100,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     91,
+     "up perfect 4th"
+    ],
+    "d-2c-3": [
+     72,
+     "down minor 3rd"
+    ],
+    "d8c12": [
+     59,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     25,
+     "up perfect octave"
+    ],
+    "d5c8": [
+     19,
+     "up minor 6th"
+    ],
+    "d-3c-5": [
+     15,
+     "down perfect 4th"
+    ],
+    "d-2c-4": [
+     12,
+     "down major 3rd"
+    ],
+    "d-4c-7": [
+     8,
+     "down perfect 5th"
+    ],
+    "d1c1": [
+     8,
+     "up minor 2nd"
+    ],
+    "d2c4": [
+     5,
+     "up major 3rd"
+    ],
+    "d-1c-1": [
+     2,
+     "down minor 2nd"
+    ],
+    "d-7c-12": [
+     2,
+     "down perfect octave"
+    ],
+    "d6c9": [
+     1,
+     "up diminished 7th"
+    ],
+    "d-6c-10": [
+     1,
+     "down minor 7th"
+    ],
+    "d5c7": [
+     1,
+     "up diminished 6th"
+    ],
+    "d8c13": [
+     1,
+     "up minor 9th"
+    ],
+    "d-8c-12": [
+     1,
+     "down diminished 9th"
+    ],
+    "d6c11": [
+     1,
+     "up major 7th"
+    ]
+   }
+  },
+  "calib1890/val": {
+   "rows": 454,
+   "kern_rows": 302,
+   "itr_declared_rows": 45,
+   "itr_rows": 39,
+   "notes_all_rows": 376495,
+   "notes_itr_rows": 83393,
+   "itr_rows_by_verdict": {
+    "sounding": 38,
+    "written": 1
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 8,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 39
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     14,
+     "up major 2nd"
+    ],
+    "d-1c-2": [
+     10,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     5,
+     "up minor 7th"
+    ],
+    "d5c9": [
+     5,
+     "up major 6th"
+    ],
+    "d2c3": [
+     4,
+     "up minor 3rd"
+    ],
+    "d4c7": [
+     4,
+     "up perfect 5th"
+    ],
+    "d8c12": [
+     4,
+     "up diminished 9th"
+    ],
+    "d7c12": [
+     4,
+     "up perfect octave"
+    ],
+    "d-2c-3": [
+     3,
+     "down minor 3rd"
+    ],
+    "d-3c-5": [
+     1,
+     "down perfect 4th"
+    ]
+   }
+  },
+  "calib1890/test": {
+   "rows": 585,
+   "kern_rows": 398,
+   "itr_declared_rows": 45,
+   "itr_rows": 42,
+   "notes_all_rows": 387379,
+   "notes_itr_rows": 59338,
+   "itr_rows_by_verdict": {
+    "sounding": 40,
+    "untested": 2
+   },
+   "itr_octave_only": 7,
+   "itr_with_an_octave_part": 7,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 42
+   },
+   "itr_rows_by_interval": {
+    "d-1c-2": [
+     12,
+     "down major 2nd"
+    ],
+    "d6c10": [
+     10,
+     "up minor 7th"
+    ],
+    "d1c2": [
+     9,
+     "up major 2nd"
+    ],
+    "d2c3": [
+     8,
+     "up minor 3rd"
+    ],
+    "d3c5": [
+     5,
+     "up perfect 4th"
+    ],
+    "d8c12": [
+     5,
+     "up diminished 9th"
+    ],
+    "d5c9": [
+     3,
+     "up major 6th"
+    ],
+    "d4c7": [
+     3,
+     "up perfect 5th"
+    ],
+    "d7c12": [
+     2,
+     "up perfect octave"
+    ],
+    "d-4c-7": [
+     1,
+     "down perfect 5th"
+    ],
+    "d-2c-4": [
+     1,
+     "down major 3rd"
+    ],
+    "d2c4": [
+     1,
+     "up major 3rd"
+    ],
+    "d-2c-3": [
+     1,
+     "down minor 3rd"
+    ],
+    "d5c8": [
+     1,
+     "up minor 6th"
+    ]
+   }
+  },
+  "eval_only/reference_post1911": {
+   "rows": 176,
+   "kern_rows": 139,
+   "itr_declared_rows": 0,
+   "itr_rows": 0,
+   "notes_all_rows": 81047,
+   "notes_itr_rows": 0,
+   "itr_rows_by_verdict": {},
+   "itr_octave_only": 0,
+   "itr_with_an_octave_part": 0,
+   "itr_by_source": {},
+   "itr_rows_by_interval": {}
+  }
+ },
+ "Experiment C c1750-v1": {
+  "c1750/train": {
+   "rows": 3147,
+   "kern_rows": 3097,
+   "itr_declared_rows": 22,
+   "itr_rows": 13,
+   "notes_all_rows": 2399994,
+   "notes_itr_rows": 32502,
+   "itr_rows_by_verdict": {
+    "sounding": 13
+   },
+   "itr_octave_only": 2,
+   "itr_with_an_octave_part": 2,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 13
+   },
+   "itr_rows_by_interval": {
+    "d-3c-5": [
+     4,
+     "down perfect 4th"
+    ],
+    "d1c2": [
+     4,
+     "up major 2nd"
+    ],
+    "d7c12": [
+     2,
+     "up perfect octave"
+    ],
+    "d-1c-2": [
+     2,
+     "down major 2nd"
+    ],
+    "d-4c-7": [
+     1,
+     "down perfect 5th"
+    ]
+   }
+  },
+  "c1750/val": {
+   "rows": 83,
+   "kern_rows": 79,
+   "itr_declared_rows": 5,
+   "itr_rows": 5,
+   "notes_all_rows": 79981,
+   "notes_itr_rows": 9599,
+   "itr_rows_by_verdict": {
+    "sounding": 5
+   },
+   "itr_octave_only": 0,
+   "itr_with_an_octave_part": 0,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 5
+   },
+   "itr_rows_by_interval": {
+    "d1c2": [
+     2,
+     "up major 2nd"
+    ],
+    "d-3c-5": [
+     1,
+     "down perfect 4th"
+    ],
+    "d-1c-2": [
+     1,
+     "down major 2nd"
+    ],
+    "d4c7": [
+     1,
+     "up perfect 5th"
+    ]
+   }
+  },
+  "c1750/test": {
+   "rows": 141,
+   "kern_rows": 136,
+   "itr_declared_rows": 2,
+   "itr_rows": 2,
+   "notes_all_rows": 97072,
+   "notes_itr_rows": 4656,
+   "itr_rows_by_verdict": {
+    "sounding": 2
+   },
+   "itr_octave_only": 0,
+   "itr_with_an_octave_part": 0,
+   "itr_by_source": {
+    "pl-wnifc/humdrum-polish-scores": 2
+   },
+   "itr_rows_by_interval": {
+    "d-1c-2": [
+     2,
+     "down major 2nd"
+    ]
+   }
+  },
+  "eval_only/target_1760_1800": {
+   "rows": 212,
+   "kern_rows": 181,
+   "itr_declared_rows": 0,
+   "itr_rows": 0,
+   "notes_all_rows": 535242,
+   "notes_itr_rows": 0,
+   "itr_rows_by_verdict": {},
+   "itr_octave_only": 0,
+   "itr_with_an_octave_part": 0,
+   "itr_by_source": {},
+   "itr_rows_by_interval": {}
+  }
+ },
+ "files": {
+  "itr_files": 1174,
+  "by_verdict": {
+   "written": 12,
+   "sounding": 1141,
+   "untested": 21
+  },
+  "parts_by_class": {
+   "written (+ITr, key signature)": 6,
+   "sounding": 2942,
+   "sounding (key signature)": 145,
+   "too few": 27,
+   "written (+ITr)": 10,
+   "unclear": 7,
+   "written (-ITr)": 2
+  }
+ },
+ "method": {
+  "margin": 0.15,
+  "min_attacks": 20,
+  "octave_up_sounding_if_mean_midi_le": 67,
+  "octave_down_sounding_if_mean_midi_ge": 79
+ },
+ "missing_source_files": 0
+}

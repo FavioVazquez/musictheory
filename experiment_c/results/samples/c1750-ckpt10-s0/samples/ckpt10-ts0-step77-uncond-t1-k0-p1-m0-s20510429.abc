@@ -1,0 +1,21 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s0
+X:1
+K:D
+L:1/8
+V:1 clef=alto
+K:Bb
+V:3 clef=treble-8
+V:4M:2/1
+[V:1]c16|[V:2]C8 z8|[V:2]z16 z4 G,8|
+[V:1]z8[V:1]F32||[V:2]C32||[V:3]F,32||[V:4]F,,32||
+[V:1]z8 z4[V:1]z32|
+K:C
+[V:1]F2 E8|[V:4]D4 A,4|
+[V:1]z8 clef=treble-8
+[V:1]F8 B,4 B,4 A,8|
+[V:1]B,4 C6 C2|
+[V:1]B,8 z16|
+[V:1]g/2 c/2|[V:2]F,2 A,2 B,4|
+[V:1]C16|
+[V:1]z8|[V:2]z8|[V:3]z2 clef=treble
+[V:1]z6|[V:4]F,,6||

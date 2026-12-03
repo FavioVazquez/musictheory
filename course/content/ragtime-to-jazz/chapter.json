@@ -1,0 +1,1800 @@
+{
+ "tracks": [
+  {
+   "id": "maple-leaf",
+   "score_kind": "piano",
+   "form_label": "strains",
+   "source": "rec-mlr-usmb-moliner-lp",
+   "title": "Maple Leaf Rag",
+   "performer": "U.S. Marine Band",
+   "year": "1906",
+   "lede": "Scott Joplin's 1899 piano rag, arranged for military band. Joplin wrote it for one pianist; here a whole band plays it at a brisk march tempo.[[brit-joplin,dahr-mlr]]",
+   "rec": "United States Marine Band, conducted by William H. Santelmann. Victor 4911, recorded 15 October 1906. Public domain. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 3.3 kHz is filtered out.",
+   "form": true,
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 1.138
+    },
+    {
+     "k": "A",
+     "label": "Strain A",
+     "t0": 1.138,
+     "t1": 17.31
+    },
+    {
+     "k": "B",
+     "label": "Strain B",
+     "t0": 17.31,
+     "t1": 33.274
+    },
+    {
+     "k": "B",
+     "label": "Strain B again",
+     "t0": 33.274,
+     "t1": 49.4
+    },
+    {
+     "k": "A",
+     "label": "Strain A returns",
+     "t0": 49.4,
+     "t1": 65.817
+    },
+    {
+     "k": "C",
+     "label": "The trio, in a new key",
+     "t0": 65.817,
+     "t1": 82.036
+    },
+    {
+     "k": "C",
+     "label": "The trio again",
+     "t0": 82.036,
+     "t1": 97.988
+    },
+    {
+     "k": "D",
+     "label": "Strain D",
+     "t0": 97.988,
+     "t1": 113.737
+    },
+    {
+     "k": "x",
+     "short": "end",
+     "label": "Final chord",
+     "t0": 113.737,
+     "t1": 114.84
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Count \"one, two\"",
+     "text": "The band sets the tempo before the tune starts: about 120 beats a minute, two beats to the bar, so one bar lasts about a second.",
+     "ask": "Count along from the first note: two beats to a bar, or three?"
+    },
+    {
+     "t": 1.14,
+     "title": "Strain A begins",
+     "text": "Sixteen bars, about 16 seconds. In the score below, Joplin's notes light up as the band plays them. Tap the beat and listen to the tune on top: many of its notes land between your taps. That is syncopation. (If you read music, the top staff shows it.)",
+     "ask": "Tap the beat and listen to the tune on top: do its notes land on your taps, or between them? (If you read music, the top staff shows it.)"
+    },
+    {
+     "t": 9.12,
+     "title": "Bar 9: the second half of A",
+     "text": "The opening idea starts again. Rags and marches are built in blocks of four and eight bars; the strain lands at bar 16, at 0:17."
+    },
+    {
+     "t": 17.31,
+     "title": "Strain B, played twice",
+     "text": "A new sixteen-bar tune in the same key. It is played again from 0:33, so the second time you can count its sixteen bars."
+    },
+    {
+     "t": 49.4,
+     "title": "Home again before the trio",
+     "text": "As in a march, the first strain comes back before the trio.[[loc-ragtime]]"
+    },
+    {
+     "t": 65.82,
+     "title": "The trio: a new key",
+     "text": "The music moves up a fourth, to D-flat in Joplin's score (this band plays everything a whole step higher, so here it is E-flat). The trio is played twice; the second time starts at 1:22.[[loc-ragtime]]"
+    },
+    {
+     "t": 97.99,
+     "title": "Strain D, back home",
+     "text": "The last strain returns to the home key. Joplin's score repeats it; the band plays it once and ends."
+    },
+    {
+     "t": 113.74,
+     "title": "Under two minutes",
+     "text": "The whole rag has taken under two minutes: nine strains in Joplin's score (AABBACCDD), seven on this record."
+    }
+   ],
+   "score": {
+    "svg": "work/mlr23/index/score.svg",
+    "sync": "work/mlr23/sync.json",
+    "source": "score-mlr-mutopia23",
+    "piece": "joplin-maple-leaf-rag",
+    "label": "Joplin's score (1899, piano; engraving from the first edition, Mutopia Project), synced to the band beat by beat. The band plays a whole step higher than written.",
+    "keys": [
+     [0, "Ab", "major"],
+     [65817, "Db", "major"],
+     [97988, "Ab", "major"]
+    ]
+   },
+   "composer": "Scott Joplin",
+   "composed": "1899",
+   "quiz": {
+    "targets": [1393, 1779, 2545, 3471, 3886, 4696, 5230, 5756, 6020, 6287, 6786, 7033],
+    "tolerance_ms": 120,
+    "label": "Tap the off-beat octaves"
+   }
+  },
+  {
+   "id": "castle-house",
+   "form_label": "strains",
+   "source": "rec-castle-moliner-lp",
+   "title": "Castle House Rag",
+   "performer": "Europe's Society Orchestra",
+   "year": "1914",
+   "lede": "James Reese Europe's dance orchestra, recorded for the dancers Vernon and Irene Castle: violins, banjos, cornet, clarinet, piano and drums.[[st-europe-orch]]",
+   "rec": "Europe's Society Orchestra, directed by James Reese Europe. Victor 35372 (\"The Castles in Europe\"), recorded 10 February 1914. Library of Congress, National Jukebox. Public domain. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 2.9 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 5.11
+    },
+    {
+     "k": "A",
+     "label": "Strain A",
+     "t0": 5.11,
+     "t1": 21.4
+    },
+    {
+     "k": "A",
+     "label": "Strain A again",
+     "t0": 21.4,
+     "t1": 37.6
+    },
+    {
+     "k": "B",
+     "label": "Strain B",
+     "t0": 37.6,
+     "t1": 54.0
+    },
+    {
+     "k": "B",
+     "label": "Strain B again",
+     "t0": 54.0,
+     "t1": 70.4
+    },
+    {
+     "k": "A",
+     "label": "Strain A returns",
+     "t0": 70.4,
+     "t1": 86.4
+    },
+    {
+     "k": "C",
+     "label": "Strain C",
+     "t0": 86.4,
+     "t1": 118.4
+    },
+    {
+     "k": "C",
+     "label": "Strain C again",
+     "t0": 118.4,
+     "t1": 150.2
+    },
+    {
+     "k": "x",
+     "short": "drums",
+     "label": "Drum passage",
+     "t0": 150.2,
+     "t1": 165.9
+    },
+    {
+     "k": "D",
+     "label": "Last strain",
+     "t0": 165.9,
+     "t1": 181.8
+    },
+    {
+     "k": "D",
+     "label": "Last strain again",
+     "t0": 181.8,
+     "t1": 197.6
+    },
+    {
+     "k": "D",
+     "label": "Last strain, third time",
+     "t0": 197.6,
+     "t1": 220.16
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "A quick dance tempo",
+     "text": "Five seconds of introduction at about 120 beats a minute, a quick dance tempo.",
+     "ask": "Tap along: about how many beats a minute?"
+    },
+    {
+     "t": 5.11,
+     "title": "Strain A, twice",
+     "text": "Sixteen bars of two beats, about 16 seconds, then again from 0:21. Under the tune, listen to the banjos strumming on every beat.[[st-europe-orch]]",
+     "ask": "What plays a chord on every beat under the tune?"
+    },
+    {
+     "t": 37.6,
+     "title": "Strain B, twice",
+     "text": "A new tune, again sixteen bars, repeated from 0:54: the rag's and the march's form."
+    },
+    {
+     "t": 70.4,
+     "title": "Home again",
+     "text": "Home again before the long middle strain."
+    },
+    {
+     "t": 86.4,
+     "title": "Strain C: twice as long",
+     "text": "Thirty-two bars, played twice (again from 1:58). This is the quietest stretch of the record."
+    },
+    {
+     "t": 150.2,
+     "title": "The drums take over",
+     "text": "Sixteen bars where the percussion jumps forward: the most percussive passage on the record. Europe's drummer on these sessions was Buddy Gilmore.[[st-europe-orch,gilmore]]",
+     "ask": "Which instruments come to the front here?"
+    },
+    {
+     "t": 165.9,
+     "title": "The last strain, three times",
+     "text": "The final strain is played three times (again at 3:01 and 3:17)."
+    },
+    {
+     "t": 197.6,
+     "title": "Loudest of all",
+     "text": "The third time through is the loudest passage on the record, with the drums driving the band to the end."
+    }
+   ],
+   "composer": "James Reese Europe",
+   "composed": "1914"
+  },
+  {
+   "id": "memphis-blues",
+   "form_label": "strains",
+   "source": "rec-memphis-moliner-lp",
+   "title": "The Memphis Blues",
+   "performer": "Victor Military Band",
+   "year": "1914",
+   "lede": "W. C. Handy's blues of 1912, one of the first published, played by a studio band two years later. Its first strain is a twelve-bar blues.[[handy-memphis]]",
+   "rec": "Victor Military Band, conducted by Edward T. King; arranged by E. V. Cupero. Victor 17619, recorded 15 July 1914. Library of Congress, National Jukebox. Public domain. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 4.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 8.13
+    },
+    {
+     "k": "A",
+     "label": "Twelve-bar blues",
+     "t0": 8.13,
+     "t1": 32.3
+    },
+    {
+     "k": "A",
+     "label": "Twelve-bar blues again",
+     "t0": 32.3,
+     "t1": 56.3
+    },
+    {
+     "k": "B",
+     "label": "Sixteen-bar strain",
+     "t0": 56.3,
+     "t1": 88.0
+    },
+    {
+     "k": "B",
+     "label": "Sixteen-bar strain again",
+     "t0": 88.0,
+     "t1": 119.8
+    },
+    {
+     "k": "x",
+     "short": "link",
+     "label": "Four-bar link",
+     "t0": 119.8,
+     "t1": 128.1
+    },
+    {
+     "k": "C",
+     "label": "Trio: twelve-bar blues",
+     "t0": 128.1,
+     "t1": 152.1
+    },
+    {
+     "k": "C",
+     "label": "Trio again",
+     "t0": 152.1,
+     "t1": 178.49
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "The band sets the tempo",
+     "text": "Eight seconds of introduction from the band.",
+     "ask": "How long does the band play before the blues begins?"
+    },
+    {
+     "t": 8.13,
+     "title": "The twelve-bar blues",
+     "text": "Count bars of four beats; each bar lasts about two seconds. Bar 5 arrives at 0:16, where a blues moves to the chord a fourth up; bar 9 at 0:24 starts the closing line; the round ends at 0:32.[[handy-memphis,brit-blues]]",
+     "ask": "Count bars of four beats from here. In which bar does the blues move to a new chord?"
+    },
+    {
+     "t": 32.3,
+     "title": "The same twelve bars again",
+     "text": "Bar 5 at 0:40, bar 9 at 0:48. Once you can feel where bars 5 and 9 fall, you can follow almost any blues.",
+     "ask": "A new tune, or the same twelve bars again?"
+    },
+    {
+     "t": 56.3,
+     "title": "A sixteen-bar strain",
+     "text": "Handy mixes forms: this strain has sixteen bars, like a rag, and is played twice (again from 1:28).[[handy-memphis]]"
+    },
+    {
+     "t": 119.8,
+     "title": "Four bars of link",
+     "text": "A short passage leads into the trio."
+    },
+    {
+     "t": 128.1,
+     "title": "Trio: the blues again",
+     "text": "Another twelve-bar round, played twice (again from 2:32) to the end."
+    }
+   ],
+   "composer": "W. C. Handy",
+   "composed": "1912"
+  },
+  {
+   "id": "livery-stable",
+   "source": "rec-livery-moliner-lp",
+   "title": "Livery Stable Blues",
+   "performer": "Original Dixieland Jass Band",
+   "year": "1917",
+   "lede": "The first jazz record ever issued: cornet, clarinet and trombone weaving together over piano and drums, faster than any march.[[loc-livery,livery-animals]]",
+   "rec": "Original Dixieland Jass Band: Nick LaRocca (cornet), Larry Shields (clarinet), Eddie Edwards (trombone), Henry Ragas (piano), Tony Sbarbaro (drums). Victor 18255, recorded 26 February 1917. Library of Congress, National Jukebox. Public domain. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 4.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "short": "intro",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 4.6
+    },
+    {
+     "k": "A",
+     "label": "First theme",
+     "t0": 4.6,
+     "t1": 22.3
+    },
+    {
+     "k": "A",
+     "label": "First theme again",
+     "t0": 22.3,
+     "t1": 39.7
+    },
+    {
+     "k": "B",
+     "label": "Second theme",
+     "t0": 39.7,
+     "t1": 57.2
+    },
+    {
+     "k": "B",
+     "label": "Second theme again",
+     "t0": 57.2,
+     "t1": 74.8
+    },
+    {
+     "k": "C",
+     "label": "Breaks theme",
+     "t0": 74.8,
+     "t1": 92.6
+    },
+    {
+     "k": "C",
+     "label": "Breaks theme again",
+     "t0": 92.6,
+     "t1": 110.2
+    },
+    {
+     "k": "D",
+     "label": "Fourth theme",
+     "t0": 110.2,
+     "t1": 127.8
+    },
+    {
+     "k": "D",
+     "label": "Fourth theme again",
+     "t0": 127.8,
+     "t1": 145.4
+    },
+    {
+     "k": "C",
+     "label": "Breaks theme",
+     "t0": 145.4,
+     "t1": 163.2
+    },
+    {
+     "k": "C",
+     "label": "Breaks theme, last time",
+     "t0": 163.2,
+     "t1": 187.59
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Straight in",
+     "text": "A four-second introduction, then the band is off at about 160 beats a minute.",
+     "ask": "Faster or slower than the Maple Leaf Rag's 120 beats a minute?"
+    },
+    {
+     "t": 4.6,
+     "title": "First theme: three horns at once",
+     "text": "Each round is a twelve-bar blues of about 18 seconds, and this one is played twice. The cornet holds the tune in the middle, the clarinet runs above it and the trombone slides below. None of the three horns simply accompanies; piano and drums keep the time.",
+     "ask": "How many horns play a line of their own at once?"
+    },
+    {
+     "t": 39.7,
+     "title": "A new twelve-bar tune",
+     "text": "A new twelve-bar tune, played twice (again from 0:57)."
+    },
+    {
+     "t": 74.8,
+     "title": "The breaks theme",
+     "text": "The theme that made the record famous. In its fourth bar the band stops dead for about four seconds and single instruments fill the gap: a break.[[livery-animals]]"
+    },
+    {
+     "t": 80.1,
+     "title": "Break: whinny and moo",
+     "text": "A high voice slides down from about B♭5 to C♯5, a horse's whinny (most likely the cornet). At 1:22.9 the trombone answers with a low, rising moo around F2.[[livery-animals]]"
+    },
+    {
+     "t": 99.2,
+     "title": "Second break",
+     "text": "The whinny again, then the trombone's moo at 1:40.6."
+    },
+    {
+     "t": 110.2,
+     "title": "A fourth theme",
+     "text": "A contrasting tune, played twice, before the breaks return."
+    },
+    {
+     "t": 150.8,
+     "title": "Third break: the rooster",
+     "text": "A new voice: at 2:32 a crow around E♭6 (about 1,250 Hz), higher than the cornet plays, so the clarinet. The trombone moos at 2:33.6.[[livery-animals]]"
+    },
+    {
+     "t": 168.7,
+     "title": "Last break, then out",
+     "text": "Whinny, the clarinet's crow at 2:49.6, the trombone at 2:51.3. Then the whole band plays out the last round together."
+    }
+   ],
+   "composer": "Nick LaRocca (credited)",
+   "composed": "1917",
+   "quiz": {
+    "prompt_html": "Tap each time the whole band stops dead and a single instrument plays alone: a break. There are four.",
+    "targets": [80000, 97960, 150960, 168440],
+    "tolerance_ms": 600,
+    "label": "Tap at a break"
+   }
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "home", "home", "home", "second", "second", "home", "home", "third", "second", "home", "third"],
+  "presets": [
+   {
+    "label": "Full band",
+    "parts": ["cornet", "clarinet", "trombone", "banjo", "tuba", "drums", "piano"]
+   },
+   {
+    "label": "Front line",
+    "parts": ["cornet", "clarinet", "trombone"]
+   },
+   {
+    "label": "Rhythm section",
+    "parts": ["banjo", "tuba", "drums", "piano"]
+   },
+   {
+    "label": "Singer and piano",
+    "parts": ["voice", "piano"]
+   }
+  ],
+  "instruments": [
+   {
+    "id": "cornet",
+    "name": "Cornet",
+    "group": "Front line",
+    "img": "card-cornet",
+    "img_alt": "Colour lithograph of a woman playing a cornet, 1888 cigarette card",
+    "role": "The lead. It states the melody and drives the band; many of the great New Orleans bandleaders, from Buddy Bolden on, were cornetists.[[nps-bolden,nps-early-jazz]]",
+    "range_text": "Sounds about E3 to B♭5 (a B♭ instrument)",
+    "more": "A more compact, more conical cousin of the trumpet, with a mellower tone and a more agile response. It led the brass and military bands of the 1800s, which is why early jazz bands were built around it.[[brit-cornet,wiki-cornet]]",
+    "real": {
+     "source": "rec-clarke-lp",
+     "start": 24,
+     "end": 44,
+     "label": "Herbert L. Clarke, 1909",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    },
+    "family": "brass",
+    "gm_program": 56,
+    "range": [52, 82],
+    "written": "B-flat instrument: sounds a major second lower than written"
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "group": "Front line",
+    "img": "card-clarinet",
+    "img_alt": "Colour lithograph of a woman playing a clarinet, 1888 cigarette card",
+    "role": "The decoration. It weaves fast runs and countermelodies above the cornet and fills the gaps between its phrases.[[nps-early-jazz]]",
+    "range_text": "Sounds about D3 to B♭6 (a B♭ instrument)",
+    "more": "A single-reed woodwind with a wide range and a bright upper register. New Orleans players used the simpler Albert-system clarinet rather than the Boehm system.[[brit-clarinet,selmer-albert]]",
+    "real": {
+     "source": "rec-jazz-clarinet-serolillo",
+     "start": 0.2,
+     "end": 13.0,
+     "label": "Serolillo, 2011: a jazz clarinet line over one chord (Wikimedia Commons)"
+    },
+    "range_cite": "vsl-clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "range": [50, 94],
+    "written": "B-flat instrument: sounds a major second lower than written"
+   },
+   {
+    "id": "trombone",
+    "name": "Trombone",
+    "group": "Front line",
+    "img": "card-trombone",
+    "img_alt": "Colour lithograph of a woman playing a trombone, 1888 cigarette card",
+    "role": "The low voice of the front line. It plays a countermelody below the cornet and outlines the harmony, with slides (smears) between notes.[[nps-early-jazz]]",
+    "range_text": "About E2 to F5 (tenor trombone)",
+    "more": "Its slide makes the glissando natural. The New Orleans \"tailgate\" style is named after the horse-drawn wagons on which bands rode through the streets advertising that night's dance: the trombonist sat at the lowered tailgate so the slide had room.[[tailgate,parishes-ory]]",
+    "real": {
+     "source": "rec-pryor-moliner-lp",
+     "start": 8,
+     "end": 28,
+     "label": "Arthur Pryor, 1904",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    },
+    "range_cite": "vsl-trombone",
+    "family": "brass",
+    "gm_program": 57,
+    "range": [40, 77]
+   },
+   {
+    "id": "banjo",
+    "name": "Banjo",
+    "group": "Rhythm section",
+    "img": "banjo-met",
+    "img_alt": "A five-string banjo by Hercules McCord, about 1884",
+    "role": "Chords and beat. It strums the harmony on every beat, and its sharp attack cut through on records made into a horn.[[nps-early-jazz]]",
+    "range_text": "About D3 to C6 (five-string, open G tuning; the top depends on the neck)",
+    "more": "The banjo descends from instruments that enslaved West Africans brought or rebuilt in the Americas. By 1900 it had reached fine parlours and the concert stage, and ragtime banjoists such as Vess Ossman were recording stars.[[brit-banjo,wiki-banjo]]",
+    "real": {
+     "source": "rec-ossman-lp",
+     "start": 0,
+     "end": 20,
+     "label": "Vess L. Ossman, 1909",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    },
+    "family": "strings",
+    "gm_program": 105,
+    "range": [50, 84]
+   },
+   {
+    "id": "tuba",
+    "name": "Tuba",
+    "group": "Rhythm section",
+    "img": "card-tuba",
+    "img_alt": "Colour lithograph of a woman playing a tuba, 1888 cigarette card",
+    "role": "The bass. From the marching brass band it brought the two-beat bass line: root (the note that names the chord) on one, fifth on two.[[nps-early-jazz]]",
+    "range_text": "About D1 to F4",
+    "more": "The lowest brass instrument, patented in 1835. Recording horns caught low sounds poorly and the string bass barely registered, so bands put a tuba on the bass line in the studio. The Original Dixieland Jass Band had no bass instrument at all on its first record.[[brit-tuba,sci-acoustic,loc-livery]]",
+    "real": {
+     "source": "rec-brass-tuba-moliner-lp",
+     "start": 111,
+     "end": 123,
+     "label": "The tuba's turn on a Victor demonstration record, 1912",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    },
+    "range_cite": "vsl-tuba",
+    "family": "brass",
+    "gm_program": 58,
+    "range": [26, 65]
+   },
+   {
+    "id": "drums",
+    "name": "Drums",
+    "group": "Rhythm section",
+    "img": "card-drum",
+    "img_alt": "Colour lithograph of a woman with a bass drum, 1888 cigarette card",
+    "role": "The time. One player handles bass drum, snare, wood block, cowbell and cymbal at once: the \"trap set\", short for contraption.[[vicfirth-pedal,wiki-drumkit]]",
+    "range_text": "Unpitched",
+    "more": "Street bands needed a separate player for each drum. Foot pedals let one seated drummer play the bass drum while his hands played the rest, and William F. Ludwig's dependable spring pedal, patented in 1909, helped make the pedal a standard part of the kit.[[ludwig-pedal,vicfirth-pedal]]",
+    "real": {
+     "source": "rec-castle-moliner-lp",
+     "start": 150.2,
+     "end": 165.9,
+     "label": "Buddy Gilmore's drums with Europe's orchestra, 1914"
+    },
+    "family": "percussion",
+    "gm_program": "drums"
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "group": "Rhythm section",
+    "img": "card-piano",
+    "img_alt": "Colour lithograph of a woman at a piano, 1888 cigarette card",
+    "role": "Ragtime's home. Alone it is a whole band: bass and chords in the left hand, the melody in the right. In a jazz band it fills in harmony and rhythm.[[loc-ragtime]]",
+    "range_text": "A0 to C8 (88 keys)",
+    "more": "Around 1900 a piano was the centre of many American homes, and rags were sold as sheet music for amateurs to play on it.[[loc-ragtime]]",
+    "family": "keyboard",
+    "gm_program": 0,
+    "range": [21, 108]
+   },
+   {
+    "id": "voice",
+    "name": "Voice",
+    "group": "Singers",
+    "img": "bert-williams",
+    "img_alt": "Bert Williams, photograph, 1915",
+    "role": "The oldest instrument. Spirituals, work songs and the blues lived in the voice long before they reached the page.[[brit-dubois,loc-fisk]]",
+    "range_text": "About E2 to C6 across the four voice types",
+    "more": "Recording began with the voice: the horn caught singers well. Comic singers like Bert Williams, one of the best-selling recording artists of the day, and spiritual singers like the Fisk University Jubilee Quartet, whose records sold widely, were among the stars of the early catalogue.[[brit-bert-williams,wiki-bert-williams,loc-fisk]]",
+    "real": {
+     "source": "rec-fisk-moliner-lp",
+     "start": 8,
+     "end": 28,
+     "label": "Fisk University Jubilee Quartet, 1909",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    },
+    "family": "voice",
+    "gm_program": 53,
+    "range": [40, 84],
+    "in_ensemble": false
+   }
+  ],
+  "title": "The early jazz band, about 1917",
+  "ensemble": "ensemble.py"
+ },
+ "meanwhile_from": 1895,
+ "meanwhile_to": 1917,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "mlr",
+   "lane": "music",
+   "year": 1899,
+   "title": "\"Maple Leaf Rag\"", "hear": "maple-leaf 1.14-9.31", "hear_label": "hear it",
+   "text": "Joplin's rag is published in Sedalia, Missouri.[[brit-joplin]]",
+   "img": "mlr-cover",
+   "alt": "First edition cover of Maple Leaf Rag, John Stark and Son, Sedalia, 1899",
+   "bridge": true
+  },
+  {
+   "lane": "music",
+   "year": 1903,
+   "title": "Handy hears the blues", "hear": "memphis-blues 12.18-20.25", "hear_label": "hear Handy's Memphis Blues",
+   "text": "At Tutwiler station, Mississippi, W. C. Handy hears a slide guitarist sing the blues.[[handy-tutwiler]]",
+   "img": "handy-orch",
+   "alt": "Handy's Memphis Orchestra in evening dress with their instruments, a bass drum in front"
+  },
+  {
+   "lane": "music",
+   "year": 1908,
+   "title": "\"Golliwogg's Cake-walk\"",
+   "text": "Debussy ends <em>Children's Corner</em> with a cakewalk.[[childrens-corner]]",
+   "img": "mw-golliwogg-s-cake-walk",
+   "alt": "Title page of Debussy's manuscript of Children's Corner",
+   "bridge": true
+  },
+  {
+   "lane": "music",
+   "year": 1912,
+   "title": "<em>Pierrot lunaire</em>",
+   "img": "mw-pierrot-lunaire",
+   "alt": "The performers of the Berlin premiere of Pierrot lunaire, with Albertine Zehme and Eduard Steuermann",
+   "text": "Schoenberg's songs for a speaking-singing voice and five players.[[brit-pierrot]]"
+  },
+  {
+   "lane": "music",
+   "year": 1913,
+   "title": "<em>The Rite of Spring</em>",
+   "text": "Stravinsky's ballet premieres in Paris on 29 May amid uproar.[[brit-rite]]",
+   "img": "mw-the-rite-of-spring",
+   "alt": "Dancers in Nicholas Roerich's costumes for The Rite of Spring, 1913",
+   "bridge": true
+  },
+  {
+   "lane": "music",
+   "year": 1917,
+   "when": "1917",
+   "title": "Jass on record", "hear": "livery-stable 4.6-16.49", "hear_label": "hear the record",
+   "text": "The Original Dixieland Jass Band records for Victor; in Paris, Satie's <em>Parade</em> has a ragtime number.[[loc-livery,brit-parade]]",
+   "img": "odjb-card",
+   "alt": "Promotional postcard of the Original Dixieland Jass Band: drums, trombone, cornet, clarinet and piano",
+   "bridge": true
+  },
+  {
+   "lane": "painting",
+   "year": 1898,
+   "title": "Tanner, <em>The Annunciation</em>",
+   "text": "Shown at the Paris Salon; bought in 1899 by the Philadelphia museum, the first of Tanner's works to enter an American museum.[[pma-tanner]]",
+   "img": "mw-tanner",
+   "alt": "Tanner's The Annunciation: Mary seated on her bed, facing a column of golden light"
+  },
+  {
+   "lane": "painting",
+   "year": 1902,
+   "when": "c.1902–06",
+   "title": "Cézanne, <em>Mont Sainte-Victoire</em>",
+   "text": "The mountain built from patches of colour, a road towards Cubism.[[met-cezanne]]",
+   "img": "mw-cezanne",
+   "alt": "Cézanne's Mont Sainte-Victoire: the mountain above a valley of fields and trees, painted in patches of colour"
+  },
+  {
+   "lane": "painting",
+   "year": 1907,
+   "when": "1907–08",
+   "title": "Klimt, <em>The Kiss</em>",
+   "text": "Oil with gold, silver and platinum leaf, Vienna.[[belvedere-klimt]]",
+   "img": "mw-klimt",
+   "alt": "Klimt's The Kiss: a couple embracing in patterned gold robes on a meadow of flowers"
+  },
+  {
+   "lane": "painting",
+   "year": 1910,
+   "title": "Rousseau, <em>The Dream</em>",
+   "text": "A jungle painted by a man who never left France.[[moma-rousseau,wiki-rousseau]]",
+   "img": "mw-rousseau",
+   "alt": "Rousseau's The Dream: a woman on a sofa in a moonlit jungle, with lions and a flute player among the leaves"
+  },
+  {
+   "lane": "painting",
+   "year": 1910,
+   "title": "Boccioni, <em>The City Rises</em>",
+   "text": "Futurism paints speed, labour and the modern city.[[moma-boccioni]]",
+   "img": "mw-boccioni",
+   "alt": "Boccioni's The City Rises: a huge red horse and straining workers dissolving into streaks of colour"
+  },
+  {
+   "lane": "painting",
+   "year": 1913,
+   "title": "The Armory Show",
+   "text": "European and American modern art shocks New York (17 February to 15 March).[[si-armory,wiki-armory]]",
+   "img": "mw-armory",
+   "alt": "Armory Show poster: a pine-tree flag above the words International Exhibition of Modern Art, New York, 1913"
+  },
+  {
+   "lane": "painting",
+   "year": 1913,
+   "title": "Kandinsky, <em>Composition VII</em>",
+   "text": "Painting without objects, named like music.[[brit-kandinsky]]",
+   "img": "mw-kandinsky",
+   "alt": "Kandinsky's Composition VII: a dense swirl of colours, lines and shapes, with no objects",
+   "bridge": true
+  },
+  {
+   "lane": "literature",
+   "year": 1896,
+   "title": "Dunbar, <em>Lyrics of Lowly Life</em>",
+   "text": "Paul Laurence Dunbar's poems make him famous; in 1898 he writes the words for the musical <em>Clorindy, or The Origin of the Cakewalk</em>.[[brit-dunbar,wiki-dunbar]]",
+   "img": "mw-dunbar-lyrics-of-lowly-life",
+   "alt": "Title page of Paul Laurence Dunbar's Lyrics of Lowly Life",
+   "bridge": true
+  },
+  {
+   "lane": "literature",
+   "year": 1903,
+   "title": "Du Bois, <em>The Souls of Black Folk</em>",
+   "text": "Its last chapter, \"Of the Sorrow Songs\", is about the spirituals.[[brit-dubois]]",
+   "img": "mw-du-bois-the-souls-of-black-folk",
+   "alt": "Dust jacket of W. E. B. Du Bois's The Souls of Black Folk"
+  },
+  {
+   "lane": "literature",
+   "year": 1912,
+   "title": "<em>The Autobiography of an Ex-Colored Man</em>",
+   "text": "James Weldon Johnson's novel, published anonymously; its narrator is a ragtime pianist.[[ex-colored]]",
+   "bridge": true
+  },
+  {
+   "lane": "literature",
+   "year": 1914,
+   "title": "Joyce, <em>Dubliners</em>",
+   "img": "mw-joyce-dubliners",
+   "alt": "Title page of the first edition of James Joyce's Dubliners, Grant Richards, 1914",
+   "text": "Fifteen stories of ordinary Dublin lives.[[brit-dubliners]]"
+  },
+  {
+   "lane": "literature",
+   "year": 1915,
+   "title": "Kafka, <em>The Metamorphosis</em>",
+   "img": "mw-kafka-the-metamorphosis",
+   "alt": "The first edition of Kafka's Die Verwandlung in its original binding, Kurt Wolff, 1915",
+   "text": "Gregor Samsa wakes up as an insect.[[brit-metamorphosis]]"
+  },
+  {
+   "lane": "invention",
+   "year": 1895,
+   "title": "Cinema",
+   "text": "The Lumière brothers' first paid public film screening, Paris, 28 December.[[brit-lumiere]]",
+   "img": "mw-lumiere",
+   "alt": "Poster for the Cinématographe Lumière: a crowd in hats queuing at a theatre door"
+  },
+  {
+   "lane": "invention",
+   "year": 1901,
+   "title": "Radio across the Atlantic",
+   "img": "mw-radio-across-the-atlantic",
+   "alt": "Guglielmo Marconi and his assistants at the receiving station on Signal Hill, Newfoundland, 1901",
+   "text": "Marconi reports receiving the Morse letter S in Newfoundland, sent from Cornwall.[[brit-marconi]]"
+  },
+  {
+   "lane": "invention",
+   "year": 1903,
+   "title": "First powered flight",
+   "text": "Orville Wright flies 120 feet in 12 seconds near Kitty Hawk, 17 December.[[loc-wright]]",
+   "img": "mw-flight",
+   "alt": "The Wright Flyer just off the sand at Kitty Hawk, with a man running alongside"
+  },
+  {
+   "lane": "invention",
+   "year": 1905,
+   "title": "Einstein's miracle year",
+   "img": "mw-einstein-s-miracle-year",
+   "alt": "Albert Einstein at the Bern patent office",
+   "text": "Papers on light quanta, special relativity and E = mc².[[brit-einstein]]"
+  },
+  {
+   "lane": "invention",
+   "year": 1906,
+   "title": "The Victrola",
+   "text": "Victor hides the phonograph horn inside a cabinet, and records move into the living room.[[loc-victrola]]"
+  },
+  {
+   "lane": "invention",
+   "year": 1909,
+   "title": "The bass drum pedal",
+   "text": "William F. Ludwig patents a dependable spring-driven bass drum pedal, which helps make the pedal a standard part of the drum kit.[[ludwig-pedal,vicfirth-pedal]]",
+   "img": "ludwig-pedal",
+   "alt": "Ludwig's 1909 patent drawing of a bass drum pedal: a foot on the pedal, the beater against the drum",
+   "bridge": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "loc-ragtime",
+   "text": "Library of Congress, \"History of Ragtime\" (Ragtime collection essay).",
+   "url": "https://www.loc.gov/collections/ragtime/articles-and-essays/history-of-ragtime/"
+  },
+  {
+   "id": "brit-cakewalk",
+   "text": "Britannica, \"Cakewalk\".",
+   "url": "https://www.britannica.com/art/cakewalk"
+  },
+  {
+   "id": "brit-bert-williams",
+   "text": "Britannica, \"Bert Williams\".",
+   "url": "https://www.britannica.com/biography/Bert-Williams"
+  },
+  {
+   "id": "brit-joplin",
+   "text": "Britannica, \"Scott Joplin\".",
+   "url": "https://www.britannica.com/biography/Scott-Joplin"
+  },
+  {
+   "id": "imslp-school",
+   "text": "Scott Joplin, <em>School of Ragtime: 6 Exercises for Piano</em> (1908), IMSLP.",
+   "url": "https://imslp.org/wiki/School_of_Ragtime_(Joplin,_Scott)"
+  },
+  {
+   "id": "carnegie-1912",
+   "text": "Carnegie Hall, \"When Jazz Arrived at Carnegie Hall\"; The Syncopated Times, \"James Reese Europe and the Clef Club Orchestra at Carnegie Hall\".",
+   "url": "https://www.carnegiehall.org/Explore/Articles/2021/03/31/When-Jazz-Arrived-at-Carnegie-Hall"
+  },
+  {
+   "id": "loc-castles",
+   "text": "Library of Congress, National Jukebox: Europe's Society Orchestra, \"The Castles in Europe\" (Castle House Rag), Victor 35372, 10 Feb 1914.",
+   "url": "https://www.loc.gov/item/jukebox-134538/"
+  },
+  {
+   "id": "handy-tutwiler",
+   "text": "Mississippi Blues Trail, \"W. C. Handy Encounters the Blues\" (Tutwiler marker); W. C. Handy, <em>Father of the Blues</em> (1941).",
+   "url": "https://msbluestrail.org/?p=487"
+  },
+  {
+   "id": "handy-memphis",
+   "text": "\"The Memphis Blues\" (Handy, September 1912; a twelve-bar strain, then sixteen bars), Wikipedia; recording: Library of Congress, National Jukebox, Victor 17619.",
+   "url": "https://en.wikipedia.org/wiki/The_Memphis_Blues"
+  },
+  {
+   "id": "nps-bolden",
+   "text": "National Park Service, New Orleans Jazz NHP, \"Charles 'Buddy' Bolden\".",
+   "url": "https://www.nps.gov/jazz/learn/historyculture/bolden.htm"
+  },
+  {
+   "id": "nps-early-jazz",
+   "text": "National Park Service, New Orleans Jazz National Historical Park, \"Early jazz\".",
+   "url": "https://www.nps.gov/jazz/learn/historyculture/history_early.htm"
+  },
+  {
+   "id": "loc-livery",
+   "text": "Library of Congress, National Jukebox: Original Dixieland Jass Band, \"Livery Stable Blues\" (1917).",
+   "url": "https://www.loc.gov/item/jukebox-186254/"
+  },
+  {
+   "id": "storyville",
+   "text": "64 Parishes (Louisiana Endowment for the Humanities), \"Storyville\".",
+   "url": "https://64parishes.org/entry/storyville"
+  },
+  {
+   "id": "childrens-corner",
+   "text": "\"Children's Corner\" (Debussy, 1908), Wikipedia; Britannica, \"The Children's Corner\".",
+   "url": "https://en.wikipedia.org/wiki/Children%27s_Corner"
+  },
+  {
+   "id": "brit-rite",
+   "text": "Britannica, \"The Rite of Spring\".",
+   "url": "https://www.britannica.com/topic/The-Rite-of-Spring"
+  },
+  {
+   "id": "ex-colored",
+   "text": "<em>The Autobiography of an Ex-Colored Man</em> (1912), Wikipedia; Britannica.",
+   "url": "https://en.wikipedia.org/wiki/The_Autobiography_of_an_Ex-Colored_Man"
+  },
+  {
+   "id": "brit-parade",
+   "text": "Britannica, \"Parade\" (ballet by Satie and Cocteau).",
+   "url": "https://www.britannica.com/topic/Parade-ballet-by-Satie-and-Cocteau"
+  },
+  {
+   "id": "dahr-mlr",
+   "text": "Discography of American Historical Recordings, Victor matrix B-3887, \"Maple Leaf Rag\", United States Marine Band, 15 Oct 1906.",
+   "url": "https://adp.library.ucsb.edu/index.php/matrix/refer/200005528"
+  },
+  {
+   "id": "loc-mustard",
+   "text": "Library of Congress, National Jukebox: Europe's Society Orchestra, \"Too Much Mustard\", Victor 35359, 29 Dec 1913.",
+   "url": "https://www.loc.gov/item/jukebox-134232/"
+  },
+  {
+   "id": "brit-blues",
+   "text": "Britannica, \"Blues\" (twelve-bar form).",
+   "url": "https://www.britannica.com/art/blues-music"
+  },
+  {
+   "id": "livery-animals",
+   "text": "\"Livery Stable Blues\" (ODJB, 1917), Wikipedia; Britannica, \"Livery Stable Blues\".",
+   "url": "https://en.wikipedia.org/wiki/Livery_Stable_Blues"
+  },
+  {
+   "id": "brit-cornet",
+   "text": "Britannica, \"Cornet\".",
+   "url": "https://www.britannica.com/art/cornet"
+  },
+  {
+   "id": "brit-clarinet",
+   "text": "Britannica, \"Clarinet\".",
+   "url": "https://www.britannica.com/art/clarinet"
+  },
+  {
+   "id": "tailgate",
+   "text": "Stanford University Libraries, Riverwalk Jazz, \"Tailgate Swing: a history of jazz trombone\".",
+   "url": "https://riverwalkjazz.stanford.edu/program/tailgate-swing-history-jazz-trombone"
+  },
+  {
+   "id": "brit-banjo",
+   "text": "McClung Museum, University of Tennessee, \"The Banjo: From Africa to America and Beyond\".",
+   "url": "https://mcclungmuseum.utk.edu/exhibitions/the-banjo-from-africa-to-america-and-beyond/"
+  },
+  {
+   "id": "brit-tuba",
+   "text": "Britannica, \"Tuba\".",
+   "url": "https://www.britannica.com/art/tuba"
+  },
+  {
+   "id": "ludwig-pedal",
+   "text": "US Patent 922,706, W. F. Ludwig, \"Drum and cymbal playing apparatus\", granted 25 May 1909 (Google Patents).",
+   "url": "https://patents.google.com/patent/US922706A/en"
+  },
+  {
+   "id": "loc-fisk",
+   "text": "Library of Congress, National Jukebox: Fisk University Jubilee Quartet, \"Swing Low, Sweet Chariot\" (1909).",
+   "url": "https://www.loc.gov/item/jukebox-128141/"
+  },
+  {
+   "id": "brit-pierrot",
+   "text": "Britannica, \"Pierrot lunaire\".",
+   "url": "https://www.britannica.com/topic/Pierrot-Lunaire-by-Schoenberg"
+  },
+  {
+   "id": "pma-tanner",
+   "text": "Philadelphia Museum of Art, Henry Ossawa Tanner, <em>The Annunciation</em> (1898).",
+   "url": "https://www.philamuseum.org/collection/object/104384"
+  },
+  {
+   "id": "met-cezanne",
+   "text": "The Metropolitan Museum of Art, Cézanne, <em>Mont Sainte-Victoire</em> (1994.420).",
+   "url": "https://www.metmuseum.org/art/collection/search/435878"
+  },
+  {
+   "id": "belvedere-klimt",
+   "text": "Belvedere, Vienna, Gustav Klimt, <em>The Kiss</em>.",
+   "url": "https://www.belvedere.at/en/kiss-gustav-klimt"
+  },
+  {
+   "id": "moma-rousseau",
+   "text": "MoMA, Henri Rousseau, <em>The Dream</em>.",
+   "url": "https://www.moma.org/collection/works/79277"
+  },
+  {
+   "id": "moma-boccioni",
+   "text": "MoMA, Umberto Boccioni, <em>The City Rises</em>.",
+   "url": "https://www.moma.org/collection/works/79865"
+  },
+  {
+   "id": "si-armory",
+   "text": "Smithsonian Archives of American Art, \"The 1913 Armory Show\".",
+   "url": "https://www.si.edu/spotlight/1913-armory-show/about"
+  },
+  {
+   "id": "brit-kandinsky",
+   "text": "Britannica, \"Composition VII\".",
+   "url": "https://www.britannica.com/topic/Composition-VII"
+  },
+  {
+   "id": "brit-dunbar",
+   "text": "Britannica, \"Paul Laurence Dunbar\".",
+   "url": "https://www.britannica.com/biography/Paul-Laurence-Dunbar"
+  },
+  {
+   "id": "brit-dubois",
+   "text": "Britannica, \"The Souls of Black Folk\".",
+   "url": "https://www.britannica.com/topic/The-Souls-of-Black-Folk"
+  },
+  {
+   "id": "brit-dubliners",
+   "text": "Britannica, \"Dubliners\".",
+   "url": "https://www.britannica.com/topic/Dubliners"
+  },
+  {
+   "id": "brit-metamorphosis",
+   "text": "Britannica, \"The Metamorphosis\".",
+   "url": "https://www.britannica.com/topic/The-Metamorphosis"
+  },
+  {
+   "id": "brit-lumiere",
+   "text": "Britannica, \"Cinématographe\".",
+   "url": "https://www.britannica.com/technology/Cinematographe"
+  },
+  {
+   "id": "brit-marconi",
+   "text": "Britannica, \"Guglielmo Marconi\".",
+   "url": "https://www.britannica.com/biography/Guglielmo-Marconi"
+  },
+  {
+   "id": "loc-wright",
+   "text": "Library of Congress blog, \"This Day in History: Wright Brothers Take Flight\" (2017).",
+   "url": "https://blogs.loc.gov/loc/2017/12/this-day-in-history-wright-brothers-take-flight/"
+  },
+  {
+   "id": "brit-einstein",
+   "text": "Britannica, \"Albert Einstein\".",
+   "url": "https://www.britannica.com/biography/Albert-Einstein"
+  },
+  {
+   "id": "loc-victrola",
+   "text": "Library of Congress, Now See Hear! blog, \"They start the Victrola\" (2022).",
+   "url": "https://blogs.loc.gov/now-see-hear/2022/06/they-start-the-victrola-and-go-dancing-around/"
+  },
+  {
+   "id": "loc-treemonisha",
+   "text": "Library of Congress, \"Treemonisha\" (Ragtime collection essay).",
+   "url": "https://www.loc.gov/collections/ragtime/articles-and-essays/treemonisha/"
+  },
+  {
+   "id": "st-europe-orch",
+   "text": "The Syncopated Times, \"Europe's Society Orchestra\" (Victor contract, personnel of the 1913-14 sessions).",
+   "url": "https://syncopatedtimes.com/europes-society-orchestra/"
+  },
+  {
+   "id": "gilmore",
+   "text": "\"Buddy Gilmore\" (drummer), Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Buddy_Gilmore"
+  },
+  {
+   "id": "loc-folklife-2017",
+   "text": "Library of Congress, Folklife Today, \"The Birth of Blues and Jazz\" (2017).",
+   "url": "https://blogs.loc.gov/folklife/2017/02/birth-of-blues-and-jazz/"
+  },
+  {
+   "id": "swing",
+   "text": "\"Swing (jazz performance style)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Swing_(jazz_performance_style)"
+  },
+  {
+   "id": "parishes-ory",
+   "text": "64 Parishes, \"Kid Ory\".",
+   "url": "https://64parishes.org/entry/kid-ory"
+  },
+  {
+   "id": "wiki-banjo",
+   "text": "\"Banjo\", Wikipedia (tuning, recording artists).",
+   "url": "https://en.wikipedia.org/wiki/Banjo"
+  },
+  {
+   "id": "vicfirth-pedal",
+   "text": "Vic Firth Education, \"History of the Drumset\", part 3.",
+   "url": "https://ae.vicfirth.com/education/history-of-the-drumset/history-of-the-drumset-part-03/"
+  },
+  {
+   "id": "wiki-drumkit",
+   "text": "\"Drum kit\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Drum_kit"
+  },
+  {
+   "id": "sci-acoustic",
+   "text": "Science Museum Group Journal, \"Acoustic recording\".",
+   "url": "https://journal.sciencemuseum.ac.uk/article/acoustic-recording"
+  },
+  {
+   "id": "selmer-albert",
+   "text": "Selmer, \"The Selmer clarinet in the early days of New Orleans jazz\".",
+   "url": "https://www.selmer.fr/en/blogs/infos/la-clarinette-selmer-aux-debuts-du-jazz-new-orleans"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-trombone",
+   "text": "Vienna Symphonic Library Academy, \"Tenor trombone\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/tenor-trombone"
+  },
+  {
+   "id": "vsl-tuba",
+   "text": "Vienna Symphonic Library Academy, \"Bass tuba\" (range; patented 1835).",
+   "url": "https://www.vsl.co.at/academy/brass/bass-tuba"
+  },
+  {
+   "id": "wiki-cornet",
+   "text": "\"Cornet\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Cornet"
+  },
+  {
+   "id": "wiki-bert-williams",
+   "text": "\"Bert Williams\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Bert_Williams"
+  },
+  {
+   "id": "wiki-rousseau",
+   "text": "\"Henri Rousseau\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Henri_Rousseau"
+  },
+  {
+   "id": "wiki-dunbar",
+   "text": "\"Paul Laurence Dunbar\", Wikipedia (Clorindy, 1898).",
+   "url": "https://en.wikipedia.org/wiki/Paul_Laurence_Dunbar"
+  },
+  {
+   "id": "wiki-armory",
+   "text": "\"Armory Show\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Armory_Show"
+  },
+  {
+   "id": "wiki-player-piano",
+   "text": "\"Player piano\", Wikipedia (roll catalogues of the 1900s; Aeolian's catalogue in 1903).",
+   "url": "https://en.wikipedia.org/wiki/Player_piano"
+  },
+  {
+   "id": "norton-texture",
+   "text": "Scott DeVeaux and Gary Giddins, <em>Jazz</em>, 2nd ed. (W. W. Norton), chapter 1, \"Texture\" (collective improvisation, stop time, break).",
+   "url": "https://nerd.wwnorton.com/ebooks/epub/jazz2/OPS/xhtml/Chapter1-5.xhtml"
+  }
+ ],
+ "id": "ragtime-to-jazz",
+ "glossary": [
+  {
+   "term": "Syncopation",
+   "html": "Accents or note starts that fall between the beats, or a note held across a beat."
+  },
+  {
+   "term": "Strain",
+   "html": "One self-contained section of a march, cakewalk or rag, usually sixteen bars."
+  },
+  {
+   "term": "Trio",
+   "html": "The contrasting middle part of a march, usually softer and in the key a fourth higher."
+  },
+  {
+   "term": "Oom-pah",
+   "html": "The march accompaniment: a bass note on the beat (\"oom\") and a short chord between beats (\"pah\")."
+  },
+  {
+   "term": "Cakewalk",
+   "html": "A strutting couples' dance, once a contest with a cake as the prize, and the syncopated music written for it."
+  },
+  {
+   "term": "Twelve-bar blues",
+   "html": "The most common blues form: a chorus of twelve bars in three lines of four, over three chords that change in fixed places."
+  },
+  {
+   "term": "Break",
+   "html": "A short gap in which the band stops and one player fills in alone."
+  },
+  {
+   "term": "Front line",
+   "html": "In a New Orleans band, the melody instruments: cornet, clarinet and trombone."
+  },
+  {
+   "term": "Rhythm section",
+   "html": "The instruments that keep the beat and the chords: banjo, tuba (or string bass), drums and piano."
+  },
+  {
+   "term": "Collective improvisation",
+   "html": "Several players inventing their parts at once, each in a role, as the New Orleans front line did."
+  },
+  {
+   "term": "Swing",
+   "html": "A lilt in which pairs of eighth notes are played long-short instead of even."
+  },
+  {
+   "term": "Trap set",
+   "html": "A drum kit played by one seated drummer: bass drum with a foot pedal, snare, wood block, cowbell and cymbal."
+  }
+ ],
+ "number": 11,
+ "page": {
+  "outcomes": ["hear a ragged tune pull against a steady bass", "hear a rag move from one self-contained tune to the next", "pick out three horns playing different lines at once"],
+  "title": "From ragtime <em>to jazz</em>",
+  "span": [1895, 1917],
+  "kicker": "1895–1917",
+  "description": "A listening course chapter: how ragtime, marches, the blues and New Orleans bands became jazz, with real recordings from 1906 to 1917, a playable early jazz band and a timeline of the arts.",
+  "promise": "Hear syncopation against a march bass, follow a rag's strains, and hear a written rag turn into a recorded, improvised jazz band.",
+  "hero": {
+   "img": "mlr-cover",
+   "alt": "First edition cover of Maple Leaf Rag, John Stark and Son, Sedalia, 1899",
+   "caption": "\"Maple Leaf Rag\", first edition, John Stark &amp; Son, 1899. Library of Congress. Look at the foot of the page, \"Sedalia, Mo. Published by John Stark &amp; Son\", the price, 50 cents, and at the top left the copyright office's stamp, dated 20 September 1899."
+  },
+  "stats": [
+   [22, "years"],
+   [4, "guided recordings, 1906–1917"],
+   [8, "instruments to play"],
+   [24, "moments in the arts"]
+  ],
+  "era_line": [
+   {
+    "year": 1895,
+    "label": "cinema",
+    "pos": 1
+   },
+   {
+    "year": 1897,
+    "label": "Georgia Camp Meeting",
+    "pos": 9.1
+   },
+   {
+    "year": 1899,
+    "label": "Maple Leaf Rag",
+    "pos": 18.2
+   },
+   {
+    "year": 1902,
+    "label": "The Entertainer",
+    "pos": 31.8
+   },
+   {
+    "year": 1903,
+    "label": "the blues at Tutwiler",
+    "pos": 36.4
+   },
+   {
+    "year": 1905,
+    "label": "\"Nobody\"",
+    "pos": 45.5
+   },
+   {
+    "year": 1906,
+    "label": "the Victrola",
+    "pos": 50.0
+   },
+   {
+    "year": 1908,
+    "label": "Golliwogg's Cake-walk",
+    "pos": 59.1
+   },
+   {
+    "year": 1910,
+    "label": "the Clef Club",
+    "pos": 68.2
+   },
+   {
+    "year": 1912,
+    "label": "Memphis Blues",
+    "pos": 77.3
+   },
+   {
+    "year": 1914,
+    "label": "St. Louis Blues",
+    "pos": 86.4
+   },
+   {
+    "year": 1917,
+    "label": "first jazz record",
+    "pos": 99
+   }
+  ],
+  "story_heading": "Six scenes, twenty-two years",
+  "listen_heading": "Four records, 1906–1917",
+  "listen_note": "Times and pitches in the listening moments were measured from the recordings (beat tracking, the music's own repetitions, pitch tracking), not marked by hand. The score follows the Marine Band beat by beat.",
+  "ideas_heading": "Syncopation, swing and the shape of a rag",
+  "ideas_intro": "Four demos: three things to listen for in every piece in this chapter, and the shape of a rag. Each of the first three plays the same notes two ways; the dots show where each note falls against the beat.",
+  "band_heading": "Play an early jazz band, about 1917",
+  "band_note": "The band plays a twelve-bar blues in B-flat written for this course in the style of 1917, with General MIDI sounds (MuseScore_General SoundFont): close to the instruments, not the real thing. For the real thing, press \"Hear it on record\" or play the records in the listening guide.",
+  "meanwhile_heading": "The same years, elsewhere",
+  "music_by": "Scott Joplin, James Reese Europe, W. C. Handy and the Original Dixieland Jass Band",
+  "roundel": {
+   "img": "joplin",
+   "alt": "Scott Joplin, a halftone portrait",
+   "caption": "Scott Joplin, published in 1907"
+  },
+  "play_label": "Play the Maple Leaf Rag"
+ },
+ "demos": [
+  {
+   "id": "syncopation",
+   "title": "Syncopation",
+   "block": "idea-syncopation",
+   "pair": [
+    {
+     "name": "straight",
+     "label": "Straight",
+     "tempo": 100,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [0, 0.5, 72, 90],
+      [0.5, 0.5, 76, 90],
+      [1, 0.5, 79, 90],
+      [1.5, 0.5, 76, 90],
+      [2, 0.5, 72, 90],
+      [2.5, 0.5, 76, 90],
+      [3, 1, 79, 90],
+      [4, 0.5, 77, 90],
+      [4.5, 0.5, 74, 90],
+      [5, 0.5, 71, 90],
+      [5.5, 0.5, 74, 90],
+      [6, 2, 72, 90]
+     ],
+     "accomp": [
+      [0, 0.45, 36, 78],
+      [1, 0.45, 43, 74],
+      [0.5, 0.4, 52, 62],
+      [0.5, 0.4, 55, 62],
+      [0.5, 0.4, 60, 62],
+      [1.5, 0.4, 52, 62],
+      [1.5, 0.4, 55, 62],
+      [1.5, 0.4, 60, 62],
+      [2, 0.45, 36, 78],
+      [3, 0.45, 43, 74],
+      [2.5, 0.4, 52, 62],
+      [2.5, 0.4, 55, 62],
+      [2.5, 0.4, 60, 62],
+      [3.5, 0.4, 52, 62],
+      [3.5, 0.4, 55, 62],
+      [3.5, 0.4, 60, 62],
+      [4, 0.45, 43, 78],
+      [5, 0.45, 50, 74],
+      [4.5, 0.4, 53, 62],
+      [4.5, 0.4, 55, 62],
+      [4.5, 0.4, 59, 62],
+      [5.5, 0.4, 53, 62],
+      [5.5, 0.4, 55, 62],
+      [5.5, 0.4, 59, 62],
+      [6, 0.45, 36, 78],
+      [7, 0.45, 43, 74],
+      [6.5, 0.4, 52, 62],
+      [6.5, 0.4, 55, 62],
+      [6.5, 0.4, 60, 62],
+      [7.5, 0.4, 52, 62],
+      [7.5, 0.4, 55, 62],
+      [7.5, 0.4, 60, 62]
+     ]
+    },
+    {
+     "name": "ragged",
+     "label": "Ragged",
+     "tempo": 100,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [0, 0.25, 72, 90],
+      [0.25, 0.5, 76, 90],
+      [0.75, 0.75, 79, 90],
+      [1.5, 0.5, 76, 90],
+      [2, 0.25, 72, 90],
+      [2.25, 0.5, 76, 90],
+      [2.75, 1.25, 79, 90],
+      [4, 0.25, 77, 90],
+      [4.25, 0.5, 74, 90],
+      [4.75, 0.75, 71, 90],
+      [5.5, 0.5, 74, 90],
+      [6, 2, 72, 90]
+     ],
+     "accomp": [
+      [0, 0.45, 36, 78],
+      [1, 0.45, 43, 74],
+      [0.5, 0.4, 52, 62],
+      [0.5, 0.4, 55, 62],
+      [0.5, 0.4, 60, 62],
+      [1.5, 0.4, 52, 62],
+      [1.5, 0.4, 55, 62],
+      [1.5, 0.4, 60, 62],
+      [2, 0.45, 36, 78],
+      [3, 0.45, 43, 74],
+      [2.5, 0.4, 52, 62],
+      [2.5, 0.4, 55, 62],
+      [2.5, 0.4, 60, 62],
+      [3.5, 0.4, 52, 62],
+      [3.5, 0.4, 55, 62],
+      [3.5, 0.4, 60, 62],
+      [4, 0.45, 43, 78],
+      [5, 0.45, 50, 74],
+      [4.5, 0.4, 53, 62],
+      [4.5, 0.4, 55, 62],
+      [4.5, 0.4, 59, 62],
+      [5.5, 0.4, 53, 62],
+      [5.5, 0.4, 55, 62],
+      [5.5, 0.4, 59, 62],
+      [6, 0.45, 36, 78],
+      [7, 0.45, 43, 74],
+      [6.5, 0.4, 52, 62],
+      [6.5, 0.4, 55, 62],
+      [6.5, 0.4, 60, 62],
+      [7.5, 0.4, 52, 62],
+      [7.5, 0.4, 55, 62],
+      [7.5, 0.4, 60, 62]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beat-under",
+   "title": "The beat underneath",
+   "block": "idea-beat",
+   "pair": [
+    {
+     "name": "tune-alone",
+     "label": "The ragged tune alone",
+     "tempo": 100,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [0, 0.25, 72, 90],
+      [0.25, 0.5, 76, 90],
+      [0.75, 0.75, 79, 90],
+      [1.5, 0.5, 76, 90],
+      [2, 0.25, 72, 90],
+      [2.25, 0.5, 76, 90],
+      [2.75, 1.25, 79, 90],
+      [4, 0.25, 77, 90],
+      [4.25, 0.5, 74, 90],
+      [4.75, 0.75, 71, 90],
+      [5.5, 0.5, 74, 90],
+      [6, 2, 72, 90]
+     ]
+    },
+    {
+     "name": "tune-with-bass",
+     "label": "With the oom-pah under it",
+     "tempo": 100,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [0, 0.25, 72, 90],
+      [0.25, 0.5, 76, 90],
+      [0.75, 0.75, 79, 90],
+      [1.5, 0.5, 76, 90],
+      [2, 0.25, 72, 90],
+      [2.25, 0.5, 76, 90],
+      [2.75, 1.25, 79, 90],
+      [4, 0.25, 77, 90],
+      [4.25, 0.5, 74, 90],
+      [4.75, 0.75, 71, 90],
+      [5.5, 0.5, 74, 90],
+      [6, 2, 72, 90]
+     ],
+     "accomp": [
+      [0, 0.45, 36, 78],
+      [1, 0.45, 43, 74],
+      [0.5, 0.4, 52, 62],
+      [0.5, 0.4, 55, 62],
+      [0.5, 0.4, 60, 62],
+      [1.5, 0.4, 52, 62],
+      [1.5, 0.4, 55, 62],
+      [1.5, 0.4, 60, 62],
+      [2, 0.45, 36, 78],
+      [3, 0.45, 43, 74],
+      [2.5, 0.4, 52, 62],
+      [2.5, 0.4, 55, 62],
+      [2.5, 0.4, 60, 62],
+      [3.5, 0.4, 52, 62],
+      [3.5, 0.4, 55, 62],
+      [3.5, 0.4, 60, 62],
+      [4, 0.45, 43, 78],
+      [5, 0.45, 50, 74],
+      [4.5, 0.4, 53, 62],
+      [4.5, 0.4, 55, 62],
+      [4.5, 0.4, 59, 62],
+      [5.5, 0.4, 53, 62],
+      [5.5, 0.4, 55, 62],
+      [5.5, 0.4, 59, 62],
+      [6, 0.45, 36, 78],
+      [7, 0.45, 43, 74],
+      [6.5, 0.4, 52, 62],
+      [6.5, 0.4, 55, 62],
+      [6.5, 0.4, 60, 62],
+      [7.5, 0.4, 52, 62],
+      [7.5, 0.4, 55, 62],
+      [7.5, 0.4, 60, 62]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swing",
+   "title": "Swing",
+   "block": "idea-swing",
+   "pair": [
+    {
+     "name": "even",
+     "label": "Even",
+     "tempo": 132,
+     "beats": 8.5,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [0, 0.475, 67, 88],
+      [0.5, 0.475, 69, 72],
+      [1, 0.475, 70, 88],
+      [1.5, 0.475, 72, 72],
+      [2, 0.475, 74, 88],
+      [2.5, 0.475, 72, 72],
+      [3, 0.475, 70, 88],
+      [3.5, 0.475, 69, 72],
+      [4, 0.475, 67, 88],
+      [4.5, 0.475, 65, 72],
+      [5, 0.475, 67, 88],
+      [5.5, 0.475, 70, 72],
+      [6, 0.475, 74, 88],
+      [6.5, 0.475, 72, 72],
+      [7, 0.475, 70, 88],
+      [7.5, 1, 67, 86]
+     ],
+     "accomp": [
+      [0, 0.9, 43, 76],
+      [1, 0.9, 45, 76],
+      [1, 0.3, 58, 54],
+      [1, 0.3, 62, 54],
+      [1, 0.3, 65, 54],
+      [2, 0.9, 46, 76],
+      [3, 0.9, 48, 76],
+      [3, 0.3, 58, 54],
+      [3, 0.3, 62, 54],
+      [3, 0.3, 65, 54],
+      [4, 0.9, 50, 76],
+      [5, 0.9, 48, 76],
+      [5, 0.3, 58, 54],
+      [5, 0.3, 62, 54],
+      [5, 0.3, 65, 54],
+      [6, 0.9, 46, 76],
+      [7, 0.9, 45, 76],
+      [7, 0.3, 58, 54],
+      [7, 0.3, 62, 54],
+      [7, 0.3, 65, 54]
+     ]
+    },
+    {
+     "name": "swung",
+     "label": "Swung",
+     "tempo": 132,
+     "beats": 8.5,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [0, 0.6333333333333333, 67, 88],
+      [0.6666666666666666, 0.31666666666666665, 69, 72],
+      [1, 0.6333333333333333, 70, 88],
+      [1.6666666666666665, 0.31666666666666665, 72, 72],
+      [2, 0.6333333333333333, 74, 88],
+      [2.6666666666666665, 0.31666666666666665, 72, 72],
+      [3, 0.6333333333333333, 70, 88],
+      [3.6666666666666665, 0.31666666666666665, 69, 72],
+      [4, 0.6333333333333333, 67, 88],
+      [4.666666666666667, 0.31666666666666665, 65, 72],
+      [5, 0.6333333333333333, 67, 88],
+      [5.666666666666667, 0.31666666666666665, 70, 72],
+      [6, 0.6333333333333333, 74, 88],
+      [6.666666666666667, 0.31666666666666665, 72, 72],
+      [7, 0.6333333333333333, 70, 88],
+      [7.5, 1, 67, 86]
+     ],
+     "accomp": [
+      [0, 0.9, 43, 76],
+      [1, 0.9, 45, 76],
+      [1, 0.3, 58, 54],
+      [1, 0.3, 62, 54],
+      [1, 0.3, 65, 54],
+      [2, 0.9, 46, 76],
+      [3, 0.9, 48, 76],
+      [3, 0.3, 58, 54],
+      [3, 0.3, 62, 54],
+      [3, 0.3, 65, 54],
+      [4, 0.9, 50, 76],
+      [5, 0.9, 48, 76],
+      [5, 0.3, 58, 54],
+      [5, 0.3, 62, 54],
+      [5, 0.3, 65, 54],
+      [6, 0.9, 46, 76],
+      [7, 0.9, 45, 76],
+      [7, 0.3, 58, 54],
+      [7, 0.3, 62, 54],
+      [7, 0.3, 65, 54]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "form",
+   "title": "The shape of a rag",
+   "block": "idea-form",
+   "html": "<div class=\"form-strip\" style=\"margin-top:16px\" aria-label=\"Rag form, Maple Leaf Rag as written\"><div class=\"fs sec\" data-k=\"A\">A</div><div class=\"fs sec\" data-k=\"A\">A</div><div class=\"fs sec\" data-k=\"B\">B</div><div class=\"fs sec\" data-k=\"B\">B</div><div class=\"fs sec\" data-k=\"A\">A</div><div class=\"fs sec\" data-k=\"C\">C</div><div class=\"fs sec\" data-k=\"C\">C</div><div class=\"fs sec\" data-k=\"D\">D</div><div class=\"fs sec\" data-k=\"D\">D</div></div>"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1908",
+   "title": "Paris writes a cakewalk",
+   "block": "bridge-1908"
+  },
+  {
+   "kicker": "Bridge · 1913",
+   "title": "Two new rhythms, one year",
+   "block": "bridge-1913"
+  },
+  {
+   "kicker": "Bridge · 1912–1917",
+   "title": "Ragtime reaches the novel and the ballet",
+   "block": "bridge-ragtime"
+  }
+ ],
+ "turning_points": [
+ {
+  "year": 1899,
+  "title": "\"Maple Leaf Rag\" in print",
+  "text": "John Stark &amp; Son publish Scott Joplin's rag in Sedalia, Missouri.[[brit-joplin]]"
+ },
+ {
+  "year": 1903,
+  "title": "The blues at a railway station",
+  "text": "At Tutwiler station, Mississippi, W. C. Handy hears a slide guitarist sing the blues.[[handy-tutwiler]]"
+ },
+ {
+  "year": 1906,
+  "title": "Records come home",
+  "text": "Victor hides the phonograph horn inside a cabinet, and records move into the living room.[[loc-victrola]]"
+ },
+ {
+  "year": 1912,
+  "title": "The blues in print",
+  "text": "W. C. Handy publishes \"The Memphis Blues\", one of the first blues in print.[[handy-memphis]]"
+ },
+ {
+  "year": 1917,
+  "title": "Jazz on record",
+  "text": "The Original Dixieland Jass Band records \"Livery Stable Blues\" for Victor on 26 February; issued that spring, it makes the word \"jazz\" known across the country.[[loc-livery,livery-animals]]"
+ }
+],
+ "deeper": [
+  {
+   "title": "A rag's strains and keys",
+   "block": "deeper-form"
+  },
+  {
+   "title": "The twelve bars of the band's blues",
+   "block": "deeper-blues"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "\"At a Georgia Camp Meeting\"", "hear": "ch:american-roots/georgia-camp-meeting 6.03-14.23", "hear_label": "Sousa's Band, chapter 8",
+   "who": "Kerry Mills",
+   "year": 1897,
+   "note": "A march published to be danced as a two-step, polka or cakewalk: hear the dance that came before the rag."
+  },
+  {
+   "work": "\"Maple Leaf Rag\"", "hear": "maple-leaf 1.14-9.31", "hear_label": "the rag's opening",
+   "who": "Scott Joplin",
+   "year": 1899,
+   "note": "The guided record above; then hear it on piano."
+  },
+  {
+   "work": "\"The Entertainer\"",
+   "who": "Scott Joplin",
+   "year": 1902,
+   "note": "Four strains, as in \"Maple Leaf Rag\", plus an introduction and an interlude before the last strain."
+  },
+  {
+   "work": "\"Nobody\"",
+   "who": "Bert Williams",
+   "year": 1905,
+   "note": "A stage song, half sung and half spoken."
+  },
+  {
+   "work": "Records by Europe's Society Orchestra", "hear": "castle-house 5.11-13.26", "hear_label": "Castle House Rag",
+   "who": "James Reese Europe",
+   "year": "1913–14",
+   "note": "Dance music for the Castles; the second guided record."
+  },
+  {
+   "work": "\"St. Louis Blues\"", "hear": "ch:blues-and-jazz-age/st-louis 4.34-18.46", "hear_label": "Bessie Smith, chapter 12",
+   "who": "W. C. Handy",
+   "year": 1914,
+   "note": "Handy's most famous blues, with a tango section; it returns in chapter 12."
+  },
+  {
+   "work": "\"Livery Stable Blues\"", "hear": "livery-stable 4.6-16.49", "hear_label": "the first theme",
+   "who": "Original Dixieland Jass Band",
+   "year": 1917,
+   "note": "The first jazz record issued: the fourth guided record."
+  }
+ ]
+}

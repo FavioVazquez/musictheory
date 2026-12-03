@@ -1,0 +1,520 @@
+{
+ "id": "reading-3-rhythm",
+ "number": "R3",
+ "page": {
+  "title": "Long and short: <em>rhythm and metre</em>",
+  "kicker": "Reading music · Lesson 3",
+  "description": "Learn to read rhythm: note values from whole to sixteenth notes, beams, rests, ties, dots, the fermata and the time signature, with Mozart's Eine kleine Nachtmusik and Beethoven's Fifth.",
+  "promise": "You will be able to read how long each note lasts, count the beats in a bar from the time signature, and find the rests, ties and fermatas in a real score."
+ },
+ "tracks": [
+  {
+   "id": "k525",
+   "source": "score-mozart-ekn1",
+   "render": "work/classical-style/ekn-allegro",
+   "score_staves": [{"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Viola", "short": "Va."}, {"name": "Cello", "short": "Vc."}],
+   "title": "Eine kleine Nachtmusik, K. 525: I. Allegro",
+   "performer": "Our render: General MIDI strings",
+   "year": "render",
+   "composer": "Wolfgang Amadeus Mozart",
+   "composed": "1787",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "Mozart's serenade for strings, entered in his own catalogue on 10 August 1787.[[kv-525]] Its opening is the lesson's main text for note values: quarter, eighth, sixteenth, half and whole notes, rests and dots, all on the top staff, the first violin.[[mutopia-900]]",
+   "rec": "Score played by computer: our render of the Mutopia Project edition no. 900 (from the score on IMSLP; typesetting placed in the public domain): studio renderer, General MIDI sounds (violins, viola, cello), one steady tempo of 140 quarter notes a minute, every note at one loudness (the score's dynamics are not played). The exposition repeat is played. For the render the four part files were joined into one file, the written-out trills of LilyPond's playback version were kept, and one two-voice bar was written as chords; no notes were changed (checked against the edition's own MIDI file).",
+   "score": {
+    "source": "score-mozart-ekn1",
+    "label": "Mutopia edition no. 900 (public domain), engraved by the studio. Bar numbers count the repeated exposition, so bar 56 here is bar 1 again."
+   },
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition: first theme, G major",
+     "t0": 0.0,
+     "t1": 17.143
+    },
+    {
+     "k": "x",
+     "short": "bridge",
+     "label": "Transition to the new key",
+     "t0": 17.143,
+     "t1": 46.286
+    },
+    {
+     "k": "B",
+     "label": "Second theme, D major",
+     "t0": 46.286,
+     "t1": 58.286
+    },
+    {
+     "k": "x",
+     "short": "close",
+     "label": "Closing themes, D major",
+     "t0": 58.286,
+     "t1": 94.286
+    },
+    {
+     "k": "A",
+     "label": "Exposition repeated",
+     "t0": 94.286,
+     "t1": 188.571
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 188.571,
+     "t1": 222.857
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation: first theme, G major",
+     "t0": 222.857,
+     "t1": 240.0,
+     "short": "recap"
+    },
+    {
+     "k": "x",
+     "short": "bridge",
+     "label": "Transition, staying at home",
+     "t0": 240.0,
+     "t1": 265.714
+    },
+    {
+     "k": "B",
+     "label": "Second theme, now in G major",
+     "t0": 265.714,
+     "t1": 277.714,
+     "short": "B home"
+    },
+    {
+     "k": "x",
+     "short": "close",
+     "label": "Closing themes, G major",
+     "t0": 277.714,
+     "t1": 318.857
+    },
+    {
+     "k": "x",
+     "short": "coda",
+     "label": "Coda",
+     "t0": 318.857,
+     "t1": 334.2
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Tap the beat and count from one heavy beat to the next: twos or threes?"
+    },
+    {
+     "t": 0.0,
+     "title": "Four beats a bar",
+     "text": "The time signature is a large C, common time: 4/4, four quarter-note beats in every bar. The opening chord is a quarter note on ONE; each bar lasts 1.7 seconds."
+    },
+    {
+     "t": 1.714,
+     "title": "Eighth notes, beamed",
+     "text": "Bar 2 starts with two beamed pairs of eighth notes, two to a beat, then a quarter note at 0:02.6 and a quarter rest at 0:03.0."
+    },
+    {
+     "t": 6.857,
+     "title": "Dotted notes",
+     "text": "Bar 5: a short chord, an eighth rest, then a dotted quarter G at 0:07.3, one and a half beats long. Bar 6 does the same on F♯."
+    },
+    {
+     "t": 17.143,
+     "title": "Half notes",
+     "text": "Bar 11: two half notes, D and E, two beats each."
+    },
+    {
+     "t": 32.571,
+     "title": "Sixteenth notes",
+     "text": "Bars 20-21: the first violin plays four notes to a beat on repeated notes, D, E, F♯, G, A, B, C♯, up to a high D at 0:36.0."
+    },
+    {
+     "t": 217.714,
+     "title": "A whole note",
+     "text": "Four quarter notes climb, B♭, B, C, C♯, then a whole note D holds through all of the next bar, 3:39.4 to 3:41.1."
+    }
+   ],
+   "quiz": {
+    "type": "tapalong",
+    "staff": 1,
+    "bars": "1-4",
+    "prompt_html": "Hear the first four bars of the top staff, lit, then tap them: one tap for each note or chord, and stay still for each rest. Nothing is scored; your taps are drawn beside the real notes.",
+    "label": "Hear it, then tap it"
+   }
+  },
+  {
+   "id": "sym5",
+   "source": "rec-sym5-fulda",
+   "title": "Symphony No. 5 in C minor, Op. 67: I. Allegro con brio",
+   "performer": "Fulda Symphonic Orchestra, Simon Schindler",
+   "year": "2002",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1808",
+   "start": 0.0,
+   "end": null,
+   "lede": "Beethoven's Fifth was first played on 22 December 1808 at the Theater an der Wien.[[esm-sym5]] A real orchestra plays its opening here: three quick notes and a long one, held, twice.[[mutopia-941]] The orchestra released this concert under the EFF Open Audio License.[[fso-oal]]",
+   "rec": "(O) Fulda Symphonic Orchestra, conductor Simon Schindler, Grosser Saal der Orangerie Fulda, 10 March 2002; EFF Open Audio License 1.0. Complete movement, with the exposition repeat; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition: the motif, then the build-up",
+     "t0": 0.0,
+     "t1": 43.5,
+     "short": "motif"
+    },
+    {
+     "k": "B",
+     "label": "Horn call, then the second theme (E♭ major)",
+     "t0": 43.5,
+     "t1": 76.4
+    },
+    {
+     "k": "x",
+     "label": "Closing, E♭ major",
+     "t0": 76.4,
+     "t1": 86.3,
+     "short": "close"
+    },
+    {
+     "k": "A",
+     "label": "Exposition repeated",
+     "t0": 86.3,
+     "t1": 172.7
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 172.7,
+     "t1": 215.5
+    },
+    {
+     "k": "C",
+     "label": "Development: the motif shrinks",
+     "t0": 215.5,
+     "t1": 241.8,
+     "short": "shrinks"
+    },
+    {
+     "k": "x",
+     "label": "Outburst and the road home",
+     "t0": 241.8,
+     "t1": 255.0,
+     "short": "home"
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation",
+     "t0": 255.0,
+     "t1": 271.0,
+     "short": "recap"
+    },
+    {
+     "k": "x",
+     "label": "The oboe alone",
+     "t0": 271.0,
+     "t1": 284.0,
+     "short": "oboe"
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation continues",
+     "t0": 284.0,
+     "t1": 305.4,
+     "short": "recap"
+    },
+    {
+     "k": "B",
+     "label": "The call and the second theme, now in C major",
+     "t0": 305.4,
+     "t1": 350.3,
+     "short": "B home"
+    },
+    {
+     "k": "x",
+     "label": "Coda",
+     "t0": 350.3,
+     "t1": 436.02,
+     "short": "coda"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Which notes are long, and do they keep to a steady beat?"
+    },
+    {
+     "t": 0.15,
+     "title": "Three quick notes and a held one",
+     "text": "Three quick G's (0:00.2 to 0:00.7), then an E♭ held from 0:00.8 to 0:02.7: on paper a half note under a fermata."
+    },
+    {
+     "t": 2.8,
+     "title": "Again, a step lower",
+     "text": "Three F's from 0:02.8, then a D from 0:03.5, held until it fades by 0:06: two half notes tied across the bar line, under a fermata."
+    },
+    {
+     "t": 6.5,
+     "title": "Soft, then growing",
+     "text": "From 0:06.5 the music turns soft, then grows louder and louder until 0:14."
+    }
+   ]
+  },
+  {
+   "id": "sym5score",
+   "source": "score-sym5-mutopia941",
+   "render": "work/reading/sym5-opening",
+   "score_staves": [{"name": "Flutes", "short": "Fl."}, {"name": "Oboes", "short": "Ob."}, {"name": "Clarinets in B♭", "short": "Cl."}, {"name": "Bassoons", "short": "Bn."}, {"name": "Horns in E♭", "short": "Hn."}, {"name": "Trumpets in C", "short": "Tpt."}, {"name": "Timpani", "short": "Timp."}, {"name": "Violin 1", "short": "Vl. 1"}, {"name": "Violin 2", "short": "Vl. 2"}, {"name": "Viola", "short": "Va."}, {"name": "Cello", "short": "Vc."}, {"name": "Double bass", "short": "Cb."}],
+   "render_pending": true,
+   "title": "Symphony No. 5 in C minor, Op. 67: I. Allegro con brio, bars 1-24",
+   "performer": "Our render: General MIDI orchestra",
+   "year": "render",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1807–08",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "The full score of the opening, all the instruments top to bottom, with the notes lit as the computer plays them.[[mutopia-941]]",
+   "rec": "Score played by computer: our render of bars 1-24 of the Mutopia Project edition no. 941 (typeset by Stelios Samelis, adapted to LilyPond 2.16.2 by Johannes Heinecke, from the Breitkopf und Härtel edition of 1862-1865; placed in the public domain), General MIDI sounds.",
+   "score": {
+    "source": "score-sym5-mutopia941",
+    "label": "Mutopia edition no. 941 (public domain), bars 1-24, engraved by the studio."
+   },
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "A rest, then three eighth notes",
+     "text": "Bar 1 of 2/4 opens with an eighth rest; three beamed eighth notes follow."
+    },
+    {
+     "t": 0.625,
+     "title": "A half note under a fermata",
+     "text": "The long E♭ is a half note, and the fermata over it says: hold it longer than written."
+    },
+    {
+     "t": 1.875,
+     "title": "Tied across the bar line",
+     "text": "The D in bar 4 is tied to the D in bar 5: one sound, four beats, with a fermata on the second half."
+    }
+   ]
+  },
+  {
+   "id": "danube",
+   "source": "rec-danube-1909-moliner-lp",
+   "title": "The Blue Danube (opening waltz)",
+   "performer": "Victor Dance Orchestra",
+   "year": "1909",
+   "composer": "Johann Strauss II",
+   "composed": "1866–67",
+   "start": 0.0,
+   "end": 40.2,
+   "lede": "Strauss's waltz was first performed in Vienna in February 1867, as a choral waltz; this orchestral version is how the world came to know it. This dance-orchestra arrangement skips the long introduction and starts straight on the famous tune.[[wiki-blue-danube,loc-danube-1909]]",
+   "rec": "Victor Dance Orchestra, conducted by Walter B. Rogers. Victor 31415, matrix C-6894-1, recorded 18 March 1909. Library of Congress, National Jukebox. Public domain (US: published before 1926). Excerpt: the first 40 seconds (the opening waltz tune). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 4.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The climbing tune, twice",
+     "t0": 0.0,
+     "t1": 10.2
+    },
+    {
+     "k": "B",
+     "label": "The climb, higher, twice",
+     "t0": 10.2,
+     "t1": 20.0
+    },
+    {
+     "k": "A",
+     "label": "The climbing tune returns",
+     "t0": 20.0,
+     "t1": 40.2
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Twos or threes this time? And does the tune climb or fall?"
+    },
+    {
+     "t": 0.67,
+     "title": "The tune climbs",
+     "text": "Three notes going up, D, F♯ and A, the notes of one chord, then a long note at the top at 0:02.4. Strauss's tune rises through the chord of D major.[[wiki-blue-danube]]"
+    },
+    {
+     "t": 2.37,
+     "title": "ONE two three",
+     "text": "The long note lands on ONE, with a low note in the bass under it. Then two short chords answer, at 0:02.8 and 0:03.2: ONE two three, oom-pah-pah. A waltz is in triple metre.[[wiki-waltz]]",
+     "ask": "Twos or threes?"
+    },
+    {
+     "t": 5.75,
+     "title": "The climb again",
+     "text": "The same three rising notes start the second phrase: the tune repeats."
+    },
+    {
+     "t": 7.36,
+     "title": "Count with the bass",
+     "text": "The deepest notes now come clearly on each ONE: at 0:07.4, 0:08.6, 0:09.8 and 0:11.0, a bar about every 1.2 seconds. Each bar holds three beats."
+    },
+    {
+     "t": 10.58,
+     "title": "The climb, from a new note",
+     "text": "The third phrase starts on a new note (C♯, twice) and climbs higher than before, to B at 0:12.5. The shape is the same, the notes are new, and the harmony underneath has changed with it."
+    },
+    {
+     "t": 14.62,
+     "title": "And again",
+     "text": "The higher climb is played a second time."
+    },
+    {
+     "t": 20.05,
+     "title": "The climb returns",
+     "text": "Back to the opening climb, D, F♯, A. The first idea twice, a variation of it twice, the first idea again: repetition and contrast, the root of musical form. The excerpt ends where the next tune begins."
+    }
+   ],
+   "beats": [
+    7.355,
+    8.58,
+    9.793,
+    10.954,
+    12.146,
+    13.417,
+    14.566
+   ]
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "Counting aloud, and the C sign",
+   "block": "deeper-counting"
+  },
+  {
+   "title": "A rest is not a pickup",
+   "block": "deeper-silent-start"
+  },
+  {
+   "title": "The repeat sign in the Mozart",
+   "block": "deeper-repeat"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Quarter note",
+   "html": "A note with a filled-in head and a stem; in 2/4, 3/4 and 4/4 it lasts one beat."
+  },
+  {
+   "term": "Stem",
+   "html": "The thin line attached to a notehead, standing up or hanging down."
+  },
+  {
+   "term": "Time signature",
+   "html": "The sign at the start of the music that counts the beats: most often two numbers stacked, the top for how many beats fill a bar, the bottom for which note gets one beat (4 means a quarter note; in 6/8 the eighth is counted, and the beat is three eighths together); a large C means 4/4."
+  },
+  {
+   "term": "Eighth note",
+   "html": "Half a quarter note: a filled head and a stem with one flag, or one beam when it is joined to its neighbours."
+  },
+  {
+   "term": "Flag",
+   "html": "A small tail on the end of a stem: one for an eighth note, two for a sixteenth note."
+  },
+  {
+   "term": "Beam",
+   "html": "A thick line across the stems of quick notes that replaces their flags and groups them, usually one beat at a time."
+  },
+  {
+   "term": "Sixteenth note",
+   "html": "A quarter of a quarter note: four of them fill one quarter-note beat. Its sign has two flags, or two beams."
+  },
+  {
+   "term": "Rest",
+   "html": "A counted silence; each note value has a rest of the same length."
+  },
+  {
+   "term": "Half note",
+   "html": "A note with a hollow head and a stem, as long as two quarter notes."
+  },
+  {
+   "term": "Fermata",
+   "html": "A curve over a dot, above a note or rest: hold it longer than written, until the conductor or player moves on."
+  },
+  {
+   "term": "Tie",
+   "html": "A curved line between two notes of the same pitch that makes them one sound, as long as both together; it can cross a bar line."
+  },
+  {
+   "term": "Dot",
+   "html": "A dot just after a note adds half the note's value: in 2/4, 3/4 or 4/4 a dotted quarter note lasts one and a half beats."
+  },
+  {
+   "term": "Whole note",
+   "html": "A hollow head with no stem, as long as two half notes or four quarter notes."
+  }
+ ],
+ "sources": [
+  {
+   "id": "mutopia-900",
+   "text": "Mutopia Project no. 900, \"Eine kleine Nachtmusik (1st movement)\", KV 525, from the score on IMSLP; public domain.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=900"
+  },
+  {
+   "id": "mutopia-941",
+   "text": "Mutopia Project no. 941, Beethoven, Symphony No. 5, Op. 67, 1st movement: typeset by Stelios Samelis, adapted to LilyPond 2.16.2 by Johannes Heinecke, from the Breitkopf und Härtel edition (1862-1865); public domain. LilyPond source (violinoone.ly and the other parts) read for bars 1-5.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=941"
+  },
+  {
+   "id": "kv-525",
+   "text": "Mozarteum, Köchel catalogue online, KV 525, \"Eine kleine Nachtmusik\" (Vienna, 10 August 1787; five movements in Mozart's catalogue; first edition J. André, Offenbach, 1825-1827).",
+   "url": "https://kv.mozarteum.at/de/work/eine-kleine-nachtmusik-6049"
+  },
+  {
+   "id": "esm-sym5",
+   "text": "Eastman School of Music, Beethoven Symphony Basics, \"Symphony No. 5\" (first sketches in early 1804, near the end of a sketchbook in use since late 1802; the concert of 22 December 1808: also the Sixth Symphony, the Fourth Piano Concerto, the Choral Fantasy and parts of the Mass in C; the four-note opening gesture).",
+   "url": "https://www.esm.rochester.edu/beethoven/?p=24"
+  },
+  {
+   "id": "fso-oal",
+   "text": "Fulda Symphonic Orchestra, free music page (Wayback Machine, 3 August 2004): \"The music is available under the EFF Open Audio License Version 1.0\"; concert of 10 March 2002.",
+   "url": "http://web.archive.org/web/20040803133202/http://www-plan.cs.colorado.edu/henkel/fso/index-en.html"
+  },
+  {
+   "id": "wiki-waltz",
+   "text": "\"Waltz\", Wikipedia (triple metre, 3/4 time).",
+   "url": "https://en.wikipedia.org/wiki/Waltz"
+  },
+  {
+   "id": "loc-danube-1909",
+   "text": "Library of Congress, National Jukebox: Victor Dance Orchestra, \"Blue Danube Waltz\", Victor 31415, 18 March 1909.",
+   "url": "https://www.loc.gov/item/jukebox-316780/"
+  },
+  {
+   "id": "bu-landsberg6",
+   "text": "Boston University Center for Beethoven Research, \"Publications of Sketchbooks\": the sketchbook Berlin MS Landsberg 6 (late 1802 to early 1804) contains Beethoven's first sketches for the Fifth Symphony.",
+   "url": "https://www.bu.edu/beethovencenter/?p=212"
+  },
+  {
+   "id": "wiki-timesig",
+   "text": "\"Time signature\", Wikipedia (common time, written C, for 4/4; cut time, a C with a vertical stroke, for 2/2).",
+   "url": "https://en.wikipedia.org/wiki/Time_signature"
+  },
+  {
+   "id": "wiki-rest",
+   "text": "\"Rest (music)\", Wikipedia (a whole rest fills a whole bar of silence in any time signature; a rest of several bars is shown with the number of bars printed above the staff).",
+   "url": "https://en.wikipedia.org/wiki/Rest_(music)"
+  },
+  {
+   "id": "wiki-blue-danube",
+   "text": "\"The Blue Danube\", Wikipedia (composed 1866, first performed 15 February 1867; the rising D major triad).",
+   "url": "https://en.wikipedia.org/wiki/The_Blue_Danube"
+  }
+ ]
+}

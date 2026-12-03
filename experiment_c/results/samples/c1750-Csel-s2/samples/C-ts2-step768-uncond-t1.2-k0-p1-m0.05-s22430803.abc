@@ -1,0 +1,42 @@
+%unseen v2-prereg-0.6 c1750-C-s2
+X:1
+M:4/4
+L:1/8
+K:A
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=treble
+V:4 clef=alto
+V:5 clef=tenor
+V:6 clef=bass
+V:7 clef=treble
+V:8 clef=treble
+V:9 clef=bass
+[V:1]e A A d/2 d/2 A E z2|[V:2]d e f e/2 f/2 e E E/2 E/2|[V:3]d c c d/2 d/2 e G z2|[V:4]z4 A, B, A, A,|[V:5]z4 C G, A, C/2 C/2|[V:6]z8|[V:7]B E F A/2 B/2 c E z2|[V:8]z16|
+[V:1]f f f e/2 f/2 g E z2|[V:2]d/2 d/2 d d G E z2|[V:3]d d d e/2 e/2 e G z2|[V:4]A, A, z2 A, B, C D/2 D/2|[V:5]D D z2 E D C C|[V:6]B, B,/2 B,/2 G, E,/2 E,/2 E, G, z2|[V:7]a d z2 z4|[V:8]a A B/2 B/2 B/2 B/2 B G z2|[V:9]F, F, G, E,/2 E,/2 E, G, z2|
+[V:1]B d e e/2 e/2 e A z c/2 c/2|[V:2]d f a a/2 a/2 e e z2|[V:3]d d d c/2 d/2 c c z2|[V:4]A A A E/2 G/2 E E z2|[V:5]D D D C/2 B,/2 A, A, z2|[V:6]B, B, A, A, A, G, z2|[V:7]a f e e e e z2|[V:8]d f f e/2 f/2 e E z2|[V:9]B, B, A, A,, A,, A, z2|
+[V:1]e e a a a a/2 a/2 a g|[V:2]e2 e e e e/2 e/2 f d|[V:3]c2 c c c c/2 c/2 d d|[V:4]E E E E/2 E/2 E E E F|[V:5]C C C C/2 C/2 C C C D|[V:6]A, A, A, A,/2 A,/2 A, A, A, B,|[V:7]a c' a a/2 a/2 a a a b|[V:8]e e e e/2 e/2 e e d d|[V:9]A, A, A, A,/2 A,/2 A, A, A, B,|
+[V:1]g e e e/2 e/2 e A z b/2 b/2|[V:2]e A A A/2 A/2 A F z2|[V:3]e e e e/2 e/2 c A z2|[V:4]A G G G/2 G/2 E D z2|[V:5]E E E E/2 E/2 E D z2|[V:6]C C C C/2 C/2 A, F, z2|[V:7]e e e e e f z2|[V:8]c e e e e f z2|[V:9]C C C C/2 C/2 A, F, z2|
+[V:1]f a e e/2 e/2 e e z b/2 b/2|[V:2]A f e e/2 e/2 e c z g/2 g/2|[V:3]c A A A c z B B|[V:4]E E E E/2 E/2 C A, z E/2 E/2|[V:5]C C C C/2 C/2 E C z B,/2 B,/2|[V:6]A, A, A, A,/2 A,/2 C A, z E,/2 E,/2|[V:7]e a e e/2 e/2 e A z e/2 e/2|[V:8]c E z e/2 e/2 e A z d/2 d/2|[V:9]A, A, A, A,/2 A,/2 C A, z B,/2 B,/2|
+[V:1]e e e e/2 e/2 f f e f|[V:2]a e e e/2 e/2 f a a2|[V:3]c c B A/2 A/2 A d c2|[V:4]E E E E/2 E/2 F D C2|[V:5]A, A, B, B,/2 B,/2 D A, z2|[V:6]A, G, G, F,/2 F,/2 D, D, A, A,,|[V:7]e/2 e/2 e/2 e/2 g/2 g/2 g/2 g/2 f f e f|[V:8]c/2 c/2 c/2 c/2 B/2 B/2 B/2 B/2 d c c c|[V:9]A, G, G, F,/2 F,/2 D, D, A, A,,|
+[V:1]d d e d e/2 f/2 e/2 d/2 c2|[V:2]f f e d e/2 f/2 e/2 d/2 c2|[V:3]B A A B/2 B/2 B G E2|[V:4]D D C D/2 E/2 E2 E2|[V:5]A, A, C B,/2 B,/2 B,2 B,2|[V:6]D, D, A, G,/2 A,/2 E, E, A,2|[V:7]f f e d e e e2|[V:8]d d c B/2 B/2 B G A2|[V:9]D, D, A, G,/2 A,/2 E,2 A, A,,|
+[V:1]B4 A4||[V:2]B4 A4||[V:3]E4 E4||[V:4]F4 E4||[V:5]D4 C4||[V:6]B,,4 C,4||[V:6]d4 c4||[V:7]c4 e4||[V:8]B4 A4||[V:9]B,,4 C,4||
+[V:1]z8||[V:2]z8||[V:3]z8||[V:4]z8||[V:5]z8||[V:6]z8||[V:7]z8||[V:8]F8||[V:9]F,8||
+[V:1]z2 E E A2 E E|[V:2]z32|[V:3]z8|[V:4]z8|[V:5]z8|[V:6]z8|[V:7]e G G e A2 z2|[V:8]A3 c c e e2|[V:9]A, B, C A, A, G, A, A,,|
+[V:1]A2 z c/2 c/2 d2 D D|[V:2]z32|[V:3]z32|[V:4]z32|[V:5]z32|[V:6]z2 A,/2 A,/2 A,/2 A,/2 B, B, B,2|[V:7]c c c c d B c2|[V:8]c2 z A/2 c/2 d B c2|[V:9]F,2 z F,/2 F,/2 B, G, E, D,|
+[V:1]G2 z e/2 e/2 c2 z c/2 c/2|[V:2]z8|[V:3]z4 z c/2 c/2 c2|[V:4]z2 z C/2 C/2 F2 z E/2 E/2|[V:5]z2 z C/2 C/2 C2 z C/2 C/2|[V:6]z C/2 C/2 A,2 z F,/2 F,/2 A,2|[V:7]c E z e/2 e/2 f2 z a/2 a/2|[V:8]c G c c c2 z c/2 c/2|[V:9]E,3 A,/2 A,/2 A, F, C C,|
+[V:1]c c/2 c/2 f f g g z g/2 g/2|[V:2]z2 z c/2 c/2 e e e e/2 e/2|[V:3]A A z c/2 c/2 B B B B/2 B/2|[V:4]E E E E/2 E/2 E E E E/2 E/2|[V:5]C C A, A, A, G, G, G,/2 G,/2|[V:6]C, A,, z A,/2 A,/2 G, G, G, E,/2 E,/2|[V:7]e/2 e/2 e/2 e/2 e/2 e/2 e/2 e/2 e e/2 e/2 e e/2 e/2|[V:8]c c c c/2 c/2 B B B B/2 B/2|[V:9]C, A,, z A,/2 A,/2 G, G, G, G,/2 E,/2|
+[V:1]f f e e e2 z2|[V:2]a a b g a2 z2|[V:3]c c B B c2 z2|[V:4]F F D E/2 D/2 C2 z2|[V:5]A, A, B, G, A,2 z2|[V:6]F, D, G, G,, A,,2 z2|[V:7]f/2 f/2 f/2 f/2 e e a2 z2|[V:8]c c B B c2 z2|[V:9]F, D, G, G,, A,, A,, D, D,,|
+[V:1]z32|[V:2]z32|[V:3]z8|[V:4]z32|[V:5]z32|[V:6]z32|[V:7]z4 z2 z f/2 f/2|[V:8]z2 z2 z4|[V:9]C, A,, B,, G,, A,, B,, A,, F,,|
+[V:1]z8|[V:2]z8|[V:3]z2 z A/2 A/2 A A A A/2 A/2|[V:4]z8|[V:5]z8|[V:6]z8|[V:7]g g g f/2 e/2 f f/2 e/2 e3/2 d/2|[V:8]z2 z d d c c2|[V:9]B,, G,, B,, G,, A,,2 z A,,|
+[V:1]z8|[V:2]z8|[V:3]F F E E F/2 G/2 F/2 E/2 D2|[V:4]z D/2 D/2 D C/2 B,/2 A,2 B,2|[V:5]z A,/2 A,/2 A, G,/2 G,/2 F, F, F, B,/2 B,/2|[V:6]z D,/2 D,/2 D, A,,/2 A,,/2 D, D, D, B,,/2 B,,/2|[V:7]d2 z e/2 e/2 f f f e/2 d/2|[V:8]f2 z c/2 c/2 A A d d/2 d/2|[V:9]D, D,/2 D,/2 D, A,, D, D, D, B,,/2 B,,/2|
+[V:1]z8|[V:2]z8|[V:3]F F F G G2 G/2 G/2 G/2 G/2|[V:4]A, D C C B, B, C C/2 C/2|[V:5]F, F, F, F,/2 F,/2 F, F, G, G,/2 G,/2|[V:6]F, D, D, B,,/2 B,,/2 D, D, E, E,|[V:7]d/2 d/2 d/2 d/2 d/2 f/2 f/2 g/2 g g g e|[V:8]A F F B B B B c|[V:9]F, D, D, B,, D, D, E, E,|
+[V:1]z32|[V:2]z32|[V:3]A A A A B A/2 G/2 G2|[V:4]C C D D/2 D/2 D D/2 D/2 D2|[V:5]A, A, A, A,/2 A,/2 B, A,/2 G,/2 G,2|[V:6]F, F, F, F,/2 F,/2 G, D,/2 G,/2 G,2|[V:7]e/2 e/2 e/2 e/2 f/2 f/2 f/2 f/2 d d d d|[V:8]c2 A A B A/2 G/2 G2|[V:9]F, F, F, F,/2 F,/2 G, D, E, E,|
+[V:1]z8|[V:2]z8|[V:3]z16|[V:4]z8|[V:5]z16||[V:6]z C,/2 C,/2 D, D,/2 D,/2 G,2 F,2|[V:7]B/2 d/2 d/2 d/2 B/2 B/2 B/2 d/2 e e e/2 e/2 c/2 e/2|[V:8]F F/2 F/2 G G/2 G/2 G G A/2 B/2 c/2 c/2|[V:9]D, E, F, D, C, C, F, F,,|
+[V:1]z8|[V:2]z8|[V:3]z4 z G/2 G/2 F F/2 F/2|[V:4]z D/2 D/2 D D/2 D/2 E E E E/2 E/2|[V:5]z B,/2 B,/2 B, B,/2 B,/2 B, B, A, A,/2 A,/2|[V:6]z B,,/2 B,,/2 B,, B,,/2 B,,/2 E, E,/2 E,/2 F, F,|[V:7]d/2 D/2 D/2 D/2 B,/2 B,/2 B,/2 B,/2 e e e/2 e/2 c/2 e/2|[V:8]F/2 F/2 F/2 F/2 F/2 F/2 F/2 F/2 B B c c|[V:9]z B,,/2 B,,/2 B,, B,, E, E, A, A,|
+[V:1]z2 z e/2 e/2 e d/2 B/2 A A|[V:2]z4 z a/2 a/2 f f/2 f/2|[V:3]E E D E A/2 A/2 A A F A|[V:4]E E E E/2 E/2 C C/2 C/2 D D|[V:5]B, B, B, B,/2 B,/2 C C/2 C/2 B, A,|[V:6]G, G, G, A,/2 A,/2 A, A,/2 A,/2 B, D,|[V:7]e/2 e/2 e/2 e/2 e/2 e/2 e/2 e/2 a a a a/2 a/2|[V:8]c/2 c/2 c/2 c/2 B/2 B/2 B/2 B/2 c c/2 c/2 d c|[V:9]z G,/2 G,/2 G, G,/2 G,/2 A, A, B, D,|
+[V:1]B B z2 z4|[V:2]B2 z2 z4|[V:3]G2 z2 z4|[V:4]D2 z2 z4|[V:5]G,2 z2 z4|[V:6]G,2 z2 z4|[V:7]f c A e f f f f/2 f/2|[V:8]B E A c d d d d/2 d/2|[V:9]G,2 A, A,, D,2 z D,|
+[V:1]z8|[V:2]z8|[V:3]z8|[V:4]z8|[V:5]z8|[V:6]z8|[V:7]g/2 g/2 g/2 g/2 a/2 a/2 e/2 e/2 a/2 f/2 e/2 d/2 c/2 e/2 d/2 d/2|[V:8]e e c c/2 c/2 d d d d|[V:9]C,2 C, A,, D, F, G, G,,|
+[V:1]z8|[V:2]z8|[V:3]z8|[V:4]z8|[V:5]z8|[V:6]z8|[V:7]e/2 e/2 e/2 e/2 c/2 e/2 e/2 e/2 a/2 f/2 e/2 d/2 c e|[V:8]c/2 c/2 c/2 c/2 A/2 c/2 c/2 c/2 F/2 A/2 F/2 G/2 A c|[V:9]A,,2 z2 z C,/2 C,/2 C, C,|
+[V:1]z8|[V:2]z8|[V:3]z F/2 G/2 A G/2 A/2 F F/2 F/2 F3/2 F/2|[V:4]z D/2 E/2 F E/2 F/2 D D/2 D/2 D3/2 D/2|[V:5]z C/2 C/2 F, G,/2 A,/2 D, A,/2 A,/2 B,3/2 B,/2|[V:6]z D,/2 E,/2 F, E,/2 F,/2 D, F,/2 F,/2 G,3/2 G,/2|[V:7]f/2 d/2 d/2 d/2 f/2 g/2 g/2 a/2 d d d d|[V:8]c A d d/2 d/2 A A/2 A/2 B G|[V:9]z D,/2 E,/2 F, E,/2 F,/2 D, F,/2 F,/2 G, G,|
+[V:1]z8||[V:2]z8||[V:3]D2 z2 z4||[V:4]D2 z2 z4||[V:5]A,2 z2 z4||[V:6]F,2 z2 z4||[V:7]d a c e/2 e/2 f f d f/2 f/2||[V:8]A a A c/2 c/2 A d A c/2 c/2||[V:9]D, F, A, A,, D, E,/2 D,/2 E, A,,||

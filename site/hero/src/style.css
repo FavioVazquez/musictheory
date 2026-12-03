@@ -1,0 +1,673 @@
+/* musictheory home: the line. Tokens follow the design lane's line concept (a09695f) until its bible lands:
+   plate paper and ink, ultramarine means now, vermilion means after 1909, Newsreader and IBM Plex Mono. */
+@import "./theme/mt-theme.css";   /* the site's one theme switch (design's kit, 2026-11-30, byte for byte) */
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-latin-standard-normal.woff2") format("woff2"); font-weight: 200 800; font-stretch: 100%; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-latin-ext-standard-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-style: italic; src: url("../fonts/newsreader-latin-standard-italic.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F; }
+@font-face { font-family: "Newsreader"; font-style: italic; src: url("../fonts/newsreader-latin-ext-standard-italic.woff2") format("woff2"); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF; }
+@font-face { font-family: "Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+2190-2193; }
+@font-face { font-family: "Plex Mono"; src: url("../fonts/ibm-plex-mono-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF; }
+
+:root {
+  --paper: #efe6d2; --paper-2: #e6dbc3; --ink: #211a14; --ink-2: #4a3f33; --muted: #6d6152; --rule: #cbbd9f;
+  --now: oklch(47% 0.2 264); --now-soft: oklch(47% 0.2 264 / 0.14); --after: oklch(54% 0.19 33);
+  --serif: "Newsreader", ui-serif, Georgia, serif; --mono: "Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --loud: 0; /* 0..1, driven by the music */
+  --pad: clamp(18px, 3.2vw, 48px);
+  --playhead: 0.36;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--serif); font-size: 1.125rem; line-height: 1.55; font-optical-sizing: auto; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: color-mix(in oklab, var(--now) 60%, transparent); }
+a:hover { color: var(--now); }
+:focus-visible { outline: 2px solid var(--now); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--now-soft); }
+h1, h2, p { margin: 0; text-wrap: pretty; }
+h1, h2 { text-wrap: balance; font-weight: 500; }
+.nowrap { white-space: nowrap; }
+section { scroll-margin-top: 90px; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: var(--pad); top: -60px; z-index: 50; background: var(--ink); color: var(--paper); padding: 8px 14px; }
+.skip:focus { top: 12px; }
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+/* bar */
+.bar { position: fixed; inset: 0 0 auto 0; z-index: 30; will-change: transform; transform: translateZ(0); display: flex; align-items: center; justify-content: space-between; padding: clamp(14px, 2vw, 26px) var(--pad); pointer-events: none; }
+.bar > * { pointer-events: auto; }
+.bar { transition: background 300ms, box-shadow 300ms; }
+[data-tier="static"] .bar { background: var(--paper); box-shadow: 0 1px 0 var(--rule); }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-size: 1.15rem; font-weight: 560; letter-spacing: -0.01em; }
+.mark { width: 28px; height: 20px; }
+.mark-staff { stroke: currentColor; stroke-width: 1; fill: none; opacity: 0.55; }
+.mark-bar { stroke: var(--after); stroke-width: 1.6; }
+.doors-nav { display: flex; gap: clamp(14px, 2.4vw, 34px); font-size: 1.05rem; }
+.doors-nav a { text-decoration: none; position: relative; padding: 6px 0; }
+.doors-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 380ms var(--ease-out); }
+.doors-nav a:hover::after, .doors-nav a:focus-visible::after { transform: scaleX(1); }
+
+/* the journey: a tall section whose sticky stage holds the line */
+.journey { position: relative; height: calc(var(--line-px, 6000px) + 100svh); }
+.stage { position: fixed; inset: 0 0 auto 0; top: 0; height: 100svh; overflow: hidden; will-change: transform; transform: translateZ(0); }
+/* the fixed layers get their own compositor layers: while the page scrolls from script, a frame could otherwise
+   show them offset by that frame's scroll (3 to 13 px, with the page's ground showing above: design lane, 8fcda33) */
+.stage.released { position: absolute; top: auto; bottom: 0; }
+.gl, .dom-line { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gl { display: block; pointer-events: none; }   /* the canvas has no handlers of its own (the sky and the touch grab listen on window): it never takes a tap from a control over it (design QA HB1) */
+[data-tier="2d"] .gl, [data-tier="static"] .gl { display: block; }
+.dom-line { pointer-events: none; }
+
+.intro { position: absolute; left: var(--pad); top: 50%; translate: 0 max(-54%, calc(clamp(14px, 2vw, 26px) + 40px - 50svh)); max-width: min(54rem, 66vw); display: grid; gap: 22px; z-index: 4; }
+/* centred, but its top never above the bar's brand line + 14 px, under English's own top at 1280 x 720 (66.6), so English does not move (the Spanish lede runs a line longer: at 1280 x 720 the eyebrow rose to y 52 under the brand) */
+.intro h1 { font-size: clamp(2.4rem, 1rem + 4.1vw, 5.6rem); line-height: 0.98; letter-spacing: -0.026em; font-optical-sizing: auto; font-weight: 420; margin: 0; }
+/* the Spanish question runs a line longer than the English since "modelo de lenguaje" (f941848): on short screens its five lines
+   met the timeline (1280 x 720 by 59 px, 1366 x 768 by 34, 1440 x 800 by 20, 320 x 568 by 35), so there the Spanish headline is
+   capped by the screen's height as well as its width; English and taller screens keep their sizes (measured at 14 sizes, 2026-12-01) */
+@media (min-width: 761px) and (max-height: 800px) { :lang(es) .intro h1 { font-size: min(clamp(2.4rem, 1rem + 4.1vw, 5.6rem), 8.2svh); } }
+@media (max-width: 380px) and (max-height: 600px) { :lang(es) .intro h1 { font-size: 1.5rem; } }
+.intro .lede { font-size: clamp(1.08rem, 0.95rem + 0.5vw, 1.4rem); color: var(--ink-2); max-width: 40rem; margin: 0; line-height: 1.45; }
+.intro-act { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; margin-top: 6px; }
+.intro-scroll { margin: 0; font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink); display: flex; align-items: center; gap: 12px; }
+.intro-scroll .is-arrow { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--ink); border-radius: 50%; font-family: var(--serif); letter-spacing: 0; animation: is-bob 2.2s var(--ease-out) infinite; }
+@keyframes is-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+@media (prefers-reduced-motion: reduce) { .intro-scroll .is-arrow { animation: none; } }
+/* the sound invitation is the opening's primary call to action and comes first in its row (owner via the director,
+   2026-11-29: the thin italic pill "gets lost in the page and it's very important"; design's ruling the same day):
+   filled in ultramarine (paper on it 5.8:1, it on the paper 5.8:1), upright and heavier, with a speaker, at least 52 px
+   tall. Once the sound is on it keeps its fill and reads 'Sound on · scroll to steer, press to stop' with the speaker's
+   waves (.on, main.js, in step with the bar's control and M). One soft ring pulse 1.2 s after load, once a visit (main.js
+   adds .cue), none under reduced motion or once the reader has acted. It lives in the intro, so it fades with it and
+   never sits over the night or a cover. tools/ctaprobe.mjs checks it */
+.intro-sound { font: inherit; font-size: 1.1rem; font-style: normal; font-weight: 560; line-height: 1.25; text-align: left; color: var(--paper); background: var(--now); border: 0; border-radius: 999px; min-height: 52px; padding: 13px 26px 13px 20px; display: inline-flex; align-items: center; gap: 12px; position: relative; cursor: pointer; transition: background 200ms; }
+.intro-sound > span { text-wrap: balance; }   /* where the label wraps (phones), its lines even out: no word alone on the second (design's sheet of a23341f: 'lleve' at 390 Spanish) */
+.intro-sound .isd-icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.intro-sound:hover { background: oklch(40% 0.2 264); }
+.intro-sound:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 999px; }
+.intro-sound:not(.on) .isd-w { display: none; }
+.intro-sound::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; }
+.intro-sound.cue::after { animation: isd-cue 1.6s var(--ease-out) 1.2s 1 both; }
+@media (min-width: 761px) { .intro-sound { white-space: nowrap; } }   /* one line: where the row is short the scroll prompt takes its own row first */
+@keyframes isd-cue { 0% { opacity: 1; box-shadow: 0 0 0 0 oklch(47% 0.2 264 / 0.45); } 100% { opacity: 0; box-shadow: 0 0 0 14px oklch(47% 0.2 264 / 0); } }
+@media (prefers-reduced-motion: reduce) { .intro-sound.cue::after { animation: none; } }
+@media (forced-colors: active) { .intro-sound { border: 2px solid ButtonText; } }
+.intro-doors { margin: 0; font-size: 0.95rem; color: var(--muted); }
+.intro-doors a { color: var(--ink-2); }
+/* before the journey starts, the first screen is the opening: no year block or sound control yet */
+.stage:not(.going) .now, .stage:not(.going) .sound-wrap, .stage:not(.going) .modern-toggle, .stage:not(.going) .hint { opacity: 0 !important; pointer-events: none; }
+.stage.going .intro { pointer-events: none; }
+
+.now { position: absolute; left: var(--pad); bottom: clamp(84px, 12svh, 128px); display: flex; align-items: flex-end; gap: clamp(16px, 2vw, 28px); pointer-events: none; }
+.year { font-size: clamp(4.5rem, 11.5vw, 11.5rem); line-height: 0.8; letter-spacing: -0.045em; font-variant-numeric: lining-nums; font-feature-settings: "lnum"; color: var(--ink);
+  font-variation-settings: "opsz" 72; font-weight: calc(240 + var(--loud) * 520); transition: color 600ms; opacity: 0.92; }
+.what { display: grid; gap: 2px; padding-bottom: 0.7em; max-width: 26rem; }
+.what .title { font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.45rem); font-style: italic; line-height: 1.2; font-weight: calc(380 + var(--loud) * 220); }
+.what .who { font-size: 1rem; color: var(--ink-2); }
+.what .when { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--muted); margin-top: 4px; text-transform: uppercase; }
+.now.swap .year, .now.swap .what { animation: swap 620ms var(--ease-out); }
+@keyframes swap { from { opacity: 0; transform: translateY(14px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+
+/* the sound moment */
+.sound-wrap { position: absolute; right: var(--pad); bottom: clamp(84px, 12svh, 128px); }
+/* gap 22: the pulse ring (inset -8, scaled to 1.25) reaches 17 px past the dial; the label stays 5 px clear of it, outside
+   the line check's 3 px margin (director, 2026-11-25) */
+.sound { display: inline-flex; align-items: center; gap: 22px; border: 0; background: none; color: var(--ink); font: inherit; cursor: pointer; padding: 6px 4px; text-align: left; }
+.sound-ring { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; position: relative; }
+.sound-ring::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; border: 1px solid var(--now); opacity: 0; transform: scale(0.85); }
+.sound:not([aria-pressed="true"]) .sound-ring::before { animation: breathe 3.2s var(--ease-io) infinite; }
+@keyframes breathe { 0% { opacity: 0; transform: scale(0.8); } 40% { opacity: 0.5; } 100% { opacity: 0; transform: scale(1.25); } }
+.sound-ring svg { width: 58px; height: 58px; overflow: visible; }
+.sound-ring circle { fill: none; stroke: currentColor; stroke-width: 1; }
+.sound .sw { stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; transform-origin: center; transform-box: fill-box; transform: scaleY(0.35); transition: transform 500ms var(--ease-out); }
+.sound[aria-pressed="true"] { color: var(--now); }
+.sound[aria-pressed="true"] .sw { transform: scaleY(calc(0.35 + var(--loud) * 0.9)); transition: transform 90ms linear; }
+.sound-label { display: grid; line-height: 1.2; }
+.sound-label .l1 { font-size: 1.12rem; font-weight: 520; }
+.sound-label .l2 { font-size: 0.92rem; color: var(--muted); font-style: italic; }
+.sound:hover .l1 { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+
+/* type rule (design lane faeaae2, 2026-11-25): no face pins an opsz above its drawn size under 48 px, and high-contrast
+   display faces are capped at 24 there; Newsreader headings use the automatic optical size (= their px size) */
+/* ribbon: the years as a scrubber */
+.ribbon { position: absolute; left: var(--pad); right: var(--pad); bottom: clamp(22px, 4svh, 40px); }
+.ribbon-track { position: absolute; left: 0; right: 0; top: 15px; height: 1px; background: var(--rule); }
+.ribbon-fill { position: absolute; left: 0; top: 0; height: 1px; width: 0; background: var(--ink); transform-origin: left; }
+.ribbon ol { position: relative; list-style: none; margin: 0; padding: 0; height: 36px; }
+.ribbon li { position: absolute; top: 0; transform: translateX(-50%); }
+.ribbon li::before { content: ""; position: absolute; left: 50%; top: 13px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--rule); transition: background 300ms, transform 300ms; }
+.ribbon li:has(button[aria-current="true"])::before { background: var(--now); transform: scale(1.5); }
+.ribbon button { font: inherit; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em; color: var(--muted); background: transparent; border: 0; padding: 16px 6px 6px; cursor: pointer; line-height: 1; }
+.ribbon button[aria-current="true"] { color: var(--now); }
+.ribbon button:hover { color: var(--ink); }
+.ribbon li.end button { color: var(--after); }
+.hint { position: absolute; right: var(--pad); top: clamp(70px, 11svh, 110px); font-family: var(--mono); font-size: 0.7rem; color: var(--muted); letter-spacing: 0.06em; opacity: 0; transition: opacity 600ms; }
+.stage.going .hint { opacity: 1; }
+kbd { font-family: var(--mono); border: 1px solid var(--rule); border-radius: 3px; padding: 1px 5px; margin-right: 3px; }
+
+/* after the line */
+.sequel { display: grid; gap: 20px; padding: clamp(56px, 9svh, 104px) var(--pad) 0; max-width: 64rem; }   /* design Q-GAP (2026-11-28): no screen-tall stage under the doors; the empty run above the eyebrow and below the last line stays under 160 px */
+.sequel h2 { font-size: clamp(1.9rem, 1.1rem + 2.6vw, 3.6rem); line-height: 1.06; letter-spacing: -0.02em; font-optical-sizing: auto; }
+.sequel h2::after { content: ""; display: inline-block; width: 0.32em; height: 0.82em; margin-left: 0.25em; border-left: 2px solid var(--after); border-right: 6px solid var(--after); vertical-align: -0.06em; }
+.sequel p:last-child { font-size: 1.2rem; color: var(--ink-2); max-width: 40rem; }
+
+.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--ink); margin: 0 var(--pad); }
+.door { display: grid; align-content: space-between; gap: 48px; min-height: 46svh; padding: 28px 28px 32px 0; text-decoration: none; border-right: 1px solid var(--rule); position: relative; }
+.door + .door { padding-left: 28px; }
+.door:last-child { border-right: 0; }
+.door-k { font-size: clamp(2.4rem, 1.4rem + 3.4vw, 5.2rem); letter-spacing: -0.03em; line-height: 0.9; font-optical-sizing: auto; font-weight: 380; transition: font-weight 500ms var(--ease-out), color 300ms; }
+.door-d { max-width: 22rem; color: var(--ink-2); text-wrap: pretty; }   /* no one-word last line (design, 2026-12-01, 36 sizes, no height change); ignored where unsupported */
+.door:hover .door-k, .door:focus-visible .door-k { font-weight: 620; color: var(--now); }
+.door:hover { color: inherit; }
+
+.pieces { padding: clamp(64px, 10svh, 112px) var(--pad) 10svh; display: grid; gap: 18px; }
+.pieces h2 { font-size: clamp(1.6rem, 1rem + 1.6vw, 2.6rem); letter-spacing: -0.015em; }
+.pieces-note { color: var(--muted); max-width: 44rem; }
+.piece-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; border-top: 1px solid var(--rule); }
+.piece { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 8px 24px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.piece .py { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.piece .pt { font-style: italic; font-size: 1.15rem; }
+.piece .pc { color: var(--ink-2); font-size: 0.98rem; }
+.piece .pl { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.03em; }
+.piece-btns { display: flex; gap: 8px; }
+.pbtn { font: inherit; font-size: 0.92rem; border: 1px solid var(--ink); background: transparent; color: var(--ink); border-radius: 999px; padding: 7px 16px; cursor: pointer; transition: background 200ms, color 200ms; }
+.pbtn:hover, .pbtn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.piece .score { grid-column: 1 / -1; overflow-x: auto; overscroll-behavior-x: contain; padding: 8px 0 4px; }
+.piece .score svg { height: clamp(150px, 26vw, 260px); width: auto; display: block; }
+.piece .score svg g.note.on, .piece .score svg g.note.on * { fill: var(--now); stroke: var(--now); }
+
+.foot { padding: 40px var(--pad) 56px; display: grid; gap: 10px; font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--rule); max-width: 72rem; }
+.noscript { padding: var(--pad); }
+
+/* static tier (reduced motion, or asked for): no sticky journey; the list of pieces is the page */
+[data-tier="static"] .journey { height: auto; }
+[data-tier="static"] .stage { position: relative; height: auto; min-height: 0; overflow: visible; padding: 120px var(--pad) 24px; }
+[data-tier="static"] .gl, [data-tier="static"] .dom-line, [data-tier="static"] .now, [data-tier="static"] .ribbon, [data-tier="static"] .hint, [data-tier="static"] .sound-wrap { display: none; }
+[data-tier="static"] .intro { position: static; max-width: 46rem; translate: none; }   /* in the flow under the stage's 120 px: the moving tiers' centring (-54% of its own height) had lifted it under the bar, at 1440 x 900 all but "jazz?" (live on 96ee66c; phones had translate: none already) */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+@media (max-width: 760px) {
+  .doors-nav { gap: 14px; font-size: 0.98rem; }
+  .brand span { display: none; }
+  .intro { max-width: none; right: var(--pad); top: 76px; translate: none; gap: 12px; }
+  .intro h1 { font-size: clamp(1.9rem, 1.1rem + 4vw, 2.5rem); }
+  .intro .lede { font-size: 0.98rem; }
+  .intro-act { gap: 10px; }
+  .intro-doors { font-size: 0.88rem; }
+  .eyebrow { font-size: 0.66rem; }
+  .now { bottom: 134px; gap: 12px; align-items: flex-end; }
+  .year { font-size: clamp(3.2rem, 17vw, 4.6rem); }
+  .what { padding-bottom: 0.35em; }
+  .what .title { font-size: 1rem; }
+  .what .who { font-size: 0.88rem; }
+  .what .when { display: none; }
+  .stage:not(.going) .now { opacity: 0; }
+  .now { transition: opacity 500ms; }
+  .sys-label .sl-w { display: none; }
+  .sound-wrap { left: var(--pad); right: auto; bottom: 74px; }
+  .sound-ring, .sound-ring svg { width: 46px; height: 46px; }
+  .doors { grid-template-columns: 1fr; }
+  .door { min-height: 0; padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
+  .door + .door { padding-left: 0; }
+  .piece { grid-template-columns: 1fr; }
+  .hint { display: none; }
+}
+
+/* labels on the line */
+.sys-label { position: absolute; left: 0; top: 0; display: flex; gap: 10px; align-items: baseline; white-space: nowrap; will-change: transform; }
+.sys-label .sl-y { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.08em; color: var(--ink); }
+.sys-label .sl-w { font-size: 0.86rem; font-style: italic; color: var(--muted); }
+.first-sys svg { display: block; }
+
+/* ---- round 2 (jury 1 and the art-direction bible) ---- */
+@font-face { font-family: "EB Garamond"; src: url("../fonts/eb-garamond-latin-wght-normal.woff2") format("woff2"); font-weight: 400 800; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "EB Garamond"; src: url("../fonts/eb-garamond-latin-ext-wght-normal.woff2") format("woff2"); font-weight: 400 800; font-display: swap; unicode-range: U+0100-02AF, U+1E00-1EFF; }
+@font-face { font-family: "IM Fell English"; src: url("../fonts/im-fell-english-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Bodoni Moda"; src: url("../fonts/bodoni-moda-latin-opsz-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Abril Fatface"; src: url("../fonts/abril-fatface-latin-400-normal.woff2") format("woff2"); font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Federant"; src: url("../fonts/federant-latin-400-normal.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "Bigelow Rules"; src: url("../fonts/bigelow-rules-latin-400-normal.woff2") format("woff2"); font-display: block; }
+:root { --after: oklch(56% 0.19 33); --era5-green: oklch(36% 0.085 157); --muted: #524839; }   /* 5:1 on the darkest plate and wove papers (contrast check: #5f5446 was 4.1:1 at 1896 and 1899) */
+.year { font-size: clamp(3.6rem, 7.4vw, 7.6rem); font-weight: calc(300 + var(--loud) * 300); letter-spacing: -0.035em; }
+.now { bottom: clamp(70px, 10svh, 104px); }
+.sound-wrap { bottom: clamp(70px, 10svh, 104px); }
+.what .when { font-size: 0.8rem; }
+.sys-label { gap: 12px; transition: opacity 300ms; }
+.sys-label .sl-y { font-size: 0.82rem; }
+.sys-label .sl-w { font-size: 1rem; color: var(--ink-2); }
+.sys-label.gen .sl-y, .sys-label.gen .sl-w { color: var(--after); }
+.hint { font-size: 0.82rem; color: var(--ink-2); top: auto; bottom: clamp(70px, 10svh, 104px); right: auto; left: 50%; transform: translateX(-50%); }
+/* the timeline, true to scale, ending at the red double bar */
+.ribbon-track { background: color-mix(in oklab, var(--ink) 28%, transparent); }
+.ribbon-fill { background: var(--ink); height: 2px; top: -0.5px; }
+.ribbon-dot { position: absolute; top: -5px; width: 11px; height: 11px; margin-left: -5.5px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
+.ribbon-bar { position: absolute; left: 90%; top: -10px; width: 9px; height: 21px; border-left: 2px solid var(--after); border-right: 5px solid var(--after); box-sizing: content-box; width: 3px; }
+.ribbon-after { position: absolute; left: calc(90% + 14px); right: 0; top: 0; height: 2px; background: repeating-linear-gradient(90deg, var(--after) 0 6px, transparent 6px 10px); }
+.ribbon li::before { display: none; }
+.ribbon button { font-size: 0.84rem; color: var(--ink-2); padding: 18px 4px 6px; }
+.ribbon li.by-bar { left: auto !important; right: calc(10% + 7px); transform: none; }   /* the year beside the double bar ends 7 px left of it (main.js crowd() counts it there) */
+.ribbon button[aria-current="true"] { color: var(--ink); font-weight: 600; }
+.ribbon li.after button { color: var(--after); }
+/* the 1909 double bar's label */
+.bar-label { position: absolute; left: 0; top: clamp(80px, 12svh, 120px); display: grid; gap: 4px; width: 17rem; text-align: left; pointer-events: none; opacity: 0; transition: opacity 400ms; color: var(--after); }
+.bar-label span:first-child { font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.bar-label span:last-child { font-size: 1.05rem; font-style: italic; }
+/* the sound control: waves, and in the ragtime world a crank in the cover's green that turns with the roll */
+.sound .crank { display: none; position: absolute; inset: 0; }
+.sound .crank .cr-hub { fill: none; stroke: currentColor; stroke-width: 1; }
+.sound .crank .cr-arm { transform-origin: 20px 20px; transform: rotate(var(--crank, 0deg)); }
+.sound .crank .cr-arm path { stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.sound .crank .cr-arm circle { fill: currentColor; }
+[data-world="5"] .sound .waves, [data-world="6"] .sound .waves { display: none; }
+[data-world="5"] .sound .crank, [data-world="6"] .sound .crank { display: block; }
+[data-world="5"] .sound, [data-world="6"] .sound { color: var(--era5-green); }
+.sound[aria-pressed="true"] { color: var(--ink); }
+[data-world="6"] .now .year, .now.gen .year, .now.gen .title { color: var(--after); }
+.piece.gen .pt, .piece.gen .py { color: var(--after); }
+@media (max-width: 760px) {
+  .year { font-size: clamp(3rem, 15vw, 4.2rem); }
+  .bar-label { top: 70px; max-width: 13rem; }
+  .ribbon button { font-size: 0.72rem; padding-inline: 2px; }
+  .hint { display: none; }
+}
+
+.stage.past-first .hint { opacity: 0 !important; }
+
+@media (max-width: 760px) {
+  .now { left: var(--pad); right: 84px; bottom: 66px; gap: 10px; align-items: flex-end; }
+  .stage:not(.going) .now { opacity: 0; }
+  .year { font-size: clamp(2.6rem, 13vw, 3.4rem); }
+  .what { padding-bottom: 0.2em; }
+  .what .who { display: block; }
+  .sound-wrap { left: auto; right: var(--pad); bottom: 80px; }   /* clear of the timeline's histogram, raised with the ribbon (design QA HM1) */
+  .sound-label { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .sound { padding: 0; }
+  .ribbon { bottom: 10px; }
+  .ribbon li button { color: transparent; width: 14px; overflow: hidden; padding-inline: 0; }
+  .ribbon li:first-child:not(.tight) button, .ribbon li button[aria-current="true"] { color: var(--ink-2); width: auto; overflow: visible; }
+  .ribbon li.after button[aria-current="true"] { color: var(--after); }
+  .sys-label .sl-y { font-size: 0.78rem; }
+}
+
+/* round 3 */
+.sys-label { opacity: 0; }
+.mark-bar { stroke: currentColor; }
+.ribbon-bar { border-color: var(--ink); }
+.ribbon-after { background: repeating-linear-gradient(90deg, color-mix(in oklab, var(--ink) 60%, transparent) 0 6px, transparent 6px 10px); }
+.crossed .ribbon-bar { border-color: var(--after); }
+.crossed .ribbon-after { background: repeating-linear-gradient(90deg, #ff8a6a 0 6px, transparent 6px 10px); }   /* past the bar the ground is night: the label's red, not the page's (2.8:1 on the navy at 390 stop-026; the 3:1 non-text check) */
+/* on the 1899 and 1909 green the line's pieces right of the cover's edge are drawn light (design QA HC5, 1.4:1) */
+.on-cover-r .ribbon-bar { border-color: #ece3d5; }
+.on-cover-r:not(.crossed) .ribbon-after { background: repeating-linear-gradient(90deg, rgb(236 227 213 / 0.75) 0 6px, transparent 6px 10px); }
+.ribbon li.after button { color: var(--ink-2); }
+.crossed .ribbon li.after button { color: #ff8a6a; }   /* the page's red is 3.2:1 on the night at this size; this one 7.1:1 (contrast check) */
+.ribbon li.tight button:not([aria-current="true"])::after { content: ""; }
+.ribbon button { padding-top: 30px; }   /* a year's text box starts 4 px below the ribbon's dot (text against lines check, 2026-11-25) */
+.piece.gen .pt, .piece.gen .py { color: inherit; }
+.sound-ring::before { border-color: var(--ink); }
+[data-world="6"] .sound { color: var(--ink); }
+@media (max-width: 760px) {
+  .sound-wrap { display: grid; justify-items: center; gap: 2px; }
+  .sound .sound-label { position: static !important; width: auto; height: auto; clip: auto; overflow: visible; }
+  .sound .sound-label .l2 { display: none; }
+  .sound .sound-label .l1 { font-size: 0.7rem; }
+  .now { right: 140px; }   /* clear of the sound label under the button, 'Turn the sound on' about 105 px wide (design QA HC3: 1 px from 'Moritz Moszkowski'; the near-text check wants 6) */
+  .sound { flex-direction: column; gap: 22px; }   /* the dial's pulse ring stays above the words, clear of them at its widest */
+}
+@media (max-width: 380px) {
+  /* design dry-run 3 at 320 (MAJOR): beside the year and the dial's label the title had about 90 px, one or two words a
+     line, and ran into the caption (1899), the label (1896) and the samples card (after 1909). The dial is the 44 px
+     button alone here, and the title takes its own row under the year */
+  .sound .sound-label { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .now { right: 76px; flex-direction: column; align-items: flex-start; gap: 0; }
+  .now .year { line-height: 1; }
+  .samples-on .now { visibility: hidden; }   /* the samples card has its own heading: no plate under it */
+  /* the opening at 320 x 640: the Spanish sound invitation wrapped onto the ribbon ('1591', 'tras 1909'); the doors
+     are in the Menu here, so the 'Or go straight in' line goes, and the type is a step tighter */
+  .intro { gap: 10px; top: 68px; }
+  .intro h1 { font-size: 1.72rem; }
+  .intro .lede { font-size: 0.9rem; line-height: 1.38; }
+  .intro-doors { display: none; }
+  .intro-sound { font-size: 1rem; min-height: 48px; padding: 12px 18px 12px 16px; gap: 10px; }
+}
+@media (max-width: 380px) {
+  /* the world's era note beside the line (sys-label .sl-e) lands on the stacked plate (1899: 'Sold as sheet music with a
+     printed cover' over the year and title); measured at 360 and 375 too, where it still met '1899' (0-4 px, text on
+     text, both languages), so it goes at 380 and under: a content trade-off for the owner's review (design, 2026-11-28);
+     the plate says the year, the piece and its composer */
+  .sys-label .sl-e { display: none; }
+}
+
+.gap-mark { position: absolute; left: 0; top: 0; display: grid; gap: 6px; justify-items: center; text-align: center; width: 15rem; opacity: 0; transition: opacity 400ms; pointer-events: none; }
+.gap-mark span:first-child { font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.gap-mark span:last-child { font-style: italic; color: var(--muted); font-size: 0.98rem; }
+.density { position: absolute; left: 0; right: 0; bottom: 1px; width: 100%; height: 16px; fill: color-mix(in oklab, var(--ink) 22%, transparent); }
+
+.modern-toggle { position: absolute; right: var(--pad); top: clamp(70px, 9svh, 96px); display: inline-flex; gap: 8px; align-items: center; border: 0; background: none; color: var(--ink-2); font: inherit; font-size: 0.9rem; cursor: pointer; padding: 6px 0; opacity: 0; transition: opacity 400ms; }
+.stage.going .modern-toggle { opacity: 1; }
+.mt-box { width: 14px; height: 14px; border: 1px solid currentColor; border-radius: 2px; display: inline-grid; place-items: center; }
+.modern-toggle[aria-pressed="true"] .mt-box::after { content: ""; width: 8px; height: 8px; background: currentColor; border-radius: 1px; }
+.modern-toggle:hover { color: var(--ink); }
+@media (max-width: 760px) { .modern-toggle { top: 62px; font-size: 0.8rem; } }
+
+.orient { position: absolute; left: var(--pad); top: clamp(64px, 8svh, 82px); font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); opacity: 0; transition: opacity 500ms, color 600ms; }
+.stage.going .orient { opacity: 1; }
+/* on the 1909 cover the chrome is knocked out of the green, as the cover's own type is, side by side as the green arrives */
+.now .year, .now .what span, .ribbon button, .sys-label span, .sound, .modern-toggle, .orient, .bar a, .bar .brand, .gap-mark span { transition: color 600ms; }
+.on-cover-l .now .year, .on-cover-l .now .what span, .on-cover-l .orient, .on-cover-l .bar .brand { color: #ece3d5; }
+.on-cover-r .sound, .on-cover-r .modern-toggle, .on-cover-r .doors-nav a { color: #ece3d5; }
+.on-cover-l .ribbon-track { background: rgb(236 227 213 / 0.4); }
+.on-cover-l .ribbon-fill { background: #ece3d5; }
+.on-cover-l .ribbon-dot { background: oklch(36% 0.085 157); border-color: #ece3d5; }
+.on-cover-l .density { fill: rgb(236 227 213 / 0.25); }
+.on-cover-r .sound-ring::before { border-color: #ece3d5; }
+.on-cover-l .ribbon-bar { border-color: #ece3d5; }
+.on-cover-r .sys-label.v span { color: #ece3d5; }   /* under the roll, right of the tracker bar, on the cover's ground (main.js) */
+@media (max-width: 760px) { .orient { display: none; } }
+
+.sys-label { flex-wrap: wrap; max-width: 46rem; }
+.sys-label .sl-e { flex-basis: 100%; font-size: 0.92rem; font-style: italic; color: var(--muted); }
+/* on a phone a caption with its era's note wraps to the screen rather than going: at 432 px wide the note took world II's
+   first caption ('1656') off the 390 px screen, whole or gone (design gate of d00e45a; main.js keeps 18 px of room past it) */
+@media (max-width: 760px) { .sys-label { max-width: calc(100vw - 64px); } .sys-label .sl-e { white-space: normal; } }
+.sys-label .sl-e:empty { display: none; }
+
+.now { transition: opacity 360ms; }
+.now.aside { opacity: 0; }
+.ribbon li.on-green button { color: #ece3d5 !important; }
+.on-cover-l .ribbon button { color: inherit; }
+.on-cover-r .sound .l2 { color: rgb(236 227 213 / 0.85); }
+/* gates: identifying text masked alike on every entry */
+.mask .brand, .mask .doors-nav, .mask .orient, .mask .what, .mask .sys-label, .mask .intro .eyebrow, .mask .gap-mark { filter: blur(7px); }
+
+/* after the bar, on the night: the model's year in the dark-mode vermilion */
+.on-cover-l .now.gen .year, .on-cover-l .now.gen .title { color: oklch(70% 0.15 33); }
+
+/* the running title: each early piece's title as its printers would have set it */
+.run-title { position: absolute; left: 0; top: 0; white-space: nowrap; pointer-events: none; opacity: 0; color: var(--ink); will-change: transform, opacity; transform-origin: 0 100%; }
+.run-title.era1 { font-family: "EB Garamond", serif; font-size: clamp(1.6rem, 1rem + 2vw, 2.9rem); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
+.run-title.era2 { font-family: "IM Fell English", serif; font-size: clamp(1.8rem, 1rem + 2.4vw, 3.3rem); letter-spacing: 0.02em; }
+.run-title.era3 { font-family: "Bodoni Moda", serif; font-variation-settings: "opsz" 24; font-weight: 720; font-size: clamp(1.7rem, 1rem + 2.2vw, 3.1rem); letter-spacing: 0.06em; }
+.run-title.era4 { font-family: "Abril Fatface", serif; font-size: clamp(1.8rem, 1rem + 2.4vw, 3.4rem); letter-spacing: 0.01em; }
+@media (max-width: 760px) { .run-title { display: none; } }
+
+/* the running question: once the line plays, the question stays in the top bar */
+.question { position: absolute; left: 50%; top: 50%; translate: -50% -50%; margin: 0; font-size: 1.02rem; font-style: italic; color: var(--ink-2); white-space: nowrap; opacity: 0; pointer-events: none; transition: color 600ms, opacity 220ms; }
+.stage.going ~ .bar .question, .bar .question { }
+.stage.going .orient { opacity: 0; }
+.on-cover-l .question, .on-cover-r .question, .crossed .question { color: #ece3d5; }   /* past the bar the ground is night (design QA M16) */
+@media (max-width: 1100px) { .question { display: none; } }
+.question.q-out { display: none; }   /* main.js fitQuestion: no room between the brand and the right group */
+/* the 1909 keyboard, under the roll */
+.keys { position: absolute; left: 0; top: 0; width: 40px; height: 0; opacity: 0; transition: opacity 500ms; pointer-events: none; }
+.keys i { position: absolute; display: block; right: 0; box-sizing: border-box; }
+.keys .kw { width: 40px; background: #ece3d5; border-bottom: 1px solid rgb(0 0 0 / 0.22); border-radius: 2px 0 0 2px; transition: transform 80ms, background 120ms; }
+.keys .kb { width: 24px; right: auto; left: 0; background: #1d1a14; border-radius: 2px 0 0 2px; z-index: 1; transition: transform 80ms, background 120ms; }
+.keys .kw.on { background: #fff4d6; transform: translateX(-2px); box-shadow: 0 0 14px rgb(255 236 190 / 0.75); }
+.keys .kb.on { background: #8a7550; transform: translateX(-2px); }
+@media (max-width: 760px) { .keys { display: none; } }
+
+/* the clef column: clefs, key and metre stay at the left edge while their system plays */
+/* the clef column is a canvas cut once from the piece's raster (see makeClefCol) */
+.clefcol { position: absolute; left: 0; opacity: 0; transition: opacity 250ms; pointer-events: none; display: block; }
+.clefcol-g { transition-duration: 120ms; }   /* the ground comes as the piece's own start leaves (the clefs under it begin to slide) */
+/* no panel: the clefs alone, each glyph with a halo of its paper so passing notes never collide with them (the
+   cream slab read as a fault in three gates) */
+@media (max-width: 760px) { .clefcol { display: none; } }
+
+/* the sky (after the line): a canvas under the stage; the chrome steps back; the doors open over the map */
+.sky-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; visibility: hidden; }
+.gl, .dom-line { will-change: transform, opacity; }
+.sky-doors .ribbon { opacity: 0 !important; pointer-events: none; transition: opacity 400ms; }
+.skyward .now, .skyward .sound-wrap, .skyward .modern-toggle, .skyward .hint, .skyward .keys, .skyward .clefcol { opacity: 0 !important; pointer-events: none; transition: opacity 400ms; }
+.sky-layer { position: absolute; inset: 0; pointer-events: none; color: #ece3d5; --sky-k: 0; }
+.sky-copy { position: absolute; left: var(--pad); right: var(--pad); top: auto; bottom: calc(clamp(22px, 4svh, 40px) + 72px);   /* above the timeline (design QA B3: its baseline crossed the copy) */ max-width: 44rem; opacity: 0; transform: translateY(12px); transition: opacity 360ms var(--ease-out), transform 360ms var(--ease-out); }
+.copy-in .sky-copy { opacity: 1; transform: none; }   /* in with the map, on a clock (design QA HC9: mid-fade at a scroll stop, 1.2-2:1) */   /* in with the map (design QA: an empty band where the copy should be) */
+.sky-h { margin: 0; font-size: clamp(1.15rem, 0.9rem + 0.8vw, 1.6rem); line-height: 1.25; font-optical-sizing: auto; }
+.sky-s { margin: 6px 0 0; font-size: 1rem; font-style: italic; color: rgb(244 238 228 / 0.94); max-width: 40rem; }
+/* each door carries its name into the next page when that page opts in too (cross-document view transitions) */
+@view-transition { navigation: auto; }
+@media (max-width: 760px) {
+  .sky-copy { top: auto; bottom: 92px; }   /* above the phone timeline (bottom 26 px, about 50 px tall) */
+  .sky-s { font-size: 0.84rem; }
+}
+.ribbon li.tight button, .ribbon li.tight.on-green button { color: transparent !important; }   /* fixed: a hidden year stays hidden; the dot marks where you are */
+
+/* the model's samples: step through all ten (owner, 2026-11-24) */
+.samples { position: absolute; left: 0; top: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; color: #ece3d5; opacity: 0; pointer-events: none; transition: opacity 300ms; z-index: 6; }
+.samples.on { opacity: 1; pointer-events: auto; }
+.samples button { font: inherit; font-size: 1.3rem; line-height: 1; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgb(236 227 213 / 0.55); background: transparent; color: inherit; cursor: pointer; }
+.samples button:hover, .samples button:focus-visible { background: rgb(236 227 213 / 0.14); border-color: #ece3d5; }
+.samples .sp-n { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; min-width: 9.5em; text-align: center; }
+.samples .sp-note { font-style: italic; font-size: 0.92rem; line-height: 1.4; color: rgb(244 238 228 / 0.86); margin-left: 6px; flex: 1 1 18rem; }
+@media (max-width: 760px) { .samples .sp-note { flex-basis: 100%; margin-left: 0; font-size: 0.86rem; } }
+.samples .sp-short { display: none; }
+.samples.brief .sp-long { display: none; } .samples.brief .sp-short { display: inline; }   /* a desktop card that would run onto the timeline takes the short notes (main.js fit) */
+.samples .sp-head { display: none; flex-basis: 100%; margin: 0 0 2px; font: 400 1.15rem/1.15 Newsreader, serif; letter-spacing: -0.005em; color: #f4eee4; white-space: nowrap; }   /* the night's heading in one line, when it has no room beside the bar */
+.samples.headed .sp-head { display: block; }
+@media (max-width: 760px) { .samples .sp-long { display: none; } .samples .sp-short { display: inline; } }   /* phones: the note in a line or two, so the card ends above the sound control (design QA HC7) */
+.sample-text { position: absolute; left: 0; top: 0; max-width: min(40rem, 62vw); display: none; color: #3a2a20; z-index: 5; pointer-events: none; }
+.sample-text.on { display: block; }
+.sample-text .st-h { margin: 0; font-size: 1.05rem; color: var(--after); }
+.sample-text .st-s { margin: 4px 0 6px; font-size: 0.85rem; font-style: italic; }
+.sample-text .st-m { display: none; margin: 4px 0 0; font-size: 0.86rem; font-style: italic; }
+@media (max-width: 760px) { .sample-text .st-s, .sample-text pre { display: none; } .sample-text .st-m { display: block; } .sample-text { max-width: calc(100vw - 150px); } }
+/* text for screen readers only (the full copy of a cut text) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sample-text pre { margin: 0; font-family: var(--mono); font-size: 0.72rem; line-height: 1.35; white-space: pre-wrap; word-break: break-all; color: #5a4a3c; }
+
+/* phones: the ribbon shows full years only, first, current and last (design lane usability run: years were cut to
+   two digits by the narrow buttons, also on the green and the night) */
+@media (max-width: 760px) {
+  .ribbon li button, .ribbon li.on-green button { color: transparent !important; }
+  .ribbon li:first-child:not(.tight):not(.at-bar) button, .ribbon li:not(.after) button[aria-current="true"] { color: var(--ink-2) !important; width: auto; overflow: visible; }   /* 1591 gives way to a current year beside it (design QA B4: "15911611"), and to the bar (HC10: at-bar outranks it; the after state of 20f53f3 drew 1591 on the parked bar's column, untappable) */
+  .ribbon li.on-green:first-child:not(.tight):not(.at-bar) button, .ribbon li.on-green:not(.after) button[aria-current="true"] { color: #ece3d5 !important; }
+  .ribbon li:nth-last-child(2) button[aria-current="true"] { color: transparent !important; }   /* 1909 sits beside 'after': the dot marks it */
+  .ribbon li.after button { color: #8a2410 !important; width: auto; overflow: visible; }   /* 4.9:1 on the cream (design QA HC4: the page's red was 2.8:1 at 9 px) */
+  .crossed .ribbon li.after button { color: #ff8a6a !important; }   /* 7.1:1 on the night */
+  .ribbon li.after.on-green button { color: #ffaa8e !important; }   /* 5.3-6.0:1 on world V's greens; #ff8a6a was 4.23:1 on its lighter green at 320 (12, 78, 48) and 4.35:1 at 375 (design's 320 triage, 2026-11-28) */
+  /* a label crowd() hid stays hidden, even the current year on the green: near the end it gives way to 'after 1909'
+     (the year block at the left still names it); otherwise '1899' was drawn over 'after 1909' (4b90e7a proof) */
+  .ribbon li.tight.tight:not(.after) button, .ribbon li.tight.tight:not(.after) button[aria-current="true"] { color: transparent !important; }
+}
+.samples .sp-note a { color: #fff6e6; text-decoration: underline; text-underline-offset: 3px; }
+.samples.unsettled .sp-note a { pointer-events: none; }   /* untappable until the card has held still for 300 ms (main.js settle) */
+.sky-tip { position: absolute; left: 0; top: 0; display: grid; gap: 2px; max-width: 270px; padding: 9px 12px 10px; background: rgb(12 16 26 / 0.92); border: 1px solid rgb(236 227 213 / 0.25); border-radius: 6px; color: #f4eee4; font-size: 0.92rem; line-height: 1.3; opacity: 0; pointer-events: none; transition: opacity 160ms; z-index: 7; }
+.sky-tip.on { opacity: 1; }
+.sky-tip b { font-weight: 500; }
+.sky-tip .tw { font-style: italic; color: rgb(244 238 228 / 0.85); }
+.sky-tip .ty, .sky-tip .tp { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.05em; color: rgb(244 238 228 / 0.7); }
+.sky-tip.model b { color: #ff9a7a; }
+.sky-tip.card { pointer-events: auto; }
+.sky-tip .talt { margin-top: 6px; padding: 6px 8px; text-align: left; font: inherit; font-size: 0.86rem; color: #f4eee4; background: rgb(236 227 213 / 0.12); border: 1px solid rgb(236 227 213 / 0.4); border-radius: 4px; cursor: pointer; }
+.sky-tip .talt:hover, .sky-tip .talt:focus-visible { background: rgb(236 227 213 / 0.22); }
+.sky-land { margin: 8px 0 0; font-size: 1rem; color: #f4eee4; max-width: 42rem; }
+
+/* the doors: their own screen after the journey, in the night the line ended in (owner, 2026-11-24) */
+.doors { min-height: 100svh; margin: 0; padding: clamp(72px, 10svh, 120px) var(--pad) clamp(56px, 9svh, 100px); background: #0c101a; color: #f4eee4; border-top: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 48px); align-content: center; }
+.doors .door { min-height: 0; padding: 0; border: 0; display: grid; grid-template-rows: auto auto 1fr; gap: 18px; align-content: start; color: inherit; }
+.doors .door + .door { padding-left: 0; }
+.doors .door-pic { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; border: 1px solid rgb(236 227 213 / 0.16); transition: transform 500ms var(--ease-out), border-color 300ms; }
+.doors .door:hover .door-pic, .doors .door:focus-visible .door-pic { transform: translateY(-4px); border-color: rgb(236 227 213 / 0.5); }
+.doors .door-k { font-size: clamp(2.2rem, 1.2rem + 2.6vw, 4rem); color: #f4eee4; }
+.doors .door-d { color: rgb(244 238 228 / 0.86); max-width: 26rem; font-size: 1rem; }
+.doors .door:hover .door-k, .doors .door:focus-visible .door-k { color: #fff6e6; }
+.doors .door[data-door="listen"] { view-transition-name: door-listen; }
+.doors .door[data-door="explore"] { view-transition-name: door-explore; }
+.doors .door[data-door="experiment"] { view-transition-name: door-experiment; }
+@media (max-width: 760px) {
+  .doors { grid-template-columns: 1fr; min-height: 0; padding: 56px var(--pad); gap: 34px; }
+  .doors .door-k { font-size: 2rem; }
+}
+/* past the stage (the doors, the piece list) the bar is solid night with light type, whatever is under it (design QA
+   B2, 2026-11-25: cream on cream at 1.05:1, content ghosting through a translucent bar) */
+body.bar-night .bar, body.past:not([data-tier="static"]) .bar, body.released .bar, body.seam .bar { background: rgb(12 16 26) !important; box-shadow: 0 1px 0 rgb(236 227 213 / 0.12) !important; backdrop-filter: none; }
+body.bar-night .bar .brand, body.bar-night .bar a, body.bar-night .bar .question, body.past .bar .brand, body.past .bar a, body.past .bar .question, body.past .bar .mt-sound-slot, body.released .bar .brand, body.released .bar a, body.released .bar .question, body.released .bar .mt-sound-slot, body.seam .bar .brand, body.seam .bar a, body.seam .bar .question, body.seam .bar .mt-sound-slot { color: #f4eee4 !important; }   /* from the moment the stage scrolls away (its map passed under a clear bar) */
+/* once the journey has ended and the doors scroll in, the sky's caption leaves with the stage (overlap check, 1280x720) */
+/* the map and its copy scroll away with the stage (hidden on release, they left an empty navy band before the doors) */
+.doors .doors-h { grid-column: 1 / -1; margin: 0 0 clamp(8px, 2svh, 24px); font-size: clamp(1.4rem, 1rem + 1.4vw, 2.4rem); font-weight: 400; color: #f4eee4; font-optical-sizing: auto; }
+.doors .door-pic { object-fit: contain; background: #0c101a; }
+@media (max-width: 760px) { .doors .doors-h { margin-bottom: 0; } }
+.bar-label { position: absolute; left: 0; top: 0; margin: 0; pointer-events: none; transition: opacity 300ms; font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: #ece3d5; white-space: nowrap; z-index: 5; }
+.bar-label span + span { display: none; }   /* the longer sentence belongs to the night's title block */
+
+/* small fixes after the design lane's f328ff6 check (3703631) */
+.doors { min-height: 0; align-content: start; padding-top: calc(clamp(72px, 9svh, 100px) + clamp(52px, 5svh, 80px)); padding-bottom: clamp(64px, 10svh, 120px); }   /* the band under the bar no longer grows with the screen */
+.doors .door { gap: 24px; }                       /* at least 16 px from picture to title cap (the title's 0.9 line height eats ~8 px) */
+@media (max-width: 760px) {
+  .doors { padding-top: 104px; }
+  /* the first screen uses its height: the question and sentence at the top, the sound prompt and the ways in at the foot */
+  .intro { top: 76px; bottom: 64px; display: flex; flex-direction: column; gap: 14px; }
+  .intro-act { margin-top: auto; flex-direction: column; align-items: flex-start; gap: 14px; }
+  .intro-sound { align-self: stretch; justify-content: center; font-size: 1.05rem; padding: 14px 20px; }   /* full width on a phone */
+  .intro-doors { font-size: 1rem; }
+  /* nothing under 12 px on a phone */
+  .ribbon button, .ribbon li button { font-size: 0.75rem; }
+  .sound .sound-label .l1 { font-size: 0.75rem; }
+  .what .when, .bar-label, .sky-tip .ty, .sky-tip .tp, .sys-label .sl-y { font-size: 0.75rem !important; }
+  .intro .eyebrow { font-size: 0.75rem !important; letter-spacing: 0.1em; }
+}
+.ribbon li.after button { white-space: nowrap; }   /* "after 1909" on one line */
+@media (max-width: 760px) { .ribbon { bottom: 26px; } .ribbon-bar { top: -12px; height: 16px; } }   /* the ribbon's labels clear the bottom edge by 12 px (design lane's audit); the double bar stops above 'after 1909' */
+.ribbon li.after { transform: translateX(-18%); }   /* 'after 1909' starts just right of its point, clear of 1909 */
+@media (max-width: 760px) { .ribbon li.after { left: auto !important; right: 0; transform: none; } }
+@media (max-width: 760px) { .ribbon li.tight button[aria-current="true"] { color: transparent !important; } }
+.bar .mt-sound-slot { margin-left: 24px; }   /* spec 3.4 section 11: after the doors, one 24 px gap */
+.on-cover-r .bar .mt-sound-slot, body.bar-night .bar .mt-sound-slot { color: #ece3d5; }   /* star ink on night grounds */
+/* the sample stepper reads at full contrast on the night (director: >= 4.5:1; the owner's samples must be findable) */
+.samples { color: #f4eee4; padding: 8px 12px; margin: -8px -12px; background: rgb(17 22 34); border-radius: 6px; }   /* opaque: nothing runs behind its controls (design gate of 6c0e1f0, HD2: the torn edge, the brass bar and at a drift the double bar's red lines showed through) */
+.samples .sp-n { font-size: 0.82rem; }
+.samples .sp-note { color: #f4eee4; font-size: 0.98rem; }
+.samples .sp-note a { color: #fff; }
+.samples button { border-color: rgb(244 238 228 / 0.85); width: 38px; height: 38px; }
+.bar .doors-nav { margin-left: auto; }   /* the nav stays at the right end, the sound control after it (a third bar item moved the nav to the middle) */
+@media (max-width: 760px) {
+  .intro-act { margin-top: clamp(28px, 14svh, 132px); }   /* about half the earlier band (272 px) between the paragraph and the prompt */
+  .intro-doors { margin-top: auto; }                      /* the ways in stay at the foot */
+}
+.modern-toggle { transition: opacity 300ms, visibility 0s; }
+.stage .modern-toggle.na, .modern-toggle.na { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 300ms, visibility 0s 300ms; }   /* only in worlds I and II (main.js) */
+/* the timeline on two grounds: ink up to --df (from the ribbon's left), light past it (main.js; design QA HM6, HM10) */
+.ribbon { --df: 100000px; }
+.ribbon-track, .on-cover-l .ribbon-track { background: linear-gradient(90deg, color-mix(in oklab, var(--ink) 60%, transparent) 0 var(--df), rgb(236 227 213 / 0.7) var(--df)); }   /* 3.7:1 or more on the papers, 4:1 on the green (the 3:1 non-text check; 28% was 1.8:1) */
+.ribbon-fill, .on-cover-l .ribbon-fill { background: linear-gradient(90deg, var(--ink) 0 var(--df), #ece3d5 var(--df)); }
+.density, .on-cover-l .density { fill: url(#densG); }
+.density .d-ink { stop-color: var(--ink); stop-opacity: 0.22; }
+.density .d-light { stop-color: #ece3d5; stop-opacity: 0.3; }
+.ribbon-dot.lt { background: oklch(24% 0.03 260); border-color: #ece3d5; }   /* on the dark ground */
+.ribbon li.tight, .ribbon li.tight button { pointer-events: none; }
+.ribbon li.at-bar.at-bar button, .ribbon li.at-bar.at-bar button[aria-current="true"] { color: transparent !important; pointer-events: none; }   /* a year on the bar's column gives way (design QA HC10) */   /* a year set transparent to avoid crowding takes no taps (it lay over 1896 at 1440); the keyboard still reaches it */
+/* world V's green edge passing under the chrome (director's ruling, 2026-11-27, after 1440 stop-023): the sound control
+   gives way while the edge is across it, whole or gone (main.js toggles .gives-way); 'after 1909' stays on a paper
+   backing for the moment, in the ink it has on paper (main.js toggles .edge), so none of it is read against the green */
+.sound-wrap.gives-way { opacity: 0 !important; pointer-events: none; }
+.samples-on .sound-wrap.under-card { opacity: 0 !important; visibility: hidden; pointer-events: none; }
+.sound-wrap.plate-wide { opacity: 0 !important; visibility: hidden; pointer-events: none; }   /* the plate needs the row (main.js): the bar's sound icon stays */
+.hint.no-room { opacity: 0 !important; }   /* no room between the plate and the sound control (main.js) */   /* no room beside the samples card for the prompt (main.js fit): it gives way while the card is on */
+.ribbon li.after.edge button, .ribbon li.after.edge.on-green button { background: linear-gradient(var(--paper), var(--paper)) left bottom / 100% calc(1lh + 12px) no-repeat; color: var(--ink-2) !important; }   /* design's gate of a71a4d7, 4b: the backing covers the text's whole box and 2 px or more on every side (at 1440: text 855-873, backing from 852; the button's 4 px side and 6 px bottom padding), and stays 7 px clear of the ribbon's line above it (843-845) */   /* the button's box runs up over the ribbon's line (828-877 px at 1440 against its text at 855-873): paper behind the text's own line only, from the bottom, so the line and its dashes stay drawn (c14ad57's spot run: NONTEXT 1.00:1) */
+@media (max-width: 760px) { .ribbon li.after.edge button, .ribbon li.after.edge.on-green button { color: #8a2410 !important; } }   /* the phone's 'after 1909' ink on the cream (4.9:1) */
+/* the bar's items each on their own ground (design's gate of a71a4d7, 4a; main.js toggles .ink-light / .ink-cross): light
+   ink wholly on the green or the night; where world V's edge crosses an item, the paper backing 'after 1909' has, 4 px
+   round its text (its ink 4.5:1 on the paper, the icon 3:1) */
+.bar .ink-light, .bar .doors-nav a.ink-light, .bar .mt-sound-slot.ink-light, .on-cover-l .bar .brand.ink-light { color: #ece3d5; }
+.bar .ink-cross, .bar .doors-nav a.ink-cross, .bar .mt-sound-slot.ink-cross, .on-cover-l .bar .brand.ink-cross, .on-cover-r .bar .doors-nav a.ink-cross { color: var(--ink-2); background: var(--paper); box-shadow: 0 0 0 4px var(--paper); border-radius: 1px; }
+
+/* the language picker and the Menu (design spec 2026-11-28-spec-language-picker.md, 53516e2): at 520 px and wider "EN ·
+   ES" before the sound control, the current code 600 with a 2 px underline at half the ink, the other a plain link; each
+   code a 44 x 44 px box. Under 520 the doors move into the Menu sheet and the bar is [mark] [Menu] ... [ES] [sound], each
+   44 px. Every item takes the bar's own ink, and the per-item ink (main.js barItems) on world V's edge */
+.lang-nav { display: flex; align-items: center; font-size: 1.05rem; }
+.bar .lang-bar { margin-left: clamp(14px, 2.4vw, 34px); }
+.lang-code, .lang-one { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; text-decoration: none; color: inherit; font-weight: 400; }
+.lang-code.lang-cur { font-weight: 600; text-decoration: underline 2px; text-decoration-color: color-mix(in srgb, currentColor 50%, transparent); text-underline-offset: 6px; }
+.lang-code:not(.lang-cur):hover, .lang-code:not(.lang-cur):focus-visible, .lang-one:hover { text-decoration: underline; text-underline-offset: 6px; }
+.lang-dot { margin: 0 -12px; pointer-events: none; }   /* the two 44 px boxes meet at the dot */
+.bar .lang-code:focus-visible, .bar .lang-one:focus-visible, .bar .menu-btn:focus-visible, .menu-sheet a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.menu-btn { display: none; align-items: center; min-width: 44px; min-height: 44px; padding: 0 10px; margin: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 0.98rem; cursor: pointer; }
+.lang-one { display: none; font-size: 0.98rem; }
+.menu-sheet { position: fixed; left: 0; right: 0; top: var(--menu-top, 64px); z-index: 31; display: grid; padding: 6px var(--pad) 10px; background: var(--paper); box-shadow: 0 10px 24px rgb(33 26 20 / 0.18), 0 1px 0 var(--rule); }
+.menu-sheet[hidden] { display: none; }
+.menu-sheet > a { display: flex; align-items: center; min-height: 44px; font-size: 1.05rem; text-decoration: none; }
+.menu-sheet .lang-sheet { margin-top: 4px; border-top: 1px solid var(--rule); padding-top: 4px; margin-left: -12px; }
+/* the sheet is its own paper ground in every state of the bar (the bar's night and past inks are for the bar's own ground) */
+body .bar .menu-sheet a, body .bar .menu-sheet .lang-dot { color: var(--ink) !important; background: none !important; box-shadow: none !important; }
+@media (max-width: 519.98px) {
+  .bar .doors-nav, .bar .lang-bar { display: none; }
+  .bar .brand { min-width: 44px; min-height: 44px; }
+  .bar .menu-btn { display: inline-flex; margin-left: 4px; }
+  .bar .lang-one { display: inline-flex; margin-left: auto; }
+  .bar .mt-sound-slot { margin-left: 8px; }
+}
+@media (min-width: 520px) { .menu-sheet { display: none !important; } }
+/* the bar's night and past inks, and the covers' (as the brand on the left and the doors on the right) */
+body.bar-night .bar .menu-btn, body.past .bar .menu-btn, body.released .bar .menu-btn, body.seam .bar .menu-btn { color: #f4eee4 !important; }
+.on-cover-l .bar .menu-btn, .on-cover-r .bar .lang-code, .on-cover-r .bar .lang-one { color: #ece3d5; }
+.bar .menu-btn.ink-light, .bar .lang-code.ink-light, .bar .lang-one.ink-light { color: #ece3d5; }
+.bar .menu-btn.ink-cross, .bar .lang-code.ink-cross, .bar .lang-one.ink-cross { color: var(--ink-2); background: var(--paper); box-shadow: 0 0 0 4px var(--paper); border-radius: 1px; }
+/* a solid night bar is its own ground (2026-11-28, 1280 x 720 at scroll 10080: 'Listen' kept the crossing's paper backing under
+   the night bar's light type, 1.08:1): no backing while the bar is opaque */
+body.bar-night .bar .ink-cross, body.past:not([data-tier="static"]) .bar .ink-cross, body.released .bar .ink-cross, body.seam .bar .ink-cross { background: none !important; box-shadow: none !important; }
+/* the year plate's lines on their own ground, as the bar's items (main.js): light wholly on the green, the paper backing where
+   world V's edge crosses one */
+.now .year.ink-light, .now .what span.ink-light { color: #ece3d5; }
+.now .year.ink-cross, .now .what span.ink-cross { color: var(--ink-2); background: var(--paper); box-shadow: 0 0 0 4px var(--paper); border-radius: 1px; }
+@media (max-width: 380px) {
+  /* last, so it wins over the phone rules above: at 320 x 640 the Spanish opening (headline, about seven lines of lede,
+     the prompt and a two-line sound invitation) ran past its box onto the timeline's histogram (SHAPE, es 320 start); the
+     band before the prompt shrinks and the invitation is a step smaller */
+  .intro-act { margin-top: clamp(14px, 3svh, 24px); gap: 10px; }
+  .intro-sound { font-size: 1rem; min-height: 48px; padding: 12px 18px 12px 16px; gap: 10px; }
+}
+.samples .sp-link { display: none; }
+@media (max-width: 380px) {
+  /* design's 320 triage (2026-11-28): the card keeps to the column left of the dial (main.js fit). At its first try
+     there (about 210 px) the stepper broke onto two rows and the note ran over the histogram and the ribbon's years
+     (SHAPE, BLOCKED). Here the stepper keeps one row, and the note drops its lead-in, which the night's line above the
+     strip already says ('the first ten coherent pieces ... unselected'); the link and the sample's own notes stay */
+  .samples { gap: 6px; }
+  .samples .sp-n { min-width: 0; letter-spacing: 0.02em; font-size: 0.75rem; }   /* 12 px, the phones' floor (TINY) */
+  .samples .sp-note { font-size: 0.9rem; line-height: 1.35; }
+  .samples .sp-lead { display: none; }
+  .samples .sp-link { display: inline; }
+}
+
+/* the theme switch (design spec 2026-11-30-spec-theme-switch.md): the bar's last control, 8 px after the sound control,
+   in the same ink as it on every ground (the covers, the night, the past) */
+.bar .mt-theme { margin-left: 8px; }
+.on-cover-r .bar .mt-theme, body.bar-night .bar .mt-theme, .bar .mt-theme.ink-light { color: #ece3d5; }
+body.past .bar .mt-theme, body.released .bar .mt-theme, body.seam .bar .mt-theme { color: #f4eee4 !important; }
+.bar .mt-theme.ink-cross { color: var(--ink-2); background: var(--paper); box-shadow: 0 0 0 4px var(--paper); }
+/* the dark theme: the spec's night tokens (studio's, so the site has one night) on the page's own ground and the
+   sections on it (the doors, the sequel, the pieces, the footer). The line itself is not restyled: its papers, plates,
+   engravings, the green and the night are pictures that keep their own colours (spec: "pictures, scans and the film keep
+   their own colours"), and the bar's inks already follow the ground under it. The static tier (reduced motion) draws
+   no line, so its opening and bar are on the page's ground and take the night tokens too */
+:root[data-theme="dark"] { color-scheme: dark; background: #15100E; }
+:root[data-theme="dark"] body { background: #15100E; }
+:root[data-theme="dark"] :is(.doors, .sequel, .pieces, .foot, .noscript),
+:root[data-theme="dark"][data-tier="static"] :is(.stage, .bar) {   /* the static tier draws no line: its opening is the page's own ground */
+  --paper: #15100E; --paper-2: #1C1512;
+  --ink: #F3EADD;   /* 15.8:1 */  --ink-2: #D6CABB; /* 11.7:1 */  --muted: #A99A8B; /* 6.9:1 */
+  --rule: #3D322B;  /* rules and hairlines only, 1.5:1 */
+  --now: #8DB0E8;   /* 8.6:1 */   --after: #F07B6E; /* 7.0:1 */
+  --now-soft: rgb(141 176 232 / 0.16);
+  color: var(--ink);
+}
+/* the scores in the pieces list (the static tier's engravings) are pictures too: in dark each sits on the light
+   paper with its own ink and its own ultramarine for the note playing, as on the line; the text around it goes dark
+   (design's pre-check of 769577b, 2026-11-30: black engravings on the night ground) */
+:root[data-theme="dark"] .piece .score { background: #efe6d2; color: #211a14; --now: oklch(47% 0.2 264); padding: 10px 14px 6px; border-radius: 2px; color-scheme: light; }
+/* the switch's page note, read by screen readers only (the spec's "The page note", 48dddd7) */
+.mt-theme-note{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+/* in dark the top bar takes the night at every scroll position, over the opening too, so a press answers where it is
+   pressed (design's ruling for option A, 2026-11-30): the night ground with a 1 px rule under it, and the night inks
+   for everything in it (the switch and the sound control in currentColor), over whatever ink the ground under it
+   would give in light; the Menu sheet takes the night with it. Light is exactly as before */
+:root[data-theme="dark"] .bar, :root[data-theme="dark"] body header.bar {   /* the second beats body.past:not([data-tier="static"]) .bar, which matches in the static tier too (data-tier is on <html>, not <body>; design's gate of 9fd9f17: navy after a scroll or a press) */
+  --paper: #15100E; --paper-2: #1C1512; --ink: #F3EADD; --ink-2: #D6CABB; --muted: #A99A8B; --rule: #3D322B; --now: #8DB0E8; --after: #F07B6E;
+  color: #F3EADD; background: #15100E !important; box-shadow: 0 1px 0 #3D322B !important;
+}
+:root[data-theme="dark"] .bar :is(.brand, .question, a, .menu-btn, .mt-sound-slot, .mt-theme, .lang-dot) { color: #F3EADD !important; background: none !important; box-shadow: none !important; }
+

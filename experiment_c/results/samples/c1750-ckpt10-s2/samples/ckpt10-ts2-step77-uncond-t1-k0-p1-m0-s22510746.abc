@@ -1,0 +1,22 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s2
+X:1
+V:1 clef=treble
+V:2 B fX:1
+V:7 clef=treble-8
+M:4/2
+V:1 clef=treble
+V:2 clef=treble
+ B,4|[V:2]A,4 D,2 C,2 B,,2|
+[V:1]B8 z4 =f|[V:2]F,,6 F,2 D,2|
+[V:1]d4 e6 z4|[V:3]B,,4 z8|
+[V:1]c6 B2 B4 G4 B4 d4:|[V:3]B,,2 C2 B,2 C2 B,4|[V:4]G,12 A,4 A,4|
+[V:1]e8 d4|[V:2]z8 z8|[V:2][M:3/1G,,16|
+[V:1]B8 z4 G4-|[V:2]D8 =G,8|
+[V:1]g2 g2 ^c'd8 z2|
+[V:1]^c/2 d/2X:1[V:1]e16|
+[V:1]c'/2 g3/2 e/2 d'/2 b'4 g f g2- z,4|
+[V:1]E,4 F,2 G,2|[V:3]z2416|
+[V:1]=B8|[V:5]z16|[V:6]z16|[V:7]z16|[V:8]z16 G,,8|
+[V:1]z4 g f d d d A A2|[V:2]C2 D2 C2 F2 G2 A2|[V:5]G2 F2 G2|[V:5]E,2 D, E,4|
+[V:1][Be8 z2 B,,2|
+V:16 clef=tenor

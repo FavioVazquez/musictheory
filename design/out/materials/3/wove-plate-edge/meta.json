@@ -1,0 +1,23 @@
+{
+ "world": "3",
+ "name": "wove-plate-edge",
+ "file": "wustl/b25699623_0000.jp2",
+ "crop": [
+  500,
+  3600,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "paper",
+ "tile": false,
+ "fine": 0.8,
+ "coarse": 28,
+ "strength": 6,
+ "sha256_raw": "f758d5a3bab6ca7ce289766e9c42a416ecfac156f2460ec9c84da4303d667798",
+ "mean_srgb": [
+  0.793,
+  0.793,
+  0.793
+ ]
+}

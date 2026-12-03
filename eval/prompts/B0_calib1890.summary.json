@@ -1,0 +1,125 @@
+{
+ "build": "v1.4.2",
+ "experiment": "calib1890",
+ "arm": "B0",
+ "inputs_sha256": {
+  "test.jsonl": "7d673bc6c91d0f3e4400207f6819fd5551ebfc180a61b082ec9fefc06d8a94b8",
+  "train.jsonl": "bdb3640ef637b73b703112ce93dc676bcf8a9151f66b87bf0e2766a16b160648",
+  "val.jsonl": "79c0c6f146561dadd74ecb4afd2b5b5a4140aeed50226c39af9a5199b8cb3d18"
+ },
+ "excluded_composers": [
+  "Botsford, George",
+  "Joplin, Scott",
+  "Mills, Kerry",
+  "Scott, James"
+ ],
+ "categories": {
+  "nocturne": {
+   "status": "dropped: 3 eligible < 5",
+   "eligible": 3
+  },
+  "waltz": {
+   "status": "short: 15 prompts",
+   "eligible": 15,
+   "drawn": 15,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 12,
+    "pl-wnifc/humdrum-chopin-first-editions": 2,
+    "music21-corpus/airdsAirs": 1
+   },
+   "composers": {
+    "Szlag\u00f3rski, Walenty": 5,
+    "Wysocki, Kasper Napoleon": 3,
+    "Chopin, Fryderyk": 2,
+    "Moniuszko, Stanis\u0142aw": 2,
+    "(none)": 1,
+    "Danielski, Florian": 1,
+    "Nowakowski, J\u00f3zef": 1
+   }
+  },
+  "minuet": {
+   "status": "ok",
+   "eligible": 22,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 9,
+    "music21-corpus/airdsAirs": 4,
+    "craigsapp/beethoven-piano-sonatas": 3,
+    "craigsapp/mozart-piano-sonatas": 2,
+    "craigsapp/haydn-piano-sonatas": 1,
+    "musedata/humdrum-haydn-quartets": 1
+   },
+   "composers": {
+    "(none)": 4,
+    "Beethoven, Ludwig van": 3,
+    "Haydn, Franz Joseph": 2,
+    "Holland, Jan Dawid": 2,
+    "Mozart, Wolfgang Amadeus": 2,
+    "Pleyel, Ignace": 2,
+    "Dittersdorf, Carl Ditters von": 1,
+    "Dobrzy\u0144ski, Ignacy Feliks": 1,
+    "Jeric": 1,
+    "Kreith": 1,
+    "Lessel, Franciszek": 1
+   }
+  },
+  "mazurka": {
+   "status": "ok",
+   "eligible": 25,
+   "drawn": 20,
+   "sources": {
+    "pl-wnifc/humdrum-polish-scores": 12,
+    "pl-wnifc/humdrum-chopin-first-editions": 6,
+    "craigsapp/chopin-mazurkas": 2
+   },
+   "composers": {
+    "Chopin, Fryderyk": 6,
+    "Anonim": 4,
+    "Szlag\u00f3rski, Walenty": 3,
+    "Chopin, Frederic": 2,
+    "B\u0105darzewska, Tekla": 1,
+    "Damse, J\u00f3zef": 1,
+    "Krogulski, J\u00f3zef W\u0142adys\u0142aw": 1,
+    "Nowakowski, J\u00f3zef": 1,
+    "Stefani, J\u00f3zef": 1
+   }
+  },
+  "chorale": {
+   "status": "ok",
+   "eligible": 27,
+   "drawn": 20,
+   "sources": {
+    "DDMAL/Flexible_harmonic_chorale_annotations": 19,
+    "craigsapp/bach-370-chorales": 1
+   },
+   "composers": {
+    "Bach, Johann Sebastian": 20
+   }
+  },
+  "lied": {
+   "status": "ok",
+   "eligible": 81,
+   "drawn": 20,
+   "sources": {
+    "OpenScore/Lieder": 16,
+    "pl-wnifc/humdrum-polish-scores": 3,
+    "humdrum-tools/schubert-songs": 1
+   },
+   "composers": {
+    "Robert Schumann": 4,
+    "Franz Schubert": 3,
+    "Josephine Lang": 3,
+    "Corona Schr\u00f6ter": 2,
+    "Noskowski, Zygmunt": 2,
+    "Hector Berlioz": 1,
+    "Louise Reichardt": 1,
+    "Peter Cornelius": 1,
+    "Schubert, Franz Peter": 1,
+    "Stefani, J\u00f3zef": 1,
+    "Virginia Gabriel": 1
+   }
+  }
+ },
+ "n_prompts": 95,
+ "sha256": "d76844b7bf731e58fe7bb0006631aac3519ce535adc0d8bef76132a8ea112c30"
+}

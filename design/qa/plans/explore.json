@@ -1,0 +1,101 @@
+{
+ "page": "explore",
+ "url": "http://127.0.0.1:8943/atlas/index.html",
+ "source": "studio 45d8428 public build (frozen)",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 3500,
+ "states": [
+  {
+   "id": "map"
+  },
+  {
+   "id": "map-stars",
+   "canvas": {
+    "selector": "canvas.stars, canvas#stars",
+    "points": 30
+   },
+   "interact": true
+  },
+  {
+   "id": "list",
+   "steps": [
+    {
+     "click": "button",
+     "text": "^\\s*List\\s*$"
+    }
+   ]
+  },
+  {
+   "id": "drawer-lead",
+   "steps": [
+    {
+     "click": "button.lead"
+    },
+    {
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "id": "drawer-restricted",
+   "steps": [
+    {
+     "click": "button.cannot"
+    },
+    {
+     "wait": 2000
+    }
+   ]
+  },
+  {
+   "id": "more-filters",
+   "steps": [
+    {
+     "click": "button.facet",
+     "text": "More filters"
+    }
+   ]
+  },
+  {
+   "id": "search-1880s",
+   "steps": [
+    {
+     "eval": "(()=>{const i=document.querySelector('input[aria-label*=Search i], input[placeholder*=Search i]'); i.focus(); i.value='1880s'; i.dispatchEvent(new Event('input',{bubbles:true})); i.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}));})()"
+    },
+    {
+     "wait": 1500
+    },
+    {
+     "click": "button",
+     "text": "^\\s*List\\s*$"
+    }
+   ]
+  },
+  {
+   "id": "heard-off",
+   "steps": [
+    {
+     "click": "button.facet",
+     "text": "Can be heard"
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "timeline",
+   "hash": "#timeline"
+  },
+  {
+   "id": "ingredients",
+   "hash": "#ingredients"
+  },
+  {
+   "id": "about",
+   "hash": "#about"
+  }
+ ]
+}

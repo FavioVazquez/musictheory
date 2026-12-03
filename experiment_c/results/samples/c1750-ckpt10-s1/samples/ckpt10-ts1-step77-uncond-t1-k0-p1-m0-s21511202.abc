@@ -1,0 +1,29 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s1
+X:1
+b clef=tenor
+X:1
+ B4|
+ E8|[V:3]D,8 E,8| _ clef=treble
+ F4|[V:2]A,16 F,8|[V:4]z16| F,,8|
+X:1
+M:3/8
+M:4/4
+ G,|
+V:3 clef=tenor
+K:B
+ =D,2|
+V:3 clef=treble-8
+V:9
+L:1/8
+K:Bb
+V:1 C2|[V:3]z16|[V:4]z16|
+K:Bb
+V:4 clef=treble
+ E4-|[V:4]F,24|
+V:4 clef=bass
+[V:1]D8 F4-|[V:2]A,4 F,4|
+[V:1]C8|[V:3]E16 z4|[V:2]G16 B8|[V:3]D8 B,8 B,4 G8|[V:2]D8 B,8|[V:3]G,8 D,8 A,4|[V:3]z8|[V:4]F8 z4 D,4-|
+[V:1]z16|[V:2]z16|[V:3]D,8|[V:4]C4 A,4 G,8|
+[V:1]F,8 B,4 B,8-|[V:3]z8 F,4 G,4|
+[V:1]A,4 A,4 A,4-|[V:2]F2|[V:2]A,12|[V:6]E,2 G,2 F,232||[V:4]B, E,,2|
+[V:1]B,4 G16|[V:4]C,6 G,,2 B,,2 F,,2 clef=mezzosoprano

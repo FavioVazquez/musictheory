@@ -1,0 +1,249 @@
+# Public repositories of the FRAME a3 accounts, read from github.com listing pages 2026-11-23 ~23:45 UTC (web-fetch agent)
+# owner/repo | fork or source | language | description
+craigsapp/humlib | source | C++ | Humdrum data parsing library in C++
+craigsapp/bach-370-chorales | source | Makefile | 370 Four-part Chorales by J.S. Bach in the Humdrum file format.
+craigsapp/humdrum2musicxml | source | Perl | Humdrum-to-MusicXML web service (https://data.musicxml.humdrum.org)
+craigsapp/ratioscore | source | C++ | Ratioscores allow for just-intonation playback using any General MIDI synth...
+craigsapp/chorister-js | fork (of samuelbradshaw/chorister-js) | JavaScript | Digital-first interactive sheet music. Demo: https://samuelbradshaw.github.io/...
+craigsapp/scarlatti-keyboard-sonatas | source | Makefile | Digital edition of Domenico Scarlatti's keyboard sonatas in the Humdrum file...
+craigsapp/humextra | source | C++ | C++ programs and library for processing Humdrum data files. Best to install...
+craigsapp/erk-liederschatz | source | Makefile | Digital edition of the Deutscher Liederschatz, edited by Ludwig Erk, in the...
+craigsapp/mozart-piano-sonatas | source | Makefile | Digital edition of W.A. Mozart's piano sonatas in the Humdrum file format,...
+craigsapp/GotScore-emscripten | source | HTML | Compiling the humlib GotScore class into ECMA Script 5 (ASM) & 6 (WASM) for...
+craigsapp/chf-assignment | source | Python | In order to pass the class I needed to create this repository
+craigsapp/midifile | source | C++ | C++ classes for reading/writing Standard MIDI Files
+craigsapp/hcal | source | C++ | Historic calendars of Europe
+craigsapp/website-polish-scores | source | JavaScript | Front-end for digital transcriptions of the Polish Music Heritage in Open Acc...
+craigsapp/hummel-preludes | source | Makefile | Digital edition of Johann Nepomuk Hummel's op. 67 preludes in all keys in th...
+craigsapp/mus2pmx | source | C | Convert between binary SCORE files and ASCII parameter matrix (PMX) files.
+craigsapp/beethoven-piano-sonatas | source | Makefile | Digital edition of L. van Beethoven's piano sonatas in the Humdrum file form...
+craigsapp/GABCtoMEI | fork (of ECHOES-from-the-Past/GABCtoMEI) | Python | -
+craigsapp/binasc | source | C++ | Binary ↔ ASCII hex code converter
+craigsapp/art-of-the-fugue | source | - | J.S. Bach, Art of the Fugue, BWV 1080 in Humdrum format
+craigsapp/jrp-data-server | source | Perl | Backend data server for Josquin Research Project
+craigsapp/nifc-digital-score-server | source | Perl | Data management system for NIFC Humdrum scores.
+craigsapp/neume-sampler | source | HTML | Neume Sampler Demo
+craigsapp/vivaldi-op6 | source | - | Vivaldi Op. 6, Chez Jeanne Roger, No.452 (c1720)
+craigsapp/maps | source | HTML | Demos of online mapping software
+craigsapp/seps2svg | fork (of notengrafik/seps2svg) | Ruby | Ruby script that converts EPS files output by the SCORE music typesetting so...
+craigsapp/haydn-piano-sonatas | source | - | Digital encodings of Joseph Haydn's piano sonatas based on Universal Edition...
+craigsapp/joplin | source | Makefile | Music of Scott Joplin in the Humdrum file format.
+craigsapp/improv | source | C++ | Interactive MIDI programming for Linux, Windows and OS X.
+craigsapp/bach-musical-offering | source | - | Johann Sebastian Bach, Musical Offering (BWV 1079) in Humdrum digital score...
+craigsapp/Musikalisches-Wuerfelspiel | source | HTML | Online implementation of Mozart K 516f
+craigsapp/creighton-nova-scotia | source | - | Digital edition of Songs and Ballads from Nova Scotia, collected by Helen Cre...
+craigsapp/beethoven-string-quartets | source | Makefile | Digital edition of L. van Beethoven's string quartests in the Humdrum file f...
+craigsapp/chopin-preludes | source | - | Digital edition of Frédéric Chopin's preludes in the Humdrum file format.
+craigsapp/chopin-mazurkas | source | Makefile | Digital edition of Fryderyk Chopin's mazurkas in the Humdrum file format.
+craigsapp/performance-scores | source | Perl | Single-system scores for use in performance analysis software
+craigsapp/knuth-fantasia-apocalyptica | source | - | a translation of the Greek text of the Revelation of Saint John the Divine in...
+craigsapp/scriabin | fork (of bel28kent/Mysterium) | - | An encoding of Alexander Scriabin's solo piano music in kern
+craigsapp/lassus-geistliche-psalmen | fork (of WolfgangDrescher/lassus-geistliche-psalmen) | JavaScript | -
+craigsapp/midi-player | fork (of rism-digital/midi-player) | C | A JavaScript MIDI Player
+craigsapp/misc-scripts | source | Perl | Miscellaneous command-line scripts
+craigsapp/smake | source | C++ | Simple make: execute embedded commands within a file.
+craigsapp/prettypmx | source | Perl | Align SCORE PMX data into columns.
+craigsapp/app | source | Perl | List and run OS X Applications from the command-line.
+craigsapp/chopin-humdrum-nifc | source | JavaScript | Prototype for https://humdrum.nifc.pl
+craigsapp/Leland | fork (of MuseScoreFonts/Leland) | - | A SMuFL-compliant OpenType music font
+craigsapp/flip | source | C++ | Convert between unix, windows and mac newlines
+craigsapp/ABC | fork (of DCMLab/ABC) | Julia | Annotated Beethoven Corpus (ABC)
+craigsapp/extreme-notation | source | HTML | -
+craigsapp/musicbox | source | JavaScript | JavaScript interface for online musical score display
+craigsapp/hum2ly | source | C++ | Humdrum to Lilypond converter
+craigsapp/mp_editor | fork (of MeasuringPolyphony/mp_editor) | TypeScript | -
+craigsapp/mensural-input | source | HTML | Prototype for data entry of mensural music
+craigsapp/performances | source | HTML | Score-audio alignment demo website
+craigsapp/pianoroll | source | HTML | Piano roll project resources
+craigsapp/josqu.in | source | HTML | josqu.in
+craigsapp/Creative-Commons-Markdown | fork (of idleberg/Creative-Commons-Markdown) | - | Markdown-formatted Creative Commons licenses
+craigsapp/str2mid | source | C++ | Convert Humdrum **str data into MIDI files
+craigsapp/densmore-teton-sioux | source | Makefile | Teton Sioux Music, Bureau of American Ethnology, Bulletin 61, Smithsonian In...
+craigsapp/JAAH | fork (of MTG/JAAH) | Python | -
+craigsapp/polyweb | source | - | -
+craigsapp/polish | source | HTML | Polish language learning resources.
+craigsapp/flashcard | source | JavaScript | Flashcards for vocabulary drilling and similar.
+craigsapp/mei-basic-doc | source | JavaScript | Test layout for mei-basic documenation website
+craigsapp/musicxml2hum | source | Makefile | MusicXML to Humdrum data converter
+craigsapp/design | fork (of WebAssembly/design) | - | WebAssembly Design Documents
+craigsapp/vhv-wasm | source | JavaScript | WebAssembly version of verovio
+craigsapp/dissonance | source | C++ | Dissonance analysis tool for Humdrum data
+craigsapp/mei-test-set | fork (of DDMAL/mei-test-set) | HTML | MEI Test Set
+craigsapp/verovio-humdrum-viewer-2016 | fork (of humdrum-tools/verovio-humdrum-viewer) | - | 2016 Archival version of the Verovio Humdrum Viewer interface
+craigsapp/interactiveArcDiagrams | fork (of benwilliams337/interactiveArcDiagrams) | JavaScript | -
+craigsapp/verovio | fork (of rism-digital/verovio) | C++ | Music notation engraving library for MEI
+craigsapp/scorelib | source | C++ | SCORE data file processing library in C++
+craigsapp/MazurkaPlugins | source | C++ | Vamp plugins for audio analysis in Sonic Visualiser.
+craigsapp/optionlib | source | C++ | C++ command-line argument processing class
+craigsapp/slink | source | JavaScript | Searchable links system for webpaages
+craigsapp/chopin-mazurka24-2 | source | HTML | Animated score/performance alignment demo
+craigsapp/RationalNumber | source | JavaScript | JavaScript class for processing fractions
+craigsapp/ATON | source | JavaScript | AT object notation
+craigsapp/MuseScore | fork (of musescore/MuseScore) | TypeScript | MuseScore is an open source and free music notation software. For support, c...
+craigsapp/ribbon | fork (of emeeks/ribbon) | JavaScript | Music Ribbons - The way music should be seen.
+craigsapp/arabicnotebook | source | JavaScript | Digital notebook for introductory Arabic
+craigsapp/humwiki | source | - | Dummy repository to reroute http://wiki.humdrum.org to http://www.humdrum.org
+craigsapp/posix-argv-parser | fork (of busterjs/posix-argv-parser) | JavaScript | -
+craigsapp/humdrum | fork (of kroger/humdrum) | Awk | The Humdrum Toolkit provides a set of free software tools intended to assist...
+humdrum-tools/verovio-script | source | - | Humdrum verovio toolkit for JavaScript.
+humdrum-tools/verovio-humdrum-viewer | source | JavaScript | Verovio Humdrum Viewer
+humdrum-tools/vhv-documentation | source | CSS | Documentation for the Verovio Humdrum Viewer
+humdrum-tools/humdrum | source | Awk | The Humdrum Toolkit: Analysis tools for music research
+humdrum-tools/humdrum-notation-plugin | source | JavaScript | A javascript plugin for displaying music notation on a webpage using Humdrum...
+humdrum-tools/humdrum-data | source | Perl | Humdrum data files download interface.
+humdrum-tools/humdrum-tools | source | Makefile | Collection of command-line programs for music analysis (Humdrum Toolkit & Hu...
+humdrum-tools/humdrum-documentation | source | HTML | Documentation website for Humdrum
+humdrum-tools/inventions | source | - | Two-part inventions by J.S. Bach
+humdrum-tools/liber-usualis-ddmal | source | - | OMR processing of the Liber usualis from DDMAL, McGill University
+humdrum-tools/child-ballads | source | - | Selection of the Child Ballads in the Humdrum format.
+humdrum-tools/liber-usualis | source | - | Selections from the Liber usualis
+humdrum-tools/tonerow | source | - | Tonerows used in compositions by Schoenberg, Berg, and Webern.
+humdrum-tools/gershwin-songs | source | - | -
+humdrum-tools/foster-songs | source | - | Songs of Stephen Foster (monophonic)
+humdrum-tools/schubert-songs | source | - | Schubert songs (voice part only)
+humdrum-tools/bach-wtc | source | Makefile | Digital edition of J.S. Bach's Well-tempered Clavier, Books I & II in the Hu...
+humdrum-tools/musicxml-batch-converter | source | HTML | MusicXml to Humdrum batch converter
+humdrum-tools/humlib-fork | fork | C++ | Humdrum data parsing library in C++
+humdrum-tools/humextra | source | C++ | C++ programs and library for processing Humdrum data files. Best to install...
+humdrum-tools/svg.humdrum.org | source | HTML | Converts Humdrum to SVG piano rolls or SVG music notation (and MIDI files in...
+humdrum-tools/barbershop | source | - | Barbershop quartet music
+humdrum-tools/humdrum-sheet | source | JavaScript | Google Apps Script for working with Humdrum data in Google Sheets
+humdrum-tools/bach-wtc-fugues | source | - | Fugues from J.S. Bach's The Well-Tempered Clavier, Books I and II with each...
+humdrum-tools/old-website | source | HTML | Old website files for Humdrum tools documentation
+humdrum-tools/humlib | source | C++ | Copy of https://github.com/craigsapp/humlib
+humdrum-tools/hot | source | HTML | Hands on Table spreadsheet tests
+humdrum-tools/humdrum-js | source | JavaScript | A Javascript parser for musical data in the Humdrum syntax
+humdrum-tools/humdrum-notebooks | source | Jupyter Notebook | Humdrum-related jupyter notebooks
+humdrum-tools/interactiveArcDiagrams | fork | JavaScript | Humdrum/MIDI file form analysis tool
+humdrum-tools/vhv-demos | source | HTML | Example implementations of the verovio-humdrum-viewer
+musedata/humdrum-bach-chorales-185 | source | - | -
+musedata/humdrum-corelli | source | - | Corelli musedata converted to Humdrum format
+musedata/humdrum-mozart-quartets | source | Makefile | Digital edition of W.A. Mozart's string quartets in the Humdrum file format.
+musedata/vivaldi | source | Perl | MuseData and Humdrum digital scores for Vivaldi
+musedata/musedata-website | source | JavaScript | Website frontend for musedata
+musedata/humdrum-haydn-symphonies | source | - | Haydn symphonies nos. 99-104 in the Humdrum format.
+musedata/corelli | source | JetBrains MPS | Arcangelo Corelli, Opp. 1-6
+musedata/humdrum-bach-brandenburg | source | Makefile | Digital edition of J.S. Bach's Brandenburg concertos in the Humdrum file format.
+musedata/humdrum-haydn-quartets | source | - | Digital edition of Joseph Haydn's string quartets in the Humdrum file format.
+musedata/vivaldi-op3 | source | Perl | Typeset parts for Vivaldi's Op. 3 (used on https://musescore.org)
+musedata/beethoven-quartets | source | Perl | MuseData files for Beethoven's string quartets.
+musedata/muse2ps | source | C | A command-line interface for printing musical scores from MuseData files.
+musedata/vivaldi-print | source | Perl | MuseData edition of works by Antonio Vivaldi
+pl-wnifc/wokol-tabulatur-pelplinskich | source | CSS | -
+pl-wnifc/idmc-2026 | source | JavaScript | The website of the Second International Digital Musicology Conference, Krakó...
+pl-wnifc/humdrum-polish-scores | source | Perl | Humdrum digital scores from sources in Polish libraries.
+pl-wnifc/idmc-2024 | source | JavaScript | International Digital Musicology Conference 2024
+pl-wnifc/humdrum-chopin-first-editions | source | Perl | Chopin First Editions encoded as Humdrum digital scores.
+pl-wnifc/koha-includes | source | - | -
+pl-wnifc/mikolaj-gomolka-psalms | source | - | -
+pl-wnifc/nifc-iiif-annotator | source | JavaScript | Mirador-based IIIF image annotator for NIFC digital scores
+pl-wnifc/nifc-rism-records | source | Perl | MarcXml records for NIFC digital scores in RISM.
+pl-wnifc/humdrum-nifc-text | source | - | -
+WolfgangDrescher/chorale-project | source | C++ | Pattern search and analysis tools for the 370 Bach chorales, built on humlib,...
+WolfgangDrescher/verovio | fork (of rism-digital/verovio) | C++ | Music notation engraving library for MEI with MusicXML and Humdrum support an...
+WolfgangDrescher/vue-verovio-canvas | source | JavaScript | A Vue 3 component to display music scores with Verovio.
+WolfgangDrescher/XCSoar | fork (of XCSoar/XCSoar) | C++ | ... the open-source glide computer
+WolfgangDrescher/humlib | fork (of craigsapp/humlib) | C++ | Humdrum data parsing library in C++
+WolfgangDrescher/schiorring-choral-bog | source | Shell | -
+WolfgangDrescher/kittel-24-chorales | source | - | 24 Choräle mit acht verschiedenen Bässen über eine Melodie von J. Ch. Kittel,...
+WolfgangDrescher/bach-370-chorales | fork (of craigsapp/bach-370-chorales) | Makefile | 370 Four-part Chorales by J.S. Bach in the Humdrum file format.
+WolfgangDrescher/asta_fahrtkosten | fork (of percussionfloh/asta_fahrtkosten) | Vue | -
+WolfgangDrescher/mei-friend-automation | source | Python | -
+WolfgangDrescher/elaute-test | source | - | -
+WolfgangDrescher/MuseScore | fork (of musescore/MuseScore) | C++ | MuseScore is an open source and free music notation software. For support, c...
+WolfgangDrescher/nuxt-content | fork (of nuxt/content) | TypeScript | The file-based CMS for your Nuxt application, powered by Markdown and Vue co...
+WolfgangDrescher/docus | fork (of nuxt-content/docus) | TypeScript | Write beautiful documentations with Nuxt and Markdown.
+WolfgangDrescher/xcsoar-mapgen-topology | fork (of XCSoar/xcsoar-mapgen-topology) | Python | The XCSoar Topology Generator is a tool that generates topology data for use...
+WolfgangDrescher/Chorale-Corpus-data | fork (of Chorale-Corpus/data) | Python | Includes all repositories as submodules
+WolfgangDrescher/Chorale-Corpus-Schiorring | fork (of Chorale-Corpus/Schiorring) | - | Schiørring Choralbook data
+WolfgangDrescher/character-pieces-project | source | Vue | -
+WolfgangDrescher/faure-dolly-suite | source | - | -
+WolfgangDrescher/xcsoar-mapgen | fork (of XCSoar/mapgen) | Python | Map generator for XCSoar
+WolfgangDrescher/vhv-documentation | fork (of humdrum-tools/vhv-documentation) | CSS | Documentation for the Verovio Humdrum Viewer
+WolfgangDrescher/ulenberg-psalmen-davids | source | - | -
+WolfgangDrescher/tchaikovsky-the-seasons | source | - | -
+WolfgangDrescher/xcsoar-docs | source | JavaScript | Demo for a Nuxt Docus documentation for XCSoar
+WolfgangDrescher/chaminade-album-des-enfants | fork (of percussionfloh/chaminade-album-des-enfants) | - | Chaminade, Céclie: Albums des enfants Op.123 & Op.126
+WolfgangDrescher/schumann-kinderszenen | source | - | -
+WolfgangDrescher/lassus-geistliche-psalmen | source | JavaScript | Digital edition of «Geistliche Psalmen mit dreyen Stimmen» by Orlandus and R...
+WolfgangDrescher/tchaikovsky-childrens-album | source | - | -
+WolfgangDrescher/schumann-album-fuer-die-jugend | source | - | -
+WolfgangDrescher/debussy-childrens-corner | source | - | -
+WolfgangDrescher/satzmodelle-tool | fork (of percussionfloh/satzmodelle-tool) | Vue | -
+WolfgangDrescher/dances-project | source | Vue | -
+WolfgangDrescher/gonzaga-dances | fork (of percussionfloh/gonzaga-dances) | Shell | Tangos/Polcas/Walzes in kern files by brazilian composer Chiquinha Gonzaga a...
+WolfgangDrescher/schubert-dances | source | Shell | -
+WolfgangDrescher/corelli-project | source | Vue | -
+WolfgangDrescher/corelli-trio-sonatas | source | JavaScript | -
+WolfgangDrescher/dcmlab-corelli | fork (of DCMLab/corelli) | - | https://dcmlab.github.io/corelli/
+WolfgangDrescher/hensel-chorlieder | fork (of ImkeRedecker/hensel-chorlieder) | Shell | -
+WolfgangDrescher/hensel-chorlieder-projekt | fork (of ImkeRedecker/hensel-chorlieder-projekt) | Vue | -
+WolfgangDrescher/mendelssohn-choral-project | source | Vue | -
+WolfgangDrescher/mendelssohn-choral-works | source | JavaScript | -
+WolfgangDrescher/nuxt-ui | fork (of nuxt/ui) | Vue | A UI Library for Modern Web Apps, powered by Vue & Tailwind CSS.
+WolfgangDrescher/fugues-project | source | Vue | -
+WolfgangDrescher/verovio-humdrum-viewer | fork (of humdrum-tools/verovio-humdrum-viewer) | JavaScript | Verovio Humdrum Viewer
+WolfgangDrescher/chorale-project-v1 | source | Vue | -
+WolfgangDrescher/intonation-trainer | source | Vue | -
+WolfgangDrescher/intonation-checker | source | Vue | -
+WolfgangDrescher/intonation-trainer-data | source | JavaScript | -
+WolfgangDrescher/musedata-corelli | fork (of musedata/corelli) | JetBrains MPS | Arcangelo Corelli, Opp. 1-6
+WolfgangDrescher/lassus-bicinium-project | source | JavaScript | -
+WolfgangDrescher/lassus-bicinia | fork (of MirkoSattig/lassus-bicinia) | - | -
+WolfgangDrescher/koala-app | fork (of KoALa-MHF/koala-app) | TypeScript | -
+WolfgangDrescher/sudoku | source | JavaScript | -
+WolfgangDrescher/converter21 | fork (of gregchapman-dev/converter21) | Python | A music21-based music notation file format converter CLI app, and some new s...
+WolfgangDrescher/lassus-tricinium-project | source | Vue | Das «Lassus Tricinium Project» ist eine digitale Edition der «Geistlichen Ps...
+WolfgangDrescher/nuxt | fork (of nuxt/nuxt) | TypeScript | Nuxt is an intuitive and extendable way to create type-safe, performant and...
+WolfgangDrescher/nuxt-i18n-module | fork (of nuxt-modules/i18n) | TypeScript | I18n module for Nuxt
+WolfgangDrescher/verovio-script | fork (of humdrum-tools/verovio-script) | Dockerfile | Humdrum verovio toolkit for JavaScript.
+WolfgangDrescher/fb-tool-article | source | - | -
+WolfgangDrescher/music-encoding | fork (of music-encoding/music-encoding) | XSLT | The Music Encoding Initiative schema and guidelines development repository
+WolfgangDrescher/solmisation-syllable-mapping | source | - | -
+WolfgangDrescher/verovio-humlib-docker-image | source | Dockerfile | Docker image for custom build of https://github.com/WolfgangDrescher/verovio...
+WolfgangDrescher/verovio-out-of-memory | source | Vue | -
+WolfgangDrescher/humdrum-figured-bass-filter-demo | source | - | -
+WolfgangDrescher/verovio-reference-book | fork (of rism-digital/verovio-reference-book) | JavaScript | Reference book for Verovio
+WolfgangDrescher/humdrum-docker-image | source | Dockerfile | -
+WolfgangDrescher/vue-serenissima-editor | source | Vue | Music score editor for Early Music Sources Serenissima font
+WolfgangDrescher/vue-scroll-reveal | fork (of tserkov/vue-scroll-reveal) | JavaScript | A Vue directive to wrap @jlmake's excellent ScrollReveal library.
+WolfgangDrescher/vue-scrollto | fork (of rigor789/vue-scrollto) | JavaScript | Adds a directive that listens for click events and scrolls to elements.
+WolfgangDrescher/humdrum-tools | fork (of humdrum-tools/humdrum-tools) | Makefile | Collection of command-line programs for music analysis (Humdrum Toolkit & Hu...
+WolfgangDrescher/verovio-npm-examples | source | HTML | -
+WolfgangDrescher/verovio-npm-improvements | source | JavaScript | -
+WolfgangDrescher/verovio-npm-esm-proxy | source | JavaScript | -
+WolfgangDrescher/verovio-js-examples | source | HTML | -
+WolfgangDrescher/github-humdrum-action | source | JavaScript | -
+WolfgangDrescher/WolfgangDrescher | source | - | -
+WolfgangDrescher/humextra | fork (of craigsapp/humextra) | C++ | C++ programs and library for processing Humdrum data files. Best to install...
+WolfgangDrescher/humdrum-documentation | fork (of humdrum-tools/humdrum-documentation) | HTML | Documentation website for Humdrum
+WolfgangDrescher/shopware-plugin | fork (of easytranslate-com/shopware-plugin) | PHP | Codebase for shopware plugin
+WolfgangDrescher/johanna-groiss | source | Vue | -
+WolfgangDrescher/DoctrineBehaviors | fork (of KnpLabs/DoctrineBehaviors) | PHP | Doctrine2 behavior traits
+WolfgangDrescher/verovio-worker | source | JavaScript | -
+WolfgangDrescher/prezent-grid | fork (of Prezent/prezent-grid) | PHP | Generic data grids and list
+WolfgangDrescher/intonation-grid-bundle | source | PHP | [archived] Data grids with pagination and filters for Symfony projects.
+WolfgangDrescher/random-sound | source | Vue | [archived] https://wolfgangdrescher.github.io/random-sound/
+WolfgangDrescher/Bruckner-4.-Symphonie | source | TeX | Ein Vergleich des langsamen Satzes zwischen der «Fassung 1874» und «Fassung...
+WolfgangDrescher/Bach-Sequenzen | source | TeX | -
+WolfgangDrescher/parallax.js | fork (of pixelcog/parallax.js) | JavaScript | Simple parallax scrolling effect inspired by Spotify.com implemented as a jQ...
+WolfgangDrescher/DBi | source | PHP | [archived] This framework allows to handle multiple PDO connections and to s...
+WolfgangDrescher/Image | source | PHP | [archived] This class allows you to manipulate (e.g. resizing and rotating f...
+WolfgangDrescher/Mail | source | - | [archived] -
+WolfgangDrescher/wolfcms-plugin-gallery | source | JavaScript | [archived] This plugin adds gallery to the Wolf CMS.
+WolfgangDrescher/LetterWave | source | JavaScript | -
+benory/1520s-project-website | source | HTML | A digital library of European polyphonic music, ca. 1510–1540. It seeks to a...
+benory/1520s-project-scores | source | Perl | Scores for The 1520s Project, a digital library of European polyphonic music...
+benory/Concert-database-website | source | HTML | A project tracking public performances of medieval and Renaissance music, 19...
+benory/Renaissance-mapping-website | source | HTML | A project visualizing connections and intersections between Renaissance figu...
+benory/website-personal | source | HTML | Website for benjaminory.com
+benory/humlib | fork (of craigsapp/humlib) | C++ | Humdrum data parsing library in C++
+benory/MedRen-2027-Website | source | CSS | Website for MedRen 2027
+benory/Cut-Circle-Website | source | CSS | Website of Cut Circle, an award-winning vocal ensemble directed by Jesse Rod...
+benory/Julian-website | source | HTML | Website for Julian Ory
+benory/Rossi-website | source | HTML | Website for Rossi Sacred Music
+benory/AMS-Institute-Jekyll | source | HTML | Jekyll and Verovio Demonstration for Week 2 of the 2026 AMS Summer Institute...
+benory/AMS-Institute | source | HTML | Materials for Week 2 of the 2026 AMS Summer Institute, Studying Early Music...
+benory/AMS-Institute-Scores | source | - | Sample scores for Verovio Demonstration for Week 2 of the 2026 AMS Summer In...
+benory/Renaissance-mapping-data | source | - | Data repository for Mapping the Musical Renaissance Project
+benory/Rossi-scores | source | - | Music for Salamone Rossi Online

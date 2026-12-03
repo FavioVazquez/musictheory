@@ -1,0 +1,42 @@
+--- a/experiment_c/vendor/model/src/mtmodel/sample.py
++++ b/experiment_c/vendor/model/src/mtmodel/sample.py
+@@ -13,8 +13,10 @@
+ "prompt_bars", "prompt_category", "prompt_source_id" (null for unconditional; eval PREREGISTRATION section 3) and
+ provenance: checkpoint_name, checkpoint_step, checkpoint_sha256, checkpoint_select_metric, checkpoint_best_val, mode,
+ top_k, top_p, min_p, max_total_tokens, n_prompt_tokens, n_new_tokens, stopped_at_eos. --unseen adds "unseen": true to
+-every row (eval v2 prereg: the pilot pool and arm E generations 0-3 are never analysed, rendered or shown); resuming a
+-dir with the other setting is refused.
++every row (eval v2 prereg: the pilot pool and arm E generations 0-3 are never analysed, rendered or shown) and writes
++the line "%unseen v2-prereg-0.6 <run id>" (UNSEEN_MARK + the run dir's name) as the first line of every sample file,
++so the mark travels with any copy (an ABC comment: eval's parser skips it); resuming a dir with the other setting is
++refused.
+ 
+ Prompts file (jsonl), either format:
+   eval lane: {"prompt_id", "source_id", "prompt_bars", "category", "abc"}      (mode abc)
+@@ -188,6 +190,16 @@
+     return jobs
+ 
+ 
++UNSEEN_MARK = "%unseen v2-prereg-0.6"  # v2 prereg 0.6: first line of every sample file of an unseen pool (as model's corpus.py)
++
++
++def unseen_mark_line(run_id: str) -> str:
++    """The in-file mark --unseen writes as each sample file's first line (the studio refuses any file containing it)."""
++    if not run_id or any(c in run_id for c in "\r\n"):
++        raise ValueError(f"bad run id {run_id!r}")
++    return f"{UNSEEN_MARK} {run_id}\n"
++
++
+ def sample(run: str, checkpoint: str = "latest", prompts: str | None = None, n: int | None = 4,
+            temperatures: list[float] | None = None, top_k: int = 0, top_p: float = 1.0,
+            max_new_tokens: int | None = None, seed: int = 0, arm: str = "main1909", batch: int = 128,
+@@ -238,7 +250,8 @@
+                 sid = sid_of(p, temp, s)
+                 ext = "abc" if p["mode"] == "abc" else "txt"
+                 tmp = out_dir / f"{sid}.{ext}.tmp"
+-                tmp.write_text(p["text"] + tok.decode(new), encoding="utf-8")
++                mark = unseen_mark_line(Path(run).resolve().name) if unseen else ""
++                tmp.write_text(mark + p["text"] + tok.decode(new), encoding="utf-8")
+                 tmp.replace(out_dir / f"{sid}.{ext}")
+                 row = {"sample_id": sid, "checkpoint": prov["checkpoint"], "arm": arm, "prompt_id": p["prompt_id"],
+                        "temperature": temp, "seed": s, "train_seed": prov["train_seed"],

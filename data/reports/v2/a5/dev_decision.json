@@ -1,0 +1,49 @@
+{
+ "base": "work/v2/omr_dev/S0",
+ "variants": {
+  "work/v2/omr_dev/S1": {
+   "n": 11,
+   "dF1": -0.0038,
+   "dF1_ci": [
+    -0.1273,
+    0.0981
+   ],
+   "dRhythmErr": -0.1343,
+   "dRhythmErr_ci": [
+    -0.3851,
+    0.0391
+   ],
+   "passes": false
+  },
+  "work/v2/omr_dev/S2": {
+   "n": 11,
+   "dF1": -0.0,
+   "dF1_ci": [
+    -0.0,
+    0.0
+   ],
+   "dRhythmErr": -0.0002,
+   "dRhythmErr_ci": [
+    -0.0006,
+    0.0
+   ],
+   "passes": false
+  },
+  "work/v2/omr_dev/S3": {
+   "n": 11,
+   "dF1": -0.013,
+   "dF1_ci": [
+    -0.1321,
+    0.0833
+   ],
+   "dRhythmErr": -0.1145,
+   "dRhythmErr_ci": [
+    -0.3436,
+    0.0391
+   ],
+   "passes": false
+  }
+ },
+ "adopt": "work/v2/omr_dev/S0",
+ "ci_level": 0.9833333333333333
+}

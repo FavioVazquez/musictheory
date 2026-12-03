@@ -1,0 +1,20 @@
+{
+ "home.door.ready_count.one": "{ready} of {total} page ready",
+ "home.door.ready_count.other": "{ready} of {total} pages ready",
+ "home.footer.pending.one": "{n} pending",
+ "home.footer.pending.other": "{n} pending",
+ "home.footer.public_build": "public build: scores and sound only for openly licensed pieces",
+ "home.footer.ready.one": "{n} page ready",
+ "home.footer.ready.other": "{n} pages ready",
+ "home.footer.text": "{site} · {ready}, {preview} preview, {pending}{withheld} · built {built} · every page is display only: numbers and verdicts are the reports’ own{extra}",
+ "home.footer.withheld": ", {n} not on the public site",
+ "home.nav.aria": "Doors",
+ "home.public.desc_model_samples": "{desc} Model output: see the caveat in DATA_LICENSES.md.",
+ "home.public.desc_withheld": "{desc} Model output, kept off the public site.",
+ "home.status.pending": "Pending",
+ "home.status.preview": "Preview · fixture data",
+ "home.status.ready": "Ready",
+ "home.status.withheld": "Not on the public site",
+ "home.theme.aria": "Toggle dark mode",
+ "home.title": "{site} · {heading}"
+}

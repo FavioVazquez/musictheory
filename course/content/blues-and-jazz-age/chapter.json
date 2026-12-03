@@ -1,0 +1,4104 @@
+{
+ "id": "blues-and-jazz-age",
+ "number": 12,
+ "page": {
+  "outcomes": ["hear a sung line repeat, then a new line finish it", "hear a blue note rub against the chord beneath it", "hear an instrument answer a singer while she rests"],
+  "title": "The blues and <em>the first jazz age</em>",
+  "span": [
+   1912,
+   1925
+  ],
+  "kicker": "1912–1925",
+  "description": "A listening chapter on the blues and early jazz, 1912-1925: count a twelve-bar blues, hear blue notes, stop time and call and response on public-domain records by Mamie Smith, Bessie Smith and King Oliver's Creole Jazz Band with Louis Armstrong.",
+  "promise": "Count a twelve-bar blues, hear a blue note, and follow a singer, a soloist and a band on records from 1920 to 1925.",
+  "hero": {
+   "img": "crazy-blues-cover",
+   "alt": "Sheet music cover of Crazy Blues with a photograph of Mamie Smith and her Jazz Hounds: clarinet, trombone, cornet, violin and piano",
+   "caption": "\"Crazy Blues\", sheet music, 1920, with Mamie Smith and Her Jazz Hounds on the cover (Perry Bradford Music Pub. Co.; Wikimedia Commons, public domain). Look at the band around Mamie Smith: a clarinet, a trombone, a cornet and a violin, with a piano at the right."
+  },
+  "stats": [
+   [
+    4,
+    "guided recordings, 1920–1925"
+   ],
+   [
+    9,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1913,
+    "label": "The assembly line",
+    "pos": 7.7
+   },
+   {
+    "year": 1914,
+    "label": "St. Louis Blues",
+    "pos": 15.4
+   },
+   {
+    "year": 1915,
+    "label": "Black Square",
+    "pos": 23.1
+   },
+   {
+    "year": 1916,
+    "label": "Condenser microphone",
+    "pos": 30.8
+   },
+   {
+    "year": 1919,
+    "label": "The 369th comes home",
+    "pos": 53.8
+   },
+   {
+    "year": 1920,
+    "label": "Crazy Blues",
+    "pos": 61.5
+   },
+   {
+    "year": 1922,
+    "label": "Ulysses",
+    "pos": 76.9
+   },
+   {
+    "year": 1923,
+    "label": "The Creole Jazz Band records",
+    "pos": 84.6
+   },
+   {
+    "year": 1924,
+    "label": "Rhapsody in Blue",
+    "pos": 92.3
+   },
+   {
+    "year": 1925,
+    "label": "Electrical recording",
+    "pos": 99
+   }
+  ],
+  "story_heading": "Six scenes, fourteen years",
+  "listen_heading": "Four records, 1920–1925",
+  "ideas_heading": "Blue notes, twelve bars, call and response",
+  "ideas_intro": "Three ideas that make a blues a blues. Each plays twice with one thing changed.",
+  "band_heading": "Play a jazz band of 1923",
+  "meanwhile_heading": "The same years, elsewhere"
+ },
+ "tracks": [
+  {
+   "id": "crazy-blues",
+   "source": "rec-crazy-blues",
+   "title": "Crazy Blues",
+   "performer": "Mamie Smith and Her Jazz Hounds",
+   "year": "1920",
+   "composer": "Perry Bradford",
+   "composed": "1920",
+   "lede": "The record that opened the door for blues singers: Mamie Smith and a small band, recorded in New York on 10 August 1920. It sold 75,000 copies in its first two months.[[loc-crazy]]",
+   "rec": "Mamie Smith and Her Jazz Hounds. OKeh 4169, matrix S-7529-C, recorded New York, 10 August 1920. Transfer from the Internet Archive, via Wikimedia Commons. Public domain (US: published before 1926).",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 10.16,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Verse: sixteen bars",
+     "t0": 10.16,
+     "t1": 48.63
+    },
+    {
+     "k": "B",
+     "label": "Twelve-bar blues",
+     "t0": 48.63,
+     "t1": 77.6
+    },
+    {
+     "k": "C",
+     "label": "Refrain: \"Now I've got the crazy blues\"",
+     "t0": 77.6,
+     "t1": 114.7
+    },
+    {
+     "k": "B",
+     "label": "Twelve-bar blues, new words",
+     "t0": 114.7,
+     "t1": 142.22
+    },
+    {
+     "k": "B",
+     "label": "Twelve-bar blues, third time",
+     "t0": 142.22,
+     "t1": 169.4
+    },
+    {
+     "k": "C",
+     "label": "Refrain again",
+     "t0": 169.4,
+     "t1": 204.2
+    },
+    {
+     "k": "x",
+     "label": "Last word",
+     "t0": 204.2,
+     "t1": 207.6,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Four bars to set the tempo",
+     "text": "The band plays four bars before the singer comes in, at about 105 beats a minute: one bar of four beats every 2.3 seconds."
+    },
+    {
+     "t": 10.16,
+     "title": "Sixteen bars of story",
+     "text": "Mamie Smith enters. This first part is a verse of sixteen bars, built like a popular song rather than a blues. Count four groups of four bars; it ends at 0:49."
+    },
+    {
+     "t": 48.63,
+     "title": "Now the blues: twelve bars",
+     "text": "The form changes to a twelve-bar blues: three sung lines of four bars each. The second line starts at 0:58, bar 5, where the chord moves up a fourth; the third at 1:07, bar 9.[[norton-form]]"
+    },
+    {
+     "t": 77.6,
+     "title": "The refrain",
+     "text": "A new sixteen-bar section carries the title words, \"Now I've got the crazy blues\". It runs to 1:55."
+    },
+    {
+     "t": 114.7,
+     "title": "Twelve bars, new words",
+     "text": "The blues strain comes back with new words. Count it: bar 5 at 2:04, bar 9 at 2:13, the end at 2:22."
+    },
+    {
+     "t": 142.22,
+     "title": "A third blues",
+     "text": "Twelve more bars: lines at 2:22, 2:31 and 2:41. Each line lasts about nine seconds."
+    },
+    {
+     "t": 169.4,
+     "title": "The refrain, last time",
+     "text": "The title refrain returns for sixteen bars, to 3:24."
+    },
+    {
+     "t": 204.2,
+     "title": "The last word",
+     "text": "The sixteen bars of the refrain end at 3:24, but the record runs on for two more seconds to its final chord at 3:26."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap at the start of each twelve-bar blues section. There are three, between the refrains and after the verse.",
+    "targets": [
+     48630,
+     114700,
+     142220
+    ],
+    "tolerance_ms": 1200,
+    "label": "Tap where the twelve bars begin"
+   }
+  },
+  {
+   "id": "down-hearted",
+   "source": "rec-downhearted-moliner-lp",
+   "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\"; note: \"Doesn't sound so good, I mean it's kinda fine but static is louder than the voice.\")", "owner_heard": "2026-11-27"},
+   "title": "Down Hearted Blues",
+   "performer": "Bessie Smith, with Clarence Williams (piano)",
+   "year": "1923",
+   "composer": "Lovie Austin (music), Alberta Hunter (words)",
+   "composed": "1922",
+   "lede": "Bessie Smith's first record. Voice and piano only, and one of the biggest sellers of its day: more than 780,000 copies in six months.[[nps-bessie,loc-downhearted]]",
+   "rec": "Bessie Smith, with Clarence Williams, piano. Columbia A3844, matrix 80863-5, recorded New York, February 1923 (15 February in the Library of Congress record; some sources give the 16th). Library of Congress, National Jukebox. Public domain (US: published before 1926). For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 6.9 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Piano introduction",
+     "t0": 0.0,
+     "t1": 14.21,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Verse: sixteen bars",
+     "t0": 14.21,
+     "t1": 61.85
+    },
+    {
+     "k": "B",
+     "label": "Blues chorus 1",
+     "t0": 61.85,
+     "t1": 96.97
+    },
+    {
+     "k": "B",
+     "label": "Blues chorus 2",
+     "t0": 96.97,
+     "t1": 131.19
+    },
+    {
+     "k": "B",
+     "label": "Blues chorus 3",
+     "t0": 131.19,
+     "t1": 165.5
+    },
+    {
+     "k": "B",
+     "label": "Blues chorus 4",
+     "short": "Chorus 4",
+     "t0": 165.5,
+     "t1": 200.16
+    },
+    {
+     "k": "x",
+     "label": "Ending",
+     "short": "End",
+     "t0": 200.16,
+     "t1": 207.4,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 2.16,
+     "title": "Four chords, one per bar",
+     "text": "Clarence Williams plays a four-bar introduction, one chord to each bar, at about 82 beats a minute: a bar every three seconds."
+    },
+    {
+     "t": 14.4,
+     "title": "The voice enters",
+     "text": "After a breath of near silence at 0:14, Bessie Smith comes in with the verse: sixteen bars, sung once, to 1:02."
+    },
+    {
+     "t": 61.85,
+     "title": "The blues begins",
+     "text": "The first twelve-bar chorus. Three lines start at 1:02, 1:14 and 1:25 (bars 1, 5 and 9). Listen for the second line repeating the first, and the third line bringing new words that complete the thought: AAB.[[norton-form]]",
+     "ask": "Listen to the first two sung lines: new words the second time, or the same words again?"
+    },
+    {
+     "t": 67.87,
+     "title": "The piano answers",
+     "text": "In bars 3 and 4 of each line the voice rests and the piano fills the gap. Here at 1:08, again at 1:20 and 1:31: call and response between singer and pianist.[[cj-call,omt-blues-melody]]"
+    },
+    {
+     "t": 96.97,
+     "title": "Chorus 2",
+     "text": "Count it yourself: bar 5 at 1:49, bar 9 at 2:00, the end at 2:11."
+    },
+    {
+     "t": 131.19,
+     "title": "Chorus 3",
+     "text": "Another twelve bars: lines at 2:11, 2:23 and 2:34. The pattern never changes: two bars of singing, two of piano."
+    },
+    {
+     "t": 165.5,
+     "title": "Chorus 4",
+     "text": "The last chorus, to 3:20."
+    },
+    {
+     "t": 200.16,
+     "title": "The ending",
+     "text": "A two-bar ending closes the record at 3:27."
+    }
+   ]
+  },
+  {
+   "id": "dippermouth",
+   "source": "rec-dippermouth",
+   "title": "Dippermouth Blues",
+   "performer": "King Oliver's Creole Jazz Band",
+   "year": "1923",
+   "composer": "Joe Oliver and Louis Armstrong",
+   "composed": "1923",
+   "lede": "The New Orleans band at full strength, with Louis Armstrong on second cornet beside King Oliver. Nine twelve-bar choruses in two and a quarter minutes.[[purdue-dipper,joyner-dipper]]",
+   "rec": "King Oliver's Creole Jazz Band: Joe Oliver and Louis Armstrong (cornets), Honoré Dutrey (trombone), Johnny Dodds (clarinet), Lil Hardin (piano), banjo, Baby Dodds (drums). Gennett 5132, matrix 11389-B, recorded Richmond, Indiana, 6 April 1923. Internet Archive. Public domain (US: published before 1926).",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Introduction: two cornets",
+     "t0": 0.0,
+     "t1": 5.29,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Ensemble chorus",
+     "t0": 5.29,
+     "t1": 19.3
+    },
+    {
+     "k": "A",
+     "label": "Ensemble chorus again",
+     "t0": 19.3,
+     "t1": 33.41
+    },
+    {
+     "k": "B",
+     "label": "Clarinet in stop time",
+     "t0": 33.41,
+     "t1": 47.65
+    },
+    {
+     "k": "B",
+     "label": "Clarinet in stop time again",
+     "t0": 47.65,
+     "t1": 61.81
+    },
+    {
+     "k": "A",
+     "label": "Ensemble chorus",
+     "t0": 61.81,
+     "t1": 75.82
+    },
+    {
+     "k": "C",
+     "label": "King Oliver's solo, chorus 1",
+     "t0": 75.82,
+     "t1": 89.71
+    },
+    {
+     "k": "C",
+     "label": "Oliver's solo, chorus 2",
+     "t0": 89.71,
+     "t1": 103.54
+    },
+    {
+     "k": "C",
+     "label": "Oliver's solo, chorus 3, then the break",
+     "t0": 103.54,
+     "t1": 117.47
+    },
+    {
+     "k": "A",
+     "label": "Last ensemble chorus",
+     "short": "Last A",
+     "t0": 117.47,
+     "t1": 131.48
+    },
+    {
+     "k": "x",
+     "label": "Tag",
+     "t0": 131.48,
+     "t1": 134.3,
+     "short": "tag"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.58,
+     "title": "Two cornets",
+     "text": "A four-bar introduction by the two cornets. The tempo is fast: about 205 beats a minute, so a bar of four beats passes in 1.2 seconds.[[joyner-dipper]]"
+    },
+    {
+     "t": 5.29,
+     "title": "Everybody at once",
+     "text": "The first chorus: cornet on the tune, clarinet weaving above, trombone below, all improvising together over piano, banjo and drums.[[norton-texture]] Bar 5 (the IV chord) arrives at 0:10, bar 9 (the V chord) at 0:15; a whole chorus takes 14 seconds."
+    },
+    {
+     "t": 19.3,
+     "title": "The same twelve bars again",
+     "text": "A second ensemble chorus. Try counting only the bar numbers, one per downbeat, to keep up."
+    },
+    {
+     "t": 33.41,
+     "title": "Stop time",
+     "text": "The band stops keeping time. On this record it plays one short chord on each of beats 1, 2 and 3 of every bar and leaves beat 4 empty, and the clarinet fills the gaps: stop time.[[norton-texture]] The clarinettist is Johnny Dodds.[[joyner-dipper]]"
+    },
+    {
+     "t": 47.65,
+     "title": "The clarinet's second chorus",
+     "text": "Still stop time: the clarinet's second chorus over the band's short chords."
+    },
+    {
+     "t": 61.81,
+     "title": "The beat comes back",
+     "text": "The whole band plays together again, and the steady beat returns underneath."
+    },
+    {
+     "t": 75.82,
+     "title": "King Oliver's solo",
+     "text": "Oliver's cornet leads for three choruses, at 1:16, 1:30 and 1:44, with the other horns quieter behind him. He plays through a mute, which gives his cornet its \"wah-wah\" sound.[[purdue-dipper,joyner-dipper]]"
+    },
+    {
+     "t": 115.7,
+     "title": "A break, and a shout",
+     "text": "At 1:55.7 the band stops dead. A voice from the band shouts into the gap, and at 1:58.9 everyone crashes back in. A sudden stop like this, filled by one musician, is a break.[[norton-texture]]"
+    },
+    {
+     "t": 117.47,
+     "title": "Last chorus and tag",
+     "text": "The final ensemble chorus, with a two-bar tag tacked on at 2:11.5 to end the record.[[joyner-dipper]]"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "King Oliver plays a three-chorus solo. Tap at the start of each of his choruses.",
+    "targets": [
+     75820,
+     89710,
+     103540
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap at each new chorus"
+   }
+  },
+  {
+   "id": "st-louis",
+   "form_label": "strains",
+   "source": "rec-stlouis-1925",
+   "title": "The St. Louis Blues",
+   "performer": "Bessie Smith, with Louis Armstrong (cornet) and Fred Longshaw (reed organ)",
+   "year": "1925",
+   "composer": "W. C. Handy",
+   "composed": "1914",
+   "lede": "Handy's 1914 song, sung by Bessie Smith with Louis Armstrong answering her lines on cornet. Made in January 1925, a month before the first electrical recordings.[[jaah-stlouis,wiki-recording]]",
+   "rec": "Bessie Smith, with Louis Armstrong, cornet, and Fred Longshaw, reed organ (the label says \"organ and cornet accompaniment\"). Columbia 14064-D, matrix 140241-1, recorded New York, 14 January 1925. Internet Archive. Public domain (US: published before 1926).",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 4.34,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Twelve-bar blues: voice and cornet",
+     "t0": 4.34,
+     "t1": 48.34
+    },
+    {
+     "k": "A",
+     "label": "Twelve bars, new words",
+     "t0": 48.34,
+     "t1": 92.3
+    },
+    {
+     "k": "B",
+     "label": "The minor strain: sixteen bars",
+     "t0": 92.3,
+     "t1": 147.96
+    },
+    {
+     "k": "C",
+     "label": "Last twelve bars",
+     "t0": 147.96,
+     "t1": 188.34
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.58,
+     "title": "Organ and cornet",
+     "text": "A three-second introduction from the reed organ and the cornet, then a breath. This is the slowest record here: about 67 beats a minute, a bar every 3.6 seconds."
+    },
+    {
+     "t": 4.99,
+     "title": "\"I hate to see the evening sun go down\"",
+     "text": "Bessie Smith sings Handy's first line over bars 1 and 2, a phrase that steps down note by note."
+    },
+    {
+     "t": 13.0,
+     "title": "The cornet answers",
+     "text": "In bars 3 and 4, where the voice rests, Armstrong's cornet replies: call and response.[[cj-call,omt-blues-melody]]"
+    },
+    {
+     "t": 18.46,
+     "title": "The same line again",
+     "text": "Bar 5: the first line is sung again over the IV chord, and the cornet answers again at 0:27.8. That is the A A of a blues stanza.[[norton-form]]"
+    },
+    {
+     "t": 33.1,
+     "title": "The third line",
+     "text": "Bar 9 brings the third line, B, which completes the thought. The cornet's reply comes at 0:42.5."
+    },
+    {
+     "t": 48.34,
+     "title": "Second chorus",
+     "text": "Twelve more bars in the same pattern. Listen for the cornet's replies at 1:12.3 and 1:26.3."
+    },
+    {
+     "t": 92.3,
+     "title": "The minor strain",
+     "text": "The music turns to minor for sixteen bars, darker and more urgent. In Handy's sheet music this strain has a tango (habanera) rhythm in the accompaniment.[[csueb-stlouis,joyner-stlouis]]"
+    },
+    {
+     "t": 147.96,
+     "title": "Back to the blues",
+     "text": "The last twelve bars return to major. The cornet's replies are still there: the brightest one comes at 2:38."
+    },
+    {
+     "t": 182.13,
+     "title": "The last bar",
+     "text": "The final bar; the last chord dies away at 3:08."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "In the first chorus, tap each time Armstrong's cornet answers the singer. There are three answers.",
+    "targets": [
+     13000,
+     27750,
+     42500
+    ],
+    "tolerance_ms": 900,
+    "label": "Tap at each answer"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "blue-note",
+   "title": "Blue notes",
+   "block": "idea-blue-note",
+   "pair": [
+    {
+     "name": "plain",
+     "label": "Major third (E)",
+     "tempo": 80,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       88
+      ],
+      [
+       1,
+       1,
+       76,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       76,
+       88
+      ],
+      [
+       4,
+       1,
+       76,
+       88
+      ],
+      [
+       5,
+       1,
+       74,
+       88
+      ],
+      [
+       6,
+       2,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       36,
+       58
+      ],
+      [
+       0,
+       4,
+       48,
+       58
+      ],
+      [
+       0,
+       4,
+       52,
+       58
+      ],
+      [
+       0,
+       4,
+       55,
+       58
+      ],
+      [
+       0,
+       4,
+       58,
+       58
+      ],
+      [
+       4,
+       4,
+       36,
+       58
+      ],
+      [
+       4,
+       4,
+       48,
+       58
+      ],
+      [
+       4,
+       4,
+       52,
+       58
+      ],
+      [
+       4,
+       4,
+       55,
+       58
+      ],
+      [
+       4,
+       4,
+       58,
+       58
+      ]
+     ]
+    },
+    {
+     "name": "blue",
+     "label": "Blue third (E♭)",
+     "tempo": 80,
+     "beats": 8,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       88
+      ],
+      [
+       1,
+       1,
+       75,
+       88
+      ],
+      [
+       2,
+       1,
+       79,
+       88
+      ],
+      [
+       3,
+       1,
+       75,
+       88
+      ],
+      [
+       4,
+       1,
+       75,
+       88
+      ],
+      [
+       5,
+       1,
+       74,
+       88
+      ],
+      [
+       6,
+       2,
+       72,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       36,
+       58
+      ],
+      [
+       0,
+       4,
+       48,
+       58
+      ],
+      [
+       0,
+       4,
+       52,
+       58
+      ],
+      [
+       0,
+       4,
+       55,
+       58
+      ],
+      [
+       0,
+       4,
+       58,
+       58
+      ],
+      [
+       4,
+       4,
+       36,
+       58
+      ],
+      [
+       4,
+       4,
+       48,
+       58
+      ],
+      [
+       4,
+       4,
+       52,
+       58
+      ],
+      [
+       4,
+       4,
+       55,
+       58
+      ],
+      [
+       4,
+       4,
+       58,
+       58
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twelve-bar",
+   "title": "The twelve-bar skeleton",
+   "block": "idea-twelve-bar",
+   "pair": [
+    {
+     "name": "chords",
+     "label": "Chords only (one mark per bar: the root, the note that names the chord)",
+     "tempo": 116,
+     "beats": 48,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       4,
+       60,
+       80
+      ],
+      [
+       4,
+       4,
+       60,
+       80
+      ],
+      [
+       8,
+       4,
+       60,
+       80
+      ],
+      [
+       12,
+       4,
+       60,
+       80
+      ],
+      [
+       16,
+       4,
+       65,
+       80
+      ],
+      [
+       20,
+       4,
+       65,
+       80
+      ],
+      [
+       24,
+       4,
+       60,
+       80
+      ],
+      [
+       28,
+       4,
+       60,
+       80
+      ],
+      [
+       32,
+       4,
+       67,
+       80
+      ],
+      [
+       36,
+       4,
+       65,
+       80
+      ],
+      [
+       40,
+       4,
+       60,
+       80
+      ],
+      [
+       44,
+       4,
+       67,
+       80
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1.9,
+       36,
+       70
+      ],
+      [
+       2,
+       1.9,
+       43,
+       64
+      ],
+      [
+       1,
+       0.9,
+       48,
+       52
+      ],
+      [
+       1,
+       0.9,
+       52,
+       52
+      ],
+      [
+       1,
+       0.9,
+       55,
+       52
+      ],
+      [
+       1,
+       0.9,
+       58,
+       52
+      ],
+      [
+       3,
+       0.9,
+       48,
+       52
+      ],
+      [
+       3,
+       0.9,
+       52,
+       52
+      ],
+      [
+       3,
+       0.9,
+       55,
+       52
+      ],
+      [
+       3,
+       0.9,
+       58,
+       52
+      ],
+      [
+       4,
+       1.9,
+       36,
+       70
+      ],
+      [
+       6,
+       1.9,
+       43,
+       64
+      ],
+      [
+       5,
+       0.9,
+       48,
+       52
+      ],
+      [
+       5,
+       0.9,
+       52,
+       52
+      ],
+      [
+       5,
+       0.9,
+       55,
+       52
+      ],
+      [
+       5,
+       0.9,
+       58,
+       52
+      ],
+      [
+       7,
+       0.9,
+       48,
+       52
+      ],
+      [
+       7,
+       0.9,
+       52,
+       52
+      ],
+      [
+       7,
+       0.9,
+       55,
+       52
+      ],
+      [
+       7,
+       0.9,
+       58,
+       52
+      ],
+      [
+       8,
+       1.9,
+       36,
+       70
+      ],
+      [
+       10,
+       1.9,
+       43,
+       64
+      ],
+      [
+       9,
+       0.9,
+       48,
+       52
+      ],
+      [
+       9,
+       0.9,
+       52,
+       52
+      ],
+      [
+       9,
+       0.9,
+       55,
+       52
+      ],
+      [
+       9,
+       0.9,
+       58,
+       52
+      ],
+      [
+       11,
+       0.9,
+       48,
+       52
+      ],
+      [
+       11,
+       0.9,
+       52,
+       52
+      ],
+      [
+       11,
+       0.9,
+       55,
+       52
+      ],
+      [
+       11,
+       0.9,
+       58,
+       52
+      ],
+      [
+       12,
+       1.9,
+       36,
+       70
+      ],
+      [
+       14,
+       1.9,
+       43,
+       64
+      ],
+      [
+       13,
+       0.9,
+       48,
+       52
+      ],
+      [
+       13,
+       0.9,
+       52,
+       52
+      ],
+      [
+       13,
+       0.9,
+       55,
+       52
+      ],
+      [
+       13,
+       0.9,
+       58,
+       52
+      ],
+      [
+       15,
+       0.9,
+       48,
+       52
+      ],
+      [
+       15,
+       0.9,
+       52,
+       52
+      ],
+      [
+       15,
+       0.9,
+       55,
+       52
+      ],
+      [
+       15,
+       0.9,
+       58,
+       52
+      ],
+      [
+       16,
+       1.9,
+       41,
+       70
+      ],
+      [
+       18,
+       1.9,
+       48,
+       64
+      ],
+      [
+       17,
+       0.9,
+       48,
+       52
+      ],
+      [
+       17,
+       0.9,
+       51,
+       52
+      ],
+      [
+       17,
+       0.9,
+       53,
+       52
+      ],
+      [
+       17,
+       0.9,
+       57,
+       52
+      ],
+      [
+       19,
+       0.9,
+       48,
+       52
+      ],
+      [
+       19,
+       0.9,
+       51,
+       52
+      ],
+      [
+       19,
+       0.9,
+       53,
+       52
+      ],
+      [
+       19,
+       0.9,
+       57,
+       52
+      ],
+      [
+       20,
+       1.9,
+       41,
+       70
+      ],
+      [
+       22,
+       1.9,
+       48,
+       64
+      ],
+      [
+       21,
+       0.9,
+       48,
+       52
+      ],
+      [
+       21,
+       0.9,
+       51,
+       52
+      ],
+      [
+       21,
+       0.9,
+       53,
+       52
+      ],
+      [
+       21,
+       0.9,
+       57,
+       52
+      ],
+      [
+       23,
+       0.9,
+       48,
+       52
+      ],
+      [
+       23,
+       0.9,
+       51,
+       52
+      ],
+      [
+       23,
+       0.9,
+       53,
+       52
+      ],
+      [
+       23,
+       0.9,
+       57,
+       52
+      ],
+      [
+       24,
+       1.9,
+       36,
+       70
+      ],
+      [
+       26,
+       1.9,
+       43,
+       64
+      ],
+      [
+       25,
+       0.9,
+       48,
+       52
+      ],
+      [
+       25,
+       0.9,
+       52,
+       52
+      ],
+      [
+       25,
+       0.9,
+       55,
+       52
+      ],
+      [
+       25,
+       0.9,
+       58,
+       52
+      ],
+      [
+       27,
+       0.9,
+       48,
+       52
+      ],
+      [
+       27,
+       0.9,
+       52,
+       52
+      ],
+      [
+       27,
+       0.9,
+       55,
+       52
+      ],
+      [
+       27,
+       0.9,
+       58,
+       52
+      ],
+      [
+       28,
+       1.9,
+       36,
+       70
+      ],
+      [
+       30,
+       1.9,
+       43,
+       64
+      ],
+      [
+       29,
+       0.9,
+       48,
+       52
+      ],
+      [
+       29,
+       0.9,
+       52,
+       52
+      ],
+      [
+       29,
+       0.9,
+       55,
+       52
+      ],
+      [
+       29,
+       0.9,
+       58,
+       52
+      ],
+      [
+       31,
+       0.9,
+       48,
+       52
+      ],
+      [
+       31,
+       0.9,
+       52,
+       52
+      ],
+      [
+       31,
+       0.9,
+       55,
+       52
+      ],
+      [
+       31,
+       0.9,
+       58,
+       52
+      ],
+      [
+       32,
+       1.9,
+       43,
+       70
+      ],
+      [
+       34,
+       1.9,
+       50,
+       64
+      ],
+      [
+       33,
+       0.9,
+       47,
+       52
+      ],
+      [
+       33,
+       0.9,
+       50,
+       52
+      ],
+      [
+       33,
+       0.9,
+       53,
+       52
+      ],
+      [
+       33,
+       0.9,
+       55,
+       52
+      ],
+      [
+       35,
+       0.9,
+       47,
+       52
+      ],
+      [
+       35,
+       0.9,
+       50,
+       52
+      ],
+      [
+       35,
+       0.9,
+       53,
+       52
+      ],
+      [
+       35,
+       0.9,
+       55,
+       52
+      ],
+      [
+       36,
+       1.9,
+       41,
+       70
+      ],
+      [
+       38,
+       1.9,
+       48,
+       64
+      ],
+      [
+       37,
+       0.9,
+       48,
+       52
+      ],
+      [
+       37,
+       0.9,
+       51,
+       52
+      ],
+      [
+       37,
+       0.9,
+       53,
+       52
+      ],
+      [
+       37,
+       0.9,
+       57,
+       52
+      ],
+      [
+       39,
+       0.9,
+       48,
+       52
+      ],
+      [
+       39,
+       0.9,
+       51,
+       52
+      ],
+      [
+       39,
+       0.9,
+       53,
+       52
+      ],
+      [
+       39,
+       0.9,
+       57,
+       52
+      ],
+      [
+       40,
+       1.9,
+       36,
+       70
+      ],
+      [
+       42,
+       1.9,
+       43,
+       64
+      ],
+      [
+       41,
+       0.9,
+       48,
+       52
+      ],
+      [
+       41,
+       0.9,
+       52,
+       52
+      ],
+      [
+       41,
+       0.9,
+       55,
+       52
+      ],
+      [
+       41,
+       0.9,
+       58,
+       52
+      ],
+      [
+       43,
+       0.9,
+       48,
+       52
+      ],
+      [
+       43,
+       0.9,
+       52,
+       52
+      ],
+      [
+       43,
+       0.9,
+       55,
+       52
+      ],
+      [
+       43,
+       0.9,
+       58,
+       52
+      ],
+      [
+       44,
+       1.9,
+       43,
+       70
+      ],
+      [
+       46,
+       1.9,
+       50,
+       64
+      ],
+      [
+       45,
+       0.9,
+       47,
+       52
+      ],
+      [
+       45,
+       0.9,
+       50,
+       52
+      ],
+      [
+       45,
+       0.9,
+       53,
+       52
+      ],
+      [
+       45,
+       0.9,
+       55,
+       52
+      ],
+      [
+       47,
+       0.9,
+       47,
+       52
+      ],
+      [
+       47,
+       0.9,
+       50,
+       52
+      ],
+      [
+       47,
+       0.9,
+       53,
+       52
+      ],
+      [
+       47,
+       0.9,
+       55,
+       52
+      ]
+     ]
+    },
+    {
+     "name": "tune",
+     "label": "Chords with the tune (A, A, B)",
+     "tempo": 116,
+     "beats": 48,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       90
+      ],
+      [
+       1,
+       1,
+       70,
+       90
+      ],
+      [
+       2,
+       2,
+       72,
+       90
+      ],
+      [
+       4,
+       1,
+       70,
+       90
+      ],
+      [
+       5,
+       1,
+       67,
+       90
+      ],
+      [
+       6,
+       2,
+       63,
+       90
+      ],
+      [
+       16,
+       1,
+       67,
+       90
+      ],
+      [
+       17,
+       1,
+       70,
+       90
+      ],
+      [
+       18,
+       2,
+       72,
+       90
+      ],
+      [
+       20,
+       1,
+       70,
+       90
+      ],
+      [
+       21,
+       1,
+       67,
+       90
+      ],
+      [
+       22,
+       2,
+       63,
+       90
+      ],
+      [
+       32,
+       1,
+       74,
+       92
+      ],
+      [
+       33,
+       1,
+       71,
+       92
+      ],
+      [
+       34,
+       2,
+       67,
+       92
+      ],
+      [
+       36,
+       1,
+       69,
+       92
+      ],
+      [
+       37,
+       1,
+       67,
+       92
+      ],
+      [
+       38,
+       2,
+       65,
+       92
+      ],
+      [
+       40,
+       1,
+       64,
+       92
+      ],
+      [
+       41,
+       3,
+       60,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1.9,
+       36,
+       70
+      ],
+      [
+       2,
+       1.9,
+       43,
+       64
+      ],
+      [
+       1,
+       0.9,
+       48,
+       52
+      ],
+      [
+       1,
+       0.9,
+       52,
+       52
+      ],
+      [
+       1,
+       0.9,
+       55,
+       52
+      ],
+      [
+       1,
+       0.9,
+       58,
+       52
+      ],
+      [
+       3,
+       0.9,
+       48,
+       52
+      ],
+      [
+       3,
+       0.9,
+       52,
+       52
+      ],
+      [
+       3,
+       0.9,
+       55,
+       52
+      ],
+      [
+       3,
+       0.9,
+       58,
+       52
+      ],
+      [
+       4,
+       1.9,
+       36,
+       70
+      ],
+      [
+       6,
+       1.9,
+       43,
+       64
+      ],
+      [
+       5,
+       0.9,
+       48,
+       52
+      ],
+      [
+       5,
+       0.9,
+       52,
+       52
+      ],
+      [
+       5,
+       0.9,
+       55,
+       52
+      ],
+      [
+       5,
+       0.9,
+       58,
+       52
+      ],
+      [
+       7,
+       0.9,
+       48,
+       52
+      ],
+      [
+       7,
+       0.9,
+       52,
+       52
+      ],
+      [
+       7,
+       0.9,
+       55,
+       52
+      ],
+      [
+       7,
+       0.9,
+       58,
+       52
+      ],
+      [
+       8,
+       1.9,
+       36,
+       70
+      ],
+      [
+       10,
+       1.9,
+       43,
+       64
+      ],
+      [
+       9,
+       0.9,
+       48,
+       52
+      ],
+      [
+       9,
+       0.9,
+       52,
+       52
+      ],
+      [
+       9,
+       0.9,
+       55,
+       52
+      ],
+      [
+       9,
+       0.9,
+       58,
+       52
+      ],
+      [
+       11,
+       0.9,
+       48,
+       52
+      ],
+      [
+       11,
+       0.9,
+       52,
+       52
+      ],
+      [
+       11,
+       0.9,
+       55,
+       52
+      ],
+      [
+       11,
+       0.9,
+       58,
+       52
+      ],
+      [
+       12,
+       1.9,
+       36,
+       70
+      ],
+      [
+       14,
+       1.9,
+       43,
+       64
+      ],
+      [
+       13,
+       0.9,
+       48,
+       52
+      ],
+      [
+       13,
+       0.9,
+       52,
+       52
+      ],
+      [
+       13,
+       0.9,
+       55,
+       52
+      ],
+      [
+       13,
+       0.9,
+       58,
+       52
+      ],
+      [
+       15,
+       0.9,
+       48,
+       52
+      ],
+      [
+       15,
+       0.9,
+       52,
+       52
+      ],
+      [
+       15,
+       0.9,
+       55,
+       52
+      ],
+      [
+       15,
+       0.9,
+       58,
+       52
+      ],
+      [
+       16,
+       1.9,
+       41,
+       70
+      ],
+      [
+       18,
+       1.9,
+       48,
+       64
+      ],
+      [
+       17,
+       0.9,
+       48,
+       52
+      ],
+      [
+       17,
+       0.9,
+       51,
+       52
+      ],
+      [
+       17,
+       0.9,
+       53,
+       52
+      ],
+      [
+       17,
+       0.9,
+       57,
+       52
+      ],
+      [
+       19,
+       0.9,
+       48,
+       52
+      ],
+      [
+       19,
+       0.9,
+       51,
+       52
+      ],
+      [
+       19,
+       0.9,
+       53,
+       52
+      ],
+      [
+       19,
+       0.9,
+       57,
+       52
+      ],
+      [
+       20,
+       1.9,
+       41,
+       70
+      ],
+      [
+       22,
+       1.9,
+       48,
+       64
+      ],
+      [
+       21,
+       0.9,
+       48,
+       52
+      ],
+      [
+       21,
+       0.9,
+       51,
+       52
+      ],
+      [
+       21,
+       0.9,
+       53,
+       52
+      ],
+      [
+       21,
+       0.9,
+       57,
+       52
+      ],
+      [
+       23,
+       0.9,
+       48,
+       52
+      ],
+      [
+       23,
+       0.9,
+       51,
+       52
+      ],
+      [
+       23,
+       0.9,
+       53,
+       52
+      ],
+      [
+       23,
+       0.9,
+       57,
+       52
+      ],
+      [
+       24,
+       1.9,
+       36,
+       70
+      ],
+      [
+       26,
+       1.9,
+       43,
+       64
+      ],
+      [
+       25,
+       0.9,
+       48,
+       52
+      ],
+      [
+       25,
+       0.9,
+       52,
+       52
+      ],
+      [
+       25,
+       0.9,
+       55,
+       52
+      ],
+      [
+       25,
+       0.9,
+       58,
+       52
+      ],
+      [
+       27,
+       0.9,
+       48,
+       52
+      ],
+      [
+       27,
+       0.9,
+       52,
+       52
+      ],
+      [
+       27,
+       0.9,
+       55,
+       52
+      ],
+      [
+       27,
+       0.9,
+       58,
+       52
+      ],
+      [
+       28,
+       1.9,
+       36,
+       70
+      ],
+      [
+       30,
+       1.9,
+       43,
+       64
+      ],
+      [
+       29,
+       0.9,
+       48,
+       52
+      ],
+      [
+       29,
+       0.9,
+       52,
+       52
+      ],
+      [
+       29,
+       0.9,
+       55,
+       52
+      ],
+      [
+       29,
+       0.9,
+       58,
+       52
+      ],
+      [
+       31,
+       0.9,
+       48,
+       52
+      ],
+      [
+       31,
+       0.9,
+       52,
+       52
+      ],
+      [
+       31,
+       0.9,
+       55,
+       52
+      ],
+      [
+       31,
+       0.9,
+       58,
+       52
+      ],
+      [
+       32,
+       1.9,
+       43,
+       70
+      ],
+      [
+       34,
+       1.9,
+       50,
+       64
+      ],
+      [
+       33,
+       0.9,
+       47,
+       52
+      ],
+      [
+       33,
+       0.9,
+       50,
+       52
+      ],
+      [
+       33,
+       0.9,
+       53,
+       52
+      ],
+      [
+       33,
+       0.9,
+       55,
+       52
+      ],
+      [
+       35,
+       0.9,
+       47,
+       52
+      ],
+      [
+       35,
+       0.9,
+       50,
+       52
+      ],
+      [
+       35,
+       0.9,
+       53,
+       52
+      ],
+      [
+       35,
+       0.9,
+       55,
+       52
+      ],
+      [
+       36,
+       1.9,
+       41,
+       70
+      ],
+      [
+       38,
+       1.9,
+       48,
+       64
+      ],
+      [
+       37,
+       0.9,
+       48,
+       52
+      ],
+      [
+       37,
+       0.9,
+       51,
+       52
+      ],
+      [
+       37,
+       0.9,
+       53,
+       52
+      ],
+      [
+       37,
+       0.9,
+       57,
+       52
+      ],
+      [
+       39,
+       0.9,
+       48,
+       52
+      ],
+      [
+       39,
+       0.9,
+       51,
+       52
+      ],
+      [
+       39,
+       0.9,
+       53,
+       52
+      ],
+      [
+       39,
+       0.9,
+       57,
+       52
+      ],
+      [
+       40,
+       1.9,
+       36,
+       70
+      ],
+      [
+       42,
+       1.9,
+       43,
+       64
+      ],
+      [
+       41,
+       0.9,
+       48,
+       52
+      ],
+      [
+       41,
+       0.9,
+       52,
+       52
+      ],
+      [
+       41,
+       0.9,
+       55,
+       52
+      ],
+      [
+       41,
+       0.9,
+       58,
+       52
+      ],
+      [
+       43,
+       0.9,
+       48,
+       52
+      ],
+      [
+       43,
+       0.9,
+       52,
+       52
+      ],
+      [
+       43,
+       0.9,
+       55,
+       52
+      ],
+      [
+       43,
+       0.9,
+       58,
+       52
+      ],
+      [
+       44,
+       1.9,
+       43,
+       70
+      ],
+      [
+       46,
+       1.9,
+       50,
+       64
+      ],
+      [
+       45,
+       0.9,
+       47,
+       52
+      ],
+      [
+       45,
+       0.9,
+       50,
+       52
+      ],
+      [
+       45,
+       0.9,
+       53,
+       52
+      ],
+      [
+       45,
+       0.9,
+       55,
+       52
+      ],
+      [
+       47,
+       0.9,
+       47,
+       52
+      ],
+      [
+       47,
+       0.9,
+       50,
+       52
+      ],
+      [
+       47,
+       0.9,
+       53,
+       52
+      ],
+      [
+       47,
+       0.9,
+       55,
+       52
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "call-response",
+   "title": "Call and response",
+   "block": "idea-call-response",
+   "pair": [
+    {
+     "name": "call",
+     "label": "The call, gap left empty",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 56,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       90
+      ],
+      [
+       1,
+       0.5,
+       70,
+       90
+      ],
+      [
+       1.5,
+       1.5,
+       67,
+       90
+      ],
+      [
+       3,
+       1,
+       63,
+       90
+      ],
+      [
+       4,
+       2,
+       60,
+       90
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1.9,
+       36,
+       66
+      ],
+      [
+       2,
+       1.9,
+       43,
+       60
+      ],
+      [
+       1,
+       0.9,
+       48,
+       50
+      ],
+      [
+       1,
+       0.9,
+       52,
+       50
+      ],
+      [
+       1,
+       0.9,
+       55,
+       50
+      ],
+      [
+       1,
+       0.9,
+       58,
+       50
+      ],
+      [
+       3,
+       0.9,
+       48,
+       50
+      ],
+      [
+       3,
+       0.9,
+       52,
+       50
+      ],
+      [
+       3,
+       0.9,
+       55,
+       50
+      ],
+      [
+       3,
+       0.9,
+       58,
+       50
+      ],
+      [
+       4,
+       1.9,
+       36,
+       66
+      ],
+      [
+       6,
+       1.9,
+       43,
+       60
+      ],
+      [
+       5,
+       0.9,
+       48,
+       50
+      ],
+      [
+       5,
+       0.9,
+       52,
+       50
+      ],
+      [
+       5,
+       0.9,
+       55,
+       50
+      ],
+      [
+       5,
+       0.9,
+       58,
+       50
+      ],
+      [
+       7,
+       0.9,
+       48,
+       50
+      ],
+      [
+       7,
+       0.9,
+       52,
+       50
+      ],
+      [
+       7,
+       0.9,
+       55,
+       50
+      ],
+      [
+       7,
+       0.9,
+       58,
+       50
+      ],
+      [
+       8,
+       1.9,
+       36,
+       66
+      ],
+      [
+       10,
+       1.9,
+       43,
+       60
+      ],
+      [
+       9,
+       0.9,
+       48,
+       50
+      ],
+      [
+       9,
+       0.9,
+       52,
+       50
+      ],
+      [
+       9,
+       0.9,
+       55,
+       50
+      ],
+      [
+       9,
+       0.9,
+       58,
+       50
+      ],
+      [
+       11,
+       0.9,
+       48,
+       50
+      ],
+      [
+       11,
+       0.9,
+       52,
+       50
+      ],
+      [
+       11,
+       0.9,
+       55,
+       50
+      ],
+      [
+       11,
+       0.9,
+       58,
+       50
+      ],
+      [
+       12,
+       1.9,
+       36,
+       66
+      ],
+      [
+       14,
+       1.9,
+       43,
+       60
+      ],
+      [
+       13,
+       0.9,
+       48,
+       50
+      ],
+      [
+       13,
+       0.9,
+       52,
+       50
+      ],
+      [
+       13,
+       0.9,
+       55,
+       50
+      ],
+      [
+       13,
+       0.9,
+       58,
+       50
+      ],
+      [
+       15,
+       0.9,
+       48,
+       50
+      ],
+      [
+       15,
+       0.9,
+       52,
+       50
+      ],
+      [
+       15,
+       0.9,
+       55,
+       50
+      ],
+      [
+       15,
+       0.9,
+       58,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "response",
+     "label": "The call and the cornet's answer",
+     "tempo": 96,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 56,
+     "melody": [
+      [
+       0,
+       1,
+       72,
+       90
+      ],
+      [
+       1,
+       0.5,
+       70,
+       90
+      ],
+      [
+       1.5,
+       1.5,
+       67,
+       90
+      ],
+      [
+       3,
+       1,
+       63,
+       90
+      ],
+      [
+       4,
+       2,
+       60,
+       90
+      ],
+      [
+       8,
+       0.5,
+       67,
+       86
+      ],
+      [
+       8.5,
+       0.5,
+       70,
+       86
+      ],
+      [
+       9,
+       0.5,
+       72,
+       86
+      ],
+      [
+       9.5,
+       0.5,
+       75,
+       86
+      ],
+      [
+       10,
+       1,
+       76,
+       86
+      ],
+      [
+       11,
+       1,
+       72,
+       86
+      ],
+      [
+       12,
+       2,
+       70,
+       86
+      ],
+      [
+       14,
+       2,
+       67,
+       86
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1.9,
+       36,
+       66
+      ],
+      [
+       2,
+       1.9,
+       43,
+       60
+      ],
+      [
+       1,
+       0.9,
+       48,
+       50
+      ],
+      [
+       1,
+       0.9,
+       52,
+       50
+      ],
+      [
+       1,
+       0.9,
+       55,
+       50
+      ],
+      [
+       1,
+       0.9,
+       58,
+       50
+      ],
+      [
+       3,
+       0.9,
+       48,
+       50
+      ],
+      [
+       3,
+       0.9,
+       52,
+       50
+      ],
+      [
+       3,
+       0.9,
+       55,
+       50
+      ],
+      [
+       3,
+       0.9,
+       58,
+       50
+      ],
+      [
+       4,
+       1.9,
+       36,
+       66
+      ],
+      [
+       6,
+       1.9,
+       43,
+       60
+      ],
+      [
+       5,
+       0.9,
+       48,
+       50
+      ],
+      [
+       5,
+       0.9,
+       52,
+       50
+      ],
+      [
+       5,
+       0.9,
+       55,
+       50
+      ],
+      [
+       5,
+       0.9,
+       58,
+       50
+      ],
+      [
+       7,
+       0.9,
+       48,
+       50
+      ],
+      [
+       7,
+       0.9,
+       52,
+       50
+      ],
+      [
+       7,
+       0.9,
+       55,
+       50
+      ],
+      [
+       7,
+       0.9,
+       58,
+       50
+      ],
+      [
+       8,
+       1.9,
+       36,
+       66
+      ],
+      [
+       10,
+       1.9,
+       43,
+       60
+      ],
+      [
+       9,
+       0.9,
+       48,
+       50
+      ],
+      [
+       9,
+       0.9,
+       52,
+       50
+      ],
+      [
+       9,
+       0.9,
+       55,
+       50
+      ],
+      [
+       9,
+       0.9,
+       58,
+       50
+      ],
+      [
+       11,
+       0.9,
+       48,
+       50
+      ],
+      [
+       11,
+       0.9,
+       52,
+       50
+      ],
+      [
+       11,
+       0.9,
+       55,
+       50
+      ],
+      [
+       11,
+       0.9,
+       58,
+       50
+      ],
+      [
+       12,
+       1.9,
+       36,
+       66
+      ],
+      [
+       14,
+       1.9,
+       43,
+       60
+      ],
+      [
+       13,
+       0.9,
+       48,
+       50
+      ],
+      [
+       13,
+       0.9,
+       52,
+       50
+      ],
+      [
+       13,
+       0.9,
+       55,
+       50
+      ],
+      [
+       13,
+       0.9,
+       58,
+       50
+      ],
+      [
+       15,
+       0.9,
+       48,
+       50
+      ],
+      [
+       15,
+       0.9,
+       52,
+       50
+      ],
+      [
+       15,
+       0.9,
+       55,
+       50
+      ],
+      [
+       15,
+       0.9,
+       58,
+       50
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "home", "home", "home", "second", "second", "home", "home", "third", "second", "home", "third"],
+  "title": "A jazz band, about 1923",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "cornet",
+    "name": "Cornet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Front line",
+    "range": [
+     52,
+     82
+    ],
+    "range_text": "Sounds about E3 to B♭5",
+    "range_cite": "vsl-trumpet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "The lead. It states the tune and, behind a singer, answers her lines in the gaps.[[norton-texture,cj-call]]",
+    "more": "King Oliver and Louis Armstrong both played cornet. Oliver's solo on \"Dippermouth Blues\" is played through a mute, which gives the \"wah-wah\" sound.[[purdue-dipper]]",
+    "img": "card-cornet",
+    "img_alt": "Colour lithograph of a woman playing a cornet, 1888 cigarette card",
+    "real": {
+     "source": "rec-dippermouth",
+     "start": 75.82,
+     "end": 89.71,
+     "label": "King Oliver's muted solo, 1923"
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Front line",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds about D3 to B♭6",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "The decoration. It weaves fast lines above the cornet and fills the spaces between phrases.[[norton-texture]]",
+    "more": "In \"Dippermouth Blues\" Johnny Dodds plays two choruses while the band plays stop time behind him.[[joyner-dipper]]",
+    "img": "card-clarinet",
+    "img_alt": "Colour lithograph of a woman playing a clarinet, 1888 cigarette card",
+    "real": {
+     "source": "rec-dippermouth",
+     "start": 33.41,
+     "end": 47.65,
+     "label": "Johnny Dodds in stop time, 1923"
+    }
+   },
+   {
+    "id": "trombone",
+    "name": "Trombone",
+    "family": "brass",
+    "gm_program": 57,
+    "group": "Front line",
+    "range": [
+     40,
+     77
+    ],
+    "range_text": "About E2 to F5 (tenor trombone)",
+    "range_cite": "vsl-trombone",
+    "role": "The low voice of the front line: a countermelody under the cornet that outlines the chords, with slides between notes.[[norton-texture]]",
+    "more": "The New Orleans \"tailgate\" style is named after the wagons bands rode on, where the trombonist sat at the lowered tailgate so the slide had room.[[tailgate]]",
+    "img": "card-trombone",
+    "img_alt": "Colour lithograph of a woman playing a trombone, 1888 cigarette card",
+    "real": {
+     "source": "rec-pryor-moliner-lp",
+     "start": 8,
+     "end": 28,
+     "label": "Arthur Pryor, 1904 (a band soloist, before jazz)",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "saxophone",
+    "name": "Saxophone",
+    "family": "woodwind",
+    "gm_program": 65,
+    "group": "Front line",
+    "range": [
+     49,
+     80
+    ],
+    "range_text": "Sounds about C♯3 (D♭3) to A♭5 (alto)",
+    "range_cite": "wiki-altosax",
+    "written": "E-flat instrument (alto): sounds a major sixth lower than written",
+    "role": "The newcomer: a reed instrument with a metal body, patented in 1846, made popular in America by players such as Rudy Wiedoeft.[[encyc-sax,wiki-wiedoeft]]",
+    "more": "Adolphe Sax patented the saxophone in 1846.[[encyc-sax]] Rudy Wiedoeft, mostly on the C-melody saxophone (pitched between alto and tenor), did much to make it popular in America around 1920.[[wiki-wiedoeft]]",
+    "img": "sax-met",
+    "img_alt": "Alto saxophone in E-flat made by Adolphe Sax, about 1855",
+    "real": {
+     "source": "rec-saxophobia-moliner-lp",
+     "start": 20.0,
+     "end": 35.0,
+     "label": "Rudy Wiedoeft, \"Saxophobia\", 1920"
+    }
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Rhythm section",
+    "range": [
+     21,
+     108
+    ],
+    "range_text": "A0 to C8 (88 keys)",
+    "role": "Bass and chords at once. Behind a singer it is the whole band; in a jazz band it fills in harmony and rhythm.[[nps-bessie,purdue-dipper]]",
+    "more": "Clarence Williams accompanies Bessie Smith on \"Down Hearted Blues\"; Lil Hardin played piano in King Oliver's band; Jelly Roll Morton recorded piano solos in 1923.[[nps-bessie,purdue-dipper,jv-nojoys]]",
+    "img": "card-piano",
+    "img_alt": "Colour lithograph of a woman at a piano, 1888 cigarette card",
+    "real": {
+     "source": "rec-nojoys-moliner-lp",
+     "start": 1.06,
+     "end": 19.05,
+     "label": "Jelly Roll Morton, \"New Orleans Joys\", 1923"
+    }
+   },
+   {
+    "id": "banjo",
+    "name": "Banjo",
+    "family": "plucked",
+    "gm_program": 105,
+    "group": "Rhythm section",
+    "range": [
+     48,
+     88
+    ],
+    "range_text": "About C3 to E6 (four-string tenor banjo)",
+    "range_cite": "wiki-tenorbanjo",
+    "role": "Chords and beat. It strums the harmony on every beat, and its sharp attack cut through on records made into a horn.[[wiki-tenorbanjo]]",
+    "more": "Dance bands of the 1920s used the four-string tenor banjo, tuned C, G, D, A in fifths, mostly for strummed accompaniment. The guitar later took its place.[[wiki-tenorbanjo]] The record and the picture here show the older five-string banjo of the ragtime soloists.",
+    "img": "banjo-met",
+    "img_alt": "A five-string banjo by Hercules McCord, about 1884",
+    "real": {
+     "source": "rec-ossman-lp",
+     "start": 0,
+     "end": 20,
+     "label": "Vess L. Ossman, 1909 (a five-string banjo solo)",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "tuba",
+    "name": "Tuba",
+    "family": "brass",
+    "gm_program": 58,
+    "group": "Rhythm section",
+    "range": [
+     26,
+     67
+    ],
+    "range_text": "About D1 to G4",
+    "range_cite": "vsl-tuba",
+    "role": "The bass. In early jazz the bass line belonged to the tuba or the sousaphone.[[vsl-bass]]",
+    "more": "Recording horns caught low strings poorly, so studios put a tuba on the bass line in place of the string bass.[[sci-acoustic]]",
+    "img": "card-tuba",
+    "img_alt": "Colour lithograph of a woman playing a tuba, 1888 cigarette card",
+    "real": {
+     "source": "rec-brass-tuba-moliner-lp",
+     "start": 111,
+     "end": 123,
+     "label": "The tuba on a Victor demonstration record, 1912 (a band record, before jazz)",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\")", "owner_heard": "2026-11-27"}
+    }
+   },
+   {
+    "id": "drums",
+    "name": "Drums",
+    "family": "percussion",
+    "gm_program": "drums",
+    "group": "Rhythm section",
+    "range_text": "Unpitched",
+    "role": "The time. In this band one player keeps the beat on bass drum and snare, with wood blocks and cymbals for colour.",
+    "more": "Baby Dodds was the drummer of King Oliver's Creole Jazz Band.[[purdue-dipper]] The real record here is earlier: Buddy Gilmore with James Reese Europe's dance orchestra in 1914, one of the few acoustic records where the drums come forward.",
+    "img": "card-drum",
+    "img_alt": "Colour lithograph of a woman with a bass drum, 1888 cigarette card",
+    "real": {
+     "source": "rec-castle-moliner-lp",
+     "start": 150.2,
+     "end": 165.9,
+     "label": "Buddy Gilmore's drums with Europe's orchestra, 1914"
+    }
+   },
+   {
+    "id": "voice",
+    "name": "Blues voice",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "Singer",
+    "range": [
+     53,
+     77
+    ],
+    "range_text": "About F3 to F5 (alto voice)",
+    "range_cite": "wiki-contralto",
+    "role": "The story. The singer carries the words in the first two bars of each line and leaves the rest for the band to answer.[[omt-blues-melody]]",
+    "more": "The blues singers who recorded from 1920 on, Mamie Smith, Bessie Smith and Ma Rainey among them, were mostly women.[[loc-crazy,nps-bessie,wiki-rainey]]",
+    "img": "bessie-1936",
+    "img_alt": "Bessie Smith, portrait photograph by Carl Van Vechten, 1936",
+    "real": {
+     "source": "rec-downhearted-moliner-lp",
+     "start": 14.21,
+     "end": 29.35,
+     "label": "Bessie Smith, \"Down Hearted Blues\", 1923",
+     "gate_exception": {"reason": "period record kept on the owner's ear (gate-ear page, 2026-11-27: \"yes\"; note: \"Yes but the voice it's a little quieter on top of the static noise\")", "owner_heard": "2026-11-27"}
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full band",
+    "parts": [
+     "cornet",
+     "clarinet",
+     "trombone",
+     "saxophone",
+     "piano",
+     "banjo",
+     "tuba",
+     "drums",
+     "voice"
+    ]
+   },
+   {
+    "label": "Front line",
+    "parts": [
+     "cornet",
+     "clarinet",
+     "trombone"
+    ]
+   },
+   {
+    "label": "Rhythm section",
+    "parts": [
+     "piano",
+     "banjo",
+     "tuba",
+     "drums"
+    ]
+   },
+   {
+    "label": "Call and response",
+    "parts": [
+     "voice",
+     "cornet",
+     "piano"
+    ]
+   },
+   {
+    "label": "Singer and piano",
+    "parts": [
+     "voice",
+     "piano"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+ {
+  "year": 1914,
+  "title": "The blues with a tango in it",
+  "text": "W. C. Handy publishes his blues with a minor strain in tango rhythm in the middle.[[csueb-stlouis,joyner-stlouis]]"
+ },
+ {
+  "year": 1919,
+  "title": "A band home from the war",
+  "text": "James Reese Europe's regimental band, the best known in the American forces in France, marches up Fifth Avenue on 17 February.[[nara-369]]"
+ },
+ {
+  "year": 1920,
+  "title": "\"Crazy Blues\"",
+  "hear": "crazy-blues 53.17-62.59",
+  "hear_label": "hear it",
+  "text": "Mamie Smith's record sells 75,000 copies in two months, and record companies start looking for blues singers.[[loc-crazy,olemiss-crazy]]"
+ },
+ {
+  "year": 1923,
+  "title": "The Creole Jazz Band on record",
+  "text": "King Oliver's band, with Louis Armstrong on second cornet, records in Richmond, Indiana, in April.[[satchmo-oliver,purdue-dipper]]"
+ },
+ {
+  "year": 1924,
+  "title": "Jazz in the concert hall",
+  "text": "Gershwin's piece is first played at Paul Whiteman's concert \"An Experiment in Modern Music\" at Aeolian Hall, New York.[[loc-rhapsody]]"
+ },
+ {
+  "year": 1925,
+  "title": "Electrical recording",
+  "text": "Victor and Columbia make their first recordings with microphones and amplifiers instead of a recording horn, and launch them that autumn.[[wiki-recording]]"
+ }
+],
+ "deeper": [
+  {
+   "title": "The chord symbols of a twelve-bar blues",
+   "block": "deeper-chords"
+  },
+  {
+   "title": "Handy's mix of forms",
+   "block": "deeper-handy"
+  },
+  {
+   "title": "How to count a chorus on these records",
+   "block": "deeper-count"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "\"St. Louis Blues\"", "hear": "st-louis 4.34-18.46", "hear_label": "Bessie Smith and Armstrong",
+   "who": "W. C. Handy",
+   "year": "1914",
+   "note": "Blues strains around a tango: the most famous blues of the age; hear Bessie Smith's version in the guide."
+  },
+  {
+   "work": "\"Crazy Blues\"", "hear": "crazy-blues 53.17-62.59", "hear_label": "Mamie Smith",
+   "who": "Mamie Smith and Her Jazz Hounds",
+   "year": "1920",
+   "note": "The record that started the market for blues singers."
+  },
+  {
+   "work": "\"Down Hearted Blues\"", "hear": "down-hearted 61.85-73.77", "hear_label": "the first line",
+   "who": "Bessie Smith",
+   "year": "1923",
+   "note": "Voice and piano: the clearest twelve-bar choruses in this chapter."
+  },
+  {
+   "work": "\"Dippermouth Blues\" and \"Canal Street Blues\"",
+   "who": "King Oliver's Creole Jazz Band",
+   "year": "1923",
+   "note": "The New Orleans front line at work, with Armstrong on second cornet."
+  },
+  {
+   "work": "\"King Porter Stomp\", \"New Orleans Joys\"",
+   "who": "Jelly Roll Morton, piano",
+   "year": "1923",
+   "note": "A New Orleans pianist alone, a band in two hands."
+  },
+  {
+   "work": "Records for Paramount",
+   "who": "Ma Rainey",
+   "year": "1923–28",
+   "note": "The \"Mother of the Blues\", more than a hundred records in five years."
+  },
+  {
+   "work": "<em>Rhapsody in Blue</em>",
+   "who": "George Gershwin",
+   "year": "1924",
+   "note": "Concert music in the blues idiom for piano and Whiteman's dance orchestra (discussed here, not reproduced)."
+  },
+  {
+   "work": "<em>La création du monde</em>",
+   "who": "Darius Milhaud",
+   "year": "1923",
+   "note": "A French ballet for eighteen players with an alto saxophone (discussed here, not reproduced)."
+  },
+  {
+   "work": "Violin Sonata No. 2, \"Blues\"",
+   "who": "Maurice Ravel",
+   "year": "1923–27",
+   "note": "A slow movement in the blues manner from a French composer (discussed here, not reproduced)."
+  },
+  {
+   "work": "The Hot Five records",
+   "who": "Louis Armstrong",
+   "year": "from 1925",
+   "note": "Where Armstrong's solos took over the band: the start of the next chapter of jazz."
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1923",
+   "title": "Richmond and Paris",
+   "block": "bridge-1923"
+  },
+  {
+   "kicker": "Bridge · 1924",
+   "title": "Concert hall and dance hall",
+   "block": "bridge-1924"
+  },
+  {
+   "kicker": "Bridge · 1925",
+   "title": "The blues as a poem",
+   "block": "bridge-1925"
+  }
+ ],
+ "meanwhile_from": 1912,
+ "meanwhile_to": 1925,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "invention",
+   "label": "Invention"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "stlouis-1914",
+   "lane": "music",
+   "year": 1914,
+   "title": "\"St. Louis Blues\"", "hear": "st-louis 4.34-18.46", "hear_label": "hear it",
+   "text": "W. C. Handy publishes his blues with a minor strain in tango rhythm in the middle.[[csueb-stlouis,joyner-stlouis]]",
+   "img": "stlouis-cover-1914",
+   "alt": "Sheet music cover of The Saint Louis Blues, 1914",
+   "bridge": false
+  },
+  {
+   "id": "hellfighters-1919",
+   "lane": "music",
+   "year": 1919,
+   "title": "The 369th comes home",
+   "text": "James Reese Europe's regimental band, the best known in the American forces in France, marches up Fifth Avenue on 17 February.[[nara-369]]",
+   "img": "hellfighters-1919",
+   "alt": "Band of the 369th Infantry in steel helmets on Fifth Avenue, 1919",
+   "bridge": false
+  },
+  {
+   "id": "odjb-london",
+   "lane": "music",
+   "year": 1919,
+   "title": "Jazz in London",
+   "text": "The Original Dixieland Jazz Band begins a stay of more than a year in London.[[loc-tigerrag]]",
+   "img": "odjb-card",
+   "alt": "Promotional postcard of the Original Dixieland Jass Band, 1917-18",
+   "bridge": false
+  },
+  {
+   "id": "crazy-blues",
+   "lane": "music",
+   "year": 1920,
+   "title": "\"Crazy Blues\"",
+   "text": "Mamie Smith's record sells 75,000 copies in two months and starts the market for blues singers.[[loc-crazy,olemiss-crazy]]",
+   "img": "okeh-mamie-1921",
+   "alt": "OKeh Records advertisement with a portrait of Mamie Smith, 1921",
+   "bridge": false
+  },
+  {
+   "id": "bessie-1923",
+   "lane": "music",
+   "year": 1923,
+   "when": "February 1923",
+   "title": "Bessie Smith's first record", "hear": "down-hearted 61.85-73.77", "hear_label": "hear it",
+   "text": "\"Down Hearted Blues\" sells more than 780,000 copies in six months.[[nps-bessie]]",
+   "img": "bessie-1936",
+   "alt": "Bessie Smith, portrait photograph, 1936",
+   "bridge": false
+  },
+  {
+   "id": "oliver-1923",
+   "lane": "music",
+   "year": 1923,
+   "when": "April 1923",
+   "title": "King Oliver in Richmond", "hear": "dippermouth 54.76-66.53", "hear_label": "hear the band",
+   "text": "The Creole Jazz Band, with Louis Armstrong, records for Gennett in Richmond, Indiana.[[satchmo-oliver]]",
+   "img": "oliver-1915",
+   "alt": "Joe King Oliver, portrait, about 1915",
+   "bridge": true
+  },
+  {
+   "id": "milhaud-1923",
+   "lane": "music",
+   "year": 1923,
+   "when": "October 1923",
+   "title": "<em>La création du monde</em>",
+   "text": "Milhaud's jazz-tinged ballet for eighteen players opens in Paris.[[wiki-milhaud]]",
+   "bridge": true
+  },
+  {
+   "id": "rainey-1923",
+   "lane": "music",
+   "year": 1923,
+   "when": "December 1923",
+   "title": "Ma Rainey records",
+   "text": "The \"Mother of the Blues\" makes her first eight records, for Paramount in Chicago.[[wiki-rainey]]",
+   "bridge": false
+  },
+  {
+   "id": "rhapsody-1924",
+   "lane": "music",
+   "year": 1924,
+   "when": "February 1924",
+   "title": "<em>Rhapsody in Blue</em>",
+   "text": "Gershwin's piece is first played at Paul Whiteman's concert \"An Experiment in Modern Music\" at Aeolian Hall, New York.[[loc-rhapsody]]",
+   "img": "mw-rhapsody-1924",
+   "alt": "Victor record label of Rhapsody in Blue by Paul Whiteman's orchestra with Gershwin at the piano, 1924",
+   "bridge": true
+  },
+  {
+   "id": "hotfive-1925",
+   "lane": "music",
+   "year": 1925,
+   "when": "November 1925",
+   "title": "The Hot Five",
+   "text": "Louis Armstrong records with his own band for the first time, in Chicago.[[satchmo-hot5]]",
+   "img": "mw-hotfive-1925",
+   "alt": "Okeh record label of Heebie Jeebies by Louis Armstrong and His Hot Five",
+   "bridge": false
+  },
+  {
+   "id": "marc-1913",
+   "lane": "painting",
+   "year": 1913,
+   "title": "Franz Marc, <em>The Fate of the Animals</em>",
+   "text": "Animals and forest broken into sharp, coloured shards. Marc was killed near Verdun in 1916.[[basel-marc,dnb-marc]]",
+   "img": "mw-marc",
+   "alt": "Franz Marc, The Fate of the Animals, 1913: animals among splintered red and blue shapes",
+   "bridge": false
+  },
+  {
+   "id": "monet-1915",
+   "lane": "painting",
+   "year": 1915,
+   "when": "1914–15",
+   "title": "Monet's water lilies",
+   "text": "In his last years at Giverny Monet paints his lily pond again and again.[[pam-monet,ebsco-monet]]",
+   "img": "mw-monet-lilies",
+   "alt": "Claude Monet, Water Lilies, 1914-15: lily pads on blue-green water",
+   "bridge": false
+  },
+  {
+   "id": "malevich-1915",
+   "lane": "painting",
+   "year": 1915,
+   "when": "December 1915",
+   "title": "Malevich, <em>Black Square</em>",
+   "text": "A black square on white, shown in Petrograd: painting with no subject at all.[[tate-malevich]]",
+   "img": "mw-malevich",
+   "alt": "Kazimir Malevich, Black Square, 1915",
+   "bridge": false
+  },
+  {
+   "id": "bauhaus-1919",
+   "lane": "painting",
+   "year": 1919,
+   "title": "The Bauhaus",
+   "text": "Walter Gropius founds a school of art, architecture and design in Weimar.[[tate-bauhaus]]",
+   "img": "mw-bauhaus-1919",
+   "alt": "First leaflet of the Bauhaus student paper Der Austausch, with a woodcut, Weimar, 1919",
+   "bridge": false
+  },
+  {
+   "id": "mondrian-1921",
+   "lane": "painting",
+   "year": 1921,
+   "title": "Mondrian's grids",
+   "text": "Black lines and blocks of primary colour in a diamond-shaped canvas, the style of De Stijl, founded in 1917.[[gac-mondrian,tate-destijl]]",
+   "img": "mw-mondrian",
+   "alt": "Piet Mondrian, Lozenge Composition with Yellow, Black, Blue, Red, and Gray, 1921",
+   "bridge": false
+  },
+  {
+   "id": "klee-1922",
+   "lane": "painting",
+   "year": 1922,
+   "title": "Klee, <em>Twittering Machine</em>",
+   "text": "Four wiry birds on a crank-driven perch, by a painter teaching at the Bauhaus.[[lumen-klee,bauhaus-klee]]",
+   "img": "mw-klee",
+   "fit": "page",
+   "alt": "Paul Klee, Twittering Machine, 1922: thin-line birds on a wire over a hand crank",
+   "bridge": false
+  },
+  {
+   "id": "ulysses-1922",
+   "lane": "literature",
+   "year": 1922,
+   "when": "2 February 1922",
+   "title": "Joyce, <em>Ulysses</em>",
+   "text": "Published in Paris by Shakespeare and Company: one day in Dublin, told through its characters' thoughts.[[wfu-ulysses]]",
+   "bridge": false
+  },
+  {
+   "id": "wasteland-1922",
+   "lane": "literature",
+   "year": 1922,
+   "title": "Eliot, <em>The Waste Land</em>",
+   "text": "T. S. Eliot's long poem appears in magazines in October and as a book in December.[[loc-wasteland]]",
+   "bridge": false
+  },
+  {
+   "id": "jazzage-1922",
+   "lane": "literature",
+   "year": 1922,
+   "title": "<em>Tales of the Jazz Age</em>",
+   "text": "F. Scott Fitzgerald's story collection makes \"the Jazz Age\" the decade's name.[[dict-jazzage]]",
+   "img": "mw-jazzage-1922",
+   "alt": "Title page of the first edition of F. Scott Fitzgerald's Tales of the Jazz Age, 1922",
+   "bridge": false
+  },
+  {
+   "id": "harlem",
+   "lane": "literature",
+   "year": 1924,
+   "when": "1920s",
+   "title": "The Harlem Renaissance",
+   "text": "Writers, artists and musicians in Harlem, New York, make it a centre of African American culture.[[ebsco-harlem]]",
+   "img": "mw-harlem",
+   "alt": "Cover of Survey Graphic's Harlem number, March 1925, with Winold Reiss's drawing of Roland Hayes",
+   "bridge": false
+  },
+  {
+   "id": "hughes-1925",
+   "lane": "literature",
+   "year": 1925,
+   "title": "Hughes, \"The Weary Blues\"",
+   "text": "Langston Hughes's poem wins the 1925 prize of the National Urban League's magazine <em>Opportunity</em>; his first book follows in 1926.[[ebsco-hughes]]",
+   "bridge": true
+  },
+  {
+   "id": "ford-1913",
+   "lane": "invention",
+   "year": 1913,
+   "title": "The assembly line",
+   "text": "Ford's Highland Park plant begins assembly-line production, first for parts; moving lines for whole cars follow.[[henryford-line]]",
+   "img": "mw-ford",
+   "alt": "Workers on the Ford assembly line, Highland Park, 1913",
+   "bridge": false
+  },
+  {
+   "id": "mic-1916",
+   "lane": "invention",
+   "year": 1916,
+   "title": "The condenser microphone",
+   "text": "Western Electric's laboratories develop a condenser microphone, much improved in 1922.[[wiki-recording]]",
+   "bridge": false
+  },
+  {
+   "id": "kdka-1920",
+   "lane": "invention",
+   "year": 1920,
+   "when": "2 November 1920",
+   "title": "KDKA on the air",
+   "text": "Westinghouse's Pittsburgh station, soon known as KDKA, broadcasts the presidential election returns.[[wiki-kdka]]",
+   "img": "mw-tomato-mic",
+   "alt": "The tin-can microphone used for KDKA's 1920 election broadcast, displayed in 1938",
+   "bridge": false
+  },
+  {
+   "id": "electric-1925",
+   "lane": "invention",
+   "year": 1925,
+   "when": "February 1925",
+   "title": "Electrical recording",
+   "text": "Victor and Columbia make their first recordings with microphones and amplifiers instead of a horn; the new records go on sale that autumn.[[wiki-recording]]",
+   "img": "mw-electric-1925",
+   "alt": "A Victrola Orthophonic phonograph of 1925 in a museum",
+   "bridge": true
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Twelve-bar blues",
+   "html": "The most common blues form: a chorus of twelve bars in three lines of four, over three chords that change in fixed places.[[omt-blues-harmony,norton-form]]"
+  },
+  {
+   "term": "AAB",
+   "html": "The blues stanza: a line, the same line again, then a new line that completes it.[[norton-form]]"
+  },
+  {
+   "term": "Blue note",
+   "html": "A flattened or bent third or seventh of the scale (occasionally the fifth), sung or played between the usual pitches.[[cj-blues]]"
+  },
+  {
+   "term": "Chorus",
+   "html": "In jazz and blues, one complete time through the form, for example twelve bars of a blues."
+  },
+  {
+   "term": "Call and response",
+   "html": "A leader sings or plays a phrase and a group (or another instrument) answers it.[[cj-call]]"
+  },
+  {
+   "term": "Stop time",
+   "html": "An accompaniment of short chords at fixed points, such as on the first beats of each bar, leaving gaps for a soloist.[[norton-texture]]"
+  },
+  {
+   "term": "Break",
+   "html": "A short gap in which the band stops and one player fills in alone.[[norton-texture]]"
+  },
+  {
+   "term": "Collective improvisation",
+   "html": "Several players inventing their parts at once, each in a role, as the New Orleans front line did.[[norton-texture]]"
+  },
+  {
+   "term": "Front line",
+   "html": "In a New Orleans band, the melody instruments: cornet, clarinet and trombone."
+  },
+  {
+   "term": "Rhythm section",
+   "html": "The instruments that keep the beat and the chords: banjo, tuba (or string bass), drums and piano."
+  },
+  {
+   "term": "Swing",
+   "html": "A lilt in which pairs of eighth notes are played long-short instead of even.[[cj-swing]]"
+  },
+  {
+   "term": "Shuffle",
+   "html": "A rhythm of earlier jazz based on uneven, triplet-like divisions of the beat.[[cj-shuffle]]"
+  },
+  {
+   "term": "Mute",
+   "html": "A device put in or over the bell of a brass instrument to change its tone, like the mute King Oliver plays through on \"Dippermouth Blues\".[[purdue-dipper,joyner-dipper]]"
+  },
+  {
+   "term": "32-bar song form (AABA)",
+   "html": "The common popular-song chorus: four eight-bar phrases, the third (B, the bridge) in contrast.[[cj-songform]]"
+  },
+  {
+   "term": "Electrical recording",
+   "html": "Recording with a microphone and amplifier rather than a horn, adopted by Victor and Columbia in 1925.[[wiki-recording]]"
+  }
+ ],
+ "sources": [
+  {
+   "id": "loc-crazy",
+   "text": "Ed Komara, \"'Crazy Blues'—Mamie Smith (1920)\", Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/CrazyBlues.pdf"
+  },
+  {
+   "id": "olemiss-crazy",
+   "text": "University of Mississippi, Archives and Special Collections, exhibit on \"Crazy Blues\".",
+   "url": "https://egrove.olemiss.edu/spe_exhibits/16"
+  },
+  {
+   "id": "nps-bessie",
+   "text": "National Park Service, Lower Mississippi Delta Region, \"Bessie Smith\".",
+   "url": "https://www.nps.gov/locations/lowermsdeltaregion/bessie-smith.htm"
+  },
+  {
+   "id": "loc-downhearted",
+   "text": "Library of Congress, National Jukebox: Bessie Smith, \"Down hearted blues\", Columbia A3844.",
+   "url": "https://www.loc.gov/item/jukebox-670189/"
+  },
+  {
+   "id": "jaah-stlouis",
+   "text": "Music Technology Group, Universitat Pompeu Fabra, Jazz Audio-Aligned Harmony dataset, \"St. Louis Blues\" (Bessie Smith, 1925).",
+   "url": "https://mtg.github.io/JAAH/data/st_louis_blues.html"
+  },
+  {
+   "id": "csueb-stlouis",
+   "text": "California State University, East Bay, Department of Music, MUS 302 listening page, \"St. Louis Blues\" (Bessie Smith, 1925).",
+   "url": "https://csuebmusic.github.io/mus302/module2/track1-bessie-smith.html"
+  },
+  {
+   "id": "satchmo-oliver",
+   "text": "Louis Armstrong House Museum, \"I Always Played Pretty Under Him: The King Oliver Creole Jazz Band Centennial Celebration\".",
+   "url": "https://www.louisarmstronghouse.org/virtual-exhibits/i-always-played-pretty-under-him-the-king-oliver-creole-jazz-band-centennial-celebration/"
+  },
+  {
+   "id": "satchmo-hot5",
+   "text": "Louis Armstrong House Museum, \"Hot Five Centennial Celebration Part 1: Birth of the Hot\".",
+   "url": "https://www.louisarmstronghouse.org/hot-five-centennial-celebration-part-1-birth-of-the-hot/"
+  },
+  {
+   "id": "purdue-dipper",
+   "text": "Purdue University Convocations, \"King Oliver's Creole Jazz Band recording of 'Dippermouth Blues' celebrates 100th anniversary\" (2023).",
+   "url": "https://convocations.purdue.edu/king-olivers-creole-jazz-band-recording-of-dippermouth-blues-celebrates-100th-anniversary/"
+  },
+  {
+   "id": "joyner-dipper",
+   "text": "David Lee Joyner, <em>American Popular Music</em>, 3rd ed. (McGraw-Hill), Listening Guide 6.1, \"Dippermouth Blues\".",
+   "url": "https://highered.mheducation.com/sites/0073526576/student_view0/chapter6/listening_guides.html"
+  },
+  {
+   "id": "jv-nojoys",
+   "text": "Internet Archive: Jelly Roll Morton, \"New Orleans Joys\", Gennett 5486, matrix 11538, Richmond, Indiana, 17 July 1923 (item description).",
+   "url": "https://archive.org/details/JV-631-1923-QmYjdSDD5p6dGs87h6PU9DBQi6hyJ5rv5wXwuJaVMKvDtS.mp3"
+  },
+  {
+   "id": "loc-morton",
+   "text": "Library of Congress, Now See Hear! blog, \"From the Recording Registry: 'Black Bottom Stomp' (1926)\" (2021).",
+   "url": "https://blogs.loc.gov/now-see-hear/2021/08/from-the-recording-registry-black-bottom-stomp-1926/"
+  },
+  {
+   "id": "loc-rhapsody",
+   "text": "Jim Farrington, \"'Rhapsody in Blue'—George Gershwin, piano; Paul Whiteman Orchestra (1924)\", Library of Congress, National Recording Registry essay.",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/RhapsodyInBlue.pdf"
+  },
+  {
+   "id": "loc-tigerrag",
+   "text": "Library of Congress, Now See Hear! blog, \"From the Recording Registry: 'Tiger Rag' (1918)\" (2021).",
+   "url": "https://blogs.loc.gov/now-see-hear/2021/09/from-the-recording-registry-tiger-rag-1918/"
+  },
+  {
+   "id": "nara-369",
+   "text": "US National Archives, photograph 26431342, \"Lt. James Europe and his Famous Jazz Band of the 369th Colored Inf. in the parade on 5th Avenue\" (17 February 1919), original caption.",
+   "url": "https://catalog.archives.gov/id/26431342"
+  },
+  {
+   "id": "wiki-europe",
+   "text": "\"James Reese Europe\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/James_Reese_Europe"
+  },
+  {
+   "id": "wiki-milhaud",
+   "text": "\"La création du monde\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/La_cr%C3%A9ation_du_monde"
+  },
+  {
+   "id": "wiki-ravel2",
+   "text": "\"Violin Sonata No. 2 (Ravel)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Violin_Sonata_No._2_(Ravel)"
+  },
+  {
+   "id": "wiki-kdka",
+   "text": "\"KDKA (AM)\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/KDKA_(AM)"
+  },
+  {
+   "id": "wiki-rainey",
+   "text": "\"Ma Rainey\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Ma_Rainey"
+  },
+  {
+   "id": "wiki-wiedoeft",
+   "text": "\"Rudy Wiedoeft\", Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Rudy_Wiedoeft"
+  },
+  {
+   "id": "wiki-recording",
+   "text": "\"Sound recording and reproduction\" (electrical recording), Wikipedia.",
+   "url": "https://en.wikipedia.org/wiki/Sound_recording_and_reproduction"
+  },
+  {
+   "id": "sci-acoustic",
+   "text": "Science Museum Group Journal, \"Acoustic recording\".",
+   "url": "https://journal.sciencemuseum.ac.uk/article/acoustic-recording"
+  },
+  {
+   "id": "norton-form",
+   "text": "Scott DeVeaux and Gary Giddins, <em>Jazz</em>, 2nd ed. (W. W. Norton), chapter 2, \"Form\" (the twelve-bar blues).",
+   "url": "https://nerd.wwnorton.com/ebooks/epub/jazz2/OPS/xhtml/Chapter2-1.xhtml"
+  },
+  {
+   "id": "norton-texture",
+   "text": "Scott DeVeaux and Gary Giddins, <em>Jazz</em>, 2nd ed. (W. W. Norton), chapter 1, \"Texture\" (collective improvisation, stop time, break).",
+   "url": "https://nerd.wwnorton.com/ebooks/epub/jazz2/OPS/xhtml/Chapter1-5.xhtml"
+  },
+  {
+   "id": "cj-blues",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"blues\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/b/blues.html"
+  },
+  {
+   "id": "cj-call",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"call-and-response\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/c/call_and_response.html"
+  },
+  {
+   "id": "cj-improv",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"improvisation\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/i/improvisation.html"
+  },
+  {
+   "id": "cj-swing",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"swing\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/s/swing.html"
+  },
+  {
+   "id": "cj-shuffle",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"shuffle\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/s/shuffle.html"
+  },
+  {
+   "id": "cj-songform",
+   "text": "Columbia University, Center for Jazz Studies, Jazz Glossary, \"popular song forms\".",
+   "url": "http://ccnmtl.columbia.edu/projects/jazzglossary/p/popular_song_forms.html"
+  },
+  {
+   "id": "dict-jazzage",
+   "text": "Dictionary.com, \"Fitzgerald and 'Jazz Age'\".",
+   "url": "https://www.dictionary.com/e/fitzgerald-and-jazz-age/"
+  },
+  {
+   "id": "ebsco-harlem",
+   "text": "EBSCO Research Starters, \"Harlem Renaissance\".",
+   "url": "https://www.ebsco.com/research-starters/history/harlem-renaissance"
+  },
+  {
+   "id": "ebsco-hughes",
+   "text": "EBSCO Research Starters, \"Poetry of Langston Hughes\".",
+   "url": "https://www.ebsco.com/research-starters/history/poetry-hughes-langston-hughes"
+  },
+  {
+   "id": "wfu-ulysses",
+   "text": "Wake Forest University, Z. Smith Reynolds Library, \"Rare Book of the Month: Ulysses (1922)\".",
+   "url": "https://zsr.wfu.edu/2011/rare-book-of-the-month-ulysses-by-james-joyce-1922/"
+  },
+  {
+   "id": "loc-wasteland",
+   "text": "Library of Congress, Bibliomania blog, \"The First Editions of T. S. Eliot's The Waste Land\" (2025).",
+   "url": "https://blogs.loc.gov/bibliomania/2025/08/13/the-first-editions-of-t-s-eliots-the-waste-land/"
+  },
+  {
+   "id": "tate-bauhaus",
+   "text": "Tate, Art Terms, \"Bauhaus\".",
+   "url": "https://www.tate.org.uk/art/art-terms/b/bauhaus"
+  },
+  {
+   "id": "henryford-line",
+   "text": "The Henry Ford, Digital Collections, \"Henry Ford: Assembly Line\".",
+   "url": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-assembly-line?AssetId=THF94827"
+  },
+  {
+   "id": "tate-malevich",
+   "text": "Tate, \"Five Ways to Look at Malevich's Black Square\".",
+   "url": "https://tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square"
+  },
+  {
+   "id": "gac-mondrian",
+   "text": "The Art Institute of Chicago on Google Arts & Culture, Piet Mondrian, \"Lozenge Composition with Yellow, Black, Blue, Red, and Gray\" (1921).",
+   "url": "https://artsandculture.google.com/asset/lozenge-composition-with-yellow-black-blue-red-and-gray-0099/hwEjfk4TcjZwgQ"
+  },
+  {
+   "id": "tate-destijl",
+   "text": "Tate, Art Terms, \"De Stijl\".",
+   "url": "https://www.tate.org.uk/art/art-terms/d/de-stijl"
+  },
+  {
+   "id": "lumen-klee",
+   "text": "SUNY / Lumen Learning, Art History II, Paul Klee, \"Twittering Machine\" (1922, MoMA).",
+   "url": "https://courses.lumenlearning.com/suny-arthistory2/?p=994"
+  },
+  {
+   "id": "bauhaus-klee",
+   "text": "Bauhaus Kooperation, \"Paul Klee\" (biography).",
+   "url": "https://bauhauskooperation.de/en/wissen/das-bauhaus/koepfe/biografien/biografie-detail/person-624"
+  },
+  {
+   "id": "pam-monet",
+   "text": "Portland Art Museum, \"Unveiling Monet's Waterlilies\".",
+   "url": "https://portlandartmuseum.org/unveiling-monets-waterlilies/"
+  },
+  {
+   "id": "ebsco-monet",
+   "text": "EBSCO Research Starters, \"Monet's Water Lilies Are Shown at the Musée de l'Orangerie\".",
+   "url": "https://www.ebsco.com/research-starters/history/monets-water-lilies-are-shown-musee-de-lorangerie"
+  },
+  {
+   "id": "basel-marc",
+   "text": "Kunstmuseum Basel, \"Castaway Modernism\" (2022), Franz Marc, <em>Tierschicksale</em> (1913).",
+   "url": "https://kunstmuseumbasel.ch/en/exhibitions/2022/castaway-modernism"
+  },
+  {
+   "id": "dnb-marc",
+   "text": "Deutsche Nationalbibliothek, \"Franz Marc (1880-1916)\".",
+   "url": "https://erster-weltkrieg.dnb.de/WKI/Content/EN/Persons/03-marc-en.html"
+  },
+  {
+   "id": "vsl-trumpet",
+   "text": "Vienna Symphonic Library Academy, \"Trumpet in C\" (range F♯3-C6; the B♭ trumpet and cornet sound a major second lower).",
+   "url": "https://www.vsl.co.at/academy/brass/trumpet-c"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-trombone",
+   "text": "Vienna Symphonic Library Academy, \"Tenor trombone\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/tenor-trombone"
+  },
+  {
+   "id": "vsl-tuba",
+   "text": "Vienna Symphonic Library Academy, \"Bass tuba\" (range D1-G4).",
+   "url": "https://www.vsl.co.at/academy/brass/bass-tuba"
+  },
+  {
+   "id": "vsl-bass",
+   "text": "Vienna Symphonic Library Academy, \"Double bass\" (tuba or sousaphone on the bass part in early jazz).",
+   "url": "https://www.vsl.co.at/academy/strings/double-bass"
+  },
+  {
+   "id": "wiki-altosax",
+   "text": "\"Alto saxophone\", Wikipedia (range: concert D♭3 to A♭5).",
+   "url": "https://en.wikipedia.org/wiki/Alto_saxophone"
+  },
+  {
+   "id": "wiki-tenorbanjo",
+   "text": "\"Tenor banjo\", Wikipedia (tuning C3 G3 D4 A4; 19-fret necks by the mid-1920s; use in dance bands).",
+   "url": "https://en.wikipedia.org/wiki/Tenor_banjo"
+  },
+  {
+   "id": "wiki-contralto",
+   "text": "\"Contralto\", Wikipedia (range F3 to F5).",
+   "url": "https://en.wikipedia.org/wiki/Contralto"
+  },
+  {
+   "id": "encyc-sax",
+   "text": "Encyclopedia.com, \"Sax, Adolphe\" (patent of 1846).",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/adolphe-sax"
+  },
+  {
+   "id": "tailgate",
+   "text": "Stanford University Libraries, Riverwalk Jazz, \"Tailgate Swing: a history of jazz trombone\".",
+   "url": "https://riverwalkjazz.stanford.edu/program/tailgate-swing-history-jazz-trombone"
+  },
+  {
+   "id": "omt-blues-harmony",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 6.8 \"Blues Harmony\".",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/06%3A_Jazz/6.08%3A_Blues_Harmony"
+  },
+  {
+   "id": "omt-blues-melody",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 6.9 \"Blues Melodies and the Blues Scale\".",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/06%3A_Jazz/6.09%3A_Blues_Melodies_and_the_Blues_Scale"
+  },
+  {
+   "id": "joyner-stlouis",
+   "text": "David Joyner, <em>American Popular Music</em> (McGraw-Hill), chapter 4 listening guides (\"St. Louis Blues\").",
+   "url": "https://highered.mheducation.com/sites/0073526576/student_view0/chapter4/listening_guides.html"
+  },
+  {
+   "id": "wiki-stlouis",
+   "text": "Wikipedia, \"St. Louis Blues (song)\" (quoting Handy, <em>Father of the Blues</em>, 1941).",
+   "url": "https://en.wikipedia.org/wiki/St._Louis_Blues_(song)"
+  }
+ ]
+}

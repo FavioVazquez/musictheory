@@ -1,0 +1,16 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s0
+X:1
+ clef=bass
+L:1/8
+L:1/8
+V:2 clef=treble-8
+V:1 clef=treble
+V:2 clef=tenor
+[V:1]C2 D|[V:2]= clef=bass
+[V:1](3d2|[V:7]C B, C C ^C/2 A,/2|
+[V:1]G,8 B,4|
+[V:1]E,4 D,2 E,2|
+ D,/2 D,/2 F,/2 E,/2 D,/2
+[V:1]c6|
+V:15 clef=bass
+[V:1]|[V:2]c16| G,3/4

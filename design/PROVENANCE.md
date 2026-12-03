@@ -1,0 +1,18 @@
+# Design lane: what was reused, from where
+
+| What | Source | Licence | How it is used |
+|---|---|---|---|
+| Hallmark design skill 2.0.0 | Hallmark contributors, commit `04977e15f3df` (local copy of the public repo) | MIT | Installed unchanged as a project skill in `.claude/skills/hallmark/` (LICENSE kept); its gates, `sloplint.mjs` and `theme.mjs` run the checks. `boards/_kit/base.css` is its scaffold's base rules, credited in the file. Its photographs, `photos.json` and `imagegen.mjs` are not used |
+| Generative-art techniques | The author's own tools | MIT (vendored p5.js is LGPL 2.1, not used) | Ideas only: the hatching and isolines notes (swelling rules, marching squares with a major/minor hierarchy), seeded RNG by named forks, the 10-point art-critique rubric. `gen/illustrate.mjs` is new code, no file copied |
+| taste-skill | Commit `6c0b5c7` | MIT | Read only: copy tells, the three motion layers, the accessibility checklist |
+| A design system the owner wrote for another tool | The owner's own work | n/a | Ideas only, nothing copied: lock the brand once into `design.md` and treat drift as a critical finding; a ceiling on tactile imperfection; a hostile critic in fresh context |
+| Fonts | Fontsource npm packages, see `fonts/LICENSES.md` | SIL OFL 1.1 | Self-hosted woff2 files with their licences |
+| Verovio engravings | Studio showcase files, engraved by Verovio 6.4.1 from public-domain scores | Verovio LGPL 3; scores public domain | One system per piece, cropped in `data/prepare.py` |
+| Corpus digest | Studio atlas data of main1909 (data build v1.4.2) | Aggregates and seeded UMAP positions; no titles or scores | `data/corpus-digest.json` (years, keys, regions, positions, pitch ranges) |
+| Concept prototypes' media (local only, git-ignored) | Studio showcase audio (FluidSynth renders, GeneralUser-GS) and the atlas's piano samples (FluidSynth 2.6.0, MuseScore_General.sf2, one per MIDI pitch 21 to 108) | Per the studio's records | Copied by `data/concepts.py` into `out/concepts/_media/`; rebuilt, never committed |
+| Opening bars of the 15,044 atlas pieces (local only) | Parsed from the atlas's MEI by `data/incipits.py` | Derived from training encodings; about half not redistributable | `out/concepts/_data/incipits/`, git-ignored; the public build must use the public-licence subset |
+| Prototype code | New, this lane | MIT (the project's) | Vanilla JS and SVG/canvas; no new npm dependency |
+| three.js 0.187.0, OGL 1.0.11, Lenis 1.3.27, Motion 14.14.0, Tone.js 15.1.22 (chosen, not yet installed here) | npm via the public registry | MIT / Unlicense / MIT / MIT / MIT | For the hero and era plates (see ART-DIRECTION.md section 7); GSAP rejected (vendor no-charge licence, not open source) |
+| Salamander Grand Piano V3 samples (`@audio-samples/piano-mp3-velocity8` 1.0.5) | npm via the public registry; samples from archive.org SalamanderGrandPianoV3 | Code MIT; samples CC BY 3.0 (Alexander Holm) | Credit on every page that plays it |
+| Period reference images and material scans | Smithsonian Libraries, Washington University Gaylord Music Library, Bibliothèque Sainte-Geneviève and Biblioteca Nacional de España (all via archive.org), Rijksmuseum, Library of Congress (PGA) | Public Domain Mark / CC0 / "No known restrictions on publication" | `art/SOURCES.csv` row per file with sha256; raw files git-ignored; derived packs in `out/materials/` (README there) |
+| Period faces: EB Garamond, IM Fell English and DW Pica, Bodoni Moda, Abril Fatface, Sancreek, Federant, Limelight, Bigelow Rules, Ewert, Rye | Fontsource via the public registry | OFL 1.1 | `fonts/LICENSES.md` |

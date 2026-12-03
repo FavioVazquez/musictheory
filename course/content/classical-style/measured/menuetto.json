@@ -1,0 +1,21 @@
+{
+ "source": "rec-mozart40-menuetto-musopen",
+ "file": "assets/raw/upload.wikimedia.org/rec-mozart40-menuetto-musopen.flac",
+ "sha256": "3f0cf2bb5938f2986b1a29503e35d05b4e6ee55512ff16fa255457c3540b1120",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 105.221,
+   "near": 105.23,
+   "step_db": 2.3
+  },
+  {
+   "t": 216.373,
+   "near": 216.37,
+   "step_db": 14.3
+  }
+ ],
+ "events_from": "a blind map from the audio alone (work/blind-maps/mozart40-menuetto.json, 2026-11-26), made without chapter.json or MEASURE.md"
+}

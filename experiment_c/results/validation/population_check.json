@@ -1,0 +1,81 @@
+{
+ "n": {
+  "c_train": 2994,
+  "target": 205,
+  "late_layer": 826
+ },
+ "results": {
+  "c_alberti": {
+   "mean_target": 0.07769449290586256,
+   "mean_c_train": 0.01087924847339923,
+   "p": 9.999000099990002e-05,
+   "delta": 0.4764749010215553,
+   "delta_late": 0.36209177346010746,
+   "would_pass_V1_V2": true
+  },
+  "c_broken_chord": {
+   "mean_target": 0.1524465560758499,
+   "mean_c_train": 0.03019628771283035,
+   "p": 9.999000099990002e-05,
+   "delta": 0.6506785929582742,
+   "delta_late": 0.40373235693616016,
+   "would_pass_V1_V2": true
+  },
+  "c_drum_bass": {
+   "mean_target": 0.09292311058133801,
+   "mean_c_train": 0.0156377582345777,
+   "p": 9.999000099990002e-05,
+   "delta": 0.44559199700213437,
+   "delta_late": 0.4717829091123841,
+   "would_pass_V1_V2": true
+  },
+  "c_harm_stasis": {
+   "mean_target": 0.1964289711288205,
+   "mean_c_train": 0.1443481243709127,
+   "p": 9.999000099990002e-05,
+   "delta": 0.34379979471137395,
+   "delta_late": 0.3141557904683163,
+   "would_pass_V1_V2": true
+  },
+  "c_mel_acc_contrast": {
+   "mean_target": 0.27112180641331074,
+   "mean_c_train": 0.06957897447635651,
+   "p": 9.999000099990002e-05,
+   "delta": 0.6016846701533147,
+   "delta_late": 0.510801393728223,
+   "would_pass_V1_V2": true
+  },
+  "c_period4": {
+   "mean_target": 0.21644347670031383,
+   "mean_c_train": 0.21195480137192607,
+   "p": 0.3344665533446655,
+   "delta": 0.02267298825292862,
+   "delta_late": 0.15159747239118881,
+   "would_pass_V1_V2": false
+  },
+  "c_parallel_period": {
+   "mean_target": 0.13126188437235795,
+   "mean_c_train": 0.0713729092586574,
+   "p": 9.999000099990002e-05,
+   "delta": 0.3172051419912997,
+   "delta_late": 0.3626764306383984,
+   "would_pass_V1_V2": true
+  },
+  "c_half_cadence": {
+   "mean_target": 0.16974103436982546,
+   "mean_c_train": 0.0897431131197516,
+   "p": 9.999000099990002e-05,
+   "delta": 0.35841927757954933,
+   "delta_late": 0.22526427685584363,
+   "would_pass_V1_V2": true
+  },
+  "c_cadential64": {
+   "mean_target": 1.6728650556162188,
+   "mean_c_train": 0.2137887133872802,
+   "p": 9.999000099990002e-05,
+   "delta": 0.6974909167929355,
+   "delta_late": 0.558117285773342,
+   "would_pass_V1_V2": true
+  }
+ }
+}

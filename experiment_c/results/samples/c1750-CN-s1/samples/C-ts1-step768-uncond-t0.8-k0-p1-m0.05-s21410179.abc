@@ -1,0 +1,39 @@
+%unseen v2-prereg-0.6 c1750-C-s1
+X:1
+M:4/4
+L:1/8
+K:F
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=alto
+V:4 clef=treble
+V:5 clef=alto
+V:6 clef=bass
+V:7 clef=bass
+[V:1]z f f f f f f f|[V:2]z A A A A A A A|[V:3]z F F F F F F F|[V:4]z F F F F F F F|[V:5]z A A A A A A A|[V:6]z F F F F F F F|[V:7]z F, F, F, F, F, F, F,|[V:8]z f f f f f f f|[V:9]z A A A A A A A|[V:10]z F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]A A A A A A A A|[V:3]D D D D D D D D|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|[V:8]f f f f f f f f|[V:9]A A A A A A A A|[V:10]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]C C C C C C C C|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]C C C C C C C C|[V:7]F, F, F, F, F, F, F, F,|[V:8]f f f f f f f f|[V:9]F2 F F F F F F|[V:10]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]C C C C C C C C|[V:7]F, F, F, F, F, F, F, F,|[V:8]f f f f f f f f|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|[V:8]f f f f f f f f|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|[V:7]f f f f f f f f|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|[V:8]f f f f f f f f|[V:9]F F F F F F F F|
+[V:1]f f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|[V:8]a f f f f f f f|[V:9]C C C C F F F F|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F, F,|[V:7]f f f f f f f f|[V:8]f f f f f f f f|[V:9]F F F F F F F F|
+[V:1]f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:6]F, F, F, F, F, F, F, F, F,|[V:7]f f f f f f f f f|[V:8]f f f f f f f f|[V:9]F F F F F F F F F|
+[V:1]f f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2|[V:7]f f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2 f/2|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]F F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f f|[V:8]B F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]A A A A A A A A|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:6]f f f f f f f f f|[V:7]F F F F F F F F|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]B B B B B B B B|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F F F F F F F F|[V:9]B, B, B, B, B, B, B, B,|
+[V:1]f f f f f f f f|[V:2]B B B B B B B B|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]B B B B B B B B|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]B B B B B B B B|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F, F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]B c d c c c c c|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]B c d c c c c c|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:8]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]d f f f f f f f|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:6]F F F F F F F F|[V:7]F F F F F F F F|[V:7]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:8]f f f f f f f f|[V:8]f f f f f f f f|[V:9]F F F F F F F F|[V:10]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]c d c c c c c c|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f|[V:8]f f f f f f f f|[V:8]F F F F F F F F|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f f|[V:2]d d d d d d d d|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f|[V:8]B,, B,, B,, B,, B,, B,, B,, B,,|
+[V:1]f f f f f f f f|[V:2]B B B B B B B B|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f|[V:7]z f f f f f f f|[V:8]z B,, B,, B,, B,, B,, B,, B,,|
+[V:1]f f f f f f f f|[V:2]c c c c c c c c|[V:3]z F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f|[V:8]f f f f f f f f|[V:8]F, C, C, C, C, C, D, C,|
+[V:1]f f f f f f f f|[V:2]B B B B B B c c|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:6]F F F F F F F F|[V:7]f f f f f f f f|[V:8]f f f f f f f f|[V:9]F, F, F, F, F, F, F, F,|
+[V:1]f f f f f f f f|[V:2]^A F F F F F F F|[V:3]F F F F F F F F|[V:4]F F F F F F F F|[V:5]F F F F F F F F|[V:5]F F F F F F F F|[V:6]^D D D D D D D D|[V:7]f f f f f f

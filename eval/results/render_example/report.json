@@ -1,0 +1,1064 @@
+{
+ "created": "2026-11-22",
+ "prereg_version": "draft-3 (2026-11-21, after the dry run on data build v1; numbers re-measured on v1.3, whose score files are byte-identical to the pinned build v1.4.2), not frozen; the director freezes it by copying PREREGISTRATION.md and prereg.json to docs/ and committing",
+ "experiment": "main1909",
+ "runs": {
+  "<tmp>/e2e2/test_end_to_end0/run_model": {
+   "frozen": true,
+   "frozen_check": "20 samples match manifest committed dbb07dfe1075ef35fba10d974aad605e615c07d0 2026-11-22T04:57:19Z",
+   "manifest": "<tmp>/e2e2/test_end_to_end0/frozen/run_model.json",
+   "committed": "dbb07dfe1075ef35fba10d974aad605e615c07d0 2026-11-22T04:57:19Z",
+   "counts": {
+    "A|0": 20
+   },
+   "count_errors": []
+  }
+ },
+ "notes": [
+  "eval/ has uncommitted changes or prereg.json differs from HEAD: not a frozen analysis",
+  "coherence floors computed from --heldout-features (no --floor-features/val given)",
+  "baseline ngram3: 3 coherent pieces < 100; excluded from comparisons",
+  "baseline random: 1 coherent pieces < 100; excluded from comparisons"
+ ],
+ "provenance": {
+  "prereg_sha256": "f037684145d8a2b758e0d28f5d13a781b4070e42eeb06fe4e08ba3b5561e7a5b",
+  "code_sha": "b42edc46145b4e229e9faef36eab25840faee168",
+  "eval_tree_clean": false,
+  "prereg_committed_unchanged": false,
+  "build_manifest": "<tmp>/e2e2/test_end_to_end0/build/manifest.json",
+  "build_manifest_sha256": "caf4778d13ef9f035f2509da6f6f02672013c954258c6f800da52851c6207679",
+  "protocol": {
+   "path": "docs/PREREGISTRATION.md",
+   "sha256": "e26be1fdd15744bd49d3bdc3046e7add8ad3c5ca4fcd371c5c916cfd90c27531",
+   "committed_unchanged": true,
+   "amendments": [
+    "Amendment 1 (2026-11-22 00:30 UTC, director; before any size-ladder rung had finished)",
+    "Amendment 2 (2026-11-22, director; before any generation existed)",
+    "Amendment 3 (2026-11-22 00:40 UTC, director; operational detail of Amendment 1, before the 100M and 250M rungs reported)",
+    "Amendment 4 (2026-11-22 01:10 UTC, director; config error found after the 30M and 100M rungs reported, before 250M)",
+    "Amendment 5 (2026-11-22 ~01:20 UTC, director; factual correction to Amendments 1 and 4)"
+   ],
+   "frozen_sha256": "4ce8c02de8969331a2cec77435ce46444a78fff7434c359d04fae21b3f9782e7",
+   "frozen_text_unchanged": true
+  }
+ },
+ "coherence_floors": {
+  "coh_bar_validity": 0.8500000000000001,
+  "coh_groove_consistency": 0.8998376623376623
+ },
+ "copy": {
+  "model:A": {
+   "n": 20,
+   "disqualified_share": 0.1,
+   "copy_bars_median": 0.0,
+   "copy_bars_max": 5.5
+  },
+  "ngram3": {
+   "n": 10,
+   "disqualified_share": 0.0,
+   "copy_bars_median": 0.0,
+   "copy_bars_max": 0.0
+  },
+  "random": {
+   "n": 10,
+   "disqualified_share": 0.0,
+   "copy_bars_median": 0.0,
+   "copy_bars_max": 0.0
+  },
+  "heldout_pool": {
+   "n": 15,
+   "disqualified_share": 0.8666666666666667,
+   "copy_bars_median": 11.0,
+   "copy_bars_max": 31.0
+  }
+ },
+ "analysis_population": {
+  "rule": "coherent",
+  "sizes": {
+   "ngram3": 3,
+   "random": 1,
+   "heldout_pool": 2,
+   "corpus": 37,
+   "model:A": 17
+  }
+ },
+ "primary": {
+  "A": {
+   "confirmatory": true,
+   "n": 17,
+   "hypotheses": {
+    "H1": {
+     "metric": "h1_long_short_share",
+     "vs_corpus": {
+      "metric": "h1_long_short_share",
+      "mean_x": 0.058823529411764705,
+      "mean_y": 0.13513513513513514,
+      "diff": -0.07631160572337044,
+      "ci_lo": -0.21621621621621623,
+      "ci_hi": 0.05302066772654989,
+      "p": 0.945273631840796,
+      "cliffs_delta": -0.07631160572337042,
+      "rate_ratio": 0.4352941176470588,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": {
+      "metric": "h1_long_short_share",
+      "mean_x": 0.058823529411764705,
+      "mean_y": 0.0,
+      "diff": 0.058823529411764705,
+      "ci_lo": 0.0,
+      "ci_hi": 0.17647058823529413,
+      "p": 0.8955223880597015,
+      "cliffs_delta": 0.058823529411764705,
+      "rate_ratio": Infinity,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h1_triplet_ls_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h1_piece_long_short_majority": {
+       "mean_model": 0.058823529411764705,
+       "mean_corpus": 0.13513513513513514
+      },
+      "h1_dotted_ls_share": {
+       "mean_model": 0.058823529411764705,
+       "mean_corpus": 0.13513513513513514
+      }
+     },
+     "supported": false
+    },
+    "H2": {
+     "metric": "h2_lhl_melody_per_bar",
+     "vs_corpus": {
+      "metric": "h2_lhl_melody_per_bar",
+      "mean_x": 0.2058823529411765,
+      "mean_y": 0.1891891891891892,
+      "diff": 0.01669316375198729,
+      "ci_lo": -0.2219660837307896,
+      "ci_hi": 0.29531664016958126,
+      "p": 0.4427860696517413,
+      "cliffs_delta": 0.058823529411764705,
+      "rate_ratio": 1.0882352941176472,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": {
+      "metric": "h2_lhl_melody_per_bar",
+      "mean_x": 0.2058823529411765,
+      "mean_y": 0.0,
+      "diff": 0.2058823529411765,
+      "ci_lo": 0.014705882352941176,
+      "ci_hi": 0.45379901960784297,
+      "p": 0.527363184079602,
+      "cliffs_delta": 0.29411764705882354,
+      "rate_ratio": Infinity,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h2_lhl_per_bar": {
+       "mean_model": 0.10294117647058824,
+       "mean_corpus": 0.0945945945945946
+      },
+      "h2_wnbd": {
+       "mean_model": 0.3006535947712418,
+       "mean_corpus": 0.4452244452244452
+      },
+      "h2_vdh_tied_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h2_vdh_tied_per_bar": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h2_beat_crossing_sync_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      }
+     },
+     "supported": false
+    },
+    "H3": {
+     "metric": "h3_extended_beat_share",
+     "vs_corpus": {
+      "metric": "h3_extended_beat_share",
+      "mean_x": 0.027113970588235295,
+      "mean_y": 0.03156308247903075,
+      "diff": -0.004449111890795457,
+      "ci_lo": -0.024729918178827914,
+      "ci_hi": 0.02044865447343895,
+      "p": 0.6517412935323383,
+      "cliffs_delta": 0.012718600953895072,
+      "rate_ratio": 0.8590406404776445,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": {
+      "metric": "h3_extended_beat_share",
+      "mean_x": 0.027113970588235295,
+      "mean_y": 0.0,
+      "diff": 0.027113970588235295,
+      "ci_lo": 0.011948529411764705,
+      "ci_hi": 0.043267463235294096,
+      "p": 0.2835820895522388,
+      "cliffs_delta": 0.5294117647058824,
+      "rate_ratio": Infinity,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h3_tonic_seventh_end_share": {
+       "mean_model": 0.11764705882352941,
+       "mean_corpus": 0.0
+      },
+      "h3_tonic_added6_end_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h3_unresolved_dom7_share": {
+       "mean_model": 0.20637254901960783,
+       "mean_corpus": 0.11486486486486487
+      },
+      "h3_dom_chain_max": {
+       "mean_model": 1.3529411764705883,
+       "mean_corpus": 1.162162162162162
+      },
+      "h3_iiV_per100": {
+       "mean_model": 0.3728619107217355,
+       "mean_corpus": 2.914138628424343
+      },
+      "h3_iiVI_per100": {
+       "mean_model": 0.3728619107217355,
+       "mean_corpus": 2.914138628424343
+      },
+      "h3_tritone_sub_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 2.2522522522522523
+      },
+      "h3_planing_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h3_five_pc_sonority_share": {
+       "mean_model": 0.08409926470588236,
+       "mean_corpus": 0.06296452702702703
+      }
+     },
+     "supported": false
+    },
+    "H4": {
+     "metric": "h4_12bar_any",
+     "vs_corpus": {
+      "metric": "h4_12bar_any",
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "diff": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "p": 1.0,
+      "cliffs_delta": 0.0,
+      "rate_ratio": NaN,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": {
+      "metric": "h4_12bar_any",
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "diff": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0,
+      "p": 1.0,
+      "cliffs_delta": 0.0,
+      "rate_ratio": NaN,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h4_12bar_dom7_count": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h4_blue_any_per100": {
+       "mean_model": 3.5266884531590414,
+       "mean_corpus": 1.9011658717541071
+      },
+      "h4_blue3_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h4_blue7_per100": {
+       "mean_model": 3.5266884531590414,
+       "mean_corpus": 1.9011658717541071
+      },
+      "h4_minor_pent_window_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      }
+     },
+     "supported": false
+    },
+    "H5": {
+     "metric": "h5_form_any",
+     "vs_corpus": {
+      "metric": "h5_form_any",
+      "mean_x": 0.29411764705882354,
+      "mean_y": 0.4594594594594595,
+      "diff": -0.16534181240063595,
+      "ci_lo": -0.46434817170111276,
+      "ci_hi": 0.13342607313195523,
+      "p": 0.9353233830845771,
+      "cliffs_delta": -0.16534181240063592,
+      "rate_ratio": 0.6401384083044983,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": {
+      "metric": "h5_form_any",
+      "mean_x": 0.29411764705882354,
+      "mean_y": 0.0,
+      "diff": 0.29411764705882354,
+      "ci_lo": 0.11764705882352941,
+      "ci_hi": 0.5014705882352937,
+      "p": 0.582089552238806,
+      "cliffs_delta": 0.29411764705882354,
+      "rate_ratio": Infinity,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h5_aaba_bridge_count": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.08108108108108109
+      },
+      "h5_riff_bar_share": {
+       "mean_model": 0.29411764705882354,
+       "mean_corpus": 0.2702702702702703
+      },
+      "h5_call_response_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.10810810810810811
+      }
+     },
+     "supported": false
+    },
+    "H6": {
+     "metric": "h6_coherent_tonal_ambiguity",
+     "vs_corpus": {
+      "metric": "h6_coherent_tonal_ambiguity",
+      "mean_x": 0.23212430686114338,
+      "mean_y": 0.20121287605566715,
+      "diff": 0.03091143080547623,
+      "ci_lo": -0.02275405705997648,
+      "ci_hi": 0.07877889139890386,
+      "p": 0.14925373134328357,
+      "cliffs_delta": 0.3052464228934817,
+      "rate_ratio": 1.153625510511188,
+      "n_x": 17,
+      "n_y": 37,
+      "p_holm": 0.8955223880597014
+     },
+     "vs_best_baseline": {
+      "metric": "h6_coherent_tonal_ambiguity",
+      "mean_x": 0.23212430686114338,
+      "mean_y": 0.200121135603331,
+      "diff": 0.03200317125781238,
+      "ci_lo": -0.013827294055201106,
+      "ci_hi": 0.07431360446899915,
+      "p": 0.48756218905472637,
+      "cliffs_delta": -0.058823529411764705,
+      "rate_ratio": 1.1599189968682133,
+      "n_x": 17,
+      "n_y": 2,
+      "baseline": "heldout_pool",
+      "p_holm": 1.0
+     },
+     "secondary": {
+      "h6_wholetone_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.04054054054054054
+      },
+      "h6_octatonic_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.015444015444015443
+      },
+      "h6_quartal_slice_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h6_twelve_tone_rows": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.08108108108108109
+      },
+      "h6_irregular_meter_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.08108108108108109
+      },
+      "h6_pc_entropy": {
+       "mean_model": 2.642203612720083,
+       "mean_corpus": 2.7399868993349203
+      },
+      "h6_polytonal_window_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      }
+     },
+     "supported": false
+    }
+   },
+   "reference": "training corpus",
+   "baseline_pool": [
+    "heldout_pool"
+   ],
+   "cooccurrence": {
+    "share_model": 0.0,
+    "share_heldout": 0.0,
+    "p_vs_heldout": 1.0,
+    "share_heldout_pool": 0.0,
+    "p_vs_heldout_pool": 1.0
+   },
+   "coherence_ok_share": 0.9444444444444444,
+   "coherence_ok_share_baselines": {
+    "ngram3": 0.3,
+    "random": 0.1,
+    "heldout_pool": 1.0
+   },
+   "coherence_ok_share_heldout": 0.8666666666666667
+  }
+ },
+ "examples": {
+  "rule": "prereg section 13 as clarified by Amendment 2: per confirmatory arm, from its analysed pieces (copies excluded, coherent population), list (a) unselected = the first 10 by sample_id, shown first; list (b) = the top 10 by co-occurrence count of H1-H5 (ties by sample_id), labelled 'chosen by detector score (hindsight)'; the lists may overlap; illustration only, no criterion uses them",
+  "arms": {
+   "A": {
+    "first_by_id": [
+     {
+      "sample_id": "A_00000",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00000.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00001",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00001.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00002",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00002.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00004",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00004.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00005",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00005.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00006",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00006.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00007",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00007.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00009",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00009.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00010",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00010.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00011",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00011.abc",
+      "cooccurrence_count": 0
+     }
+    ],
+    "top_cooccurrence": [
+     {
+      "sample_id": "A_00000",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00000.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00001",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00001.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00002",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00002.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00004",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00004.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00005",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00005.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00006",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00006.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00007",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00007.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00009",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00009.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00010",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00010.abc",
+      "cooccurrence_count": 0
+     },
+     {
+      "sample_id": "A_00011",
+      "run": "<tmp>/e2e2/test_end_to_end0/run_model",
+      "path": "<tmp>/e2e2/test_end_to_end0/run_model/samples/A_00011.abc",
+      "cooccurrence_count": 0
+     }
+    ]
+   }
+  }
+ },
+ "per_seed": {
+  "rule": "descriptive breakdown of the pooled analysis by training seed (the outer cluster, section 4): per arm and train_seed, the analysed n, the coherent share of non-copy samples, and the mean of each hypothesis' primary metric; no test, no criterion uses it",
+  "corpus_means": {
+   "H1": 0.13513513513513514,
+   "H2": 0.1891891891891892,
+   "H3": 0.03156308247903075,
+   "H4": 0.0,
+   "H5": 0.4594594594594595,
+   "H6": 0.20121287605566715
+  },
+  "arms": {
+   "A": [
+    {
+     "train_seed": "0",
+     "n": 17,
+     "coherent_share": 0.9444444444444444,
+     "means": {
+      "H1": 0.058823529411764705,
+      "H2": 0.2058823529411765,
+      "H3": 0.027113970588235295,
+      "H4": 0.0,
+      "H5": 0.29411764705882354,
+      "H6": 0.23212430686114338
+     }
+    }
+   ]
+  }
+ },
+ "trend": {
+  "_population": {
+   "rule": "named_composer",
+   "n_fit": 37,
+   "n_all": 37
+  },
+  "tr_nk_tritone_freq": {
+   "slope_per_decade": 0.00014505474045513274,
+   "pred_endpoint": 0.03166826082249001,
+   "pred_endpoint_hi95": 0.0636169325133773,
+   "n": 37,
+   "years": [
+    1703,
+    1874
+   ],
+   "decades": [
+    {
+     "decade": 1700,
+     "n": 2,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1710,
+     "n": 3,
+     "mean": 0.02026618269812462,
+     "sd": 0.018019807632917703,
+     "share_nonzero": 0.6666666666666666
+    },
+    {
+     "decade": 1720,
+     "n": 3,
+     "mean": 0.08082925692988586,
+     "sd": 0.07499243919341317,
+     "share_nonzero": 0.6666666666666666
+    },
+    {
+     "decade": 1730,
+     "n": 1,
+     "mean": 0.03636363636363636,
+     "sd": NaN,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1740,
+     "n": 2,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1750,
+     "n": 2,
+     "mean": 0.030399274047186932,
+     "sd": 0.005774919265588864,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1760,
+     "n": 2,
+     "mean": 0.04716981132075472,
+     "sd": 0.06670818690439127,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1780,
+     "n": 3,
+     "mean": 0.008771929824561403,
+     "sd": 0.0151934281365691,
+     "share_nonzero": 0.3333333333333333
+    },
+    {
+     "decade": 1790,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1800,
+     "n": 1,
+     "mean": 0.03636363636363636,
+     "sd": NaN,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1810,
+     "n": 2,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1820,
+     "n": 4,
+     "mean": 0.0522366740606305,
+     "sd": 0.06561192663374416,
+     "share_nonzero": 0.75
+    },
+    {
+     "decade": 1830,
+     "n": 3,
+     "mean": 0.04356775300171526,
+     "sd": 0.04758062181641686,
+     "share_nonzero": 0.6666666666666666
+    },
+    {
+     "decade": 1840,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1850,
+     "n": 4,
+     "mean": 0.006578947368421052,
+     "sd": 0.013157894736842105,
+     "share_nonzero": 0.25
+    },
+    {
+     "decade": 1860,
+     "n": 1,
+     "mean": 0.14814814814814814,
+     "sd": NaN,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1870,
+     "n": 2,
+     "mean": 0.01818181818181818,
+     "sd": 0.025712973861329,
+     "share_nonzero": 0.5
+    }
+   ],
+   "arms": {
+    "A": {
+     "mean": 0.024080839614820194,
+     "ci_lo": 0.004743072268771874,
+     "ci_hi": 0.048799299013462326,
+     "n": 17,
+     "beyond_endpoint": false,
+     "equivalent_year": 1385.9270425866086
+    }
+   },
+   "all_pieces": {
+    "slope_per_decade": 0.00014505474045513274,
+    "pred_endpoint": 0.03166826082249001,
+    "pred_endpoint_hi95": 0.0636169325133773,
+    "n": 37
+   }
+  },
+  "tr_nk_nondiatonic_freq": {
+   "slope_per_decade": -0.0013314284403659962,
+   "pred_endpoint": 0.013991726529447301,
+   "pred_endpoint_hi95": 0.04189738923305889,
+   "n": 37,
+   "years": [
+    1703,
+    1874
+   ],
+   "decades": [
+    {
+     "decade": 1700,
+     "n": 2,
+     "mean": 0.010526315789473684,
+     "sd": 0.014886458551295736,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1710,
+     "n": 3,
+     "mean": 0.049304295220810646,
+     "sd": 0.04298946945077277,
+     "share_nonzero": 0.6666666666666666
+    },
+    {
+     "decade": 1720,
+     "n": 3,
+     "mean": 0.0440251572327044,
+     "sd": 0.07625380913825246,
+     "share_nonzero": 0.3333333333333333
+    },
+    {
+     "decade": 1730,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1740,
+     "n": 2,
+     "mean": 0.010526315789473684,
+     "sd": 0.014886458551295736,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1750,
+     "n": 2,
+     "mean": 0.07395644283121597,
+     "sd": 0.007058234657941942,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1760,
+     "n": 2,
+     "mean": 0.0660377358490566,
+     "sd": 0.09339146166614778,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1780,
+     "n": 3,
+     "mean": 0.03333333333333333,
+     "sd": 0.040881334027126466,
+     "share_nonzero": 0.6666666666666666
+    },
+    {
+     "decade": 1790,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1800,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1810,
+     "n": 2,
+     "mean": 0.010526315789473684,
+     "sd": 0.014886458551295736,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1820,
+     "n": 4,
+     "mean": 0.036978221415607984,
+     "sd": 0.0428927892647606,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1830,
+     "n": 3,
+     "mean": 0.0440251572327044,
+     "sd": 0.07625380913825246,
+     "share_nonzero": 0.3333333333333333
+    },
+    {
+     "decade": 1840,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1850,
+     "n": 4,
+     "mean": 0.024999999999999998,
+     "sd": 0.03730907073357322,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1860,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1870,
+     "n": 2,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    }
+   ],
+   "arms": {
+    "A": {
+     "mean": 0.010681205162554167,
+     "ci_lo": 0.004338768417640642,
+     "ci_hi": 0.01977794081246243,
+     "n": 17,
+     "beyond_endpoint": false,
+     "equivalent_year": 1933.864433314817
+    }
+   },
+   "all_pieces": {
+    "slope_per_decade": -0.0013314284403659962,
+    "pred_endpoint": 0.013991726529447301,
+    "pred_endpoint_hi95": 0.04189738923305889,
+    "n": 37
+   }
+  },
+  "h2_vdh_tied_share": {
+   "error": "too few dated pieces in window"
+  }
+ },
+ "originality": {
+  "heldout_pre1910 (baseline)": {
+   "8": {
+    "mean": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 5,
+    "min": 0.0
+   },
+   "16": {
+    "mean": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 5,
+    "min": 0.0
+   }
+  },
+  "model:A": {
+   "8": {
+    "mean": 0.05644452321871675,
+    "ci_lo": 0.004761904761904761,
+    "ci_hi": 0.14326214108472166,
+    "n": 5,
+    "min": 0.0
+   },
+   "16": {
+    "mean": 0.21011204961149343,
+    "ci_lo": 0.15263888888888885,
+    "ci_hi": 0.2888083710567025,
+    "n": 5,
+    "min": 0.13888888888888887
+   }
+  },
+  "heldout_pool": {
+   "8": {
+    "mean": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 2,
+    "min": 0.0
+   },
+   "16": {
+    "mean": 0.0,
+    "ci_lo": 0.0,
+    "ci_hi": 0.0,
+    "n": 2,
+    "min": 0.0
+   }
+  }
+ },
+ "classifiers": {},
+ "success": {
+  "A": {
+   "S1_three_of_H1_H5_supported": false,
+   "supported_H1_H5": [],
+   "S2_cooccurrence_same_pieces": false,
+   "S3_coherence_not_below_baselines": false,
+   "S4_no_copies_and_originality_in_baseline_range": true,
+   "S5_beyond_ragtime": false,
+   "S6_listening_panel_median_year_after_1910": "not computed here (human panel)",
+   "H6_coherent_modernism_supported": false,
+   "verdict_without_panel": "no elevation over corpus/baselines"
+  }
+ },
+ "training_facts": {
+  "path": "eval/training_facts.json",
+  "sha256": "155fd6b7b5ac9cfede9e87f4c4bde03052ea72ddd2ac06dd5f3a3541c5b75e1e",
+  "source": "director (local_19a03ce2), messages to the eval lane 2026-11-22, from the model lane's training results; descriptive only, no rule changes (the results existed before this was written)",
+  "scope": "main runs: main1909 s0-s2, calib1890 s0-s2, score-only control s2 (and earlier seeds)",
+  "items": [
+   {
+    "id": "pre_freeze_syntax_proxy",
+    "kind": "deviation",
+    "title": "A syntax check was run on seed-0 pools before they were frozen",
+    "text": "Section 3 freezes pools after generation and before any scoring. Around 08:00 UTC on 2026-11-22, before the freeze, the model lane ran a syntax proxy (model/scripts/pool_stats.py: share of whole samples passing its canonical-ABC check) on the seed-0 pools: main1909 C-s0 61/64/64/56% and calib1890 C-s0 60/63/60/50% at T 0.8/1.0/1.2/1.5; main1909 A-s0 25% canonical, 72% ending at <eos>. It used no detector, no H1-H6 quantity and no NLL. According to the model lane and the director, no setting, seed or pool was changed because of it, and from then on only sample counts were measured before the freeze.",
+    "source": "director message to the eval lane, 2026-11-22"
+   },
+   {
+    "id": "empty_selected_pool_handling",
+    "kind": "implementation_note",
+    "title": "How an empty or very small selected arm C pool is handled (decided after the selection counts were seen)",
+    "text": "After the arm C selection counts were known (eval commit 0061735, 2026-11-22) and before any detector ran on a generated or selected pool, the report code was changed in two ways. (1) A selected baseline dir with 0 pieces (the uniform-random null kept none under the NLL floor) is recorded as 0 pieces and excluded under the section 9 rule (fewer than 100 coherent pieces), instead of stopping the report with an error. (2) The report refuses any baseline dir whose manifest is not committed (before, only the model runs were checked). Section 3's rule 'if any [selected pool] is missing the report marks arm C as not evaluable' is applied to a pre-registered pool that was not given; a pool that was given but kept too few coherent pieces is excluded from the comparison and listed below with its n. No threshold, selection rule or pool changed.",
+    "source": "eval lane, 2026-11-22; listed here at the director's request"
+   },
+   {
+    "id": "piece_length_cap",
+    "kind": "implementation_note",
+    "title": "Per-piece length cap of 100,000 quarter notes (decided 2026-11-22, during the first feature pass on the frozen pools)",
+    "text": "The first feature pass on the frozen pools (a cache warm-up for this report, started about 15:08 UTC on 2026-11-22) stalled for 2.5 hours on one malformed generated piece, main1909 arm A seed 0 sample A-ts0-step788-uncond-t1-k0-p1-m0-s101465, in which a note carries a duration of 8,775,551,493 eighths, so one bar lasts about 2.9e9 quarter notes. Several features step through a piece on its beat or 1/16-quarter grid (written swing, syncopation, beat chords), so their cost grows with notated length rather than with note count; this piece would have taken days and the grid would not fit in memory. The pass was stopped before it wrote any feature table; no feature value or result of any pool was seen (only this piece's size counts, in a stack dump). A parse-only scan (eval/scripts/length_scan.py) of every real-music input (the corpus splits; test.jsonl is also the source of heldout_pool and real_continuation) found the longest real piece at 6,165 quarter notes (train; val 2,327, test 4,387, post-1911 reference 1,052); the generated pools it covered before it was stopped hold pieces up to about 6e116 quarter notes. The cap was set at 100,000 quarter notes as scored, about 16 times the longest real piece, so no corpus feature row changes (feature version unchanged) and a piece just under the cap costs about 25 s. A piece over the cap becomes an extraction error, the existing path that excludes it from the analysed population like a piece that fails to parse; originality skips it the same way. The cap is applied identically to every model pool, baseline and selected pool, and every capped piece is listed below with its pool and length. No pre-registered threshold, selection rule or pool changed.",
+    "source": "eval lane, 2026-11-22; decided with the director (message of about 17:37 UTC)"
+   },
+   {
+    "id": "texts_by_run_and_id",
+    "kind": "implementation_note",
+    "title": "Classifier and originality inputs matched by run dir and sample id (bug fix, decided 2026-11-22 after the first main1909 report run stopped)",
+    "text": "The first main1909 report run (17:44 to 21:15 UTC on 2026-11-22) stopped with an error in the sequence-classifier step and wrote no report; the calib1890 run, on the same code, was stopped before it finished. Cause: the step that collects a group's pieces for the style classifiers (section 12) and the originality subset matched sample ids across every run and baseline dir of the report, while baseline sample ids do not encode the seed (the three seed dirs of a baseline share their 2,000 ids) and a selected null pool shares ids with the pool it was drawn from (19,350 colliding ids in main1909, 19,320 in calib1890). For baseline groups that step would have scored a different, larger set of pieces, including non-coherent ones, and it reached an empty piece on which the chord step raised. Model arm ids are unique, and the feature, copy and coherence steps and all hypothesis tests read each dir on its own, so they were not affected. Fix: pieces are matched by (run dir, sample id), as the examples list already was; a piece with no beats now yields no chords instead of an error (no feature row in any table or cache had raised it, so no feature value changes). No threshold, rule or pool changed.",
+    "source": "eval lane, 2026-11-22; found when the first main1909 report run stopped"
+   },
+   {
+    "id": "experiment_selection",
+    "kind": "implementation_note",
+    "title": "calib1890 compared against its own records (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+    "text": "The first complete calib1890 report (code dd2e8c7, finished 22:36 UTC on 2026-11-22) was produced and read by the eval lane and the director before this fix. It compared its arms against main1909's inputs: the main1909 training corpus (15,044 pieces instead of the 10,764 calib1890 ones), the main1909 held-out test pieces (825 instead of 585, also used for the held-out originality range of S4) and coherence floors from all 691 val pieces instead of the 454 calib1890 ones (bar validity 0.875 where section 5 states 0.866 for calib1890). The protocol defines the training corpus as the experiment's train split and held-out real pieces as its val and test (section 2), and tests calibration B 'against the calib1890 corpus' (section 10.2). Fix (commits 47d7587 and the next): the calib1890 report reads its own split files (build calib1890/{train,val,test}.jsonl, record for record identical to the build's records tagged calib1890, checked 2026-11-22) and feature tables computed from them with the same code and feature version, and the report itself keeps only the experiment's rows of every feature table and of the held-out file (report.json `experiment_selection` records both counts). Every other calib1890 input already read calib1890 records: the n-gram, shuffle and random baselines and the arm C null pools (train, filtered to calib1890: 10,764), real_continuation (72, calib1890 val + test), heldout_pool (585, calib1890 test), the copy index (10,764 documents), the originality corpus and the prompt lists. The style classifiers are trained once on the main1909 training split as negatives, as section 12 states, and are shared by both reports. main1909 is unaffected (every record of the build belongs to it). The superseded calib1890 report is kept as runs/old-report-v1.4.2-calib1890-dd2e8c7. Nothing else changed: no threshold, rule, pool or model output.",
+    "source": "eval lane, 2026-11-22; found by the eval lane and the director when the calib1890 report showed main1909's corpus values"
+   },
+   {
+    "id": "calibration_rag_source",
+    "kind": "implementation_note",
+    "title": "Calibration B direction check on the main corpus's held-out rags (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+    "text": "Section 10.2 checks each ragtime target on 'the held-out 1895-1909 rags (tag rag) of the main corpus'; held-out real pieces are the val and test splits (section 2), and section 14 counts the build's held-out rags the same way. The superseded calib1890 report (dd2e8c7) read the main training split instead: 20 rag-tagged 1895-1909 pieces. Fix: the check reads the main corpus's val and test feature tables (build v1.4.2: 2 + 7 = 9 such rags). No target, year range or tag changed.",
+    "source": "eval lane, 2026-11-22; found while auditing calib1890 inputs at the director's request"
+   },
+   {
+    "id": "calibration_baseline_scope",
+    "kind": "implementation_note",
+    "title": "Calibration B best baseline taken from each arm's section 8 pool (decided 2026-11-22 by the director, after the superseded numbers were seen)",
+    "text": "The calibration B code chose each target's 'best baseline' from every baseline pool given to the report, ignoring the per-arm scopes of section 8 that the H1-H6 tests use. In the superseded calib1890 report (dd2e8c7) every arm (A, B, B0, C) was compared, per target, with `random` (h2_vdh_untied_per_bar), `ckpt30_sel` (h2_lhl_melody_per_bar; an arm C selected pool) and `heldout_sel` (h5_multistrain; real held-out music, which section 8 never allows as a baseline for arm A, and which is arm C's reference, not a baseline). The director decided that 'the best baseline' in section 10.2 means the best of the arm's own section 8 comparison pool, exactly as for H1-H6; the report now takes it from that pool and lists the pool under each arm. The reference stays the calib1890 corpus, as section 10.2 states. No target, test or threshold changed.",
+    "source": "director (local_19a03ce2), message to the eval lane 2026-11-22, option (a)"
+   },
+   {
+    "id": "s3_baseline_scope",
+    "kind": "implementation_note",
+    "title": "S3 best baseline taken from each arm's comparison pool (decided 2026-11-23 by the director, after the numbers were seen)",
+    "text": "S3 (coherence-floor pass share not below the best baseline's) took its best baseline from every pool scoped to the arm, including pools the section 9 rule excludes from comparisons (fewer than 100 coherent pieces) and, for arm C, its reference heldout_sel. The director decided that S3 uses the arm's own section 8 comparison pool, with the section 9 exclusion applied and never the arm's reference, as H1-H6 and calibration B do. In the reports read before this change (main1909 and control at code 47d7587, calib1890 at 013ebd9) the only best baseline this changes is calib1890 arm C's: ngram3_sel (98.9% coherent, an excluded pool) becomes ckpt10_sel (94.0%). No S3 result and no verdict changed: every arm's coherent share is below the best baseline of its own pool (main1909 A 12.8% vs shuffle_pitches 79.6%, B 32.8% vs real_continuation 82.1%, C 29.4% vs ngram4_sel 98.3%; calib1890 A 14.9% vs shuffle_pitches 78.3%, B 26.1% vs real_continuation 78.9%, C 23.8% vs ckpt10_sel 94.0%). Section 4 still lists the other scoped pools, marked as not used by S3.",
+    "source": "director (local_19a03ce2), message to the eval lane 2026-11-23, option (a)"
+   },
+   {
+    "id": "size_choice",
+    "title": "Model size chosen after a config correction (Amendments 3-5)",
+    "text": "The pre-registered size rule (Amendments 1 and 3) chose the ~30M model on abc validation bits per byte: corrected 30M 0.6121, 100M 0.6364, 250M 0.7139. The original 30M rung, run by mistake at twice the documented tokens per optimizer step (524,288 instead of 262,144), scored 1.1239 and is superseded. Amendment 4 fixed that config after the 30M and 100M results were known; the fix changed the choice from 100M to 30M. Both 30M runs are reported.",
+    "kind": "limitation"
+   },
+   {
+    "id": "control_updates",
+    "title": "The score-only control had 3.6x fewer optimizer updates",
+    "text": "Trained for the same number of score epochs, the score-only control took 218 optimizer steps (57M tokens) against 788 for main1909. Any main1909-versus-control contrast therefore mixes \"no prose\" with \"3.6x fewer updates\" and is descriptive only (as section 8 already states for that contrast); it cannot attribute a difference to the prose.",
+    "kind": "limitation"
+   },
+   {
+    "id": "undertrained",
+    "title": "All main models are under-trained by design",
+    "text": "Every main run's best checkpoint (lowest validation loss, the pre-registered rule) is its final step: validation loss was still falling at the end of the 4 abc epochs. Generations come from models that had not converged; a longer schedule might change any result in either direction.",
+    "kind": "limitation"
+   },
+   {
+    "id": "seed_spread",
+    "title": "Wide spread between training seeds",
+    "text": "abc validation bits per byte across the main1909 seeds range from 0.624 to 0.698. Results are reported per training seed and pooled as pre-registered (training seed is the outer cluster of the statistics, section 4); read the pooled numbers with that spread in mind.",
+    "kind": "limitation"
+   }
+  ]
+ }
+}

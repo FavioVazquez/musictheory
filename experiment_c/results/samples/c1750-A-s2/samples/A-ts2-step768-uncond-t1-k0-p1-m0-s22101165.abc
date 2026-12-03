@@ -1,0 +1,26 @@
+%unseen v2-prereg-0.6 c1750-A-s2
+X:1
+M:4/4
+L:1/8
+K:C
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=alto
+V:4 clef=treble
+V:5 clef=treble
+V:6 clef=treble
+V:7 clef=alto
+[V:1]b3 z/2 b/2 c' a3/2 a/2|[V:2]g3 z/2 d/2 e a3/2 g/2|[V:3]D2 D D E C C B,|[V:4]f3 z/2 g/2 c'3/2 c'/2 a3/2 a/2|[V:5]b3 z/2 d/2 e a3/2 g/2|[V:6]d3 z c2 e d|[V:7]D D D D E C C B,|
+[V:1]g2 z2 a3 g|[V:2]e2 z2 A3/2 c/2 d3/2 c/2|[V:3]C2 z2 C3/2 D/2 E3/2 F/2|[V:4]g2 z2 a3/2 a/2 b c'3/2 c'/2|[V:5]g2 z2 a3/2 a/2 b3/2 a/2|[V:6]c2 z2 c3/2 d/2 e3/2 A/2|[V:7]C2 z2 C3/2 D/2 E3/2 F/2|
+[V:1]g3 z/2 g/2 a f3/2 d/2 g/2 a/2 b/2 g/2|[V:2]d3/2 d/2 g a/2 b/2 c' b3/2 a/2 b|[V:3]G,3/2 G,/2 E E, z D E E,|[V:4]d'3/2 d'/2 e'3/2 d'/2 c' b3/2 a/2 b|[V:5]b2 z e' e'3/2 d'/2 e'3/2 c'/2|[V:6]d2 e g f2 z f|[V:7]G,2 G E, z D E E,|
+[V:1]a b/2 a/2 g3/2 f/2 e2 d2|[V:2]a g/2 f/2 e3/2 d/2 d2 A2|[V:3]A,4 A,2 A, A,|[V:4]a b/2 a/2 g3/2 f/2 e2 d2|[V:5]a g/2 f/2 e3/2 d/2 e2 d2|[V:6]e d c3/2 d/2 d2 z2|[V:7]A,4 A,2 A, A,|
+[V:1]e3 e f2 b2-|[V:2]e3 e/2 e/2 f d/2 c/2 d3/2 e/2|[V:3]A,3 A, F,2 ^G,2|[V:4]e3 e f2 b2-|[V:5]e3 e f d b2-|[V:6]c3 c d2 B2|[V:7]A,3 A, F,2 ^G,2|
+[V:1]b a/2 g/2 f e d2 z2|[V:2]e c d c B2 e2|[V:3]A,2 F, F, G, F, E, C,|[V:4]b a/2 g/2 f e d2 z2|[V:5]b a a a b3 c'|[V:6]A2 d2- d d e3/2 e/2|[V:7]A,2 F, F, G, F, E, C,|
+[V:1]d2 z2 B3 B|[V:2]G2 z2 G3 ^F|[V:3]D,2 z2 G,,3 G,|[V:4]z2 z2 b3 B|[V:5]b2 z2 g3 d|[V:6]d2 z2 d3 d|[V:7]D,2 z2 G,3 G,|
+[V:1]c d e4 d2-|[V:2]E2 z G A4|[V:3]C B, C G, A, B, ^C F,|[V:4]c d e4 d2-|[V:5]e2 z G A4|[V:6]A2 z E E4|[V:7]C B, C G, A, B, ^C F,|
+[V:1]d2 c2 B4|[V:2]G2 A4 ^G2|[V:3]^G,2 A,2 E4|[V:4]d B c4 B2|[V:5]^G2 A4 ^G2|[V:6]E4 E4|[V:7]^^G,2 A, A, E4|
+ z2|[V:2]A c/2 e/2 a/2 e/2 c/2 e/2 a/2 e/2 c/2 c/2 d/2 c/2 B/2 d/2|[V:3]A, A, C A, C A, D B,|[V:4]C C A C A C F D|[V:5]A e a e a c A d|[V:6]E2 z A A c d2|[V:7]A, A, C A, C A, D D|
+[V:1]e2 z2 a3 e|[V:2]^G2 A3/2 e/2 f/2 e/2 d/2 c/2 B/2 g/2 a/2 b/2|[V:3]B, C D D, D3 E|[V:4]E2 z2 a3 e|[V:5]^G E A E A D ^G E|[V:6]B2 z2 A3 E|[V:7]B, C D D, D3 E|
+[V:1]a3 B e a g2|[V:2]e c =f d e c d e|[V:3]F2 z2 A,2 B, C|[V:4]a3 B e a g2-|[V:5]A c =f d e c d e|[V:6]G2 z G A A B c|[V:7]F2 z2 A,2 B, C|
+[V:1]a2 g2 a4|[V:2]c2 B2 A4|[V:2]D2 E2 C2 z F|[V:3]C B, C G, F,4|[V:4]a2 g2 a4|[V:5]c2 B2 A4|[V:6]A2 E2 E4|[V:7]D2 e2 A,4|
+[V:1]^c16||[V:2]A16||[V:3]E16||[V:4]A,16||[V:5]A,,16||

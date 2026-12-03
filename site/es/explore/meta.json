@@ -1,0 +1,792 @@
+{
+ "built": "2026-12-02T16:22:56Z",
+ "experiment": "main1909",
+ "train": "data/build/v1.4.2/train.jsonl",
+ "train_sha256": "bdb3640ef637b73b703112ce93dc676bcf8a9151f66b87bf0e2766a16b160648",
+ "works": "data/build/v1.4.2/works.parquet",
+ "works_sha256": "771ba89eef7154265b31647f4a21c1b2793e2e6bd7f5da6f4e151b862da08824",
+ "descriptors": {
+  "eval_src": "eval/src",
+  "commit": "6545750001154126dc916a87ca4bce100d95a8ae",
+  "clean": true,
+  "files_sha256": {
+   "mtselect/select.py": "0c15fba43192f42bbeccbacdc8555d8302d253a8d8cb9058f6df7115c10d0c22",
+   "mteval/piece.py": "390465d7ac83a8cb1fd894770f5ab1d0f4d7256352d7e7519fa6f309a99ff0d8"
+  },
+  "descriptor": "mtselect.select.descriptors: pc12 | iv25 | on16 | dens (53 dimensiones)",
+  "distance": "L1 sobre pc12, iv25, on16 + 0,5 x |diferencia de z(dens)| (la distancia del brazo C)"
+ },
+ "umap": {
+  "n_neighbors": 15,
+  "min_dist": 0.12,
+  "metric": "manhattan",
+  "random_state": 20261124,
+  "n_epochs": 400,
+  "package": "umap-learn 0.5.11"
+ },
+ "n_pieces": 15044,
+ "n_mapped": 15044,
+ "abc_shard_size": 200,
+ "abc_shards": 76,
+ "seed": 20261124,
+ "public": true,
+ "shard_format": "js",
+ "licence_rule": "clase de licencia de cada pieza seg\u00fan el license_class de la versi\u00f3n de datos (data/sources.yaml y las notas del propio archivo): open -> abierto; research_only, nc -> restringido; cualquier otro -> sin confirmar. Versi\u00f3n p\u00fablica: partituras, texto y sonido solo para las piezas abiertas.",
+ "licence_counts": {
+  "restricted": 9919,
+  "open": 5125
+ },
+ "region_rule": "region of the source collection (static table in studio/src/studio/atlas.py; Essen by its country folder)",
+ "ingredients": [
+  {
+   "key": "spirituals",
+   "title": "Spirituals",
+   "tags": [
+    "spiritual"
+   ],
+   "n": 72,
+   "counts": {
+    "spiritual": 72
+   },
+   "picks": [
+    14994,
+    15010,
+    15030,
+    14978
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas espiritual"
+  },
+  {
+   "key": "marches",
+   "title": "Marches and brass bands",
+   "tags": [
+    "march"
+   ],
+   "n": 138,
+   "counts": {
+    "march": 138
+   },
+   "picks": [
+    14558,
+    7302,
+    8177,
+    6494
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas marcha"
+  },
+  {
+   "key": "rag",
+   "title": "Ragtime and the cakewalk",
+   "tags": [
+    "rag",
+    "cakewalk"
+   ],
+   "n": 22,
+   "counts": {
+    "rag": 20,
+    "cakewalk": 2
+   },
+   "picks": [
+    10523,
+    5657,
+    5668,
+    5664
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas rag, cakewalk"
+  },
+  {
+   "key": "minstrel",
+   "title": "Minstrel and parlour song",
+   "tags": [
+    "minstrel_song",
+    "parlour_song",
+    "us_popular_19c"
+   ],
+   "n": 33,
+   "counts": {
+    "minstrel_song": 12,
+    "parlour_song": 21,
+    "us_popular_19c": 25
+   },
+   "picks": [
+    5822,
+    5813,
+    10530,
+    5812
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas canci\u00f3n de minstrel, canci\u00f3n de sal\u00f3n, popular EE. UU. s. XIX"
+  },
+  {
+   "key": "habanera",
+   "title": "Habanera and danza",
+   "tags": [
+    "habanera",
+    "danza"
+   ],
+   "n": 3,
+   "counts": {
+    "habanera": 1,
+    "danza": 2
+   },
+   "picks": [
+    5371,
+    10535,
+    10522
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas habanera, danza"
+  },
+  {
+   "key": "hymns",
+   "title": "Hymns and chorales",
+   "tags": [
+    "chorale"
+   ],
+   "n": 310,
+   "counts": {
+    "chorale": 310
+   },
+   "picks": [
+    258,
+    10,
+    68,
+    198
+   ],
+   "rule": "las primeras 4 seg\u00fan sha256(\"20261124:<tag>:<id>\") dentro de las etiquetas coral"
+  }
+ ],
+ "notes": {
+  "files": 81,
+  "ranges": [
+   [
+    9910,
+    10017
+   ],
+   [
+    10018,
+    10116
+   ],
+   [
+    10117,
+    10257
+   ],
+   [
+    10258,
+    10351
+   ],
+   [
+    10352,
+    10411
+   ],
+   [
+    10412,
+    10417
+   ],
+   [
+    10418,
+    10423
+   ],
+   [
+    10424,
+    10433
+   ],
+   [
+    10434,
+    10442
+   ],
+   [
+    10443,
+    10450
+   ],
+   [
+    10451,
+    10459
+   ],
+   [
+    10460,
+    10473
+   ],
+   [
+    10474,
+    10479
+   ],
+   [
+    10480,
+    10489
+   ],
+   [
+    10490,
+    10498
+   ],
+   [
+    10499,
+    10509
+   ],
+   [
+    10510,
+    10514
+   ],
+   [
+    10515,
+    10538
+   ],
+   [
+    10539,
+    10602
+   ],
+   [
+    10603,
+    10652
+   ],
+   [
+    10653,
+    10758
+   ],
+   [
+    10759,
+    10826
+   ],
+   [
+    10827,
+    10882
+   ],
+   [
+    10883,
+    10924
+   ],
+   [
+    10925,
+    11001
+   ],
+   [
+    11002,
+    11046
+   ],
+   [
+    11047,
+    11089
+   ],
+   [
+    11090,
+    11109
+   ],
+   [
+    11110,
+    11142
+   ],
+   [
+    11143,
+    11184
+   ],
+   [
+    11185,
+    11216
+   ],
+   [
+    11217,
+    11257
+   ],
+   [
+    11258,
+    11309
+   ],
+   [
+    11310,
+    11379
+   ],
+   [
+    11380,
+    11419
+   ],
+   [
+    11420,
+    11466
+   ],
+   [
+    11467,
+    11530
+   ],
+   [
+    11531,
+    11564
+   ],
+   [
+    11565,
+    11597
+   ],
+   [
+    11598,
+    11634
+   ],
+   [
+    11635,
+    11671
+   ],
+   [
+    11672,
+    11720
+   ],
+   [
+    11721,
+    11779
+   ],
+   [
+    11780,
+    11815
+   ],
+   [
+    11816,
+    11980
+   ],
+   [
+    11981,
+    12078
+   ],
+   [
+    12079,
+    12232
+   ],
+   [
+    12233,
+    12396
+   ],
+   [
+    12397,
+    12520
+   ],
+   [
+    12521,
+    12637
+   ],
+   [
+    12638,
+    12828
+   ],
+   [
+    12829,
+    12986
+   ],
+   [
+    12987,
+    13039
+   ],
+   [
+    13040,
+    13089
+   ],
+   [
+    13090,
+    13142
+   ],
+   [
+    13143,
+    13208
+   ],
+   [
+    13209,
+    13291
+   ],
+   [
+    13292,
+    13360
+   ],
+   [
+    13361,
+    13405
+   ],
+   [
+    13406,
+    13452
+   ],
+   [
+    13453,
+    13504
+   ],
+   [
+    13505,
+    13570
+   ],
+   [
+    13571,
+    13611
+   ],
+   [
+    13612,
+    13954
+   ],
+   [
+    13955,
+    14037
+   ],
+   [
+    14038,
+    14103
+   ],
+   [
+    14104,
+    14188
+   ],
+   [
+    14189,
+    14240
+   ],
+   [
+    14241,
+    14313
+   ],
+   [
+    14314,
+    14398
+   ],
+   [
+    14399,
+    14468
+   ],
+   [
+    14469,
+    14518
+   ],
+   [
+    14519,
+    14558
+   ],
+   [
+    14559,
+    14602
+   ],
+   [
+    14603,
+    14668
+   ],
+   [
+    14669,
+    14717
+   ],
+   [
+    14718,
+    14819
+   ],
+   [
+    14820,
+    14843
+   ],
+   [
+    14844,
+    14892
+   ],
+   [
+    14893,
+    14938
+   ],
+   [
+    14939,
+    15043
+   ]
+  ],
+  "pieces": 5118,
+  "incipit_shard": 1000
+ },
+ "public_scores": {
+  "kept": 5118,
+  "dropped_not_open": 9926,
+  "files": 68
+ },
+ "samples": {
+  "lo": 21,
+  "hi": 108,
+  "velocity": 80,
+  "hold_s": 3.0,
+  "tail_s": 1.5,
+  "format": "mp3",
+  "program": "0",
+  "renderer": "fluidsynth 2.6.0 (reverb and chorus off)",
+  "path": "studio.instruments.write (fluidsynth, v2 Amendment 3)",
+  "soundfont": "MuseScore_General.sf2",
+  "soundfont_sha256": "ee51d2c4b1525e70f19a45909c4fd7a2e26d91d115fa89dbf5a6bc413d8b9bf3",
+  "calib": {
+   "master": 0.5309,
+   "gain_db": -5.5,
+   "lufs_at_unity": -17.5,
+   "true_peak_at_unity": -4.3,
+   "note_gain": 0.3,
+   "target_lufs": -23.0,
+   "reference": "the first 20 s of the first 5 published pieces (by point index)"
+  }
+ },
+ "mei_errors": 7,
+ "mei_ranges": [
+  [
+   9910,
+   10033
+  ],
+  [
+   10034,
+   10155
+  ],
+  [
+   10156,
+   10306
+  ],
+  [
+   10307,
+   10409
+  ],
+  [
+   10410,
+   10417
+  ],
+  [
+   10418,
+   10426
+  ],
+  [
+   10427,
+   10447
+  ],
+  [
+   10448,
+   10466
+  ],
+  [
+   10467,
+   10478
+  ],
+  [
+   10479,
+   10497
+  ],
+  [
+   10498,
+   10513
+  ],
+  [
+   10514,
+   10538
+  ],
+  [
+   10539,
+   10610
+  ],
+  [
+   10611,
+   10680
+  ],
+  [
+   10681,
+   10783
+  ],
+  [
+   10784,
+   10852
+  ],
+  [
+   10853,
+   10909
+  ],
+  [
+   10910,
+   10960
+  ],
+  [
+   10961,
+   11038
+  ],
+  [
+   11039,
+   11086
+  ],
+  [
+   11087,
+   11107
+  ],
+  [
+   11108,
+   11124
+  ],
+  [
+   11125,
+   11163
+  ],
+  [
+   11164,
+   11210
+  ],
+  [
+   11211,
+   11241
+  ],
+  [
+   11242,
+   11302
+  ],
+  [
+   11303,
+   11372
+  ],
+  [
+   11373,
+   11417
+  ],
+  [
+   11418,
+   11467
+  ],
+  [
+   11468,
+   11534
+  ],
+  [
+   11535,
+   11574
+  ],
+  [
+   11575,
+   11605
+  ],
+  [
+   11606,
+   11641
+  ],
+  [
+   11642,
+   11684
+  ],
+  [
+   11685,
+   11747
+  ],
+  [
+   11748,
+   11794
+  ],
+  [
+   11795,
+   11922
+  ],
+  [
+   11923,
+   12072
+  ],
+  [
+   12073,
+   12247
+  ],
+  [
+   12248,
+   12421
+  ],
+  [
+   12422,
+   12536
+  ],
+  [
+   12537,
+   12691
+  ],
+  [
+   12692,
+   12960
+  ],
+  [
+   12961,
+   13026
+  ],
+  [
+   13027,
+   13085
+  ],
+  [
+   13086,
+   13156
+  ],
+  [
+   13157,
+   13247
+  ],
+  [
+   13248,
+   13350
+  ],
+  [
+   13351,
+   13404
+  ],
+  [
+   13405,
+   13457
+  ],
+  [
+   13458,
+   13531
+  ],
+  [
+   13532,
+   13592
+  ],
+  [
+   13593,
+   13739
+  ],
+  [
+   13740,
+   14046
+  ],
+  [
+   14047,
+   14155
+  ],
+  [
+   14156,
+   14220
+  ],
+  [
+   14221,
+   14308
+  ],
+  [
+   14309,
+   14427
+  ],
+  [
+   14428,
+   14497
+  ],
+  [
+   14498,
+   14538
+  ],
+  [
+   14539,
+   14585
+  ],
+  [
+   14586,
+   14670
+  ],
+  [
+   14671,
+   14723
+  ],
+  [
+   14724,
+   14827
+  ],
+  [
+   14828,
+   14847
+  ],
+  [
+   14848,
+   14914
+  ],
+  [
+   14915,
+   14956
+  ],
+  [
+   14957,
+   15043
+  ]
+ ],
+ "verovio": "verovio 6.4.1 (herramienta JS, LGPL-3.0)",
+ "not_mapped_n": 0
+}

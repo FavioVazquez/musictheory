@@ -1,0 +1,203 @@
+{
+ "_note": "Glossary terms added to the chapters' own glossaries for the course-wide glossary page (src/course/glossary.py): the band-A rows of course-review/GLOSSARY.md (course-review lane, 2026-11-28; Part 2 'terms used but not yet defined' and Part 3 'the site's own words'), English text as given there; 'pickup (anacrusis)' is left out (band B, and a duplicate of the chapters' 'Upbeat (pickup)'). id: the ASCII slug of the English term (the page anchor, shared by both languages). Spanish: i18n/es/glossary-additions.es.json (from the i18n-es lane's i18n/course/glossary/new-terms.es.json).",
+ "additions": [
+  {
+   "id": "bar-measure",
+   "term": "bar (measure)",
+   "html": "One group of beats, from one ONE (downbeat) to the next; written music marks each with a bar line.",
+   "a": true
+  },
+  {
+   "id": "chorale",
+   "term": "chorale",
+   "html": "A Lutheran hymn tune, or a setting of one for several voices moving together in chords.",
+   "a": true
+  },
+  {
+   "id": "chord",
+   "term": "chord",
+   "html": "Two or more notes sounding together; most chords have three or more.",
+   "a": true
+  },
+  {
+   "id": "dissonance",
+   "term": "dissonance",
+   "html": "Notes that clash or sound tense together, so the ear expects them to move on (to resolve).",
+   "a": true
+  },
+  {
+   "id": "dominant",
+   "term": "dominant",
+   "html": "The chord built on the fifth note of the scale; it leans most strongly towards the home chord.",
+   "a": true
+  },
+  {
+   "id": "exposition",
+   "term": "exposition",
+   "html": "The first stage of sonata form, where the themes are first heard, the second in a new key.",
+   "a": true
+  },
+  {
+   "id": "harpsichord",
+   "term": "harpsichord",
+   "html": "A keyboard instrument whose strings are plucked by quills when a key is pressed; it cannot play louder or softer by touch.",
+   "a": true
+  },
+  {
+   "id": "home-chord",
+   "term": "home chord",
+   "html": "The chord the music keeps coming back to and can end on (the tonic chord).",
+   "a": true
+  },
+  {
+   "id": "home-note",
+   "term": "home note",
+   "html": "The note a tune feels finished on (the tonic).",
+   "a": true
+  },
+  {
+   "id": "lute",
+   "term": "lute",
+   "html": "A plucked string instrument with a deep pear-shaped body and a pegbox bent sharply back from the neck; the leading instrument for solo playing and song at home in the 1500s and early 1600s.",
+   "a": true
+  },
+  {
+   "id": "movement",
+   "term": "movement",
+   "html": "A complete, self-contained part of a larger work such as a symphony, sonata or concerto, usually separated from the next by a short pause.",
+   "a": true
+  },
+  {
+   "id": "octave",
+   "term": "octave",
+   "html": "The distance from one note to the next note of the same name, higher or lower; the two sound \"the same, only higher\".",
+   "a": true
+  },
+  {
+   "id": "opera",
+   "term": "opera",
+   "html": "A drama told mainly through singing, with costumes, scenery and an orchestra; some kinds (such as Mozart's Magic Flute) have spoken dialogue between the songs.",
+   "a": true
+  },
+  {
+   "id": "overtones",
+   "term": "overtones",
+   "html": "The fainter, higher pitches that sound inside every note; their mix gives an instrument its colour.",
+   "a": true
+  },
+  {
+   "id": "root",
+   "term": "root",
+   "html": "The note a chord is built on and named after: C is the root of the C major chord (C, E, G).",
+   "a": true
+  },
+  {
+   "id": "scale",
+   "term": "scale",
+   "html": "A set of notes in order from low to high, such as C D E F G A B C; most of a piece's tune and chords are drawn from one.",
+   "a": true
+  },
+  {
+   "id": "score",
+   "term": "score",
+   "html": "Written music showing all the parts, one above the other, lined up in time.",
+   "a": true
+  },
+  {
+   "id": "sonata",
+   "term": "sonata",
+   "html": "A piece for one instrument or a small group (often a solo instrument with keyboard), usually in several movements.",
+   "a": true
+  },
+  {
+   "id": "suite",
+   "term": "suite",
+   "html": "A set of dances in the same key, played one after another.",
+   "a": true
+  },
+  {
+   "id": "theme",
+   "term": "theme",
+   "html": "A tune that a piece is built from and returns to.",
+   "a": true
+  },
+  {
+   "id": "viol",
+   "term": "viol",
+   "html": "A bowed string instrument with frets, held upright on or between the legs; the older family beside the violins.",
+   "a": true
+  },
+  {
+   "id": "bridges-on-this-site",
+   "term": "Bridges (on this site)",
+   "html": "In the Meanwhile timeline: people working at the same time on related things, without knowing of each other. Not the \"bridge\" of a song.",
+   "a": true
+  },
+  {
+   "id": "deeper-on-this-site",
+   "term": "Deeper (on this site)",
+   "html": "The folded notes for readers who read music: keys, bar numbers, score details. Never needed to follow the chapter.",
+   "a": true
+  },
+  {
+   "id": "listening-guide-on-this-site",
+   "term": "Listening guide (on this site)",
+   "html": "Each record whole, with notes you can click to jump to a moment, a question before you play, and a tap task.",
+   "a": true
+  },
+  {
+   "id": "meanwhile-on-this-site",
+   "term": "Meanwhile (on this site)",
+   "html": "The timeline of painting, books, theatre and inventions in the chapter's years.",
+   "a": true
+  },
+  {
+   "id": "render-on-this-site",
+   "term": "render (on this site)",
+   "html": "A computer playing the printed notes of a score with standard instrument sounds: exact notes, no human performance.",
+   "a": true
+  },
+  {
+   "id": "the-line-on-this-site",
+   "term": "The line (on this site)",
+   "html": "The site's timeline from 1600 to the 1920s; 31 December 1909 on it is the experiment's cutoff.",
+   "a": true
+  },
+  {
+   "id": "sharp",
+   "term": "sharp",
+   "html": "A sign (♯) before a note that raises it to the very next key up, often a black key: D♯ is the black key just above D.",
+   "a": true
+  },
+  {
+   "id": "flat",
+   "term": "flat",
+   "html": "A sign (♭) before a note that lowers it to the very next key down, often a black key: B♭ is the black key just below B.",
+   "a": true
+  },
+  {
+   "id": "key-signature",
+   "term": "key signature",
+   "html": "The sharps or flats written right after the clef at the start of every line; they apply to every note of that name, in every octave, until the key signature changes, and an accidental overrides them until the bar line.",
+   "a": true
+  },
+  {
+   "id": "dot",
+   "term": "dot",
+   "html": "A dot just after a note adds half the note's value: in 2/4, 3/4 or 4/4 a dotted quarter note lasts one and a half beats.",
+   "a": true
+  },
+  {
+   "id": "triplet",
+   "term": "triplet",
+   "html": "Three notes played in the time of two, marked with a small 3.",
+   "a": true
+  },
+  {
+   "id": "tie",
+   "term": "tie",
+   "html": "A curved line between two notes of the same pitch that makes them one sound, as long as both together; it can cross a bar line.",
+   "a": true
+  }
+ ]
+}

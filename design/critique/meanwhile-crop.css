@@ -1,0 +1,9 @@
+/* Meanwhile picture band by the image's shape (design spec 2026-11-30-spec-meanwhile-crop.md).
+   r = natural height / width. r <= 1.05: cover, centred (unchanged). 1.05 < r < 1.45 (.mw-tall): cover, held at 30 %
+   from the top (faces and titles sit in the upper third), or the entry's own --mw-y. r >= 1.45 (.mw-page): the whole
+   picture on a mat, as an object on the table. The band keeps its height (112 / 76 / 96 px); nothing else changes. */
+.mw-card .img.mw-tall img { object-position: 50% var(--mw-y, 30%); }
+.mw-card .img.mw-page { padding: 6px 0; background: color-mix(in oklab, var(--color-ink) 7%, var(--color-paper-2)); }
+.mw-card .img.mw-page img { object-fit: contain; object-position: 50% 50%;
+  filter: saturate(0.85) drop-shadow(0 0 0.5px rgb(0 0 0 / 0.45)) drop-shadow(0 1px 2px rgb(0 0 0 / 0.22)); }
+@media (max-width: 760px) { .mw-card .img.mw-page { padding: 8px 6px; } }

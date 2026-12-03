@@ -1,0 +1,5 @@
+group,n,disqualified_share,copy_bars_median,copy_bars_max
+model:A,20,0.1,0.0,5.5
+ngram3,10,0.0,0.0,0.0
+random,10,0.0,0.0,0.0
+heldout_pool,15,0.8666666666666667,11.0,31.0

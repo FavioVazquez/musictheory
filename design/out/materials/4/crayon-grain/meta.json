@@ -1,0 +1,21 @@
+{
+ "world": "4",
+ "name": "crayon-grain",
+ "file": "loc/pga-08341u.tif",
+ "crop": [
+  2200,
+  900,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "print",
+ "tile": false,
+ "strength": 4,
+ "sha256_raw": "f886d77e8b49b0cf186df33f0037a9ad5d9256a3b52935c90ae7a22d96c72fea",
+ "mean_srgb": [
+  0.707,
+  0.6901,
+  0.6699
+ ]
+}

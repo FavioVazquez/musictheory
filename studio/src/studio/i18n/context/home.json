@@ -1,0 +1,20 @@
+{
+ "home.door.ready_count.one": "Home page, small line on a door (section) button: {ready} = pages of this door that can be opened, {total} = pages in the door (here 1). Max ~26 characters.",
+ "home.door.ready_count.other": "Home page, small line on a door (section) button: {ready} = pages that can be opened, {total} = pages in the door (not 1). Max ~26 characters.",
+ "home.footer.pending.one": "Home footer: the count of pages still pending (count 1); fills {pending} in home.footer.text.",
+ "home.footer.pending.other": "Home footer: the count of pages still pending (count other than 1); fills {pending} in home.footer.text.",
+ "home.footer.public_build": "Appended to the home footer on the public site (after ' · '): only openly licensed pieces have scores and audio.",
+ "home.footer.ready.one": "Home footer: the count of pages ready (count 1); fills {ready} in home.footer.text.",
+ "home.footer.ready.other": "Home footer: the count of pages ready (count other than 1); fills {ready} in home.footer.text.",
+ "home.footer.text": "Home page footer, one line. {site} = site name (not translated); {ready}, {preview}, {pending} = counts of page cards in each status; {withheld} = empty, or home.footer.withheld; {built} = build date as YYYY-MM-DD; {extra} = empty, or ' · ' + home.footer.public_build. 'display only': the pages show numbers copied from the reports and compute nothing. {ready} and {pending} are whole phrases with their counts (home.footer.ready.*, home.footer.pending.*).",
+ "home.footer.withheld": "Optional clause inserted into home.footer.text after the pending count, keep the leading comma and space: {n} = cards withheld from the public site.",
+ "home.nav.aria": "aria-label of the top navigation that links to the three doors (Listen, Explore, Experiment): the doors are the home page's three sections.",
+ "home.public.desc_model_samples": "A page card's description on the public build when model samples are published: {desc} = the card's own description (already translated); DATA_LICENSES.md is a file name, keep it.",
+ "home.public.desc_withheld": "A page card's description on the public build when the page holds model output and is withheld: {desc} = the card's own description (already translated).",
+ "home.status.pending": "Home page card status pill: the page is not built yet (the card is not a link). Max ~24 characters.",
+ "home.status.preview": "Home page card status pill: the page exists but is filled with fixture (test) data, not real results. Max ~24 characters.",
+ "home.status.ready": "Home page (index.html): status pill at the head of a page card. Max ~24 characters.",
+ "home.status.withheld": "Home page card status pill: the page exists but is kept off the public site (model output). Max ~24 characters.",
+ "home.theme.aria": "aria-label of the moon icon button that switches between light and dark theme.",
+ "home.title": "Browser tab <title> of the home page: {site} = the site name (musictheory, not translated), {heading} = the page heading (already translated)."
+}

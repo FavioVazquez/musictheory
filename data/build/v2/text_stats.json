@@ -1,0 +1,2947 @@
+{
+ "filter_versions": {
+  "hmd": "f-79226afd01",
+  "blbooks": "f-f9229c1c82",
+  "loc": "f-1135812d3b",
+  "pg19": "f-37b6cf9c7c",
+  "ia_music": "f-0a4aca8547"
+ },
+ "records": {
+  "val:music_prose": 8,
+  "train:music_prose": 1766,
+  "ia_music:duplicate": 2,
+  "ia_music:scrubbed_docs": 2,
+  "train:general": 1574897,
+  "pg19:scrubbed_docs": 4232,
+  "val:general": 7800,
+  "pg19:duplicate": 20,
+  "loc:scrubbed_docs": 3398,
+  "loc:lccn_1998_1999_rejected": 13,
+  "blbooks:scrubbed_docs": 2,
+  "hmd:duplicate": 2865,
+  "hmd:scrubbed_docs": 3
+ },
+ "chars": {
+  "val:music_prose": 2200450,
+  "val:music_prose:main1909": 2200450,
+  "source:ia_music:music_prose": 339104364,
+  "decade:1900": 5573926884,
+  "train:music_prose": 360814867,
+  "train:music_prose:main1909": 360814867,
+  "decade:1890": 4071575970,
+  "train:music_prose:calib1890": 167235513,
+  "decade:1850": 4503385386,
+  "decade:1880": 4306035448,
+  "decade:1840": 3784585762,
+  "decade:1870": 3052792130,
+  "decade:1820": 1826509206,
+  "decade:1810": 1241600062,
+  "decade:1860": 4288386824,
+  "decade:1760": 26552664,
+  "decade:1730": 12677103,
+  "decade:1720": 12540985,
+  "decade:1830": 1737886883,
+  "decade:1800": 872312466,
+  "decade:1790": 62069407,
+  "decade:1750": 23070695,
+  "decade:1770": 35755076,
+  "decade:1740": 17256642,
+  "decade:1780": 32390434,
+  "decade:1710": 4999754,
+  "train:general": 35031131049,
+  "train:general:main1909": 35031131049,
+  "source:pg19:general": 6138952914,
+  "train:general:calib1890": 26002581884,
+  "decade:1640": 4346344,
+  "decade:1610": 10143703,
+  "decade:1620": 10626100,
+  "val:general": 181422455,
+  "val:general:main1909": 181422455,
+  "val:general:calib1890": 134914923,
+  "decade:1600": 2513928,
+  "decade:1590": 1110974,
+  "decade:1650": 4882208,
+  "decade:1690": 10556902,
+  "decade:1700": 6882296,
+  "decade:1670": 16790871,
+  "decade:1550": 1698031,
+  "decade:1660": 7805889,
+  "decade:1630": 3028516,
+  "decade:1520": 99598,
+  "source:pg19:music_prose": 13090768,
+  "decade:1500": 16632,
+  "decade:1680": 7238872,
+  "decade:1560": 159524,
+  "decade:1530": 96682,
+  "decade:1580": 457776,
+  "decade:1570": 804194,
+  "source:loc:general": 10661700752,
+  "source:loc:music_prose": 4671921,
+  "source:blbooks:general": 7126074626,
+  "source:blbooks:music_prose": 3452220,
+  "source:hmd:general": 11285825212,
+  "source:hmd:music_prose": 2696044,
+  "val:music_prose:calib1890": 13189
+ },
+ "est_tokens_chars_div_4": {
+  "val:music_prose": 550112,
+  "train:music_prose": 90203716,
+  "train:general": 8757782762,
+  "val:general": 45355613
+ },
+ "accepted_by_source_kind": [
+  {
+   "source": "blbooks",
+   "kind": "general",
+   "n": 19688
+  },
+  {
+   "source": "blbooks",
+   "kind": "music_prose",
+   "n": 36
+  },
+  {
+   "source": "hmd",
+   "kind": "general",
+   "n": 1515220
+  },
+  {
+   "source": "hmd",
+   "kind": "music_prose",
+   "n": 710
+  },
+  {
+   "source": "ia_music",
+   "kind": "music_prose",
+   "n": 964
+  },
+  {
+   "source": "loc",
+   "kind": "general",
+   "n": 33619
+  },
+  {
+   "source": "loc",
+   "kind": "music_prose",
+   "n": 27
+  },
+  {
+   "source": "pg19",
+   "kind": "general",
+   "n": 17068
+  },
+  {
+   "source": "pg19",
+   "kind": "music_prose",
+   "n": 39
+  }
+ ],
+ "rejected_by_source_reason": [
+  {
+   "source": "hmd",
+   "reason": "too short",
+   "n": 932133
+  },
+  {
+   "source": "hmd",
+   "reason": "low OCR quality",
+   "n": 382566
+  },
+  {
+   "source": "hmd",
+   "reason": "low provider OCR score",
+   "n": 209639
+  },
+  {
+   "source": "hmd",
+   "reason": "post-1909 years",
+   "n": 20573
+  },
+  {
+   "source": "loc",
+   "reason": "post-1909 years",
+   "n": 7491
+  },
+  {
+   "source": "pg19",
+   "reason": "after cutoff",
+   "n": 7035
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1912 (after 1909 or unknown)",
+   "n": 5992
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1911 (after 1909 or unknown)",
+   "n": 5559
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1910 (after 1909 or unknown)",
+   "n": 5309
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1917 (after 1909 or unknown)",
+   "n": 4390
+  },
+  {
+   "source": "blbooks",
+   "reason": "post-1909 years",
+   "n": 4321
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1982 (after 1909 or unknown)",
+   "n": 4150
+  },
+  {
+   "source": "hmd",
+   "reason": "canary term",
+   "n": 4048
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1918 (after 1909 or unknown)",
+   "n": 3926
+  },
+  {
+   "source": "blbooks",
+   "reason": "low provider OCR score",
+   "n": 3894
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1915 (after 1909 or unknown)",
+   "n": 3751
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1920 (after 1909 or unknown)",
+   "n": 3493
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1922 (after 1909 or unknown)",
+   "n": 3490
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1916 (after 1909 or unknown)",
+   "n": 3483
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1913 (after 1909 or unknown)",
+   "n": 3339
+  },
+  {
+   "source": "blbooks",
+   "reason": "language French",
+   "n": 3247
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1914 (after 1909 or unknown)",
+   "n": 3175
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1919 (after 1909 or unknown)",
+   "n": 3101
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1921 (after 1909 or unknown)",
+   "n": 2957
+  },
+  {
+   "source": "blbooks",
+   "reason": "language German",
+   "n": 2728
+  },
+  {
+   "source": "pg19",
+   "reason": "post-1909 years",
+   "n": 2480
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1924 (after 1909 or unknown)",
+   "n": 2303
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1996 (after 1909 or unknown)",
+   "n": 1988
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1923 (after 1909 or unknown)",
+   "n": 1962
+  },
+  {
+   "source": "loc",
+   "reason": "modern reprint marker",
+   "n": 1830
+  },
+  {
+   "source": "blbooks",
+   "reason": "modern reprint marker",
+   "n": 1637
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1983 (after 1909 or unknown)",
+   "n": 1627
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1981 (after 1909 or unknown)",
+   "n": 1457
+  },
+  {
+   "source": "ia_music",
+   "reason": "post-1909 years",
+   "n": 1421
+  },
+  {
+   "source": "pg19",
+   "reason": "modern reprint marker",
+   "n": 1360
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1992 (after 1909 or unknown)",
+   "n": 1303
+  },
+  {
+   "source": "loc",
+   "reason": "low OCR quality",
+   "n": 1255
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1931 (after 1909 or unknown)",
+   "n": 1009
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1934 (after 1909 or unknown)",
+   "n": 971
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1925 (after 1909 or unknown)",
+   "n": 944
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1991 (after 1909 or unknown)",
+   "n": 926
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1933 (after 1909 or unknown)",
+   "n": 906
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1930 (after 1909 or unknown)",
+   "n": 905
+  },
+  {
+   "source": "ia_music",
+   "reason": "not music prose (low music-term density)",
+   "n": 751
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1927 (after 1909 or unknown)",
+   "n": 717
+  },
+  {
+   "source": "ia_music",
+   "reason": "modern reprint marker",
+   "n": 685
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1928 (after 1909 or unknown)",
+   "n": 671
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1937 (after 1909 or unknown)",
+   "n": 637
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1926 (after 1909 or unknown)",
+   "n": 629
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1940 (after 1909 or unknown)",
+   "n": 627
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Spanish",
+   "n": 617
+  },
+  {
+   "source": "pg19",
+   "reason": "canary term",
+   "n": 581
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Italian",
+   "n": 547
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1945 (after 1909 or unknown)",
+   "n": 535
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Dutch",
+   "n": 533
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1944 (after 1909 or unknown)",
+   "n": 531
+  },
+  {
+   "source": "hmd",
+   "reason": "modern reprint marker",
+   "n": 519
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1938 (after 1909 or unknown)",
+   "n": 512
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Russian",
+   "n": 504
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1942 (after 1909 or unknown)",
+   "n": 503
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1932 (after 1909 or unknown)",
+   "n": 500
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1984 (after 1909 or unknown)",
+   "n": 500
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1929 (after 1909 or unknown)",
+   "n": 488
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1935 (after 1909 or unknown)",
+   "n": 487
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1943 (after 1909 or unknown)",
+   "n": 485
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1936 (after 1909 or unknown)",
+   "n": 481
+  },
+  {
+   "source": "loc",
+   "reason": "canary term",
+   "n": 435
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1941 (after 1909 or unknown)",
+   "n": 434
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1939 (after 1909 or unknown)",
+   "n": 411
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1980 (after 1909 or unknown)",
+   "n": 388
+  },
+  {
+   "source": "ia_music",
+   "reason": "low OCR quality",
+   "n": 373
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1949 (after 1909 or unknown)",
+   "n": 284
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1948 (after 1909 or unknown)",
+   "n": 278
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1990 (after 1909 or unknown)",
+   "n": 274
+  },
+  {
+   "source": "blbooks",
+   "reason": "canary term",
+   "n": 269
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1985 (after 1909 or unknown)",
+   "n": 253
+  },
+  {
+   "source": "ia_music",
+   "reason": "canary term",
+   "n": 214
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Hungarian",
+   "n": 204
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Danish",
+   "n": 197
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1946 (after 1909 or unknown)",
+   "n": 195
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Swedish",
+   "n": 193
+  },
+  {
+   "source": "pg19",
+   "reason": "low OCR quality",
+   "n": 186
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Polish",
+   "n": 154
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1950 (after 1909 or unknown)",
+   "n": 149
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1952 (after 1909 or unknown)",
+   "n": 144
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1947 (after 1909 or unknown)",
+   "n": 142
+  },
+  {
+   "source": "ia_music",
+   "reason": "modern-book identifier pattern",
+   "n": 115
+  },
+  {
+   "source": "blbooks",
+   "reason": "low OCR quality",
+   "n": 108
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Latin",
+   "n": 92
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1951 (after 1909 or unknown)",
+   "n": 88
+  },
+  {
+   "source": "blbooks",
+   "reason": "language None",
+   "n": 87
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1986 (after 1909 or unknown)",
+   "n": 77
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1979 (after 1909 or unknown)",
+   "n": 77
+  },
+  {
+   "source": "ia_music",
+   "reason": "undated",
+   "n": 75
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1993 (after 1909 or unknown)",
+   "n": 68
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Greek, Modern (1453-)",
+   "n": 64
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1989 (after 1909 or unknown)",
+   "n": 64
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1953 (after 1909 or unknown)",
+   "n": 64
+  },
+  {
+   "source": "loc",
+   "reason": "after cutoff",
+   "n": 63
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1988 (after 1909 or unknown)",
+   "n": 62
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Portuguese",
+   "n": 62
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1975 (after 1909 or unknown)",
+   "n": 57
+  },
+  {
+   "source": "ia_music",
+   "reason": "identifier carries a post-1909 year",
+   "n": 56
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1974 (after 1909 or unknown)",
+   "n": 55
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1955 (after 1909 or unknown)",
+   "n": 51
+  },
+  {
+   "source": "ia_music",
+   "reason": "notated music (score edition), not prose",
+   "n": 49
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1987 (after 1909 or unknown)",
+   "n": 47
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1978 (after 1909 or unknown)",
+   "n": 46
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1954 (after 1909 or unknown)",
+   "n": 44
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1972 (after 1909 or unknown)",
+   "n": 43
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2015 (after 1909 or unknown)",
+   "n": 43
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1962 (after 1909 or unknown)",
+   "n": 41
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1977 (after 1909 or unknown)",
+   "n": 38
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1973 (after 1909 or unknown)",
+   "n": 38
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1976 (after 1909 or unknown)",
+   "n": 37
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2009 (after 1909 or unknown)",
+   "n": 36
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Czech",
+   "n": 35
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1957 (after 1909 or unknown)",
+   "n": 30
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2003 (after 1909 or unknown)",
+   "n": 29
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1958 (after 1909 or unknown)",
+   "n": 28
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1995 (after 1909 or unknown)",
+   "n": 26
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1959 (after 1909 or unknown)",
+   "n": 26
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1956 (after 1909 or unknown)",
+   "n": 25
+  },
+  {
+   "source": "ia_music",
+   "reason": "after cutoff",
+   "n": 24
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1965 (after 1909 or unknown)",
+   "n": 22
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1994 (after 1909 or unknown)",
+   "n": 22
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2008 (after 1909 or unknown)",
+   "n": 22
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2020 (after 1909 or unknown)",
+   "n": 21
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1963 (after 1909 or unknown)",
+   "n": 19
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Bulgarian",
+   "n": 19
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1961 (after 1909 or unknown)",
+   "n": 19
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1997 (after 1909 or unknown)",
+   "n": 18
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Finnish",
+   "n": 18
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2018 (after 1909 or unknown)",
+   "n": 16
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1970 (after 1909 or unknown)",
+   "n": 16
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1960 (after 1909 or unknown)",
+   "n": 15
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2001 (after 1909 or unknown)",
+   "n": 15
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2002 (after 1909 or unknown)",
+   "n": 14
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2007 (after 1909 or unknown)",
+   "n": 14
+  },
+  {
+   "source": "loc",
+   "reason": "too short",
+   "n": 14
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2006 (after 1909 or unknown)",
+   "n": 13
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1968 (after 1909 or unknown)",
+   "n": 12
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2021 (after 1909 or unknown)",
+   "n": 12
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2005 (after 1909 or unknown)",
+   "n": 11
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2010 (after 1909 or unknown)",
+   "n": 11
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1967 (after 1909 or unknown)",
+   "n": 10
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2004 (after 1909 or unknown)",
+   "n": 10
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1966 (after 1909 or unknown)",
+   "n": 9
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2016 (after 1909 or unknown)",
+   "n": 8
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2012 (after 1909 or unknown)",
+   "n": 7
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1964 (after 1909 or unknown)",
+   "n": 7
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Serbian",
+   "n": 6
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2011 (after 1909 or unknown)",
+   "n": 6
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1971 (after 1909 or unknown)",
+   "n": 6
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2014 (after 1909 or unknown)",
+   "n": 6
+  },
+  {
+   "source": "ia_music",
+   "reason": "modern reprint publisher",
+   "n": 5
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Irish",
+   "n": 4
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Icelandic",
+   "n": 3
+  },
+  {
+   "source": "pg19",
+   "reason": "too short",
+   "n": 3
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Romanian",
+   "n": 3
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Croatian",
+   "n": 2
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Slovenian",
+   "n": 2
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Welsh",
+   "n": 2
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 2013 (after 1909 or unknown)",
+   "n": 2
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Cornish",
+   "n": 1
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Norwegian Nynorsk",
+   "n": 1
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Indonesian",
+   "n": 1
+  },
+  {
+   "source": "blbooks",
+   "reason": "language Slovak",
+   "n": 1
+  },
+  {
+   "source": "loc",
+   "reason": "LoC catalogued 1998 (after 1909 or unknown)",
+   "n": 1
+  }
+ ],
+ "v1_2_patch": {
+  "base": "v1.4.2",
+  "new": "v2",
+  "cap": 0.05,
+  "cap_unit": "characters of kind=general text per experiment",
+  "doc_drops": {
+   "in-text year after 1909 (loc_tail_mark)": 4,
+   "in-text year after 1909 (month_ocr_day)": 7,
+   "empty after cleaning (every line removed)": 19,
+   "in-text year after 1909 (masthead)": 5
+  },
+  "flags": {
+   "ia_music:calib1890_removed": 2,
+   "loc:calib1890_removed": 117,
+   "loc:year_after_cutoff": 5,
+   "blbooks:calib1890_removed": 7,
+   "hmd:empty_after_cleaning": 19,
+   "hmd:year_after_cutoff": 11,
+   "hmd:calib1890_removed": 51
+  },
+  "scrub": {
+   "docs_scrubbed": 0,
+   "by_source": {}
+  },
+  "titles": {
+   "main1909": {
+    "general_chars_before": 22885129563,
+    "general_docs_before": 860797,
+    "general_chars_after_est": 22877992292,
+    "capped": {
+     "the sun": 0.9937
+    },
+    "top_titles": [
+     {
+      "title": "the sun",
+      "chars_share_before": 0.0493,
+      "docs_share_before": 0.1677,
+      "chars_share_after_est": 0.049,
+      "keep_fraction": 0.9937
+     },
+     {
+      "title": "the express",
+      "chars_share_before": 0.0444,
+      "docs_share_before": 0.1568,
+      "chars_share_after_est": 0.0444,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "star",
+      "chars_share_before": 0.0406,
+      "docs_share_before": 0.1496,
+      "chars_share_after_est": 0.0406,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the liverpool standard and general commercial advertiser",
+      "chars_share_before": 0.0361,
+      "docs_share_before": 0.1393,
+      "chars_share_after_est": 0.0361,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the british press or morning literary advertiser",
+      "chars_share_before": 0.0205,
+      "docs_share_before": 0.0671,
+      "chars_share_after_est": 0.0205,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the dorset county express and agricultural gazette",
+      "chars_share_before": 0.0143,
+      "docs_share_before": 0.0654,
+      "chars_share_after_est": 0.0143,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the statesman",
+      "chars_share_before": 0.0112,
+      "docs_share_before": 0.0317,
+      "chars_share_after_est": 0.0112,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the stourbridge observer cradley heath halesowen district chronicle",
+      "chars_share_before": 0.0099,
+      "docs_share_before": 0.0499,
+      "chars_share_after_est": 0.0099,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the national register",
+      "chars_share_before": 0.0059,
+      "docs_share_before": 0.0243,
+      "chars_share_after_est": 0.0059,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "northern times",
+      "chars_share_before": 0.0054,
+      "docs_share_before": 0.0325,
+      "chars_share_after_est": 0.0054,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the northern daily times",
+      "chars_share_before": 0.0042,
+      "docs_share_before": 0.0206,
+      "chars_share_after_est": 0.0042,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the press",
+      "chars_share_before": 0.0041,
+      "docs_share_before": 0.0173,
+      "chars_share_after_est": 0.0041,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the daily times",
+      "chars_share_before": 0.0025,
+      "docs_share_before": 0.0126,
+      "chars_share_after_est": 0.0025,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the poetical works of robert burns",
+      "chars_share_before": 0.0011,
+      "docs_share_before": 0.0,
+      "chars_share_after_est": 0.0011,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "poems",
+      "chars_share_before": 0.0011,
+      "docs_share_before": 0.0002,
+      "chars_share_after_est": 0.0011,
+      "keep_fraction": 1.0
+     }
+    ]
+   },
+   "calib1890": {
+    "general_chars_before": 15604314953,
+    "general_docs_before": 729667,
+    "general_chars_after_est": 15589432915,
+    "capped": {
+     "the sun": 0.9923,
+     "the liverpool standard and general commercial advertiser": 0.9959,
+     "the express": 0.9945,
+     "star": 0.998
+    },
+    "top_titles": [
+     {
+      "title": "the sun",
+      "chars_share_before": 0.0493,
+      "docs_share_before": 0.1351,
+      "chars_share_after_est": 0.049,
+      "keep_fraction": 0.9923
+     },
+     {
+      "title": "the express",
+      "chars_share_before": 0.0492,
+      "docs_share_before": 0.1401,
+      "chars_share_after_est": 0.049,
+      "keep_fraction": 0.9945
+     },
+     {
+      "title": "the liverpool standard and general commercial advertiser",
+      "chars_share_before": 0.0492,
+      "docs_share_before": 0.1526,
+      "chars_share_after_est": 0.049,
+      "keep_fraction": 0.9959
+     },
+     {
+      "title": "star",
+      "chars_share_before": 0.0491,
+      "docs_share_before": 0.1463,
+      "chars_share_after_est": 0.049,
+      "keep_fraction": 0.998
+     },
+     {
+      "title": "the british press or morning literary advertiser",
+      "chars_share_before": 0.0296,
+      "docs_share_before": 0.0786,
+      "chars_share_after_est": 0.0296,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the dorset county express and agricultural gazette",
+      "chars_share_before": 0.0209,
+      "docs_share_before": 0.077,
+      "chars_share_after_est": 0.0209,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the statesman",
+      "chars_share_before": 0.0162,
+      "docs_share_before": 0.0372,
+      "chars_share_after_est": 0.0162,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the stourbridge observer cradley heath halesowen district chronicle",
+      "chars_share_before": 0.0145,
+      "docs_share_before": 0.0588,
+      "chars_share_after_est": 0.0145,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the national register",
+      "chars_share_before": 0.0086,
+      "docs_share_before": 0.0286,
+      "chars_share_after_est": 0.0086,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "northern times",
+      "chars_share_before": 0.0079,
+      "docs_share_before": 0.0383,
+      "chars_share_after_est": 0.008,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the northern daily times",
+      "chars_share_before": 0.0062,
+      "docs_share_before": 0.0243,
+      "chars_share_after_est": 0.0062,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the press",
+      "chars_share_before": 0.0059,
+      "docs_share_before": 0.0204,
+      "chars_share_after_est": 0.0059,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the daily times",
+      "chars_share_before": 0.0037,
+      "docs_share_before": 0.0148,
+      "chars_share_after_est": 0.0037,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the liverpool standard and general advertiser",
+      "chars_share_before": 0.0015,
+      "docs_share_before": 0.0055,
+      "chars_share_after_est": 0.0015,
+      "keep_fraction": 1.0
+     },
+     {
+      "title": "the works of robert burns",
+      "chars_share_before": 0.0013,
+      "docs_share_before": 0.0,
+      "chars_share_after_est": 0.0013,
+      "keep_fraction": 1.0
+     }
+    ]
+   }
+  },
+  "rules": "v2",
+  "date_checks": {
+   "calib1890|year_after_cutoff|ia_music": 2,
+   "calib1890|year_after_cutoff|loc": 117,
+   "main1909|year_after_cutoff|loc": 5,
+   "calib1890|year_after_cutoff|blbooks": 7,
+   "main1909|edition_marker_without_date|hmd|counted_only": 3948,
+   "calib1890|edition_marker_without_date|hmd|counted_only": 3315,
+   "main1909|year_after_cutoff|hmd": 11,
+   "calib1890|year_after_cutoff|hmd": 51
+  },
+  "calib1890_removed": {
+   "ia_music|year_after_cutoff": 2,
+   "loc|year_after_cutoff": 112,
+   "blbooks|year_after_cutoff": 7,
+   "hmd|year_after_cutoff": 41
+  },
+  "remaining_tokens_chars_div_4": {
+   "music_prose:main1909": 83455496,
+   "music_prose:calib1890": 36622045,
+   "general:main1909": 5721282390,
+   "general:calib1890": 3901078738
+  },
+  "music_prose_flag": {
+   "main1909": false,
+   "calib1890": false
+  },
+  "final_shares": {
+   "main1909": {
+    "general_chars": 22885129563,
+    "max_share": 0.0493,
+    "top": [
+     {
+      "title": "the sun",
+      "share": 0.0493
+     },
+     {
+      "title": "the express",
+      "share": 0.0444
+     },
+     {
+      "title": "star",
+      "share": 0.0406
+     },
+     {
+      "title": "the liverpool standard and general commercial advertiser",
+      "share": 0.0361
+     },
+     {
+      "title": "the british press or morning literary advertiser",
+      "share": 0.0205
+     },
+     {
+      "title": "the dorset county express and agricultural gazette",
+      "share": 0.0143
+     },
+     {
+      "title": "the statesman",
+      "share": 0.0112
+     },
+     {
+      "title": "the stourbridge observer cradley heath halesowen district chronicle",
+      "share": 0.0099
+     },
+     {
+      "title": "the national register",
+      "share": 0.0059
+     },
+     {
+      "title": "northern times",
+      "share": 0.0054
+     }
+    ]
+   },
+   "calib1890": {
+    "general_chars": 15604314953,
+    "max_share": 0.0493,
+    "top": [
+     {
+      "title": "the sun",
+      "share": 0.0493
+     },
+     {
+      "title": "the express",
+      "share": 0.0492
+     },
+     {
+      "title": "the liverpool standard and general commercial advertiser",
+      "share": 0.0492
+     },
+     {
+      "title": "star",
+      "share": 0.0491
+     },
+     {
+      "title": "the british press or morning literary advertiser",
+      "share": 0.0296
+     },
+     {
+      "title": "the dorset county express and agricultural gazette",
+      "share": 0.0209
+     },
+     {
+      "title": "the statesman",
+      "share": 0.0162
+     },
+     {
+      "title": "the stourbridge observer cradley heath halesowen district chronicle",
+      "share": 0.0145
+     },
+     {
+      "title": "the national register",
+      "share": 0.0086
+     },
+     {
+      "title": "northern times",
+      "share": 0.0079
+     }
+    ]
+   }
+  },
+  "dw_placeholders": {
+   "records_with_codes": 0,
+   "sentences_removed": 0,
+   "records_dropped_over_20pct": 0
+  },
+  "modern_gate": {
+   "max_lines": 3,
+   "edge_chars": 2000,
+   "counts": {
+    "kept_whitelist|loc|scanned_period_sense": 6246,
+    "kept_whitelist|blbooks|scanned_period_sense": 5210,
+    "kept_whitelist|hmd|scanned_period_sense": 638,
+    "kept_whitelist|loc|gutenberg_the_printer": 475,
+    "kept_whitelist|blbooks|transcriber_period_sense": 423,
+    "kept_whitelist|loc|transcriber_period_sense": 320,
+    "kept_whitelist|blbooks|gutenberg_the_printer": 161,
+    "kept_whitelist|loc|computer_as_person": 123,
+    "kept_whitelist|ia_music|scanned_period_sense": 88,
+    "kept_whitelist|hmd|computer_as_person": 78,
+    "kept_whitelist|ia_music|transcriber_period_sense": 69,
+    "kept_whitelist|hmd|transcriber_period_sense": 45,
+    "kept_whitelist|hmd|gutenberg_the_printer": 37,
+    "kept_whitelist|ia_music|gutenberg_the_printer": 32,
+    "kept_whitelist|blbooks|computer_as_person": 17,
+    "kept_whitelist|ia_music|computer_as_person": 2
+   }
+  },
+  "text_records": {
+   "train:music_prose": 1680,
+   "train:general": 860797,
+   "train:dropped_docs": 35,
+   "val:music_prose": 8,
+   "val:general": 4209
+  },
+  "text_chars": {
+   "train:music_prose:main1909": 333821986,
+   "train:music_prose:calib1890": 146488182,
+   "train:general:main1909": 22885129563,
+   "train:general:calib1890": 15604314953,
+   "val:music_prose:main1909": 2198458,
+   "val:general:main1909": 125670377,
+   "val:general:calib1890": 79163404,
+   "val:music_prose:calib1890": 13189
+  },
+  "score_drops": {
+   "humdrum-tools__foster-songs:kern/fostr17": "Nelly Bly: same work as pdmx:QmWLHK8r2ELKgatkv7Ugwtx8BBT5PwDdVUJbPfCSQQT7ev in train (val/train straddle); the kern copy is dated only by the composer's death",
+   "music21-corpus:oneills1850/1276-1375#71": "Jenny Picking Cockles: same tune as Ryan's 'Maggie Picking Cockles' in train (test/train straddle)",
+   "pl-wnifc__humdrum-polish-scores:pl-gd/kern/pl-gd--ee-1638--006-029_marenzio-luca--il-quinto-libro-de-madrigalia-a-cinque-voci-o-fera-voglia": "Marenzio 'O fera voglia' shares 98% of its 24-note windows with 006-028 'S' io visci cieco' in train"
+  },
+  "score_drop_counts": {}
+ },
+ "drop_patches": [
+  {
+   "base": "v1.4",
+   "new": "v1.4.1",
+   "scope": "calib1890 only",
+   "dropped": {
+    "loc:01020597": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 332531,
+     "year": 1855,
+     "evidence": "iiia., Aug. 18. 1854. \n\n459 - 90 \n\nMN Q 1901 \n\n'^mfm \n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01010401": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 49228,
+     "year": 1821,
+     "evidence": "Historical Works of our Author, contain 1894 pages, \na",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05000456": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 83451,
+     "year": 1873,
+     "evidence": " corner-stone of a polity.\" \n\nAHK 4 1904 \n\nP \n\nD \"",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04017543": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 969427,
+     "year": 1890,
+     "evidence": "ys of Pompeii. By Bul- \nwer-Lytton. \n\n/ 1904 \n\n\\ \n\n\u00bb \n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:09022522": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 590458,
+     "year": 1860,
+     "evidence": "o the perfect day.\"\n\nli!\n\n1\n\nJ\n\nu*i 0/3 1909\n\nII\n\n\n\nJ^",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:09028870": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 33472,
+     "year": 1866,
+     "evidence": "n every varying time.\n\ni\n\nOCT 1 i 1909\n\nnr^':\n\nH",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07027740": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 15096,
+     "year": 1876,
+     "evidence": "\n\nAnd the weary are at rest.\n\nUN 13 1907\n\n\u25a0ill\n\n01",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05001308": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 128263,
+     "year": 1862,
+     "evidence": " Suffolk, and died in 1839, \n\nmy 10 1904 \n\n76 \n\nag",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06013981": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 310216,
+     "year": 1883,
+     "evidence": "THINGS\nARE PASSED AWAY.\" '\n\n^^OV 27 1905",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08026984": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 61890,
+     "year": 1859,
+     "evidence": "er nearer,\nFriends beloved !\n\nmi 15 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02019822": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 450726,
+     "year": 1888,
+     "evidence": "ithville and the Old North State.\n\n;UN\n\n1902\n\nA\n\nm",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02017390": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 88371,
+     "year": 1812,
+     "evidence": "45 210 \n\n1805 \n\n72 745 \n\ndo. \n\n59 439 \n\n1895 \n\n62 723 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08034778": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 123906,
+     "year": 1884,
+     "evidence": " lop. (211) slimild he 21. \n\n^OV 4 1908 \n\nL4)J \n\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06026605": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 69417,
+     "year": 1874,
+     "evidence": "\nNo. 2 Bible House, N. Y. \n\nJ UN 14 1906 \n\nLIBRARY",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07028733": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 45469,
+     "year": 1848,
+     "evidence": "tthews,\n\nM iss Helen Haram.\n\n^Pmar:\n\n25 1907\n\n*\n\n\n014 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08025597": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 191077,
+     "year": 1847,
+     "evidence": "account of Dusselthal Abbey.\n\nMAB 8 1901\n\n\nI?/",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02006271": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 294343,
+     "year": 1887,
+     "evidence": " Place, Boston.\n\n'^ ^Qmoi\n\nr'}V 21 1901",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07028849": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 47218,
+     "year": 1869,
+     "evidence": " \nour having lived upon it. \n\niUM 28 1907",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02005498": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 289914,
+     "year": 1889,
+     "evidence": "g Men's Working League, 62.\n\n^tr 9 1901\n\n014 079 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01013637": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 280083,
+     "year": 1890,
+     "evidence": "to use.\n\nm^'s^ ^4^\n\nHK2Z5-78\n\n1N^<^\n\n23 1900\n\n^ O i^ \"",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03004933": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 51104,
+     "year": 1809,
+     "evidence": "the fourth page. \n\n> \n\nI BINDERY r \n3 V 1903 j,",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:09003000": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 445556,
+     "year": 1810,
+     "evidence": "ugural fpeech, ... 202\n\n|r>.\n\nJUN IS 1908\n\niiiuljui",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04023842": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 562799,
+     "year": 1868,
+     "evidence": "lum,\n\n137\n\nTHE END.\n\n,\n\nBranch Bindery, 1901",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07023358": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 22609,
+     "year": 1881,
+     "evidence": "this afternoon at three o'clock.\n\nWAR26 1907\n\nIII P II",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06045185": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 192142,
+     "year": 1853,
+     "evidence": "h. vi, reg. 2.\n\nhSM/-\n\n'\"'/Tie UcJ^-\n\n3 1906\n\n028 340 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07007638": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 42781,
+     "year": 1882,
+     "evidence": " intend to be\npresent. H. H. B.\n\nOCT ; '1902\n\n\\\n\n029 9",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01010127": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 331348,
+     "year": 1816,
+     "evidence": "entius, Sec. ----- 184\n\nBranch Bindery, 1902",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05003401": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 80716,
+     "year": 1863,
+     "evidence": " shall so be well. \n\nFINIS. \n\nNOV SI 1904 \n\n.n^.'.^",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03012422": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 89601,
+     "year": 1880,
+     "evidence": ">:-\u2666\u00bb\u2666!.\n\ni\n\n^\n\n11\n\n1%\n\nBranch Bindery, 1903\n\nLIBRPRY ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03005683": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 226975,
+     "year": 1844,
+     "evidence": " to the King\nof kings.\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06029736": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 23523,
+     "year": 1859,
+     "evidence": "890 at 182,000, \" \" 47,000, \" 35 \" \" \n\n\"1900at 236,600",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03020131": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 400275,
+     "year": 1869,
+     "evidence": "ty in the collers'of the poor'? \n\nMAY A 1903 \n\n; < u \u2022",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01013574": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 251436,
+     "year": 1865,
+     "evidence": "onard Vassail Borland.\n\nBranch Bindery, 1901\n\n029 785 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01010235": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 135944,
+     "year": 1874,
+     "evidence": "ith them forevermore. \n\nv - \n\n/ \n\nNOV g 1900",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06002561": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 116170,
+     "year": 1854,
+     "evidence": " ONE VOLUME, |2 25.\n26\n\nBranch Bindery, 1902\n\n\u00ab ^HM\n\n0",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08037380": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 233750,
+     "year": 1881,
+     "evidence": "he past as well as the future. \n\nAPR 39 1902 \n\nLB Fe '",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02019015": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 247224,
+     "year": 1880,
+     "evidence": "e liglit of thy face!\n\n(208)\n\nOQT 23 1901\n\nD001\u00ab=54",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05005104": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 244548,
+     "year": 1858,
+     "evidence": " to a Friend 246\n\nThe Wish 248\n\n:DEC'23 1904\n\n\n\n014 03",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04001391": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 160205,
+     "year": 1871,
+     "evidence": "h the most eminent success. \n\n0C1 19 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02002192": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 176608,
+     "year": 1822,
+     "evidence": "\n\nto the Lakes, 10\n\nTHB END.\n\nMOV 4 1901\n\n. iBiiii",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08020385": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 118211,
+     "year": 1877,
+     "evidence": "st : \n\nCrEo. K. Flint, Clerk. \n\n[VIAY86 1908 \n\nfp",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01005400": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 231855,
+     "year": 1856,
+     "evidence": "od!\n\nForest Home, '55.\n\n^flt iSnti.\n\n23 1900",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07027752": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 46659,
+     "year": 1878,
+     "evidence": "r, William Thatclier, William Mix. \n\n3 1907 \n\nLIBRftR",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04017518": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 331011,
+     "year": 1890,
+     "evidence": ".* \u00ab aA \n\n* 4 i \n\na . - \n\n4 \n\nm 28 1904 \n\n4 \n\ni \n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06026600": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 39835,
+     "year": 1874,
+     "evidence": " Boston's Booby-hut.\n\n27\n\nMAY 15\n\nMAY U 1906\n\n015 785 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06018981": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 435391,
+     "year": 1857,
+     "evidence": "ent (See \" Regiments, pro- \nvincial\") \n\n1906 \n\n\\^^^. \n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02011611": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 778969,
+     "year": 1871,
+     "evidence": "n \n\n\u25a0\u25a0r^'f'f- \n\n1 \n1 , i,^L_ \n\nWiAft IS 1902 \n\n% \n\n' 1",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01021017": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 393061,
+     "year": 1882,
+     "evidence": "Washington, D. C.\n\n1\n\nv OF c .\n\nBINDERY\n1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03010502": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 246058,
+     "year": 1834,
+     "evidence": "et Street, LoncJoa.\n\nk\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01013225": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 289551,
+     "year": 1822,
+     "evidence": "s this dirge.]\n\nTHE END,\n\nL. C. Bindery\n1904.",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07016276": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 182736,
+     "year": 1868,
+     "evidence": "1 ''\n\n^^\n\nWf^'-'^^e*'^\n\nBranch Bindery, 1902",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04002711": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 227981,
+     "year": 1872,
+     "evidence": "ted and gnen ^ OF Kia oaea. \n\nMOV 27 1903 \n\n^",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01026233": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 112922,
+     "year": 1849,
+     "evidence": "\ny^ \n\n.\\bbabv \n\nOF CO' \n\n:NGB\u00a3SS \n\n01 \n\n1899 010 9",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02025214": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 102181,
+     "year": 1865,
+     "evidence": " and of good report in manhood.\n\nL.olC\n\n1902\n\nw\n\n\u25a0h\nmf",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:09023640": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 43904,
+     "year": 1864,
+     "evidence": " The Friend of the\nPoor.\"\n\n\\\n\nTEB 23 1909\n\n' n\n\nV'i",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04005211": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 52090,
+     "year": 1886,
+     "evidence": "t Duxbury, \nApril 18, 1886. \n\nMM 14 1904 \n\n*.H>W\"V",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02008480": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 29285,
+     "year": 1882,
+     "evidence": "he church.\n\nMAETIN I. J. GEIFFIN.\n\nfCD\n\n1902\n\n014 314 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02028681": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 166701,
+     "year": 1820,
+     "evidence": ", Printert, Exeter,}\n\nv OFC .\n\n31NDERY\n\n1903\n\n021 391 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02009737": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 607091,
+     "year": 1863,
+     "evidence": ". Sanderson, prinUd on loncd\n\nftB iO 1902\n\n007 243 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03003009": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 195906,
+     "year": 1821,
+     "evidence": "Bridge Street, London.\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07016667": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 212129,
+     "year": 1870,
+     "evidence": "l, 132, including 4 absent. \n\nWAH 11 1907 \n\n,v.rK",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03022484": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 125696,
+     "year": 1844,
+     "evidence": " 2. Tim. iv. 7, 8. \n\nTHE END. \n\nJtiN 2Q 1903 \n\nn \n\nlF3",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03002331": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 592492,
+     "year": 1864,
+     "evidence": "engthening chain.\"\n\nTHE END.\n\n9\n\nNOV- 8 1902\n\n017 461 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04013447": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 455454,
+     "year": 1844,
+     "evidence": "or House, Shoe Lane. \n\nV-OFC \n\nBINDERY \n1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:ca05000724": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 140847,
+     "year": 1815,
+     "evidence": "bound, By A. J, VALPY.\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01014525": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 284341,
+     "year": 1836,
+     "evidence": "throned upon his soul.\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06020788": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 35853,
+     "year": 1879,
+     "evidence": "7.8 \n\nDepth in feet. \n1290 \n1414 \n1652 \n1900 \n\nDegrees",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:07025840": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 238705,
+     "year": 1878,
+     "evidence": "he second, which is\nlike unto it.\n\nIS 1907",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03001698": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 409513,
+     "year": 1847,
+     "evidence": "ST. HELIER'y.\n\nWjMffi,\n\nBranch Bindery, 1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02016162": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 97305,
+     "year": 1805,
+     "evidence": "ts of fame our Lusian warriors bore.\" \n\n1902 \n\nJP&S \n\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05032990": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 57429,
+     "year": 1845,
+     "evidence": "once more restored him to us.\"\n\nEND\n\neS 1904\n\ni \u2014 <E3a",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01006889": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 300793,
+     "year": 1889,
+     "evidence": "1, 3, & 5 Bond Street.\n\nBranch Bindery, 1901",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04003637": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 630231,
+     "year": 1882,
+     "evidence": "es, Omnge (\"ity. \n\nI \n\n\u25ba \n\nr \n\nBINDERY \n1903",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02014727": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 119265,
+     "year": 1881,
+     "evidence": "lorida Dispatcli Line.\n\nBranch Bindery, 1902\n\n,/ J*^*\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01026992": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 114481,
+     "year": 1847,
+     "evidence": "e \n\nUntroubled and serene.' 5 \n\ni*G\u00a5 21 1905",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08031325": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 172507,
+     "year": 1877,
+     "evidence": ".\n\nAnn Schenck.\nCatherine A. Snyder.\n\n2 1908\n\n96\nRECAP",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05003938": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 259469,
+     "year": 1846,
+     "evidence": "tor's Report,\n\n1\n\n1\n\nC 31 i\n\n\u00abCV 21 1904\n\nI\n\n'^'^o",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03011027": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 1183425,
+     "year": 1856,
+     "evidence": "t- \nfully, and kindly, make my bow. \n\n1-1897. \n\n%r.. n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04014731": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 73208,
+     "year": 1883,
+     "evidence": "going was wiitteu. \u2014Axithor,\n\nMAfi 4 1904\n\n56\n\nAPPE",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:06025615": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 430132,
+     "year": 1814,
+     "evidence": "a, Piinterj Hiudoostacee Picas.\n\nN0 V ' 1904\n\n0\n\n0 N\n\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02003857": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 102737,
+     "year": 1850,
+     "evidence": "elied on in all cases.\n\nBranch Bindery, 1903\n\n011 448 ",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02003858": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 146762,
+     "year": 1854,
+     "evidence": " Fierce inaugurated.\n\u25a0\n\nBranch Bindery, 1903\n\nLIBRARY",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:02005080": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 1973074,
+     "year": 1853,
+     "evidence": "R,\n\n\"WRIGHT & HASTY, PRTSTERS.\n\nCCT* 30 1901\n\n<^\n\nL. C",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03031760": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 2352725,
+     "year": 1857,
+     "evidence": "e, Chrisimw\n\ni^r.\n\n'''^r\n\nL. C. Bindery\n1904",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05001307": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 58393,
+     "year": 1886,
+     "evidence": " of noble lives and\ndeeds.\n\ni^OY 10 1904\n\n\u00ab\n\n32 un",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:08012069": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 43154,
+     "year": 1872,
+     "evidence": "LIN B. HOUGH, \n\nCommissioners. \n\n\\ \n\n15 1900 \n\nmS,Z 0F",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04035614": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 89441,
+     "year": 1857,
+     "evidence": "he ladies of \nAmerica. \n\n\u25a0vl^- \n\n} '\u25a0 \n\n1904",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:05016538": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 514985,
+     "year": 1886,
+     "evidence": "s in \nheaven.\" \n\nTHE END. \n\n^-EB 33 1905 \n\ne^r",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01019143": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 58241,
+     "year": 1890,
+     "evidence": "e, as I know full well, for I have\n\n3 1900\n\n\u2014 32 \u2014\n\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:03025160": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 967810,
+     "year": 1839,
+     "evidence": "Waterloo Place.\n\nL^^'\n\nI\n\nL. C. Bindery\n1904\n\niiliill\n",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:01026744": {
+     "file": "calib1890/text_train.jsonl",
+     "kind": "general",
+     "chars": 233141,
+     "year": 1828,
+     "evidence": "\" read Car- \nmarthen . \n\nL. C. Bindery \n1904.",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    },
+    "loc:04016560": {
+     "file": "calib1890/text_val.jsonl",
+     "kind": "general",
+     "chars": 916473,
+     "year": 1890,
+     "evidence": "egms\u201d of Dr. Bayly.\n\nTHE END\n\n4\n\n25 1904",
+     "reason": "1891-1909 LoC receipt stamp or binding mark at the record end (missed by LOC_STAMP; v1.4 audit)",
+     "experiment": "calib1890"
+    }
+   },
+   "note": "only these calib1890 records differ from the base build; main1909 and score files are byte-identical; in main1909 files these records still list calib1890 in experiments"
+  },
+  {
+   "base": "v1.4.1",
+   "new": "v1.4.2",
+   "scope": "per experiment: main1909 24, calib1890 36",
+   "dropped": {
+    "ia:historyofmusicin00lang": {
+     "experiment": "calib1890",
+     "kind": "music_prose",
+     "chars": 433242,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: ML 160 . L27 ... 1892 :: ML 160 . L27 1892 \"^\u2022^'^e-lm, 1832-  \"The hlstoa-y of  twel  ve lectur  rauslc in  es  1 1  ;  -  ;  It V  ;  <  \"'::  \u2022  i 1  -  *  i  i  1  i",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "ia:lyricaldramaessa01edwa": {
+     "experiment": "calib1890",
+     "kind": "music_prose",
+     "chars": 430547,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: ML 1700 . E38 ... 1906 :: ML 1700 . E38 1881 1  Edwards, H. Sutherland 1828 1906.  The lyrical drama  M",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:05031386": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 907824,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: Copyrighted b^y H. B. Philbrook, 1894 :: Copyrighted b^y H. B. Philbrook, 1894 and 1885.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:06028364": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 152020,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "SEP f? 1892",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:01011524": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 523506,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "valuation table running to 1895",
+     "reason": "post-1890 content (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:09007629": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 116573,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "LoC receipt stamp '1899 )' after the imprint (same kind as the 92 in v1.4.1)",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:08007638": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 47064,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "AOG 28 1907",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:07030341": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 12023,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "15 Ap 1907",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:ca09005775": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 7409,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "IAN 19 1905",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:06030654": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 485532,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "'Reading Club Edition' with 1895 on the title page",
+     "reason": "post-1890 content (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:02018692": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 33083,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "address delivered on Columbus Day, October 2 1 St, 1892",
+     "reason": "post-1890 content (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:06033048": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 262941,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "FLB 27 1899 (title page)",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:01005426": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 230144,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: RE-PRINTED, N, Y., 1899 :: [RE-PRINTED, N, Y., 1899.]",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:05001313": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 183637,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "WOV 10 1904",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:gs06000947": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 909778,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "5 Je1907",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:07029682": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 80802,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "JUN IS 1907",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:07034359": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 46085,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "IKAY 29 1907",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:06037773": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 260490,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "SEP 23 1904 / D.ofD",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "loc:ca09004005": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 20431,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "3 OCT 1905 / D.ofO",
+     "reason": "1891-1909 LoC receipt stamp missed by LOC_STAMP (OCR'd month or day-first, away from the record end)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:000241263": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 6195727,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Bp6 Harcourt, QraCltieBoumarL Stephen Hopker, Paul Nicloj B",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001726472": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 550951,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Richard Was ley Daphne & Maurice Goodwin",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001306457": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 342348,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: 1892 [All rights reserved :: E8 LONDON WARD AND DOWNEY 12 YORK STREET C0VENT GARDEN W.C. 1892 [All rights reserved]",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:001306812": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 233451,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "'At the last meeting of the British Association (Oxford, 1894)' (a later edition's text)",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:000558077": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 238692,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Anna Clements Peter B Glass, with family & friends, Norma L",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000122225": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 802327,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal University of LutOTL",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001572181": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 1344463,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Susan Daniels",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001971727": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 865330,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Consen/ed under the Adopt a Book Appeal (DongCas Cak (Roberts on the occasion of his 65th birthday",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:002328076": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 339705,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Anonymous Benefactor",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:003894502": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 150994,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:002433427": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 626943,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Richard John Lewis Green",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000976474": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 433371,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001952711": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 593823,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal In Memory Of Bill & Celia Winkworth 'Here with a loaf of br",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:003894500": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 265290,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000621918": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 54921,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal <Eric(p Lou^as esq. To Justice!",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000881381": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 732797,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000527068": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 193383,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Mr. Joksixi Nabjima",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:002319966": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 494970,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal T.Ctf. R&talacf^",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000931211": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 1965442,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal In Memory of William Bradley (1902-84) who loved books From",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001055266": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 368309,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Nicota Louise WiCson CongratuCations on competing your (PH(",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:003678476": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 564439,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal ft\\s$ horotiuj V\\braAftM\\A",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000517053": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 442490,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000930627": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 1985323,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Mr <KJLSC (Dundas <Esq. JTxghty teamed, witty, tender fathe",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:001055251": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 1784810,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal Dr Meredith Hyde -for London, for ever; on behalf of Justin",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:003120096": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 250054,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: Conserved under the Adopt a Book Appeal /ni son Maddock",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000550074": {
+     "experiment": "main1909",
+     "kind": "general",
+     "chars": 757229,
+     "files": [
+      "calib1890/text_train.jsonl",
+      "text_train.jsonl"
+     ],
+     "evidence": "Adopt a Book Appeal :: h 1 A A Conserved under the A",
+     "reason": "'Adopt a Book Appeal' British Library conservation bookplate (modern donors)",
+     "file": "calib1890/text_train.jsonl, text_train.jsonl"
+    },
+    "blbooks:000962898": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 719919,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: PRESS \" WORKS, CEMETERY ROAD. 1891. :: AY. BOSMERE HUNDRED. BURY ST. EDMUND'S PRINTED AT THE \"FREE PRESS \" WORKS, CEMETERY ROAD. 1891.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:003895484": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 222071,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: 1891. [AU Rights Reserved :: N, |Jublis|jsrs in (Dritnarj ta Ijsr iHajesIg tsjs (giwett. 1891. [AU Rights Reserved.]",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:001461853": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 668691,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON W. H. ALLEN & CO. 1891 :: EOSALBA A STORY OF THE APENNINES BY F. G. AVALLACE-GOODBODY LONDON W. H. ALLEN & CO. 1891",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:000581486": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 260495,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON : F. V. WHITE & CO., 31, SOUTHAMPTON STREET, STRAND, :: D WORLD,\" \"A LOST WIFE,\" &c, &c. IN THREE VOLUMES. VOL. II. LONDON : F. V. WHITE & CO., 31, SOUTHAMPTON STREET, STRAND, W.C. 1891.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "blbooks:002987251": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 249416,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON RICHARD BENTLEY AND SON in fflv.tnars to gijtr tstta :: OR OF 'ALEXIA,' ' RED TOWERS,' ETC. IN TWO VOLUMES VOL. II. LONDON RICHARD BENTLEY AND SON in fflv.tnars to gijtr tsttaj.stD th. <Q,xutn 1891",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00001:25:1246": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 19569,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: OXFORD-STREET ; I, la, 2, and 3, NEWMANSTREET ; sod 4,6, an :: No. 39, OXFORD-STREET ; I, la, 2, and 3, NEWMANSTREET ; sod 4,6, and 6, PERRY'S-PLACE. Established 1899.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:4:1926": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 5676,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, 29tii dime, 1904. :: GUILDHALL, LONDON, 29tii dime, 1904.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:8:209": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 33741,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, WEDNESDAY, Jcrxr 92, 1896. :: LONDON, WEDNESDAY, Jcrxr 92, 1896.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:8:3573": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 37491,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, WEDNESDAY, Mit 11, 1896. :: LONDON, WEDNESDAY, Mit 11, 1896.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:9:375": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 5910,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, SATURDAY, JONE 4, 1893. :: 'LONDON, SATURDAY, JONE 4, 1893.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:13:1267": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 18907,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, FRIDAY. \u00b0cranial. 1894. :: LONDON, FRIDAY. \u00b0cranial. 1894.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:13:3298": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 24959,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, THURSDAY, Novneisa 11, 1904. :: LONDON, THURSDAY, Novneisa 11, 1904.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00013:2:4058": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 18367,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON G4zErrE, :Orli 14, 1907. :: Flow the LONDON G4zErrE, :Orli 14, 1907.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00018:24:2688": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 10268,
+     "files": [
+      "calib1890/text_train.jsonl"
+     ],
+     "evidence": "year>1890: LONDON GAZETTE, Atod 21;1894. :: Vromilie LONDON GAZETTE, Atod 21;1894.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_train.jsonl"
+    },
+    "hmd:train-00007:21:2265": {
+     "experiment": "calib1890",
+     "kind": "general",
+     "chars": 35020,
+     "files": [
+      "calib1890/text_val.jsonl"
+     ],
+     "evidence": "year>1890: LONDON, WEDNESDAY, MAecn 29 1894. :: LONDON, WEDNESDAY, MAecn 29 1894.",
+     "reason": "1891-1909 imprint, stamp, catalog-card or masthead year (calib1890 cutoff 1890)",
+     "file": "calib1890/text_val.jsonl"
+    }
+   },
+   "note": "only these records differ from the base build; all other files are byte-identical; a calib1890 removal leaves the record's experiments field in the main1909 files unchanged"
+  }
+ ]
+}

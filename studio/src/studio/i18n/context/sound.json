@@ -1,0 +1,17 @@
+{
+ "sound.mute.narrow_off_aria": "The same as sound.mute.narrow_on_aria, while muted.",
+ "sound.mute.narrow_on_aria": "aria-label of the sound button on a phone 380 px wide or less, where a tap opens the sheet (volume and the Mute switch); sound is on.",
+ "sound.mute.off_aria": "aria-label of the speaker button while muted (a press turns sound on).",
+ "sound.mute.off_title": "Tooltip of the speaker button while muted; (M) is the keyboard key, keep it as M.",
+ "sound.mute.on_aria": "aria-label of the speaker button (wider screens, where a press mutes); sound is on.",
+ "sound.mute.on_title": "Tooltip of the speaker button; (M) is the keyboard key that mutes, keep it as M.",
+ "sound.note.off": "A small note under the sound button when a player starts while the page is muted; max ~20 characters.",
+ "sound.note.turn_on": "Button in that note: turns the sound back on; max ~10 characters.",
+ "sound.settings.aria": "aria-label of the small chevron button that opens the sound sheet on the phone.",
+ "sound.sheet.aria": "aria-label of the sound sheet (a small dialog with the volume slider and a Mute switch).",
+ "sound.sheet.mute": "Visible label of the Mute switch in the sound sheet; max ~14 characters.",
+ "sound.sheet.volume": "Visible label over the volume slider in the sound sheet; max ~14 characters.",
+ "sound.volume.aria": "aria-label of the volume slider (beside the speaker button, and in the sheet).",
+ "sound.volume.valuetext": "aria-valuetext of the volume slider: {pct} is the volume as a whole number from 0 to 100 (write the percent the language's way, e.g. \"70 %\").",
+ "sound.volume.valuetext_muted": "aria-valuetext of the volume slider while muted; {pct} as in sound.volume.valuetext."
+}

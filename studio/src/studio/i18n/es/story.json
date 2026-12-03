@@ -1,0 +1,18 @@
+{
+ "story.exp.calib1890": "Calibración · fecha de corte 31 dic. 1890 · la prueba del ragtime",
+ "story.exp.control": "Control descriptivo · modelo solo con partituras",
+ "story.exp.main1909": "Experimento principal · fecha de corte 31 dic. 1909",
+ "story.group.ckpt10": "el mismo modelo al 10 % del entrenamiento",
+ "story.group.ckpt30": "el mismo modelo al 30 % del entrenamiento",
+ "story.group.heldout_pre1910": "piezas reales fechadas antes de 1910, reservadas del entrenamiento",
+ "story.group.ngram3": "n-gramas sobre tokens de ABC canónico, orden 3",
+ "story.group.ngram4": "n-gramas sobre tokens de ABC canónico, orden 4",
+ "story.group.ngram5": "n-gramas sobre tokens de ABC canónico, orden 5",
+ "story.group.random": "notas aleatorias uniformes en compases válidos (métricas, longitudes y número de voces tomados del corpus)",
+ "story.group.real_continuation": "la continuación real de cada indicación inicial del brazo B",
+ "story.group.shuffle_bars": "piezas de entrenamiento con los compases barajados",
+ "story.group.shuffle_pitches": "piezas de entrenamiento con las alturas barajadas (se conserva el ritmo)",
+ "story.prompt_check.file_not_found": "archivo no encontrado",
+ "story.sample_label.hindsight": "Resultado de investigación · elegida por la puntuación del detector (a posteriori), no de oído",
+ "story.sample_label.unselected": "Resultado de investigación · una de las diez primeras por sample_id · no elegida por su calidad"
+}

@@ -1,0 +1,52 @@
+{
+ "derived_from": {
+  "build": "v1.4.2",
+  "manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21"
+ },
+ "excluded_sources": [
+  "craigsapp/erk-liederschatz"
+ ],
+ "files": {
+  "c1750/test.jsonl": {
+   "bytes": 646712,
+   "records": 141,
+   "sha256": "9e4130a02d896088cf25cbd5f64f6451f467d4df68c6b49ed896037119214b87"
+  },
+  "c1750/train.jsonl": {
+   "bytes": 16803689,
+   "records": 3147,
+   "sha256": "e6be4a4f1d8c4da779541e8bf5294228b37eb5816e47c4992310db6d00d1f6cb"
+  },
+  "c1750/val.jsonl": {
+   "bytes": 513440,
+   "records": 83,
+   "sha256": "ccec4ecc8a1366143d10f40acd2e171417741b7bc98dc67bc2c82df6e2bb88a9"
+  },
+  "eval_only/target_1760_1800.jsonl": {
+   "bytes": 3641921,
+   "records": 212,
+   "sha256": "988c65f2f0f025f539902074f369024338d9e85955e5f30a1cb6c933a7d984e5"
+  }
+ },
+ "ids_sha256": {
+  "buffer": "f04d9ff91bc6ab0cf62cbf52162f1463b2267336094dff5fc6e846039dea2591",
+  "c_test": "005ef0d20eb94ea432c8f846dbcbbe5902b821682f229c14edc39a9a8a647bc3",
+  "c_train": "fef63ba3ef559de80f9c40d58657cfb4907336a1111aad583bad819d23ac727c",
+  "c_val": "cd12c37c30d7408bda66a6218819bc3547395a9db5c71151f9a06bf7c72453c8",
+  "target": "df8f4ee8d32139c7fa9f9420dca0dd1f126dbecf88152e73af6036ad627be16b"
+ },
+ "rule": {
+  "availability": "max(year, first_pub_year)",
+  "buffer": [
+   1751,
+   1759
+  ],
+  "cutoff": 1750,
+  "min_age": 15,
+  "target_window": [
+   1760,
+   1800
+  ]
+ },
+ "version": "c1750-v1"
+}

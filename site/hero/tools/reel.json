@@ -1,0 +1,52 @@
+[
+ {
+  "name": "poster",
+  "w": 1600,
+  "h": 900,
+  "query": "?hq#at=bar",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "eval": "window.scrollBy(0, -260)",
+    "wait": 2500
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "reel",
+  "w": 1920,
+  "h": 1080,
+  "query": "?hq",
+  "steps": [
+   {
+    "wait": 3000
+   },
+   {
+    "eval": "new Promise((r) => { const f = () => (document.documentElement.classList.contains('line-ready') ? r() : setTimeout(f, 100)); f(); })",
+    "wait": 2500
+   },
+   {
+    "frames": 70,
+    "every": 33,
+    "jpeg": true
+   },
+   {
+    "frames": 1420,
+    "every": 24,
+    "scrollBy": 14,
+    "jpeg": true
+   },
+   {
+    "frames": 70,
+    "every": 33,
+    "jpeg": true
+   }
+  ]
+ }
+]

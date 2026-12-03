@@ -1,0 +1,16 @@
+{
+ "rows": 846,
+ "batches": 57,
+ "final": {
+  "published after 1909": 335,
+  "undated": 184,
+  "admit": 286,
+  "insufficient evidence": 37,
+  "out of class": 4
+ },
+ "insufficient_reasons": {
+  "evidence secondary": 5,
+  "cataloguer date without plate number": 7,
+  "identification inferred": 25
+ }
+}

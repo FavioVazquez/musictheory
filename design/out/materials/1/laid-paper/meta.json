@@ -1,0 +1,23 @@
+{
+ "world": "1",
+ "name": "laid-paper",
+ "file": "sgv/VM100_7RES_0029.jp2",
+ "crop": [
+  1700,
+  3050,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "paper",
+ "fine": 0.7,
+ "coarse": 20,
+ "strength": 4,
+ "delattice": true,
+ "sha256_raw": "36b09ea2ed818b96b05156761773101d5826ce15a9e06becf15252a5ce368342",
+ "mean_srgb": [
+  0.7849,
+  0.7143,
+  0.6047
+ ]
+}

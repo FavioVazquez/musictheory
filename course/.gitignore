@@ -1,0 +1,15 @@
+# Built pages (rebuild with course/build.sh) and downloads (re-fetch with course/scripts/fetch-assets.sh; sha256 in assets/SOURCES.csv)
+out/
+assets/raw/
+assets/processed/
+work/
+.venv/
+.venv-studio/
+docs/*.png
+.leak-patterns.yaml
+out-public/
+out-public.new/
+out-public.old/
+out-public-es/
+out-public-es.new/
+out-public-es.old/

@@ -1,0 +1,35 @@
+{
+ "source": "rec-mazurka-sarro",
+ "file": "assets/raw/upload.wikimedia.org/rec-mazurka-sarro.flac",
+ "sha256": "2a1bb585a5d1fb90d40cca768d317c915490b22a5d9b31a1eec5c566dda1de7c",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 18.803,
+   "near": 18.8,
+   "step_db": 7.9
+  },
+  {
+   "t": 47.653,
+   "near": 47.65,
+   "step_db": 1.5
+  },
+  {
+   "t": 76.923,
+   "near": 76.92,
+   "step_db": -0.7
+  },
+  {
+   "t": 108.307,
+   "near": 108.31,
+   "step_db": 12.4
+  },
+  {
+   "t": 139.507,
+   "near": 139.51,
+   "step_db": 13.5
+  }
+ ]
+}

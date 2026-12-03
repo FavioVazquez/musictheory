@@ -1,0 +1,238 @@
+{
+ "protocol": "experiment_c",
+ "status": "draft-3 (freeze candidate)",
+ "date": "2026-11-24",
+ "charter": "docs/INTENT.md",
+ "text": "experiment_c/PREREGISTRATION.md",
+ "data_build": {
+  "name": "c1750-v1",
+  "path": "experiment_c/data/build/c1750-v1",
+  "manifest_sha256": "5276c16acfcacf791f841675ac24bbc50ee4ab7ec26632d5bf82c0f420bf201f"
+ },
+ "data": {
+  "source_build": "v1.4.2",
+  "manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21",
+  "rule": {
+   "cutoff": 1750,
+   "buffer": [
+    1751,
+    1759
+   ],
+   "target_window": [
+    1760,
+    1800
+   ],
+   "min_age": 15,
+   "availability": "max(year, first_pub_year)"
+  },
+  "dating_option": "P (director ruling 2026-11-24; composer-death dates need a usable lifespan; departs from the main availability rule)",
+  "sensitivity_reference_corpus": "c_train records dated by more than composer death (option S, 1,983)",
+  "excluded_sources": [
+   "craigsapp/erk-liederschatz"
+  ],
+  "ids_sha256": {
+   "c_train": "fef63ba3ef559de80f9c40d58657cfb4907336a1111aad583bad819d23ac727c",
+   "c_val": "cd12c37c30d7408bda66a6218819bc3547395a9db5c71151f9a06bf7c72453c8",
+   "c_test": "005ef0d20eb94ea432c8f846dbcbbe5902b821682f229c14edc39a9a8a647bc3",
+   "target": "df8f4ee8d32139c7fa9f9420dca0dd1f126dbecf88152e73af6036ad627be16b",
+   "buffer": "f04d9ff91bc6ab0cf62cbf52162f1463b2267336094dff5fc6e846039dea2591"
+  },
+  "derived_files": {
+   "c1750/test.jsonl": {
+    "bytes": 646712,
+    "records": 141,
+    "sha256": "9e4130a02d896088cf25cbd5f64f6451f467d4df68c6b49ed896037119214b87"
+   },
+   "c1750/train.jsonl": {
+    "bytes": 16803689,
+    "records": 3147,
+    "sha256": "e6be4a4f1d8c4da779541e8bf5294228b37eb5816e47c4992310db6d00d1f6cb"
+   },
+   "c1750/val.jsonl": {
+    "bytes": 513440,
+    "records": 83,
+    "sha256": "ccec4ecc8a1366143d10f40acd2e171417741b7bc98dc67bc2c82df6e2bb88a9"
+   },
+   "eval_only/target_1760_1800.jsonl": {
+    "bytes": 3641921,
+    "records": 212,
+    "sha256": "988c65f2f0f025f539902074f369024338d9e85955e5f30a1cb6c933a7d984e5"
+   }
+  }
+ },
+ "code": {
+  "vendor": "experiment_c/vendor/model",
+  "model_lane_commit": "5e95ac4f76add22887f99af7eed779259cb7d27d",
+  "provenance": "experiment_c/vendor/PROVENANCE.md",
+  "configs": [
+   "experiment_c/configs/c1750-30m.json",
+   "experiment_c/configs/c1750-100m.json"
+  ],
+  "prereg_dir": "docs/expc"
+ },
+ "gpu_window": "after runs/v2-chain.log 'CHAIN DONE' (model worktree, read-only) and no other job of ours on the GPU; until the v2 data manifest pin (v2 pilot priority); one job at a time; gpu-job budget; resumable",
+ "training": {
+  "experiment": "c1750",
+  "cutoff": 1750,
+  "date_gate": "max(year, first_pub_year) <= 1750",
+  "mix": "abc=1",
+  "vocab": 16384,
+  "aug_variants": 8,
+  "ladder": {
+   "sizes": [
+    "30m",
+    "100m"
+   ],
+   "budget_mults": [
+    0.5,
+    1,
+    2
+   ],
+   "budget_tpp": 20,
+   "budget_ref_abc_weight": 0.3,
+   "seed": 1337,
+   "rule": "1% within size, then 30m->100m",
+   "metric": "abc val BPB on untransposed c_val"
+  },
+  "main_seeds": [
+   0,
+   1,
+   2
+  ],
+  "keep_fracs": [
+   0.1,
+   0.3
+  ]
+ },
+ "populations": {
+  "R": {
+   "registered": "DESIGN.md at 8592757",
+   "bar_validity_floor": 0.6088313665778455,
+   "groove_floor": 0.9263888888888889,
+   "copy_disqualify_bars": 4
+  },
+  "N": {
+   "bar_validity_floor": 0.6088313665778455,
+   "guard_maxrun": 3,
+   "guard_distinct": 0.3712121212121212,
+   "copy_disqualify_bars": 4
+  },
+  "verdict_rule": "a wording holds only if it holds under both R and N; otherwise the weaker is the headline"
+ },
+ "arms": {
+  "A": {
+   "prompt": "X:1",
+   "temperature": 1.0,
+   "truncation": null,
+   "n_per_seed": 2000
+  },
+  "C": {
+   "pool_per_seed": 10000,
+   "temperatures": [
+    0.8,
+    1.0,
+    1.2,
+    1.5
+   ],
+   "per_temperature": 2500,
+   "min_p": 0.05,
+   "selection_population": "R",
+   "steps": [
+    "freeze pool",
+    "population R floor",
+    "voice bound p1-p99 of mtselect reference sample of c_train",
+    "NLL <= p90 of own-model c_val NLL",
+    "keep 2000 most novel (P1 descriptors)",
+    "freeze kept"
+   ],
+   "keep": 2000,
+   "heldout_sel": "c_test, keep fraction 0.2"
+  },
+  "C-N": {
+   "exploratory": true,
+   "rule": "same frozen pools as C; step 2 uses population N"
+  }
+ },
+ "targets": {
+  "feature_version": 1,
+  "code": "experiment_c/src/expc/targets.py",
+  "retained": [
+   "c_alberti",
+   "c_broken_chord",
+   "c_drum_bass",
+   "c_harm_stasis",
+   "c_mel_acc_contrast",
+   "c_parallel_period",
+   "c_half_cadence",
+   "c_cadential64"
+  ],
+  "late_layer_eligible": [
+   "c_alberti",
+   "c_broken_chord",
+   "c_drum_bass",
+   "c_harm_stasis",
+   "c_mel_acc_contrast",
+   "c_parallel_period",
+   "c_cadential64"
+  ],
+  "dropped": [
+   "c_period4"
+  ],
+  "late_layer": [
+   1700,
+   1750
+  ]
+ },
+ "baselines": [
+  "ngram3",
+  "ngram4",
+  "ngram5",
+  "shuffle_bars",
+  "shuffle_pitches",
+  "uniform_random",
+  "ckpt10",
+  "ckpt30"
+ ],
+ "baseline_seeds": [
+  101,
+  102,
+  103
+ ],
+ "statistics": {
+  "seed": 20261121,
+  "n_perm": 10000,
+  "n_boot": 2000,
+  "holm_family": "retained targets within arm x reference",
+  "bootstrap": "train_seed then piece",
+  "supported": "Holm p<0.05 and CI lower>0 vs c_train (arm C: heldout_sel) and best baseline"
+ },
+ "criteria": {
+  "S1c": "every retained target supported",
+  "S2c": "share elevated (>c_train p95) on >=2 targets above c_train and every baseline, alpha 0.05 each",
+  "S3c": "population pass share >= best baseline (arm C: unselected pools)",
+  "S4c": "copies excluded; mean 16-beat originality >= lower end of c_test 95% CI",
+  "S5c": ">=1 late-layer-eligible target supported vs c_train 1700-1750 named composers, Holm across eligible"
+ },
+ "verdicts": {
+  "all": "moved toward the 1760-1800 style in the sense pre-registered here",
+  "some": "proto-Classical features",
+  "none": "no movement over its corpus and baselines"
+ },
+ "isolation": {
+  "never_read_by_selection": [
+   "experiment_c/results/ (any path)"
+  ],
+  "forbidden_imports_transitive": [
+   "expc.targets",
+   "expc.validate",
+   "expc.validate_population",
+   "expc.guard_numbers",
+   "mteval.features",
+   "mteval.theory",
+   "mteval.stats",
+   "mteval.report",
+   "mteval.classifier",
+   "mteval.copying"
+  ]
+ }
+}

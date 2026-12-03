@@ -1,0 +1,122 @@
+musictheory: third-party notices
+================================
+
+This repository's own code is MIT-licensed (LICENSE). It includes or adapts the third-party works below,
+which keep their own licences. Python and npm dependencies are installed by uv/npm and are not included.
+
+1. nanoGPT (https://github.com/karpathy/nanoGPT, commit 3adf61e154c3fe3fca428ad6bc3818b27a3b8291), MIT
+------------------------------------------------------------------------------------------------------
+The GPT model and trainer in model/src/mtmodel/ (and the copy in experiment_c/vendor/model/, when
+present) were written for this project in the nanoGPT lineage, with nanoGPT read as a reference.
+Its licence:
+
+    MIT License
+
+    Copyright (c) 2022 Andrej Karpathy
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+2. MAEST feature extractor, Apache-2.0
+--------------------------------------
+eval/src/mtjudge/vendor/feature_extraction_maest.py is copied byte for byte from the Hugging Face repository
+mtg-upf/discogs-maest-30s-pw-129e (Music Technology Group, Universitat Pompeu Fabra, Spain), revision
+e5d670316c61b18aaef46ce66242fcd73870d792. It is distributed under the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0) and is unmodified. Its header:
+
+    # coding=utf-8
+    # Copyright 2023 The HuggingFace Inc. team.
+    #
+    # Licensed under the Apache License, Version 2.0 (the "License");
+    # you may not use this file except in compliance with the License.
+    # You may obtain a copy of the License at
+    #
+    #     http://www.apache.org/licenses/LICENSE-2.0
+    #
+    # Unless required by applicable law or agreed to in writing, software
+    # distributed under the License is distributed on an "AS IS" BASIS,
+    # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    # See the License for the specific language governing permissions and
+    # limitations under the License.
+
+The MAEST model weights (CC BY-NC-SA 4.0) are not included; the evaluation downloads them and checks
+their sha256 against the frozen v2 protocol.
+
+3. showtime (https://github.com/FavioVazquez/showtime), MIT
+-----------------------------------------------------------
+The studio's design tokens (palette, type pairing, radii), its single-file page export approach, its
+sample-accurate synthesis loop, the falling-notes keyboard idea and the SoundFont pins are adapted
+from showtime. Each adapted file names its source file. No music, catalogues or audio from showtime
+are used. showtime's own LICENSE file holds its copyright notice.
+
+4. Fonts, SIL Open Font License 1.1
+-----------------------------------
+Bundled with their licence texts (families and copyright lines: studio/README.md,
+design/fonts/LICENSES.md):
+    studio/src/studio/web/fonts/OFL-Fraunces.txt
+    studio/src/studio/web/fonts/OFL-Inter.txt
+    studio/src/studio/web/fonts/OFL-JetBrainsMono.txt
+    design/fonts/abril-fatface/OFL.txt
+    design/fonts/bigelow-rules/OFL.txt
+    design/fonts/bodoni-moda/OFL.txt
+    design/fonts/eb-garamond/OFL.txt
+    design/fonts/federant/OFL.txt
+    design/fonts/ibm-plex-mono/OFL.txt
+    design/fonts/im-fell-english/OFL.txt
+    design/fonts/newsreader/OFL.txt
+    design/fonts/sancreek/OFL.txt
+
+Third-party file: Verovio 6.4.1 (npm package "verovio"), RISM Digital Center, Switzerland
+----------------------------------------
+site/explore/vendor/verovio-toolkit-wasm.js is shipped unmodified (sha256 682b0917fa3b1a4977ed69cc19615816c21a95a71334be261e64d0aa5fa8a584), licensed LGPL-3.0-only.
+Source: https://github.com/rism-digital/verovio. Licence texts beside it: COPYING.LESSER, COPYING.
+
+Embedded font outlines: Leipzig music font (SMuFL), OFL-1.1
+----------------------------------------
+Glyph outlines of this font are embedded in the files below. The outlines stay under the
+font's licence (OFL-1.1), not the licence of the file that holds them.
+Copyright: Copyright (c) 2014, Etienne Darbellay, Jean-Francois Marti and Laurent Pugin, with Reserved Font Name "Leipzig"; the font's notice: created by Etienne Darbellay, Jean-Francois Marti, Laurent Pugin, and Klaus Rettinghaus.
+Source: https://github.com/rism-digital/leipzig at a8838c6fe6bf3aaf4bfb5d831436b4f7594dbf9c (font 5.2.102), as shipped in Verovio 6.4.1 (rism-digital/verovio fbe8f4695ab0a123cb096e0cf92354b44f7a2fb8).
+Files, each with its licence text beside it:
+    assets/readme/hero-dark.svg (assets/readme/OFL-Leipzig.txt)
+    assets/readme/hero-light.svg (assets/readme/OFL-Leipzig.txt)
+    site/listen/american-roots/studio-modules/modules.js (site/listen/american-roots/studio-modules/OFL-Leipzig.txt)
+    site/listen/beethoven-schubert/studio-modules/modules.js (site/listen/beethoven-schubert/studio-modules/OFL-Leipzig.txt)
+    site/listen/blues-and-jazz-age/studio-modules/modules.js (site/listen/blues-and-jazz-age/studio-modules/OFL-Leipzig.txt)
+    site/listen/classical-style/studio-modules/modules.js (site/listen/classical-style/studio-modules/OFL-Leipzig.txt)
+    site/listen/colour-and-the-key/studio-modules/modules.js (site/listen/colour-and-the-key/studio-modules/OFL-Leipzig.txt)
+    site/listen/dance-and-the-violin/studio-modules/modules.js (site/listen/dance-and-the-violin/studio-modules/OFL-Leipzig.txt)
+    site/listen/how-to-listen/studio-modules/modules.js (site/listen/how-to-listen/studio-modules/OFL-Leipzig.txt)
+    site/listen/late-baroque/studio-modules/modules.js (site/listen/late-baroque/studio-modules/OFL-Leipzig.txt)
+    site/listen/new-music-1600/studio-modules/modules.js (site/listen/new-music-1600/studio-modules/OFL-Leipzig.txt)
+    site/listen/opera-orchestra-nations/studio-modules/modules.js (site/listen/opera-orchestra-nations/studio-modules/OFL-Leipzig.txt)
+    site/listen/ragtime-to-jazz/studio-modules/modules.js (site/listen/ragtime-to-jazz/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-0-the-page/studio-modules/modules.js (site/listen/reading-0-the-page/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-1-the-staff/studio-modules/modules.js (site/listen/reading-1-the-staff/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-2-note-names/studio-modules/modules.js (site/listen/reading-2-note-names/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-3-rhythm/studio-modules/modules.js (site/listen/reading-3-rhythm/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-4-keys/studio-modules/modules.js (site/listen/reading-4-keys/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-5-piano-score/studio-modules/modules.js (site/listen/reading-5-piano-score/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-6-the-marks/studio-modules/modules.js (site/listen/reading-6-the-marks/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-7-chopin-waltz/studio-modules/modules.js (site/listen/reading-7-chopin-waltz/studio-modules/OFL-Leipzig.txt)
+    site/listen/reading-8-unseen-page/studio-modules/modules.js (site/listen/reading-8-unseen-page/studio-modules/OFL-Leipzig.txt)
+    site/listen/romantic-piano-and-song/studio-modules/modules.js (site/listen/romantic-piano-and-song/studio-modules/OFL-Leipzig.txt)
+    site/listen/spanish-tinge/studio-modules/modules.js (site/listen/spanish-tinge/studio-modules/OFL-Leipzig.txt)
+    site/listen/studio-modules/modules.js (site/listen/studio-modules/OFL-Leipzig.txt)
+    site/listen/what-came-after/studio-modules/modules.js (site/listen/what-came-after/studio-modules/OFL-Leipzig.txt)
+    studio/src/studio/web/modules/modules.js (studio/src/studio/web/modules/OFL-Leipzig.txt)

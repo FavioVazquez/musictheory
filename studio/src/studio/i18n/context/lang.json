@@ -1,0 +1,8 @@
+{
+ "lang.code.en": "The language code shown in the EN · ES picker for English. Uppercase in the text itself (screen readers read the letters). The same in every language: keep \"EN\".",
+ "lang.code.es": "The language code shown in the EN · ES picker for Spanish. The same in every language: keep \"ES\".",
+ "lang.menu": "Visible label of the button that opens the page menu on phones under 520 px (the doors Listen / Explore / Experiment, then the EN · ES picker). Design's picker spec names it: \"Menu\" / \"Menú\".",
+ "lang.nav_aria": "aria-label of the language picker (a nav). One label in both languages, the same text in every file: keep \"Language · Idioma\".",
+ "lang.sheet_aria": "aria-label of the menu sheet (a small dialog under the bar holding the page links and the EN · ES picker). The same word as lang.menu.",
+ "lang.to_other_aria": "aria-label of the one-code link on phones (it shows only the other language's code and goes to this page in that language). Says what it does in both languages, verbatim from design's picker spec: \"Español (Spanish)\" on English pages, \"English (inglés)\" on Spanish ones."
+}

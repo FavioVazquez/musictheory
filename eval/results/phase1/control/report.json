@@ -1,0 +1,1399 @@
+{
+ "created": "2026-11-23",
+ "prereg_version": "draft-3 (2026-11-21, after the dry run on data build v1; numbers re-measured on v1.3, whose score files are byte-identical to the pinned build v1.4.2), not frozen; the director freezes it by copying PREREGISTRATION.md and prereg.json to docs/ and committing",
+ "experiment": "main1909",
+ "runs": {
+  "model-lane:runs/pools-v1.4.2-control-30m-s0-armA": {
+   "frozen": true,
+   "frozen_check": "2000 samples match manifest committed ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "manifest": "eval-lane:eval/frozen/pools-v1.4.2-control-30m-s0-armA.json",
+   "committed": "ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "counts": {
+    "A_scores_only|0": 2000
+   },
+   "count_errors": []
+  },
+  "model-lane:runs/pools-v1.4.2-control-30m-s1-armA": {
+   "frozen": true,
+   "frozen_check": "2000 samples match manifest committed ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "manifest": "eval-lane:eval/frozen/pools-v1.4.2-control-30m-s1-armA.json",
+   "committed": "ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "counts": {
+    "A_scores_only|1": 2000
+   },
+   "count_errors": []
+  },
+  "model-lane:runs/pools-v1.4.2-control-30m-s2-armA": {
+   "frozen": true,
+   "frozen_check": "2000 samples match manifest committed ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "manifest": "eval-lane:eval/frozen/pools-v1.4.2-control-30m-s2-armA.json",
+   "committed": "ca15c7ee4cfa9133a7c1b5de5ac5da99628c1e4d 2026-11-22T12:27:10Z",
+   "counts": {
+    "A_scores_only|2": 2000
+   },
+   "count_errors": []
+  }
+ },
+ "notes": [],
+ "provenance": {
+  "prereg_sha256": "27bc230e2595156018f7efde608165aec3caa000c9f387c828b6cbe857c686d6",
+  "code_sha": "b4b604bc0df7f2df2879ef4d4712ad8f3064f02b",
+  "eval_tree_clean": true,
+  "eval_tree_ignored_untracked": [
+   "eval/.claude/"
+  ],
+  "prereg_committed_unchanged": true,
+  "build_manifest": "data-lane:data/build/v1.4.2/manifest.json",
+  "build_manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21",
+  "protocol": {
+   "path": "docs/PREREGISTRATION.md",
+   "sha256": "e26be1fdd15744bd49d3bdc3046e7add8ad3c5ca4fcd371c5c916cfd90c27531",
+   "committed_unchanged": true,
+   "amendments": [
+    "Amendment 1 (2026-11-22 00:30 UTC, director; before any size-ladder rung had finished)",
+    "Amendment 2 (2026-11-22, director; before any generation existed)",
+    "Amendment 3 (2026-11-22 00:40 UTC, director; operational detail of Amendment 1, before the 100M and 250M rungs reported)",
+    "Amendment 4 (2026-11-22 01:10 UTC, director; config error found after the 30M and 100M rungs reported, before 250M)",
+    "Amendment 5 (2026-11-22 ~01:20 UTC, director; factual correction to Amendments 1 and 4)"
+   ],
+   "frozen_sha256": "4ce8c02de8969331a2cec77435ce46444a78fff7434c359d04fae21b3f9782e7",
+   "frozen_text_unchanged": true
+  }
+ },
+ "experiment_selection": {
+  "corpus": {
+   "table_rows": 15044,
+   "experiment_rows": 15044
+  },
+  "heldout": {
+   "table_rows": 825,
+   "experiment_rows": 825
+  },
+  "floor": {
+   "table_rows": 691,
+   "experiment_rows": 691
+  }
+ },
+ "coherence_floors": {
+  "coh_bar_validity": 0.875,
+  "coh_groove_consistency": 0.8962912087912088
+ },
+ "baseline_dirs": {},
+ "copy": {
+  "model:A_scores_only": {
+   "n": 6000,
+   "disqualified_share": 0.0003333333333333333,
+   "copy_bars_median": 0.0,
+   "copy_bars_max": 4.875
+  }
+ },
+ "piece_length_cap": {
+  "cap_quarters": 100000,
+  "rows": []
+ },
+ "analysis_population": {
+  "rule": "coherent",
+  "sizes": {
+   "corpus": 12605,
+   "model:A_scores_only": 203
+  }
+ },
+ "primary": {
+  "A_scores_only": {
+   "confirmatory": false,
+   "n": 203,
+   "hypotheses": {
+    "H1": {
+     "metric": "h1_long_short_share",
+     "vs_corpus": {
+      "metric": "h1_long_short_share",
+      "mean_x": 0.05461775447935066,
+      "mean_y": 0.09025499408501035,
+      "diff": -0.03563723960565969,
+      "ci_lo": -0.060693174302252864,
+      "ci_hi": -0.0031047548613208718,
+      "p": 0.9983001699830018,
+      "cliffs_delta": -0.262761473572728,
+      "rate_ratio": 0.6051493884970698,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h1_triplet_ls_share": {
+       "mean_model": 0.010730990410793369,
+       "mean_corpus": 0.011528931495467874
+      },
+      "h1_piece_long_short_majority": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.04593415311384371
+      },
+      "h1_dotted_ls_share": {
+       "mean_model": 0.043886764068557294,
+       "mean_corpus": 0.07839743112266774
+      }
+     },
+     "supported": false
+    },
+    "H2": {
+     "metric": "h2_lhl_melody_per_bar",
+     "vs_corpus": {
+      "metric": "h2_lhl_melody_per_bar",
+      "mean_x": 4.842775464496916,
+      "mean_y": 0.4651563882248783,
+      "diff": 4.377619076272038,
+      "ci_lo": 1.5709110940881617,
+      "ci_hi": 8.268222003861917,
+      "p": 9.999000099990002e-05,
+      "cliffs_delta": 0.22083503496735793,
+      "rate_ratio": 10.411069453389281,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 0.0005999400059994001
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h2_lhl_per_bar": {
+       "mean_model": 3.741631950414374,
+       "mean_corpus": 0.41913684639117993
+      },
+      "h2_wnbd": {
+       "mean_model": 1.9417526445378357,
+       "mean_corpus": 1.2497101945906877
+      },
+      "h2_vdh_tied_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.34279715999930327
+      },
+      "h2_vdh_tied_per_bar": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.007417881065419628
+      },
+      "h2_beat_crossing_sync_per100": {
+       "mean_model": 8.717059347423545,
+       "mean_corpus": 1.8060426074548497
+      }
+     },
+     "supported": false
+    },
+    "H3": {
+     "metric": "h3_extended_beat_share",
+     "vs_corpus": {
+      "metric": "h3_extended_beat_share",
+      "mean_x": 0.033781835495339314,
+      "mean_y": 0.0164649957009475,
+      "diff": 0.017316839794391813,
+      "ci_lo": -0.0037374547453747115,
+      "ci_hi": 0.039216011791596624,
+      "p": 9.999000099990002e-05,
+      "cliffs_delta": -0.11250481179764853,
+      "rate_ratio": 2.0517366726913444,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 0.0005999400059994001
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h3_tonic_seventh_end_share": {
+       "mean_model": 0.04556650246305419,
+       "mean_corpus": 0.012756995293131908
+      },
+      "h3_tonic_added6_end_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0036061286870956236
+      },
+      "h3_unresolved_dom7_share": {
+       "mean_model": 0.11223115880649877,
+       "mean_corpus": 0.12698472720760098
+      },
+      "h3_dom_chain_max": {
+       "mean_model": 0.26108374384236455,
+       "mean_corpus": 0.6226894089646966
+      },
+      "h3_iiV_per100": {
+       "mean_model": 0.16727174815495208,
+       "mean_corpus": 0.680841004845939
+      },
+      "h3_iiVI_per100": {
+       "mean_model": 0.018147514838093803,
+       "mean_corpus": 0.41111646254666684
+      },
+      "h3_tritone_sub_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0006579248026541508
+      },
+      "h3_planing_per100": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.018798142734402126
+      },
+      "h3_five_pc_sonority_share": {
+       "mean_model": 0.038559818894544275,
+       "mean_corpus": 0.04819440017222856
+      }
+     },
+     "supported": false
+    },
+    "H4": {
+     "metric": "h4_12bar_any",
+     "vs_corpus": {
+      "metric": "h4_12bar_any",
+      "mean_x": 0.0,
+      "mean_y": 0.0003966679888932963,
+      "diff": -0.0003966679888932963,
+      "ci_lo": -0.0007933359777865926,
+      "ci_hi": -7.933359777865926e-05,
+      "p": 1.0,
+      "cliffs_delta": -0.0003966679888932963,
+      "rate_ratio": 0.0,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h4_12bar_dom7_count": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0
+      },
+      "h4_blue_any_per100": {
+       "mean_model": 0.1419680579206202,
+       "mean_corpus": 0.11446879835453914
+      },
+      "h4_blue3_per100": {
+       "mean_model": 0.08210180623973728,
+       "mean_corpus": 0.01010365902471379
+      },
+      "h4_blue7_per100": {
+       "mean_model": 0.059866251680882915,
+       "mean_corpus": 0.10316883407036691
+      },
+      "h4_minor_pent_window_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0005116089727989252
+      }
+     },
+     "supported": false
+    },
+    "H5": {
+     "metric": "h5_form_any",
+     "vs_corpus": {
+      "metric": "h5_form_any",
+      "mean_x": 0.0,
+      "mean_y": 0.06505355017850059,
+      "diff": -0.06505355017850059,
+      "ci_lo": -0.06941689805632685,
+      "ci_hi": -0.06053153510511702,
+      "p": 1.0,
+      "cliffs_delta": -0.06505355017850059,
+      "rate_ratio": 0.0,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 1.0
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h5_aaba_bridge_count": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.00436334787782626
+      },
+      "h5_riff_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.00195281341231449
+      },
+      "h5_call_response_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.014017950816445373
+      }
+     },
+     "supported": false
+    },
+    "H6": {
+     "metric": "h6_coherent_tonal_ambiguity",
+     "vs_corpus": {
+      "metric": "h6_coherent_tonal_ambiguity",
+      "mean_x": 0.19883621374889285,
+      "mean_y": 0.19453023940986758,
+      "diff": 0.00430597433902527,
+      "ci_lo": -0.030155150749061,
+      "ci_hi": 0.03303119251295113,
+      "p": 0.19738026197380262,
+      "cliffs_delta": 0.10168652286312219,
+      "rate_ratio": 1.022135244124965,
+      "n_x": 203,
+      "n_y": 12605,
+      "p_holm": 0.7895210478952105
+     },
+     "vs_best_baseline": null,
+     "secondary": {
+      "h6_wholetone_bar_share": {
+       "mean_model": 0.001993228755301634,
+       "mean_corpus": 0.006462176557970436
+      },
+      "h6_octatonic_bar_share": {
+       "mean_model": 0.02194894585779854,
+       "mean_corpus": 0.04193038225711628
+      },
+      "h6_quartal_slice_share": {
+       "mean_model": 0.0002817532709428175,
+       "mean_corpus": 0.0004649268607721279
+      },
+      "h6_twelve_tone_rows": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.0002380007933359778
+      },
+      "h6_irregular_meter_bar_share": {
+       "mean_model": 0.0,
+       "mean_corpus": 0.00026584246418824087
+      },
+      "h6_pc_entropy": {
+       "mean_model": 2.213394081109679,
+       "mean_corpus": 2.7522391942951967
+      },
+      "h6_polytonal_window_share": {
+       "mean_model": 0.020692320815473522,
+       "mean_corpus": 0.009825763037254477
+      }
+     },
+     "supported": false
+    }
+   },
+   "reference": "training corpus",
+   "baseline_pool": [],
+   "cooccurrence": {
+    "share_model": 0.0,
+    "share_heldout": 0.0,
+    "p_vs_heldout": 1.0
+   },
+   "coherence_ok_share": 0.03384461487162387,
+   "coherence_ok_share_baselines": {},
+   "coherence_ok_share_not_in_pool": {},
+   "coherence_ok_share_heldout": 0.8472727272727273
+  }
+ },
+ "examples": {
+  "rule": "prereg section 13 as clarified by Amendment 2: per confirmatory arm, from its analysed pieces (copies excluded, coherent population), list (a) unselected = the first 10 by sample_id, shown first; list (b) = the top 10 by co-occurrence count of H1-H5 (ties by sample_id), labelled 'chosen by detector score (hindsight)'; the lists may overlap; illustration only, no criterion uses them",
+  "arms": {}
+ },
+ "per_seed": {
+  "rule": "descriptive breakdown of the pooled analysis by training seed (the outer cluster, section 4): per arm and train_seed, the analysed n, the coherent share of non-copy samples, and the mean of each hypothesis' primary metric; no test, no criterion uses it",
+  "corpus_means": {
+   "H1": 0.09025499408501035,
+   "H2": 0.4651563882248783,
+   "H3": 0.0164649957009475,
+   "H4": 0.0003966679888932963,
+   "H5": 0.06505355017850059,
+   "H6": 0.19453023940986758
+  },
+  "arms": {
+   "A_scores_only": [
+    {
+     "train_seed": "0",
+     "n": 67,
+     "coherent_share": 0.0335,
+     "means": {
+      "H1": 0.07105591949753494,
+      "H2": 2.4100946878510676,
+      "H3": 0.014753157290470722,
+      "H4": 0.0,
+      "H5": 0.0,
+      "H6": 0.1701843776392853
+     }
+    },
+    {
+     "train_seed": "1",
+     "n": 56,
+     "coherent_share": 0.028028028028028028,
+     "means": {
+      "H1": 0.05657982890125747,
+      "H2": 2.8065858202532445,
+      "H3": 0.026497759430827772,
+      "H4": 0.0,
+      "H5": 0.0,
+      "H6": 0.20315078404107037
+     }
+    },
+    {
+     "train_seed": "2",
+     "n": 80,
+     "coherent_share": 0.04,
+     "means": {
+      "H1": 0.039477339181286555,
+      "H2": 8.305478365908385,
+      "H3": 0.05481720673707483,
+      "H4": 0.0,
+      "H5": 0.0,
+      "H6": 0.2198119272861649
+     }
+    }
+   ]
+  }
+ },
+ "trend": {
+  "_population": {
+   "rule": "named_composer",
+   "n_fit": 6244,
+   "n_all": 12605
+  },
+  "tr_nk_tritone_freq": {
+   "slope_per_decade": 0.0011255857730270015,
+   "pred_endpoint": 0.04904467730890885,
+   "pred_endpoint_hi95": 0.05009243119633418,
+   "n": 5229,
+   "years": [
+    1600,
+    1909
+   ],
+   "decades": [
+    {
+     "decade": 1550,
+     "n": 692,
+     "mean": 0.019135517329844844,
+     "sd": 0.007713637715709905,
+     "share_nonzero": 0.9797687861271677
+    },
+    {
+     "decade": 1560,
+     "n": 1,
+     "mean": 0.0196078431372549,
+     "sd": NaN,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1570,
+     "n": 25,
+     "mean": 0.011926844778245491,
+     "sd": 0.004866085997196087,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1580,
+     "n": 154,
+     "mean": 0.01741284572950854,
+     "sd": 0.011582083197928084,
+     "share_nonzero": 0.922077922077922
+    },
+    {
+     "decade": 1590,
+     "n": 143,
+     "mean": 0.013535794073685653,
+     "sd": 0.008988066895920712,
+     "share_nonzero": 0.8601398601398601
+    },
+    {
+     "decade": 1600,
+     "n": 78,
+     "mean": 0.015103391439553157,
+     "sd": 0.01008367022044525,
+     "share_nonzero": 0.9487179487179487
+    },
+    {
+     "decade": 1610,
+     "n": 93,
+     "mean": 0.012013594963387542,
+     "sd": 0.012114754677708929,
+     "share_nonzero": 0.6236559139784946
+    },
+    {
+     "decade": 1620,
+     "n": 55,
+     "mean": 0.016140979668772083,
+     "sd": 0.0072476928786217665,
+     "share_nonzero": 0.9818181818181818
+    },
+    {
+     "decade": 1630,
+     "n": 2,
+     "mean": 0.007246376811594203,
+     "sd": 0.010247924365022427,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1640,
+     "n": 6,
+     "mean": 0.022619555775992912,
+     "sd": 0.005180451460263706,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1650,
+     "n": 22,
+     "mean": 0.016439587151310022,
+     "sd": 0.005655145217962278,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1660,
+     "n": 40,
+     "mean": 0.020814726514781452,
+     "sd": 0.008680123749107165,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1670,
+     "n": 23,
+     "mean": 0.019409652146182357,
+     "sd": 0.012130342773627855,
+     "share_nonzero": 0.9565217391304348
+    },
+    {
+     "decade": 1680,
+     "n": 52,
+     "mean": 0.0264103514139267,
+     "sd": 0.014568222096727524,
+     "share_nonzero": 0.9615384615384616
+    },
+    {
+     "decade": 1690,
+     "n": 12,
+     "mean": 0.023657828612747317,
+     "sd": 0.00848068794748709,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1700,
+     "n": 11,
+     "mean": 0.026404235616216423,
+     "sd": 0.014723706253418479,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1710,
+     "n": 209,
+     "mean": 0.02346237659798597,
+     "sd": 0.016066705368898853,
+     "share_nonzero": 0.9521531100478469
+    },
+    {
+     "decade": 1720,
+     "n": 44,
+     "mean": 0.026462569847598014,
+     "sd": 0.017637175303620377,
+     "share_nonzero": 0.9772727272727273
+    },
+    {
+     "decade": 1730,
+     "n": 71,
+     "mean": 0.026877315116142653,
+     "sd": 0.01661872492804817,
+     "share_nonzero": 0.9577464788732394
+    },
+    {
+     "decade": 1740,
+     "n": 105,
+     "mean": 0.031470471702046976,
+     "sd": 0.01997923394803654,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1750,
+     "n": 464,
+     "mean": 0.042778857853951906,
+     "sd": 0.01658210218092828,
+     "share_nonzero": 0.9935344827586207
+    },
+    {
+     "decade": 1760,
+     "n": 59,
+     "mean": 0.024954217310748514,
+     "sd": 0.013417054263842668,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1770,
+     "n": 159,
+     "mean": 0.032339131699727276,
+     "sd": 0.020127651745930862,
+     "share_nonzero": 0.9622641509433962
+    },
+    {
+     "decade": 1780,
+     "n": 203,
+     "mean": 0.031582487248789134,
+     "sd": 0.01724941561848929,
+     "share_nonzero": 0.9753694581280788
+    },
+    {
+     "decade": 1790,
+     "n": 217,
+     "mean": 0.03514819796715262,
+     "sd": 0.01740332509914719,
+     "share_nonzero": 0.9907834101382489
+    },
+    {
+     "decade": 1800,
+     "n": 338,
+     "mean": 0.03919857275148665,
+     "sd": 0.020479239547785903,
+     "share_nonzero": 0.9911242603550295
+    },
+    {
+     "decade": 1810,
+     "n": 219,
+     "mean": 0.03222535358768053,
+     "sd": 0.02226844334838055,
+     "share_nonzero": 0.9817351598173516
+    },
+    {
+     "decade": 1820,
+     "n": 433,
+     "mean": 0.03744262891543499,
+     "sd": 0.02073836349861557,
+     "share_nonzero": 0.9792147806004619
+    },
+    {
+     "decade": 1830,
+     "n": 356,
+     "mean": 0.030428322633603764,
+     "sd": 0.022266074503991314,
+     "share_nonzero": 0.9353932584269663
+    },
+    {
+     "decade": 1840,
+     "n": 377,
+     "mean": 0.04659009155382708,
+     "sd": 0.025346606320752394,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1850,
+     "n": 291,
+     "mean": 0.04433664394908797,
+     "sd": 0.023096336945062933,
+     "share_nonzero": 0.9862542955326461
+    },
+    {
+     "decade": 1860,
+     "n": 184,
+     "mean": 0.043134701836103594,
+     "sd": 0.02972910028828527,
+     "share_nonzero": 0.875
+    },
+    {
+     "decade": 1870,
+     "n": 528,
+     "mean": 0.042180701063576076,
+     "sd": 0.023323438573195493,
+     "share_nonzero": 0.9810606060606061
+    },
+    {
+     "decade": 1880,
+     "n": 240,
+     "mean": 0.04908012680998628,
+     "sd": 0.021524838391778482,
+     "share_nonzero": 0.9916666666666667
+    },
+    {
+     "decade": 1890,
+     "n": 298,
+     "mean": 0.050144362149557,
+     "sd": 0.02257438534594571,
+     "share_nonzero": 0.9966442953020134
+    },
+    {
+     "decade": 1900,
+     "n": 40,
+     "mean": 0.07389592556897054,
+     "sd": 0.024057207252362555,
+     "share_nonzero": 1.0
+    }
+   ],
+   "arms": {
+    "A_scores_only": {
+     "mean": 0.04426978950671188,
+     "ci_lo": 0.03240033275523389,
+     "ci_hi": 0.05926259915964417,
+     "n": 188,
+     "beyond_endpoint": false,
+     "equivalent_year": 1866.5786411251804
+    }
+   },
+   "all_pieces": {
+    "slope_per_decade": -0.0008225169342002809,
+    "pred_endpoint": 0.013104388935339273,
+    "pred_endpoint_hi95": 0.013732626268658805,
+    "n": 11507
+   }
+  },
+  "tr_nk_nondiatonic_freq": {
+   "slope_per_decade": 0.00043414592061833746,
+   "pred_endpoint": 0.030927732113980304,
+   "pred_endpoint_hi95": 0.03221727287967683,
+   "n": 5229,
+   "years": [
+    1600,
+    1909
+   ],
+   "decades": [
+    {
+     "decade": 1550,
+     "n": 692,
+     "mean": 0.0010955679031959794,
+     "sd": 0.002172820853269294,
+     "share_nonzero": 0.3699421965317919
+    },
+    {
+     "decade": 1560,
+     "n": 1,
+     "mean": 0.0,
+     "sd": NaN,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1570,
+     "n": 25,
+     "mean": 0.012983686812901532,
+     "sd": 0.008623450251097751,
+     "share_nonzero": 0.96
+    },
+    {
+     "decade": 1580,
+     "n": 154,
+     "mean": 0.015631255321397225,
+     "sd": 0.015039355139027535,
+     "share_nonzero": 0.8636363636363636
+    },
+    {
+     "decade": 1590,
+     "n": 143,
+     "mean": 0.018440741311664937,
+     "sd": 0.01501800080131653,
+     "share_nonzero": 0.8881118881118881
+    },
+    {
+     "decade": 1600,
+     "n": 78,
+     "mean": 0.020616440573857055,
+     "sd": 0.017239361462720693,
+     "share_nonzero": 0.9487179487179487
+    },
+    {
+     "decade": 1610,
+     "n": 93,
+     "mean": 0.014810921540883641,
+     "sd": 0.01902832786240119,
+     "share_nonzero": 0.6451612903225806
+    },
+    {
+     "decade": 1620,
+     "n": 55,
+     "mean": 0.023512692990737886,
+     "sd": 0.0320698970062338,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1630,
+     "n": 2,
+     "mean": 0.04013377926421405,
+     "sd": 0.01576603748464989,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1640,
+     "n": 6,
+     "mean": 0.03778611328724663,
+     "sd": 0.03250129159544222,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1650,
+     "n": 22,
+     "mean": 0.011735503614692853,
+     "sd": 0.00914785442275527,
+     "share_nonzero": 0.9545454545454546
+    },
+    {
+     "decade": 1660,
+     "n": 40,
+     "mean": 0.014006159728718581,
+     "sd": 0.009092346528601542,
+     "share_nonzero": 0.975
+    },
+    {
+     "decade": 1670,
+     "n": 23,
+     "mean": 0.023467401143256576,
+     "sd": 0.0214506026868155,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1680,
+     "n": 52,
+     "mean": 0.033008559610129266,
+     "sd": 0.025861964215848396,
+     "share_nonzero": 0.9807692307692307
+    },
+    {
+     "decade": 1690,
+     "n": 12,
+     "mean": 0.022011740900216945,
+     "sd": 0.01619867905959742,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1700,
+     "n": 11,
+     "mean": 0.03139037899882442,
+     "sd": 0.02783305333416094,
+     "share_nonzero": 1.0
+    },
+    {
+     "decade": 1710,
+     "n": 209,
+     "mean": 0.02680831530899877,
+     "sd": 0.027096584366275885,
+     "share_nonzero": 0.8755980861244019
+    },
+    {
+     "decade": 1720,
+     "n": 44,
+     "mean": 0.03627970905123921,
+     "sd": 0.02952773315194174,
+     "share_nonzero": 0.9090909090909091
+    },
+    {
+     "decade": 1730,
+     "n": 71,
+     "mean": 0.024748268228862134,
+     "sd": 0.03103874133443432,
+     "share_nonzero": 0.8591549295774648
+    },
+    {
+     "decade": 1740,
+     "n": 105,
+     "mean": 0.027211235301065836,
+     "sd": 0.023891231671583888,
+     "share_nonzero": 0.9142857142857143
+    },
+    {
+     "decade": 1750,
+     "n": 464,
+     "mean": 0.02567200144169062,
+     "sd": 0.022795629035115398,
+     "share_nonzero": 0.8685344827586207
+    },
+    {
+     "decade": 1760,
+     "n": 59,
+     "mean": 0.016708317928323314,
+     "sd": 0.014811270246387646,
+     "share_nonzero": 0.864406779661017
+    },
+    {
+     "decade": 1770,
+     "n": 159,
+     "mean": 0.02503480783740698,
+     "sd": 0.023688979139796094,
+     "share_nonzero": 0.89937106918239
+    },
+    {
+     "decade": 1780,
+     "n": 203,
+     "mean": 0.021139519007124654,
+     "sd": 0.02233386751002092,
+     "share_nonzero": 0.8620689655172413
+    },
+    {
+     "decade": 1790,
+     "n": 217,
+     "mean": 0.022247237821718543,
+     "sd": 0.024426689736384854,
+     "share_nonzero": 0.8847926267281107
+    },
+    {
+     "decade": 1800,
+     "n": 338,
+     "mean": 0.02521867269383618,
+     "sd": 0.022640391165230894,
+     "share_nonzero": 0.8905325443786982
+    },
+    {
+     "decade": 1810,
+     "n": 219,
+     "mean": 0.020084511914572282,
+     "sd": 0.02727804201593389,
+     "share_nonzero": 0.8127853881278538
+    },
+    {
+     "decade": 1820,
+     "n": 433,
+     "mean": 0.023792303786352668,
+     "sd": 0.022120416201305677,
+     "share_nonzero": 0.8914549653579676
+    },
+    {
+     "decade": 1830,
+     "n": 356,
+     "mean": 0.020618243767779352,
+     "sd": 0.02116826111716092,
+     "share_nonzero": 0.8202247191011236
+    },
+    {
+     "decade": 1840,
+     "n": 377,
+     "mean": 0.03443921800316987,
+     "sd": 0.03327358909518278,
+     "share_nonzero": 0.9708222811671088
+    },
+    {
+     "decade": 1850,
+     "n": 291,
+     "mean": 0.0254119043071585,
+     "sd": 0.023019706778601354,
+     "share_nonzero": 0.9072164948453608
+    },
+    {
+     "decade": 1860,
+     "n": 184,
+     "mean": 0.03594222507635823,
+     "sd": 0.03594725440213065,
+     "share_nonzero": 0.8206521739130435
+    },
+    {
+     "decade": 1870,
+     "n": 528,
+     "mean": 0.02512823090235611,
+     "sd": 0.02023495369528753,
+     "share_nonzero": 0.8901515151515151
+    },
+    {
+     "decade": 1880,
+     "n": 240,
+     "mean": 0.038368455105460254,
+     "sd": 0.029129796507080963,
+     "share_nonzero": 0.9583333333333334
+    },
+    {
+     "decade": 1890,
+     "n": 298,
+     "mean": 0.03585838739630688,
+     "sd": 0.03255447482754613,
+     "share_nonzero": 0.8590604026845637
+    },
+    {
+     "decade": 1900,
+     "n": 40,
+     "mean": 0.04405642951528597,
+     "sd": 0.023973304720070053,
+     "share_nonzero": 1.0
+    }
+   ],
+   "arms": {
+    "A_scores_only": {
+     "mean": 0.030672452723019772,
+     "ci_lo": 0.022477479250298,
+     "ci_hi": 0.03965603802008403,
+     "n": 188,
+     "beyond_endpoint": false,
+     "equivalent_year": 1903.1199633847314
+    }
+   },
+   "all_pieces": {
+    "slope_per_decade": -0.0006680544759623882,
+    "pred_endpoint": 0.00998002189185443,
+    "pred_endpoint_hi95": 0.010578620633921466,
+    "n": 11507
+   }
+  },
+  "h2_vdh_tied_share": {
+   "slope_per_decade": 0.3009252927787954,
+   "pred_endpoint": 0.7959666161035059,
+   "pred_endpoint_hi95": 1.0070482652165855,
+   "n": 44,
+   "years": [
+    1896,
+    1909
+   ],
+   "decades": [
+    {
+     "decade": 1600,
+     "n": 2,
+     "mean": 0.25,
+     "sd": 0.3535533905932738,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1610,
+     "n": 7,
+     "mean": 0.7142857142857143,
+     "sd": 0.39339789623472154,
+     "share_nonzero": 0.8571428571428571
+    },
+    {
+     "decade": 1620,
+     "n": 20,
+     "mean": 0.45791666666666664,
+     "sd": 0.4473890711608321,
+     "share_nonzero": 0.65
+    },
+    {
+     "decade": 1640,
+     "n": 4,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1650,
+     "n": 10,
+     "mean": 0.175,
+     "sd": 0.23717082451262844,
+     "share_nonzero": 0.4
+    },
+    {
+     "decade": 1660,
+     "n": 22,
+     "mean": 0.267024642024642,
+     "sd": 0.41525005918078395,
+     "share_nonzero": 0.36363636363636365
+    },
+    {
+     "decade": 1670,
+     "n": 7,
+     "mean": 0.023809523809523808,
+     "sd": 0.06299407883487121,
+     "share_nonzero": 0.14285714285714285
+    },
+    {
+     "decade": 1680,
+     "n": 5,
+     "mean": 0.0,
+     "sd": 0.0,
+     "share_nonzero": 0.0
+    },
+    {
+     "decade": 1690,
+     "n": 6,
+     "mean": 0.16666666666666666,
+     "sd": 0.408248290463863,
+     "share_nonzero": 0.16666666666666666
+    },
+    {
+     "decade": 1710,
+     "n": 41,
+     "mean": 0.1744579945799458,
+     "sd": 0.29964563659071203,
+     "share_nonzero": 0.36585365853658536
+    },
+    {
+     "decade": 1720,
+     "n": 18,
+     "mean": 0.29572310405643737,
+     "sd": 0.39029141123881395,
+     "share_nonzero": 0.4444444444444444
+    },
+    {
+     "decade": 1730,
+     "n": 23,
+     "mean": 0.12681159420289856,
+     "sd": 0.27851242335033155,
+     "share_nonzero": 0.2608695652173913
+    },
+    {
+     "decade": 1740,
+     "n": 27,
+     "mean": 0.1775426219870664,
+     "sd": 0.3042994506227411,
+     "share_nonzero": 0.3333333333333333
+    },
+    {
+     "decade": 1750,
+     "n": 64,
+     "mean": 0.4880403884310135,
+     "sd": 0.3945350131367168,
+     "share_nonzero": 0.703125
+    },
+    {
+     "decade": 1760,
+     "n": 31,
+     "mean": 0.16717869943676397,
+     "sd": 0.34264020108339177,
+     "share_nonzero": 0.2903225806451613
+    },
+    {
+     "decade": 1770,
+     "n": 48,
+     "mean": 0.2909441355213414,
+     "sd": 0.36195729836338253,
+     "share_nonzero": 0.5
+    },
+    {
+     "decade": 1780,
+     "n": 49,
+     "mean": 0.32938205379388985,
+     "sd": 0.4118483156864915,
+     "share_nonzero": 0.5510204081632653
+    },
+    {
+     "decade": 1790,
+     "n": 80,
+     "mean": 0.3365600802467936,
+     "sd": 0.3852835685816145,
+     "share_nonzero": 0.6
+    },
+    {
+     "decade": 1800,
+     "n": 108,
+     "mean": 0.28451751604810194,
+     "sd": 0.35663373668315834,
+     "share_nonzero": 0.5462962962962963
+    },
+    {
+     "decade": 1810,
+     "n": 46,
+     "mean": 0.3702929920321224,
+     "sd": 0.44634646271466855,
+     "share_nonzero": 0.4782608695652174
+    },
+    {
+     "decade": 1820,
+     "n": 116,
+     "mean": 0.31482412067196797,
+     "sd": 0.389713118741139,
+     "share_nonzero": 0.49137931034482757
+    },
+    {
+     "decade": 1830,
+     "n": 73,
+     "mean": 0.34319560349935574,
+     "sd": 0.4353208185625938,
+     "share_nonzero": 0.4520547945205479
+    },
+    {
+     "decade": 1840,
+     "n": 94,
+     "mean": 0.44023220814584196,
+     "sd": 0.4230022500373601,
+     "share_nonzero": 0.6382978723404256
+    },
+    {
+     "decade": 1850,
+     "n": 61,
+     "mean": 0.34099028583117297,
+     "sd": 0.38426808478892527,
+     "share_nonzero": 0.5737704918032787
+    },
+    {
+     "decade": 1860,
+     "n": 32,
+     "mean": 0.45240390974765976,
+     "sd": 0.4319422279653539,
+     "share_nonzero": 0.625
+    },
+    {
+     "decade": 1870,
+     "n": 96,
+     "mean": 0.34741632088266283,
+     "sd": 0.425034317761096,
+     "share_nonzero": 0.5520833333333334
+    },
+    {
+     "decade": 1880,
+     "n": 52,
+     "mean": 0.49879971059406547,
+     "sd": 0.42740220120202044,
+     "share_nonzero": 0.6923076923076923
+    },
+    {
+     "decade": 1890,
+     "n": 45,
+     "mean": 0.4039085605752272,
+     "sd": 0.41998433071336627,
+     "share_nonzero": 0.6
+    },
+    {
+     "decade": 1900,
+     "n": 27,
+     "mean": 0.6862423729765255,
+     "sd": 0.3147511353857145,
+     "share_nonzero": 0.8888888888888888
+    }
+   ],
+   "arms": {
+    "A_scores_only": {
+     "mean": NaN,
+     "ci_lo": NaN,
+     "ci_hi": NaN,
+     "n": 0,
+     "beyond_endpoint": false,
+     "equivalent_year": NaN
+    }
+   },
+   "all_pieces": {
+    "slope_per_decade": 0.2647882498817467,
+    "pred_endpoint": 0.5729096386661965,
+    "pred_endpoint_hi95": 0.7394952338625664,
+    "n": 98
+   }
+  }
+ },
+ "originality": {
+  "heldout_pre1910 (baseline)": {
+   "8": {
+    "mean": 0.6215583913294348,
+    "ci_lo": 0.5866786304624391,
+    "ci_hi": 0.6578933268826048,
+    "n": 200,
+    "min": 0.06753246753246754
+   },
+   "16": {
+    "mean": 0.6925240995068642,
+    "ci_lo": 0.6617061287605748,
+    "ci_hi": 0.7235223363880524,
+    "n": 200,
+    "min": 0.07407407407407407
+   }
+  },
+  "model:A_scores_only": {
+   "8": {
+    "mean": 0.9732684152720521,
+    "ci_lo": 0.9607715806241767,
+    "ci_hi": 0.9845429135493532,
+    "n": 170,
+    "min": 0.6405229212508624
+   },
+   "16": {
+    "mean": 0.980267092193152,
+    "ci_lo": 0.9706982880586523,
+    "ci_hi": 0.988661301619459,
+    "n": 173,
+    "min": 0.7278874858930303
+   }
+  }
+ },
+ "classifiers": {
+  "clf_features.joblib": {
+   "kind": "features",
+   "threshold": 0.7917021588005176,
+   "metrics": {
+    "n_pos": 176,
+    "n_neg": 15044,
+    "folds": 5,
+    "oof_fpr": 0.050053177346450414,
+    "oof_tpr": 0.2556818181818182,
+    "oof_auc": 0.7744392962461627,
+    "heldout_pre1910_fpr": 0.060781476121562955,
+    "heldout_pre1910_n": 691
+   },
+   "share_above": {
+    "model:A_scores_only": 0.28078817733990147,
+    "heldout_pre1910": 0.044848484848484846
+   },
+   "mean_p": {
+    "model:A_scores_only": 0.5560290315861397,
+    "heldout_pre1910": 0.281288576090135
+   }
+  },
+  "clf_sequence.joblib": {
+   "kind": "sequence",
+   "threshold": 0.051750431834162856,
+   "metrics": {
+    "n_pos": 176,
+    "n_neg": 15044,
+    "folds": 5,
+    "oof_fpr": 0.050053177346450414,
+    "oof_tpr": 0.4147727272727273,
+    "oof_auc": 0.7962265234101181,
+    "heldout_pre1910_fpr": 0.06657018813314038,
+    "heldout_pre1910_n": 691
+   },
+   "share_above": {
+    "model:A_scores_only": 0.8177339901477833,
+    "heldout_pre1910": 0.0496969696969697
+   },
+   "mean_p": {
+    "model:A_scores_only": 0.30146875088246716,
+    "heldout_pre1910": 0.021262442260045863
+   }
+  }
+ },
+ "success": {},
+ "training_facts": {
+  "path": "eval/training_facts.json",
+  "sha256": "155fd6b7b5ac9cfede9e87f4c4bde03052ea72ddd2ac06dd5f3a3541c5b75e1e",
+  "source": "director (local_19a03ce2), messages to the eval lane 2026-11-22, from the model lane's training results; descriptive only, no rule changes (the results existed before this was written)",
+  "scope": "main runs: main1909 s0-s2, calib1890 s0-s2, score-only control s2 (and earlier seeds)",
+  "items": [
+   {
+    "id": "pre_freeze_syntax_proxy",
+    "kind": "deviation",
+    "title": "A syntax check was run on seed-0 pools before they were frozen",
+    "text": "Section 3 freezes pools after generation and before any scoring. Around 08:00 UTC on 2026-11-22, before the freeze, the model lane ran a syntax proxy (model/scripts/pool_stats.py: share of whole samples passing its canonical-ABC check) on the seed-0 pools: main1909 C-s0 61/64/64/56% and calib1890 C-s0 60/63/60/50% at T 0.8/1.0/1.2/1.5; main1909 A-s0 25% canonical, 72% ending at <eos>. It used no detector, no H1-H6 quantity and no NLL. According to the model lane and the director, no setting, seed or pool was changed because of it, and from then on only sample counts were measured before the freeze.",
+    "source": "director message to the eval lane, 2026-11-22"
+   },
+   {
+    "id": "empty_selected_pool_handling",
+    "kind": "implementation_note",
+    "title": "How an empty or very small selected arm C pool is handled (decided after the selection counts were seen)",
+    "text": "After the arm C selection counts were known (eval commit 0061735, 2026-11-22) and before any detector ran on a generated or selected pool, the report code was changed in two ways. (1) A selected baseline dir with 0 pieces (the uniform-random null kept none under the NLL floor) is recorded as 0 pieces and excluded under the section 9 rule (fewer than 100 coherent pieces), instead of stopping the report with an error. (2) The report refuses any baseline dir whose manifest is not committed (before, only the model runs were checked). Section 3's rule 'if any [selected pool] is missing the report marks arm C as not evaluable' is applied to a pre-registered pool that was not given; a pool that was given but kept too few coherent pieces is excluded from the comparison and listed below with its n. No threshold, selection rule or pool changed.",
+    "source": "eval lane, 2026-11-22; listed here at the director's request"
+   },
+   {
+    "id": "piece_length_cap",
+    "kind": "implementation_note",
+    "title": "Per-piece length cap of 100,000 quarter notes (decided 2026-11-22, during the first feature pass on the frozen pools)",
+    "text": "The first feature pass on the frozen pools (a cache warm-up for this report, started about 15:08 UTC on 2026-11-22) stalled for 2.5 hours on one malformed generated piece, main1909 arm A seed 0 sample A-ts0-step788-uncond-t1-k0-p1-m0-s101465, in which a note carries a duration of 8,775,551,493 eighths, so one bar lasts about 2.9e9 quarter notes. Several features step through a piece on its beat or 1/16-quarter grid (written swing, syncopation, beat chords), so their cost grows with notated length rather than with note count; this piece would have taken days and the grid would not fit in memory. The pass was stopped before it wrote any feature table; no feature value or result of any pool was seen (only this piece's size counts, in a stack dump). A parse-only scan (eval/scripts/length_scan.py) of every real-music input (the corpus splits; test.jsonl is also the source of heldout_pool and real_continuation) found the longest real piece at 6,165 quarter notes (train; val 2,327, test 4,387, post-1911 reference 1,052); the generated pools it covered before it was stopped hold pieces up to about 6e116 quarter notes. The cap was set at 100,000 quarter notes as scored, about 16 times the longest real piece, so no corpus feature row changes (feature version unchanged) and a piece just under the cap costs about 25 s. A piece over the cap becomes an extraction error, the existing path that excludes it from the analysed population like a piece that fails to parse; originality skips it the same way. The cap is applied identically to every model pool, baseline and selected pool, and every capped piece is listed below with its pool and length. No pre-registered threshold, selection rule or pool changed.",
+    "source": "eval lane, 2026-11-22; decided with the director (message of about 17:37 UTC)"
+   },
+   {
+    "id": "texts_by_run_and_id",
+    "kind": "implementation_note",
+    "title": "Classifier and originality inputs matched by run dir and sample id (bug fix, decided 2026-11-22 after the first main1909 report run stopped)",
+    "text": "The first main1909 report run (17:44 to 21:15 UTC on 2026-11-22) stopped with an error in the sequence-classifier step and wrote no report; the calib1890 run, on the same code, was stopped before it finished. Cause: the step that collects a group's pieces for the style classifiers (section 12) and the originality subset matched sample ids across every run and baseline dir of the report, while baseline sample ids do not encode the seed (the three seed dirs of a baseline share their 2,000 ids) and a selected null pool shares ids with the pool it was drawn from (19,350 colliding ids in main1909, 19,320 in calib1890). For baseline groups that step would have scored a different, larger set of pieces, including non-coherent ones, and it reached an empty piece on which the chord step raised. Model arm ids are unique, and the feature, copy and coherence steps and all hypothesis tests read each dir on its own, so they were not affected. Fix: pieces are matched by (run dir, sample id), as the examples list already was; a piece with no beats now yields no chords instead of an error (no feature row in any table or cache had raised it, so no feature value changes). No threshold, rule or pool changed.",
+    "source": "eval lane, 2026-11-22; found when the first main1909 report run stopped"
+   },
+   {
+    "id": "experiment_selection",
+    "kind": "implementation_note",
+    "title": "calib1890 compared against its own records (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+    "text": "The first complete calib1890 report (code dd2e8c7, finished 22:36 UTC on 2026-11-22) was produced and read by the eval lane and the director before this fix. It compared its arms against main1909's inputs: the main1909 training corpus (15,044 pieces instead of the 10,764 calib1890 ones), the main1909 held-out test pieces (825 instead of 585, also used for the held-out originality range of S4) and coherence floors from all 691 val pieces instead of the 454 calib1890 ones (bar validity 0.875 where section 5 states 0.866 for calib1890). The protocol defines the training corpus as the experiment's train split and held-out real pieces as its val and test (section 2), and tests calibration B 'against the calib1890 corpus' (section 10.2). Fix (commits 47d7587 and the next): the calib1890 report reads its own split files (build calib1890/{train,val,test}.jsonl, record for record identical to the build's records tagged calib1890, checked 2026-11-22) and feature tables computed from them with the same code and feature version, and the report itself keeps only the experiment's rows of every feature table and of the held-out file (report.json `experiment_selection` records both counts). Every other calib1890 input already read calib1890 records: the n-gram, shuffle and random baselines and the arm C null pools (train, filtered to calib1890: 10,764), real_continuation (72, calib1890 val + test), heldout_pool (585, calib1890 test), the copy index (10,764 documents), the originality corpus and the prompt lists. The style classifiers are trained once on the main1909 training split as negatives, as section 12 states, and are shared by both reports. main1909 is unaffected (every record of the build belongs to it). The superseded calib1890 report is kept as runs/old-report-v1.4.2-calib1890-dd2e8c7. Nothing else changed: no threshold, rule, pool or model output.",
+    "source": "eval lane, 2026-11-22; found by the eval lane and the director when the calib1890 report showed main1909's corpus values"
+   },
+   {
+    "id": "calibration_rag_source",
+    "kind": "implementation_note",
+    "title": "Calibration B direction check on the main corpus's held-out rags (bug fix, decided 2026-11-22 after the first complete calib1890 report was read)",
+    "text": "Section 10.2 checks each ragtime target on 'the held-out 1895-1909 rags (tag rag) of the main corpus'; held-out real pieces are the val and test splits (section 2), and section 14 counts the build's held-out rags the same way. The superseded calib1890 report (dd2e8c7) read the main training split instead: 20 rag-tagged 1895-1909 pieces. Fix: the check reads the main corpus's val and test feature tables (build v1.4.2: 2 + 7 = 9 such rags). No target, year range or tag changed.",
+    "source": "eval lane, 2026-11-22; found while auditing calib1890 inputs at the director's request"
+   },
+   {
+    "id": "calibration_baseline_scope",
+    "kind": "implementation_note",
+    "title": "Calibration B best baseline taken from each arm's section 8 pool (decided 2026-11-22 by the director, after the superseded numbers were seen)",
+    "text": "The calibration B code chose each target's 'best baseline' from every baseline pool given to the report, ignoring the per-arm scopes of section 8 that the H1-H6 tests use. In the superseded calib1890 report (dd2e8c7) every arm (A, B, B0, C) was compared, per target, with `random` (h2_vdh_untied_per_bar), `ckpt30_sel` (h2_lhl_melody_per_bar; an arm C selected pool) and `heldout_sel` (h5_multistrain; real held-out music, which section 8 never allows as a baseline for arm A, and which is arm C's reference, not a baseline). The director decided that 'the best baseline' in section 10.2 means the best of the arm's own section 8 comparison pool, exactly as for H1-H6; the report now takes it from that pool and lists the pool under each arm. The reference stays the calib1890 corpus, as section 10.2 states. No target, test or threshold changed.",
+    "source": "director (local_19a03ce2), message to the eval lane 2026-11-22, option (a)"
+   },
+   {
+    "id": "s3_baseline_scope",
+    "kind": "implementation_note",
+    "title": "S3 best baseline taken from each arm's comparison pool (decided 2026-11-23 by the director, after the numbers were seen)",
+    "text": "S3 (coherence-floor pass share not below the best baseline's) took its best baseline from every pool scoped to the arm, including pools the section 9 rule excludes from comparisons (fewer than 100 coherent pieces) and, for arm C, its reference heldout_sel. The director decided that S3 uses the arm's own section 8 comparison pool, with the section 9 exclusion applied and never the arm's reference, as H1-H6 and calibration B do. In the reports read before this change (main1909 and control at code 47d7587, calib1890 at 013ebd9) the only best baseline this changes is calib1890 arm C's: ngram3_sel (98.9% coherent, an excluded pool) becomes ckpt10_sel (94.0%). No S3 result and no verdict changed: every arm's coherent share is below the best baseline of its own pool (main1909 A 12.8% vs shuffle_pitches 79.6%, B 32.8% vs real_continuation 82.1%, C 29.4% vs ngram4_sel 98.3%; calib1890 A 14.9% vs shuffle_pitches 78.3%, B 26.1% vs real_continuation 78.9%, C 23.8% vs ckpt10_sel 94.0%). Section 4 still lists the other scoped pools, marked as not used by S3.",
+    "source": "director (local_19a03ce2), message to the eval lane 2026-11-23, option (a)"
+   },
+   {
+    "id": "size_choice",
+    "title": "Model size chosen after a config correction (Amendments 3-5)",
+    "text": "The pre-registered size rule (Amendments 1 and 3) chose the ~30M model on abc validation bits per byte: corrected 30M 0.6121, 100M 0.6364, 250M 0.7139. The original 30M rung, run by mistake at twice the documented tokens per optimizer step (524,288 instead of 262,144), scored 1.1239 and is superseded. Amendment 4 fixed that config after the 30M and 100M results were known; the fix changed the choice from 100M to 30M. Both 30M runs are reported.",
+    "kind": "limitation"
+   },
+   {
+    "id": "control_updates",
+    "title": "The score-only control had 3.6x fewer optimizer updates",
+    "text": "Trained for the same number of score epochs, the score-only control took 218 optimizer steps (57M tokens) against 788 for main1909. Any main1909-versus-control contrast therefore mixes \"no prose\" with \"3.6x fewer updates\" and is descriptive only (as section 8 already states for that contrast); it cannot attribute a difference to the prose.",
+    "kind": "limitation"
+   },
+   {
+    "id": "undertrained",
+    "title": "All main models are under-trained by design",
+    "text": "Every main run's best checkpoint (lowest validation loss, the pre-registered rule) is its final step: validation loss was still falling at the end of the 4 abc epochs. Generations come from models that had not converged; a longer schedule might change any result in either direction.",
+    "kind": "limitation"
+   },
+   {
+    "id": "seed_spread",
+    "title": "Wide spread between training seeds",
+    "text": "abc validation bits per byte across the main1909 seeds range from 0.624 to 0.698. Results are reported per training seed and pooled as pre-registered (training seed is the outer cluster of the statistics, section 4); read the pooled numbers with that spread in mind.",
+    "kind": "limitation"
+   }
+  ]
+ }
+}

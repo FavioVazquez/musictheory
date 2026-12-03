@@ -1,0 +1,18 @@
+{
+ "url": "http://127.0.0.1:8945/how-to-listen/index.html",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 4000,
+ "prepare": [
+  {
+   "eval": "document.querySelectorAll('details').forEach((d) => { d.open = true; }); document.querySelectorAll('button.ask-show').forEach((b) => b.click())"
+  },
+  {
+   "wait": 1500
+  }
+ ],
+ "states": []
+}

@@ -1,0 +1,37 @@
+{
+ "pool": 77354,
+ "reasons": {
+  "no composer_name": 38395,
+  "no Wikidata match": 28521,
+  "dated (composer death <= 1909)": 5824,
+  "no death date": 1608,
+  "ambiguous (2 people)": 1040,
+  "A4 class (died after 1909): needs first-publication look-up": 994,
+  "died after 1909, born after 1909 (no work can be <= 1909)": 466,
+  "died after 1909, born 1896-1909 (outside the A4 class bound)": 201,
+  "is_original (uploader's own work)": 77,
+  "ambiguous (4 people)": 65,
+  "ambiguous (3 people)": 46,
+  "ambiguous (7 people)": 37,
+  "ambiguous (6 people)": 24,
+  "ambiguous (5 people)": 19,
+  "more than 32 parts": 14,
+  "ambiguous (13 people)": 12,
+  "ambiguous (8 people)": 10,
+  "died after 1909, birth unknown (excluded: does not meet born <= 1895; director 2026-11-23)": 1
+ },
+ "a4_class": 994,
+ "a4_class_composers": 322,
+ "a4_birth_decades": {
+  "1810": 3,
+  "1820": 4,
+  "1830": 55,
+  "1840": 151,
+  "1850": 97,
+  "1860": 242,
+  "1870": 249,
+  "1880": 137,
+  "1890": 56
+ },
+ "dated_composers": 825
+}

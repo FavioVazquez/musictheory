@@ -1,0 +1,27 @@
+%unseen v2-prereg-0.6 c1750-A-s0
+X:1
+M:3/2
+L:1/8
+K:Gb
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=soprano
+V:4 clef=alto
+V:5 clef=tenor
+V:6 clef=bass
+V:7 clef=treble
+V:8 clef=treble
+V:9 clef=bass
+V:10 clef=bass
+V:11 clef=bass
+[V:1]c6 d2 e2 f2|[V:6]c6 d2 e2 f2|[V:7]z12|[V:8]z12|[V:9]z12|[V:10]z12|[V:11]A6 d2 e2 f2|[V:13]z12|[V:14]z12|[V:15]A,12|
+[V:1]e6 f2 g4|[V:2]g6 a2 b4|[V:3]e6 f2 g4|[V:4]E6 F2 E4|[V:5]E,6 F,2 G,4|[V:6]f6 a2 g4|[V:7]e8 B4|[V:8]g6 a2 b4|[V:9]E,6 F,2 G,4|[V:10]E,6 F,2 G,4|[V:11]e6 f2 d4|[V:12[V:1]g6 a2 b4|[V:13]E,6 F,2 G,4|[V:14]E,6 F,2 G,4|
+[V:1]g6 f2 e4|[V:2]b6 b2 b4|[V:3]g6 f2 g4|[V:4]E6 =D2 E4|[V:5]G,4 z8 z4|[V:6]g6 f2 e4|[V:7]B2 b2 b8|[V:8]b4 z4 z4|[V:9]E,8 z4 C4|[V:4]G,6 D2 D4|[V:11]g6 f2 e4|[V:12]g6 f2 g4|[V:13]B,6 D,2 C4|[V:14]E,6 D,2 C4|
+[V:1]g6 a2 b4|[V:2]b8 g4|[V:3]d8 d4|[V:4]E6 F2 G4|[V:5]z16|[V:6]G8 g4|[V:7]g12|[V:8]z12|[V:9]z12|[V:9]A,6 D,2 G,4|[V:10]_E8 G,4|[V:11]e6 f2 g4|[V:12]g8 d4|[V:13]G6 F2 G4|[V:14]B,8 G,4|
+[V:1]a6 g2 _f4|[V:2]c'8 a4|[V:3]c6 c2 d4|[V:4]G6 _F2 D4|[V:5]E8 _F4|[V:6]=c'8 a4|[V:7]c'8 a4|[V:8]e6 e2 _f4|[V:9]C8 _F4|[V:10]C8 _F4|[V:11]a6 g2 _f2 e2|[V:12]e8 _f2 e2|[V:13]G8 _F4|[V:14]C8 _F,4|
+[V:1]e6 e2 e4|[V:2]b6 b2 c'4|[V:3]B8 z4|[V:4]G6 A2 B4|[V:5]E4 E4 E4|[V:6]b8 g4|[V:7]b8 d'4|[V:8]e8 g4|[V:9]G6 A2 B4|[V:10]G,4 E,4 E4|[V:11]b8 e4|[V:12]g8 g4|[V:13]E4 E4 E4|[V:14]E,8 E4|
+[V:1]e4 d4 c4|[V:2]c'4 c'4 c'4|[V:3]z12|[V:4]z4 A4 A4|[V:5]E8 E4|[V:6]c'2 d'2 c'2 c'2 c'4|[V:7]c'6 c'2 c'4|[V:8]e2 f2 e2 e2 e4|[V:9]E8 E4|[V:10]A,6 A,2 A,4|[V:11]c'4 c'4 c'4|[V:12]a4 f4 a4|[V:13]C8 E4|[V:14]A,8 A,4|
+[V:1]d8 d4|[V:2]b4 d'4 d'4|[V:3]z4 d4 d4|[V:4]G8 G4|[V:5]B8 B4|[V:6]d'8 g4|[V:7]d'8 d'4|[V:8]g8 g4|[V:9]D8 D4|[V:10]G,8 G,4|[V:11]b/212|[V:12]g8 g4|[V:13]D8 B,4|[V:14]G,8 G,4|
+[V:1]a6 g2 _g4|[V:2]c'6 d'2 c'4|[V:3]z24|[V:4]A6 G2 E4|[V:5]A8 A4|[V:6]b8 __c'6 d'2|[V:7]a2 g2 _f4 a4|[V:8]e6 e2 e4|[V:9]_C8 A,4|[V:10]A,12|[V:11]_a8 __c'6 b2|[V:12]a4 a6 b2|[V:13]C6 D2 E4|[V:14]A,12|
+[V:1]f4 f8|[V:2]d'8 d'4|[V:3]z4 d4 d4|[V:4]D4 F8|[V:5]F12|[V:6]c'8 d'4|[V:7]f8 f4|[V:2]c4 a8|[V:9]A4 A8|[V:10]A,8 D4|[V:11]c'4 c'8|[V:12]a4 a8|[V:13]D4 F8|[V:14]_E4 D8|
+[V:1]e16|[V:2]d'8 d'4|[V:3]c8 c4|[V:4]E8 E4|[V:5]z48|[V:6]z48|[V:7]c'6 b2 c'4|[V:8]a8 g4|[V:9]z12|[V:10]E8 E4|[V:11]z12|[V:12]z12|[V:13]z12|[V:14]z12|[V:15]c'8 c'4|[V:16]c'8 c'4|[V:17]e8 e4|[V:18]C8 C4|

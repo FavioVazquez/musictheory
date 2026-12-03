@@ -1,0 +1,315 @@
+{
+ "id": "reading-7-chopin-waltz",
+ "number": "R7",
+ "page": {
+  "title": "Read a whole piece: <em>Chopin's Waltz</em>",
+  "kicker": "Reading music · Lesson 7",
+  "description": "Read all 193 bars (after a one-beat pickup) of Chopin's Waltz in C-sharp minor, Op. 64 No. 2, on a modern recording: the left hand in three, four sharps and five flats, chains of eighth notes, and the sections that come back.",
+  "promise": "Read a whole Romantic piano score: a waltz bass, a double sharp, the octave sign, a key change, a form you can name by letters, and bars you read cold, before you hear them."
+ },
+ "tracks": [
+  {
+   "id": "waltz",
+   "source": "rec-chopin-op64-2-gurevich",
+   "title": "Waltz in C-sharp minor, Op. 64 No. 2",
+   "performer": "Olga Gurevich (piano)",
+   "year": "about 2014",
+   "composer": "Frédéric Chopin",
+   "composed": "1846-47",
+   "start": 0.0,
+   "end": null,
+   "rec": "Olga Gurevich, piano. Recorded for Musopen's \"Set Chopin Free\" project (about 2014); credited under the Creative Commons Attribution 4.0 licence.",
+   "lede": "The second of Chopin's three waltzes Op. 64, printed in Paris in 1847: a left hand in three, four sharps, a middle section in five flats, and sections that return in the order A B C B A B.[[wiki-op64-2,brandus-1847]] Musopen's \"Set Chopin Free\" project recorded Chopin's music for free release.[[ks-set-chopin-free]]",
+   "score": {
+    "svg": "work/reading/waltz-op64-2/index/score.svg",
+    "sync": "work/reading/waltz-op64-2/sync.json",
+    "source": "score-chopin-op64-2-pdmx",
+    "label": "Chopin's score, from a public-domain transcription (PDMX) corrected bar by bar against the first French edition (Paris: Brandus, 1847), engraved for this course, synced to Olga Gurevich's recording note by note.",
+    "keys": [
+     [
+      0,
+      "C#",
+      "minor"
+     ],
+     [
+      76423,
+      "Db",
+      "major"
+     ],
+     [
+      116500,
+      "C#",
+      "minor"
+     ]
+    ]
+   },
+   "features": [
+    "names",
+    "tap",
+    "slow"
+   ],
+   "sections": [
+    {
+     "k": "A",
+     "label": "A: the opening tune (bars 0–32)",
+     "t0": 0.0,
+     "t1": 47.409
+    },
+    {
+     "k": "B",
+     "label": "B: chains of eighth notes (bars 33–64)",
+     "t0": 47.409,
+     "t1": 76.423
+    },
+    {
+     "k": "C",
+     "label": "C: five flats, D-flat major (bars 65–97)",
+     "t0": 76.423,
+     "t1": 116.5
+    },
+    {
+     "k": "B",
+     "label": "B again: four sharps (bars 98–129)",
+     "t0": 116.5,
+     "t1": 147.023
+    },
+    {
+     "k": "A",
+     "label": "A again (bars 130–161)",
+     "t0": 147.023,
+     "t1": 195.878
+    },
+    {
+     "k": "B",
+     "label": "B, the last time (bars 162–193)",
+     "t0": 195.878,
+     "t1": 230.1
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Find the four sharps after each clef, then the 3 over 4. The right hand starts alone, one beat early: a pickup, bar 0."
+    },
+    {
+     "t": 0.766,
+     "title": "Bar 1: low, chord, chord",
+     "text": "The left hand plays a low C♯ on the ONE, on the second ledger line below the lower staff, then a chord on beats two and three."
+    },
+    {
+     "t": 2.543,
+     "title": "Bar 2: a double sharp",
+     "text": "The right hand's lower note is F double sharp, written in F's place with a small x: played as the key G."
+    },
+    {
+     "t": 47.409,
+     "title": "Bar 33: B, chains of eighth notes",
+     "text": "Six eighth notes in almost every bar, all six under one beam. Each bar starts one step lower: G♯, F♯, E, D♯."
+    },
+    {
+     "t": 60.621,
+     "title": "Bar 47: the octave sign",
+     "text": "The octave sign, a small 8 and a dashed line: play the notes under the line an octave higher than written, up to the high C♯ in bar 48."
+    },
+    {
+     "t": 62.56,
+     "title": "Bar 49: the chain again",
+     "text": "The second half of B starts from G♯ as bar 33 did, with lesson 6's pp."
+    },
+    {
+     "t": 76.423,
+     "title": "Bar 65: five flats",
+     "text": "After a double bar line, four naturals cancel the sharps and five flats follow: D-flat major. Bar 65 is one beat long: the F is a pickup into bar 66."
+    },
+    {
+     "t": 77.357,
+     "title": "Bar 66: C♯ renamed D♭",
+     "text": "The low D♭ is the same piano key as bar 1's C♯, spelled another way. The chord above it is A♭, D♭, F."
+    },
+    {
+     "t": 116.5,
+     "title": "Bar 98: four sharps again",
+     "text": "The four sharps return, drawn first at the end of the line before, after the double bar line and five naturals. B's chain starts again on G♯."
+    },
+    {
+     "t": 147.023,
+     "title": "Bar 130: A returns",
+     "text": "The opening tune, note for note: bar 130 is bar 1 again, and bar 131 brings back the F double sharp."
+    },
+    {
+     "t": 195.878,
+     "title": "Bar 162: B, the last time",
+     "text": "The chains of eighth notes for the third time, up to the last high C♯."
+    },
+    {
+     "t": 224.148,
+     "title": "Bar 193: the end",
+     "text": "The high C♯, under an octave sign, and a low C♯ in the left hand: home, C-sharp minor."
+    }
+   ],
+   "quiz": {
+    "type": "tapalong",
+    "staff": 2,
+    "bars": "1-4",
+    "prompt_html": "Hear bars 1 to 4, then tap the left hand: one tap for the low note on each ONE, and one for each of the two chords after it. Three taps a bar.",
+    "label": "Tap the left hand",
+    "clicks": "onsets"
+   }
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "C-sharp major or D-flat major, and more double signs",
+   "block": "deeper-spelling"
+  },
+  {
+   "title": "Squeezed notes: bars 85 and 86, grace notes and mordents",
+   "block": "deeper-tuplets"
+  },
+  {
+   "title": "The 1847 print, and what this score changed",
+   "block": "deeper-edition"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Waltz",
+   "html": "A dance with three beats to the bar, written in 3/4."
+  },
+  {
+   "term": "Double sharp",
+   "html": "A sign like a small x before a note that raises it by two half steps, two keys up: F double sharp is played as G."
+  },
+  {
+   "term": "Octave sign (8va)",
+   "html": "A small 8 with a dashed line ending in a short hook (often printed 8va), above the staff: play every note under the line one octave higher than written."
+  },
+  {
+   "term": "Enharmonic",
+   "html": "Said of notes that sound the same but are spelled differently, such as C♯ and D♭."
+  },
+  {
+   "term": "Key change",
+   "html": "A change of key in the middle of a piece, often shown by a new key signature, as at bars 65 and 98 here."
+  },
+  {
+   "term": "Section",
+   "html": "A part of a piece, labelled with a letter: a new letter for new music, the same letter when music returns."
+  },
+  {
+   "term": "Form",
+   "html": "The plan of a piece's sections, such as A B C B A B."
+  },
+  {
+   "term": "Double flat",
+   "html": "A sign of two flats side by side before a note that lowers it by two half steps, two keys down."
+  },
+  {
+   "term": "Triplet",
+   "html": "Three notes played in the time of two, marked with a small 3."
+  },
+  {
+   "term": "Upper mordent",
+   "html": "A short wavy line above a note: play the note, the note just above it, and the note again, quickly."
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-op64-2",
+   "text": "\"Waltz in C-sharp minor, Op. 64, No. 2 (Chopin)\", Wikipedia (composed 1846–47, the second of the three waltzes of Op. 64; published 1847, Paris: Brandus et Cie; dedicated to Madame Nathaniel de Rothschild; three themes, Theme C più lento in C♯ major, enharmonic D♭ major; \"The overall layout of the piece is A B C B A B\").",
+   "url": "https://en.wikipedia.org/wiki/Waltz_in_C-sharp_minor,_Op._64,_No._2_(Chopin)"
+  },
+  {
+   "id": "imslp-op64",
+   "text": "IMSLP, \"Waltzes, Op.64 (Chopin, Frédéric)\" (composed 1846–47; first publication 1847; No. 2 dedicated \"à Mme la Baronne Charlotte de Rothschild (1825–1899)\").",
+   "url": "https://imslp.org/wiki/Waltzes,_Op.64_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "brandus-1847",
+   "text": "F. Chopin, Trois valses pour piano, Op. 64, first French edition (Paris: Maison Mce Schlesinger, Brandus et Cie Successeurs, [1847]; plate B. et Cie. 4743), title page \"à Madame la Baronne Nathaniel de Rothschild\"; scan from the Bibliothèque nationale de France (btv1b52500553n), IMSLP #400822, public domain.",
+   "url": "https://imslp.org/wiki/Waltzes,_Op.64_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "bh-1878",
+   "text": "Friedrich Chopin's Werke, Band IX (Leipzig: Breitkopf & Härtel, [1878], plate C. IX. 6-8), Waltz Op. 64 No. 2; IMSLP #114892, public domain.",
+   "url": "https://imslp.org/wiki/Waltzes,_Op.64_(Chopin,_Fr%C3%A9d%C3%A9ric)"
+  },
+  {
+   "id": "score-chopin-op64-2-pdmx",
+   "text": "The engraving used here: a MuseScore transcription from the PDMX dataset (Zenodo record 15571083; this file marked CC0), corrected bar by bar against the first French edition (Paris: Brandus, 1847) and engraved with Verovio for this course: the source of every note, key signature, beam and octave sign the lesson describes.",
+   "url": "https://zenodo.org/records/15571083"
+  },
+  {
+   "id": "ks-set-chopin-free",
+   "text": "Musopen, \"Set Chopin Free\", Kickstarter project page, archived by the Wayback Machine on 29 October 2013 (recordings to be released into the public domain).",
+   "url": "https://web.archive.org/web/20131029192535/http://www.kickstarter.com/projects/Musopen/set-chopin-free"
+  },
+  {
+   "id": "wiki-waltz",
+   "text": "\"Waltz\", Wikipedia (triple metre, 3/4 time).",
+   "url": "https://en.wikipedia.org/wiki/Waltz"
+  },
+  {
+   "id": "wiki-anacrusis",
+   "text": "\"Anacrusis\", Wikipedia (notes before the first downbeat; the first full bar after an anacrusis is bar 1).",
+   "url": "https://en.wikipedia.org/wiki/Anacrusis"
+  },
+  {
+   "id": "wiki-keysig",
+   "text": "\"Key signature\", Wikipedia (each major key shares its key signature with a relative minor; E major and C♯ minor have four sharps; D♭ major has five flats, C♯ major seven sharps).",
+   "url": "https://en.wikipedia.org/wiki/Key_signature"
+  },
+  {
+   "id": "omt-minor",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.13 “Minor Scales, Scale Degrees, and Key Signatures” (the minor scale lowers the third degree compared with the major scale on the same tonic).",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.13%3A_Minor_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "omt-halfsteps",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.5 “Half Steps, Whole Steps, and Accidentals” (enharmonic notes).",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+  },
+  {
+   "id": "wiki-accidental",
+   "text": "\"Accidental (music)\", Wikipedia (a double sharp or double flat alters a note by two semitones; \"An F double sharp is a whole step above an F, making it enharmonically equivalent to a G\").",
+   "url": "https://en.wikipedia.org/wiki/Accidental_(music)"
+  },
+  {
+   "id": "wiki-octave",
+   "text": "\"Octave\", Wikipedia, section \"Ottava alta and bassa\" (8va means play an octave higher than written; a dashed line or bracket shows how far it lasts).",
+   "url": "https://en.wikipedia.org/wiki/Octave"
+  },
+  {
+   "id": "wiki-tuplet",
+   "text": "\"Tuplet\", Wikipedia (a triplet: three notes in the time of two, marked with a 3).",
+   "url": "https://en.wikipedia.org/wiki/Tuplet"
+  },
+  {
+   "id": "wiki-repeat",
+   "text": "\"Repeat sign\", Wikipedia (a double bar line with two dots: the passage between the signs is played again).",
+   "url": "https://en.wikipedia.org/wiki/Repeat_sign"
+  },
+  {
+   "id": "wiki-chopin",
+   "text": "\"Frédéric Chopin\", Wikipedia (1 March 1810 – 17 October 1849; died in Paris).",
+   "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+  },
+  {
+   "id": "wiki-acciaccatura",
+   "text": "\"Acciaccatura\", Wikipedia (written as a grace note with an oblique stroke through the stem; \"Whether the note should be played before or on the beat is largely a question of taste and performance practice\").",
+   "url": "https://en.wikipedia.org/wiki/Acciaccatura"
+  },
+  {
+   "id": "wiki-mordent",
+   "text": "\"Mordent\", Wikipedia (a rapid single alternation between the written note, the note above it (upper mordent) and the written note again; the upper mordent is drawn as a short squiggle; the names mordent, inverted mordent and pralltriller have meant different signs in different periods).",
+   "url": "https://en.wikipedia.org/wiki/Mordent"
+  },
+  {
+   "id": "wiki-form",
+   "text": "\"Musical form\", Wikipedia, section \"Labeling\" (\"The first statement of a musical idea is designated A. Subsequent contrasting sections are labeled B, C, D, and so on\").",
+   "url": "https://en.wikipedia.org/wiki/Musical_form"
+  }
+ ]
+}

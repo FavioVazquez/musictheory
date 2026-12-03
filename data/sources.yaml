@@ -1,0 +1,617 @@
+# Data sources of the data lane (one row per source). Referenced from docs/provenance.md rows ("see data/sources.yaml").
+# Generated once by hand-run script 2026-11-21; edit by hand afterwards.
+- id: DCMLab/ABC
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: b6b7d38500bacb30c81db7e09d8790df1a2edd46
+  country: CH
+  license: CC BY-NC-SA 4.0
+  use: not used in v1 (duplicates beethoven-string-quartets kern)
+- id: DDMAL/Flexible_harmonic_chorale_annotations
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 87efd245d5ede4054af07bc8ab5b98929dd2500b
+  country: CA
+  license: GPL-3.0 (repo LICENSE)
+  use: train -- Praetorius chorale harmonisations; dated by CDT
+- id: MarkGotham/When-in-Rome
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35
+  country: GB
+  license: CC BY-SA 4.0 (README)
+  use: not used in v1 (mostly duplicates; analyses are modern)
+- id: MutopiaProject/MutopiaProject
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 2144afd6f52d56c5b6995b8b589ef1268b3139f0
+  country: international
+  license: per piece (PD / CC BY / CC BY-SA)
+  use: not used in v1 (LilyPond; no converter installed)
+- id: OpenScore/Lieder
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 38c5db510224d9facdc4b08d741fc788cfb58ea8
+  country: GB
+  license: CC0 1.0
+  use: train (MusicXML, composer death <= cutoff)
+- id: OpenScore/StringQuartets
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 2614b0b2958dd1ce3f52e172a43e5f4d0e29570f
+  country: GB
+  license: CC0 1.0
+  use: train (MusicXML, composer death <= cutoff)
+- id: SEILSdataset/SEILSdataset
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 1f8371ae384e288cb2680b4db576040e1c39ea8b
+  country: ES
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train
+- id: TassoInMusicProject/tasso-scores
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 6eb85020ee29af9431083b68391c68e31386ae16
+  country: IT
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train
+- id: WolfgangDrescher/lassus-geistliche-psalmen
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 79d88cfedc5710185d657030ecba3cbe5185f748
+  country: DE
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train
+- id: WolfgangDrescher/ulenberg-psalmen-davids
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 30ff0e1a5bcd6bdb1812e69dd5bedc7a1ffedfa0
+  country: DE
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train
+- id: benory/1520s-project-scores
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 4ccc9ad2bb07cf56672ab1572cd691421d8f403e
+  country: US
+  license: CC BY-NC 4.0 (repo LICENSE.txt)
+  use: train
+- id: ccarh/essen-folksong-collection
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 2d0ca75e87dc7a725556c8090e3681c1fa3a0452
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives) / estate of H. Schaffrath
+  use: train -- dated per EsAC database (ESSEN_DATABASES)
+- id: craigsapp/Musikalisches-Wuerfelspiel
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 55f93e67ac13b3302116516c638080c9d65223e9
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/art-of-the-fugue
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: c970eb9e723a81832dc049986a05a1c7421dba1e
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/bach-370-chorales
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: a95574f9e93b4d72a96cd390a059df4f8471ddb6
+  country: US
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train
+- id: craigsapp/bach-musical-offering
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 2487a50d62be23d0bfc2ce48406f28c0550622bd
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/beethoven-piano-sonatas
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 2d6627b8a2b085145b2be48e640fbb993771542b
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train
+- id: craigsapp/beethoven-string-quartets
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 1b0a3d999ac32c69cdf03ebacf1f5d431e62c864
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/chopin-mazurkas
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: fc3a8fb6cba7fdad2183fee67853789bbfadb3a0
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/chopin-preludes
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: f8fb01f09d717e84929fb8b2950f96dd6bc05686
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/erk-liederschatz
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 7093a93e8a6ca05576751fcad7e5e63e1a259772
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train -- anonymous songs dated by the collection; composed songs by ODT/CDT
+- id: craigsapp/haydn-piano-sonatas
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 299abc8f11eed4982f9fcddf2fc519b7b50b6214
+  country: US
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train
+- id: craigsapp/hummel-preludes
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: afdbebf863bc14b98d471ecca83adce22856520e
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: craigsapp/joplin
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: ad0840eb97e89fac7e89a94325a3d7526b0dc200
+  country: US
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train -- <=1909 -> main1909 (ragtime, never calib1890); 1912-1935 -> reference
+- id: craigsapp/mozart-piano-sonatas
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 0f1f49d914494f8461709b2a2642153bb240c6da
+  country: US
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train
+- id: craigsapp/scarlatti-keyboard-sonatas
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 567731b13020802a422bd5aa49347ee3dac3ea25
+  country: US
+  license: CC BY-NC-SA 4.0 (repo LICENSE.txt)
+  use: train
+- id: fosfrancesco/asap-dataset
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: afc815c75c42e83a79c03feb6da8a35e77d4c6b8
+  country: FR
+  license: CC BY-NC-SA 4.0
+  use: train (MusicXML scores only; performances unused)
+- id: hleveillegauvin/KernScores
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: d56eac131c7bcb9631a5d96a32abd951548c9020
+  country: CA
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train
+- id: humdrum-tools/bach-wtc
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 0b4f4d84b90b254615e7ac09730ec473c9611cb6
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: humdrum-tools/child-ballads
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 97ef4032f587a553e27ea4c417d915092f20882a
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: 'excluded -- Bronson, Traditional Tunes of the Child Ballads (1959-72): post-cutoff transcriptions'
+- id: humdrum-tools/foster-songs
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 9444582124bdc00a23332dc47b301d20f9718210
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: train -- encoded from a Dover songbook; notes only
+- id: humdrum-tools/gershwin-songs
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: e92d1bf72c6e8f718efc5ee210c18dbb306f94f1
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: 'reference only (undated: currently admitted nowhere) -- no per-song dates in the files: not admitted anywhere until dated'
+- id: humdrum-tools/inventions
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 93183f6fdb9ab7aa1fa601e3aa200b40763469cf
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: humdrum-tools/liber-usualis
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 845e831b85378b901a04072ad4e4db50e3363ef2
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: 'excluded -- Liber Usualis, Desclee 1961 edition: Solesmes rhythmic edition after the cutoff'
+- id: humdrum-tools/liber-usualis-ddmal
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: e91b8792b938995b8e7284f455243313b9caa907
+  country: US
+  license: no licence file in repo (Humdrum/CCARH encoding; treat as research-only)
+  use: excluded -- Liber Usualis, Desclee 1961 edition
+- id: humdrum-tools/schubert-songs
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: dc115578c463af6ace13a784314c86d87047d8ad
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-bach-brandenburg
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: ec7aa22c9f2748351a9fc2e3015a62a89f157d87
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-bach-chorales-185
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 1ffbbe6e7b9d17bec711160300355fa364ea799e
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-corelli
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 5931c5dbc2a3654335a1b98ed27c9b2b8b389bfd
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-haydn-quartets
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 3047e9958ad0b326890411d21c8b74e54c6a6b6c
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-haydn-symphonies
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: fa453a295003bb13d6f75fb920064c1dcdb80be5
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/humdrum-mozart-quartets
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: a56fda43a1c03a634881bf66d5710d3268c7a17e
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: musedata/vivaldi
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 597599eaca276f1911ae6386b9474615619d7940
+  country: US
+  license: CCARH MuseData licence (academic research, single-user, no commercial derivatives)
+  use: train
+- id: pl-wnifc/humdrum-chopin-first-editions
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 95dfb105c1669c72d10b04088566154f12d3dc1c
+  country: PL
+  license: CC BY 4.0 (repo LICENSE.txt)
+  use: train -- one edition per work (dedup by opus/number)
+- id: pl-wnifc/humdrum-polish-scores
+  kind: scores
+  route: github via scripts/fetch-github.sh
+  ref: main/master
+  commit: 13ac964e0dd8bcd5fffd837169cbf653242c12e8
+  country: PL
+  license: CC BY 4.0 (!!!YEM)
+  use: train
+# v2 FRAME (a3) kern repositories and the v2 OMR source, added 2026-11-26 (director: release dry run 1 found no rows).
+# Commit = the sha fetched on 2026-11-23 (docs/provenance.md, reports/v2/frame/a3_kern/decisions.csv); licence read
+# from the repository at that commit (LICENSE file, README, kern !!!YEM/!!!YEC records); country from the owner's
+# own GitHub page (read 2026-11-26).
+- id: craigsapp/scriabin
+  kind: scores
+  owner: Craig Stuart Sapp
+  route: github via scripts/fetch-github.sh
+  ref: main
+  commit: 7daa1136a4edfaf8d2bfadee973c33f3b76b6760
+  country: US
+  country_source: 'GitHub profile location "California"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 207 .krn files at the commit; v2 dating rules)
+- id: craigsapp/vivaldi-op6
+  kind: scores
+  owner: Craig Stuart Sapp
+  route: github via scripts/fetch-github.sh
+  ref: main
+  commit: 084329bf3cada3f6e2d042ff44962b34d3b55be4
+  country: US
+  country_source: 'GitHub profile location "California"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 18 .krn files at the commit; v2 dating rules)
+- id: pl-wnifc/mikolaj-gomolka-psalms
+  kind: scores
+  owner: NIFC Biblioteka (library of the Fryderyk Chopin Institute)
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 4bef97c27a9a523f2a80131b5e61d4de4d2e3308
+  country: PL
+  country_source: 'GitHub organisation description "... the Fryderyk Chopin Institute, Warsaw, Poland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 148 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/chaminade-album-des-enfants
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: main
+  commit: 68fba06a8aa88870238d158c318edeb9b4a2f9f0
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 12 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/faure-dolly-suite
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: d225e06c8ccf67e9a0e518979e28c08ef3a17e75
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: CC BY-NC-SA 4.0 (repo LICENSE)
+  use: train (v2 FRAME a3 kern, 6 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/kittel-24-chorales
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: e8377894b2680d1f71db872e8dfb41bc82cdd816
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 7 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/lassus-bicinia
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 311baa1719a295df7ba73738cebb38e30c29fc43
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 12 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/lassus-tricinium-project
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 2ab14abb115c20527522dcd8f2d5518901c65fd6
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 1426 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/mendelssohn-choral-works
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: b79835ced8798a87ae07a27444fa3a1f60e437de
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 28 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/schiorring-choral-bog
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: d6c9cd527605c8d6c9b1bad1d62f4f5ccae6e668
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 102 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/schubert-dances
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: d2d488762b2a47aecc656499e86bde9dd35b2c1d
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: no licence stated in repo (no LICENSE file; no licence in README or kern !!!YEM/!!!YEC records; treat as research-only)
+  use: train (v2 FRAME a3 kern, 62 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/schumann-album-fuer-die-jugend
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 818bbc1e56fb24b1ca2f9170bb747eb535cdeadb
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: CC BY-NC-SA 4.0 (repo LICENSE)
+  use: train (v2 FRAME a3 kern, 1 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/schumann-kinderszenen
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 4df01396959c4461844092549a98b0044a4e96d0
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: CC BY-NC-SA 4.0 (repo LICENSE)
+  use: train (v2 FRAME a3 kern, 4 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/tchaikovsky-childrens-album
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: 04ad73853533c5c855dd2ecb4d519e7108ac3c13
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: CC BY-NC-SA 4.0 (repo LICENSE)
+  use: train (v2 FRAME a3 kern, 1 .krn files at the commit; v2 dating rules)
+- id: WolfgangDrescher/tchaikovsky-the-seasons
+  kind: scores
+  owner: Wolfgang Drescher
+  route: github via scripts/fetch-github.sh
+  ref: master
+  commit: dbe757c388b3db6186953d11c4c65631426b6240
+  country: DE
+  country_source: 'GitHub profile location "Freiburg im Breisgau, Deutschland"'
+  license: CC BY-NC-SA 4.0 (repo LICENSE)
+  use: train (v2 FRAME a3 kern, 5 .krn files at the commit; v2 dating rules)
+- id: omr:imslp-ia
+  kind: scores (OMR)
+  owner: Project Petrucci LLC (IMSLP / Petrucci Music Library); scans read from the Internet Archive mirror, collection imslp
+  source: IMSLP scans of printed editions, each item's metadata and <item>_imslp-files.json sidecar (IMSLP file record)
+  route: archive.org download, sandbox off (frame part b); OMR by the data lane with Audiveris 5.11.0 (docs/provenance.md)
+  ref: frame sample data/reports/v2/frame/sample.csv (commit 20791c5, 2026-11-23)
+  commit: 'none (not a git repository); the 8 admitted scans, sha256 as in data/raw/scans/SHA256SUMS:
+    imslp-a-4-marini-biagio b94c519ea5c4de79d9f5e4e11025b58b6c41f0f999eab0c6431b09698b4aa705;
+    imslp-donahoe-j-frank 4b942e7ca95879dfc7ec5a794fd099af673609bb806b937ae70a146772c7fc43;
+    imslp-etudes-op38-for-cello-grtzmacher-friedrich 96c3348449a7bf85eabd412b562aa6d5f5beae8b4f99afc2ce959ad41c3ddb96;
+    imslp-gesnge-op151-taubert-wilhelm c3a952365c4becfcaed78e0520d62cadc4cc1ba6833b53ec76436144cfa402c9;
+    imslp-gott-und-die-bajadere-d254-schubert-franz 04c68820a66d214040d217b953e593bf5cd3a5a53a0cde5244862b6f6b456d38;
+    imslp-miniatures-op17-kopylov-aleksandr 7dc0718386fa1f0365a50e2e3200279cec28e5520234d033eaa6125c2e4973fa;
+    imslp-sonata-op11-haynes-battison 4f79587509dbd095423b55eea67b3921e3fd691dc6e1d983f9c58e340c055cce;
+    imslp-transcriptions-of-songs-op52-grieg-edvard e79911b245ba00a65cd2dd926cdab344236c4713dc096fa7e48811cb807e5b34'
+  country: US
+  country_source: 'IMSLP:About (oldid 3944676): owned and run by Project Petrucci LLC; physical address Wilmington, DE 19801, U.S.A.'
+  license: 'public domain (IMSLP file record "Copyright: Public Domain" for each of the 8 scanned files); the OMR transcriptions are the data lane''s'
+  use: train/val/test (v2 FRAME b, 9 movements, 7,213 notes; split 5 / 3 / 1)
+- id: biglam/hmd_newspapers
+  kind: text
+  route: Hugging Face (data/scripts/fetch_hf.sh)
+  ref: 55cc5ebd9984fa34f6c3b8e9680074d22710cc35
+  country: '?'
+  license: CC0 1.0
+  use: 'text: UK newspapers 1800-1896'
+  checksums: data/raw/hf/hmd_newspapers/SHA256SUMS
+- id: TheBritishLibrary/blbooks
+  kind: text
+  route: Hugging Face (data/scripts/fetch_hf.sh)
+  ref: bf90be7ab2ed38f9e2e73e009788a22ff1b7af43
+  country: '?'
+  license: CC0 / Public Domain Mark
+  use: 'text: BL digitised books 1510-1899 (English only), date = max year of raw_date'
+  checksums: data/raw/hf/blbooks/SHA256SUMS
+- id: storytracer/LoC-PD-Books
+  kind: text
+  route: Hugging Face (data/scripts/fetch_hf.sh)
+  ref: 9162a5839a8b24ec8fba192777cc01e0810fac45
+  country: '?'
+  license: CC0 1.0
+  use: 'text: LoC selected digitised books, year <= 1909'
+  checksums: data/raw/hf/loc_pd_books/SHA256SUMS
+- id: emozilla/pg19
+  kind: text
+  route: Hugging Face (data/scripts/fetch_hf.sh)
+  ref: d60d5c79ca72f2208b189559f57e484713a0f997
+  country: '?'
+  license: Apache-2.0 packaging of public-domain Gutenberg texts
+  use: 'text: publication_date <= 1909'
+  checksums: data/raw/hf/pg19/SHA256SUMS
+- id: openmusic/pdmx
+  kind: scores
+  route: Hugging Face (data/scripts/fetch_hf.sh)
+  ref: 87848c6252a783eee226ef85ec292dd93e122df9
+  country: '?'
+  license: CC BY 4.0 (dataset; contents PD/CC0-marked)
+  use: 'not used: mirror holds MusPy JSON only (no spelling); MusicXML fetched from Zenodo v9 for evaluation'
+  checksums: data/raw/hf/pdmx/SHA256SUMS
+- id: music21 corpus (ryansMammoth, oneills1850, airdsAirs)
+  kind: scores
+  route: 'PyPI: music21==10.5.2 (uv.lock)'
+  ref: 10.5.2
+  country: US
+  license: per collection (music21 corpus licence.txt; O'Neill GPL v2+)
+  use: train; dated by printed collection (1883 / 1903 / 1782-1803)
+- id: archive.org music books 1700-1909 (English)
+  kind: text
+  route: archive.org advancedsearch + download, sandbox off (data/scripts/fetch_ia.sh)
+  ref: data/raw/ia/search_musicbooks_1700_1909.json + curated treatise list
+  country: US
+  license: public domain (published <= 1909)
+  use: text music_prose, after edition checks (metadata year, identifier year, reprint publishers, post-1909 years, reprint markers)
+  checksums: data/raw/ia/music/SHA256SUMS
+- id: zenodo 15571083 (PDMX v9)
+  kind: scores
+  route: zenodo.org, sandbox off
+  ref: record 15571083
+  country: US
+  license: CC BY 4.0
+  use: downloaded, NOT in v1 (needs composer matching + arrangement filter; see handoff/lanes/data.md)
+  checksums: data/raw/zenodo/pdmx_v9/MD5SUMS
+- id: josquin-research-project/* (22 repos)
+  kind: scores
+  route: none
+  ref: '-'
+  country: US
+  license: '-'
+  use: 'unavailable: 404 via the GitHub mirror and ''repository not found'' via git clone (2026-11-21)'
+- id: brinkmann/slave-songs-1867
+  kind: scores
+  source: Slave Songs of the United States (W. F. Allen, C. P. Ware, L. M. Garrison; New York, A. Simpson & Co., 1867)
+  encoder: Marcus Brinkmann, "Slave Songs of the United States, 1867. Digital Edition 2007", version 1.0 alpha (144 LilyPond files)
+  repository: no version-control repository; a release tarball on the encoder's website (http://www.marcus-brinkmann.de/slave-songs-1.0-alpha.tar.gz), offline now
+  route: Internet Archive Wayback Machine snapshot 2012-02-07 (https://web.archive.org/web/20120207095417id_/http://www.marcus-brinkmann.de/slave-songs-1.0-alpha.tar.gz), sandbox off; unpacked to data/raw/slave_songs/x/
+  ref: slave-songs-1.0-alpha (files dated 2007-06-12)
+  commit: 'none (not a git repository); tarball sha256 621c5f2743c95529c70a1d544e6a5d2b2dd7c4dab06cb46c66a0e1a5683b6e52'
+  country: DE (encoder's site and contact address)
+  license: 'encoding: CC BY-SA 2.0 or any later version ("Copyright (C) 2007 Marcus Brinkmann", in the header of every .ly file and in slave-songs.tex); the 1867 book is public domain'
+  use: train (72 works in v1.4.2), dated by the 1867 print; converted with python-ly (mtdata.sources_lily), lyrics and MIDI blocks removed; redistribution of derived scores must keep attribution and share-alike
+  checksums: data/raw/slave_songs/slave-songs-1.0-alpha.tar.gz (sha256 above)

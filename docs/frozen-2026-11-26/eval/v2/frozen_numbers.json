@@ -1,0 +1,49 @@
+{
+ "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b",
+ "inputs": [
+  {
+   "file": "data/build/v2/val.jsonl",
+   "sha256": "e8f93428f4afd7101b922000bff20495f7c6694804ef9b2e2a39efae5c177a83",
+   "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b"
+  },
+  {
+   "file": "data/build/v2/train.jsonl",
+   "sha256": "f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6",
+   "manifest_sha256": "9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b"
+  }
+ ],
+ "experiments": {
+  "main1909": {
+   "floors": {
+    "coh_bar_validity": 0.875,
+    "coh_groove_consistency": 0.8987193362193362
+   },
+   "floors_strict_p25": {
+    "coh_bar_validity": 0.9747252747252747,
+    "coh_groove_consistency": 0.9253472222222222
+   },
+   "floor_n": 929,
+   "floor_omr_excluded": 3,
+   "voice_bounds": [
+    1,
+    18
+   ]
+  },
+  "calib1890": {
+   "floors": {
+    "coh_bar_validity": 0.8664801864801865,
+    "coh_groove_consistency": 0.8972222222222223
+   },
+   "floors_strict_p25": {
+    "coh_bar_validity": 0.9669398907103826,
+    "coh_groove_consistency": 0.9260311447811448
+   },
+   "floor_n": 679,
+   "floor_omr_excluded": 0,
+   "voice_bounds": [
+    1,
+    19
+   ]
+  }
+ }
+}

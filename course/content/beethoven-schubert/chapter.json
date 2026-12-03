@@ -1,0 +1,3717 @@
+{
+ "id": "beethoven-schubert",
+ "number": 5,
+ "page": {
+  "outcomes": ["follow a four-note idea as it grows through a movement", "tell apart the characters one singer plays in a song", "hear a repeated verse turn from dark to bright"],
+  "title": "Beethoven, Schubert and <em>the new self</em>",
+  "span": [
+   1800,
+   1830
+  ],
+  "kicker": "1800–1830",
+  "description": "Listen to Beethoven and Schubert, 1800 to 1830: follow the four-note motif of the Fifth Symphony through a whole movement, hear the Eroica stretch sonata form, the Pathétique turn the piano into an orchestra, one singer play four characters in Erlkönig, and the returning verses of Winterreise, with four modern recordings and a score-synced render.",
+  "promise": "Hear a four-note motif grow into a movement, a form stretched by drama, a piano that rumbles like an orchestra, one singer playing four characters, and a modified strophic song whose last verse turns to major.",
+  "hero": {
+   "img": "bs-beethoven-stieler",
+   "alt": "Portrait of Beethoven in a dark coat with a red scarf, a pen in his hand over a manuscript",
+   "caption": "Ludwig van Beethoven, painted by Joseph Karl Stieler in four sittings between February and April 1820 (Beethoven-Haus Bonn, B 2389; Wikimedia Commons, public domain).[[bh-stieler,bh-stieler-b2389]] Look at the pen in his right hand and the manuscript under it: the Missa solemnis, the mass he was writing that year.[[bh-stieler-b2389]]"
+  },
+  "stats": [
+   [
+    5,
+    "guided tracks: four modern recordings and a score render"
+   ],
+   [
+    13,
+    "instruments to play"
+   ],
+   [
+    3,
+    "ideas to hear"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1802,
+    "label": "Heiligenstadt letter",
+    "pos": 7
+   },
+   {
+    "year": 1804,
+    "label": "Eroica's name scraped out",
+    "pos": 13
+   },
+   {
+    "year": 1808,
+    "label": "Fifth Symphony",
+    "pos": 27
+   },
+   {
+    "year": 1812,
+    "label": "Turner's Snow Storm",
+    "pos": 40
+   },
+   {
+    "year": 1815,
+    "label": "Erlkönig",
+    "pos": 50
+   },
+   {
+    "year": 1817,
+    "label": "A six-octave piano",
+    "pos": 57
+   },
+   {
+    "year": 1818,
+    "label": "Frankenstein",
+    "pos": 60
+   },
+   {
+    "year": 1821,
+    "label": "Erlkönig printed",
+    "pos": 70
+   },
+   {
+    "year": 1824,
+    "label": "Ninth Symphony",
+    "pos": 80
+   },
+   {
+    "year": 1825,
+    "label": "Steam railway",
+    "pos": 83
+   },
+   {
+    "year": 1827,
+    "label": "Winterreise",
+    "pos": 90
+   },
+   {
+    "year": 1828,
+    "label": "Schubert dies",
+    "pos": 93
+   }
+  ],
+  "story_heading": "Six scenes, thirty years",
+  "listen_heading": "Five pieces, 1798–1827",
+  "ideas_heading": "One rhythm, one bass, one change of mode",
+  "ideas_intro": "One short piece written for the course plays twice with exactly one thing changed: listen for what is different. The other two, a motif on one note and a tremolo bass, sit in scenes 1 and 4.",
+  "band_heading": "Play Beethoven's orchestra, and a song at the piano",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Following a motif, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Ludwig van Beethoven and Franz Schubert",
+ "roundel": {
+  "img": "bs-schubert-rieder",
+  "alt": "Watercolour of Franz Schubert, seated, in round spectacles and a long coat",
+  "caption": "Franz Schubert, a watercolour by Wilhelm August Rieder, 1825"
+ },
+ "play_label": "Play the Fifth Symphony",
+ "tracks": [
+  {
+   "id": "sym5",
+   "source": "rec-sym5-fulda",
+   "title": "Symphony No. 5 in C minor, Op. 67: I. Allegro con brio",
+   "performer": "Fulda Symphonic Orchestra, Simon Schindler",
+   "year": "2002",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1808",
+   "start": 0.0,
+   "end": null,
+   "lede": "Beethoven's Fifth was first played on 22 December 1808 at the Theater an der Wien, in a long concert that also gave the first hearing of his Sixth Symphony.[[esm-sym5]] Its first movement is built largely from the four-note motif of its opening, passed between instruments, cut down and piled up.[[laphil-sym5]] The orchestra released this concert under the EFF Open Audio License.[[fso-oal]]",
+   "rec": "(O) Fulda Symphonic Orchestra, conductor Simon Schindler, Grosser Saal der Orangerie Fulda, 10 March 2002; EFF Open Audio License 1.0. Complete movement, with the exposition repeat; plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition: the motif, then the build-up",
+     "t0": 0.0,
+     "t1": 43.5,
+     "short": "motif"
+    },
+    {
+     "k": "B",
+     "label": "Horn call, then the second theme (E♭ major)",
+     "t0": 43.5,
+     "t1": 76.4
+    },
+    {
+     "k": "x",
+     "label": "Closing, E♭ major",
+     "t0": 76.4,
+     "t1": 86.3,
+     "short": "close"
+    },
+    {
+     "k": "A",
+     "label": "Exposition repeated",
+     "t0": 86.3,
+     "t1": 172.7
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 172.7,
+     "t1": 215.5
+    },
+    {
+     "k": "C",
+     "label": "Development: the motif shrinks",
+     "t0": 215.5,
+     "t1": 241.8,
+     "short": "shrinks"
+    },
+    {
+     "k": "x",
+     "label": "Outburst and the road home",
+     "t0": 241.8,
+     "t1": 255.0,
+     "short": "home"
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation",
+     "t0": 255.0,
+     "t1": 271.0,
+     "short": "recap"
+    },
+    {
+     "k": "x",
+     "label": "The oboe alone",
+     "t0": 271.0,
+     "t1": 284.0,
+     "short": "oboe"
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation continues",
+     "t0": 284.0,
+     "t1": 305.4,
+     "short": "recap"
+    },
+    {
+     "k": "B",
+     "label": "The call and the second theme, now in C major",
+     "t0": 305.4,
+     "t1": 350.3,
+     "short": "B home"
+    },
+    {
+     "k": "x",
+     "label": "Coda",
+     "t0": 350.3,
+     "t1": 436.02,
+     "short": "coda"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many notes make the opening idea? And when the gentle second tune arrives, is the idea still there?"
+    },
+    {
+     "t": 0.15,
+     "title": "Four notes, twice",
+     "text": "Three quick notes and a long one, held (0:00.2 to 0:02.7); then the same a step lower, from 0:02.8, its long note fading by 0:06. Our name for it: the motif."
+    },
+    {
+     "t": 6.5,
+     "title": "Soft, then growing",
+     "text": "From 0:06.5 the music turns soft, then grows louder and louder until 0:14."
+    },
+    {
+     "t": 14.0,
+     "title": "The orchestra shouts it",
+     "text": "Loud chords at 0:14, a high held note, then at 0:18.4 the whole orchestra plays three quick notes and a long one, held to 0:21.",
+     "ask": "Is the rhythm at 0:18.4 the same as at the start?"
+    },
+    {
+     "t": 43.6,
+     "title": "The horn call",
+     "text": "At 0:43.6 a horn calls: three quick notes and a long one, then two more long notes. The motif becomes a fanfare."
+    },
+    {
+     "t": 46.4,
+     "title": "A gentle tune, with the motif underneath",
+     "text": "From 0:46.4 the violins play a quiet tune in a major key. Listen low: the cellos and basses knock out the four-note rhythm at 0:47.6, 0:50.2, 0:52.6, 0:55.2 and 0:57.7.",
+     "ask": "Can you hear the low strings knock the rhythm under the gentle tune?"
+    },
+    {
+     "t": 76.4,
+     "title": "Closing",
+     "text": "At 1:16.4 the closing begins: the whole orchestra, loud, takes the motif stepping downward, until the exposition stops at 1:25.[[dewiki-sym5]]"
+    },
+    {
+     "t": 86.3,
+     "title": "From the top",
+     "text": "At 1:26.3 the exposition starts again, as the score asks, and runs to 2:51."
+    },
+    {
+     "t": 172.7,
+     "title": "Development",
+     "text": "At 2:52.7, after a silence, a few wind instruments play the motif loud, on new notes, and the whole orchestra joins at 2:53.2."
+    },
+    {
+     "t": 215.5,
+     "title": "Trading chords",
+     "text": "From 3:35.5 woodwinds and strings take turns, two chords each; from 3:50 one chord each, softer and softer. At 4:02 the orchestra bursts in."
+    },
+    {
+     "t": 249.8,
+     "title": "The road home",
+     "text": "At 4:09.8 the motif itself returns, loud, on A-flat and F, and drives the music home.[[dewiki-sym5]]"
+    },
+    {
+     "t": 255.0,
+     "title": "Recapitulation",
+     "text": "At 4:15 the opening motif returns, loud, as at the start."
+    },
+    {
+     "t": 271.0,
+     "title": "The oboe alone",
+     "text": "A chord at 4:31, then from 4:32.5 a single oboe plays alone, slowly, until 4:43. At 4:44 the strings drive on."
+    },
+    {
+     "t": 305.4,
+     "title": "The call again",
+     "text": "At 5:05.4 the call returns, on the bassoons, now in C major (measured: the same passage nine half steps higher); the gentle tune follows at 5:08.1.[[wiki-sym5]]"
+    },
+    {
+     "t": 350.3,
+     "title": "Coda",
+     "text": "At 5:50.3, where the exposition stopped, the music keeps going: the coda. At 6:53.6 the opening motif comes back at full strength; after a quiet stretch from 7:01, loud chords end the movement at 7:13.5."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Under the gentle second tune, the low strings knock out the four-note rhythm five times. Tap each time you hear it.",
+    "targets": [
+     47550,
+     50150,
+     52600,
+     55200,
+     57700
+    ],
+    "tolerance_ms": 600,
+    "label": "Tap the low strings' rhythm"
+   }
+  },
+  {
+   "id": "eroica",
+   "source": "rec-eroica-musopen",
+   "title": "Symphony No. 3 in E♭, Op. 55, \"Eroica\": I. Allegro con brio",
+   "performer": "Czech National Symphony Orchestra",
+   "year": "2012",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1803–04",
+   "start": 0.0,
+   "end": null,
+   "lede": "Beethoven wrote the Eroica in 1803 and early 1804; it was first played in public on 7 April 1805 at the Theater an der Wien.[[bh-eroica,esm-eroica]] The Eroica stretched the symphony to a new scope; on this recording, which plays the exposition only once, it lasts over fifteen minutes.[[esm-eroica]] Musopen released the recording into the public domain.[[ia-musopen]]",
+   "rec": "Czech National Symphony Orchestra, recorded for Musopen (Kickstarter sessions), released by Musopen in 2012; Public Domain Mark 1.0 (Internet Archive item MusopenCollectionAsFlac). Complete movement; the exposition is not repeated. Plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "Exposition (played once here)",
+     "t0": 0.0,
+     "t1": 191.0
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 191.0,
+     "t1": 510.5
+    },
+    {
+     "k": "x",
+     "label": "Hush; the horn comes in early",
+     "t0": 510.5,
+     "t1": 520.8,
+     "short": "horn"
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation",
+     "t0": 520.8,
+     "t1": 724.0,
+     "short": "recap"
+    },
+    {
+     "k": "x",
+     "label": "Coda",
+     "t0": 724.0,
+     "t1": 911.55,
+     "short": "coda"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Two loud chords, then a tune. When does that tune come home? And does everyone agree on the moment?"
+    },
+    {
+     "t": 0.2,
+     "title": "Two chords and a tune",
+     "text": "Two loud chords (0:00.2 and 0:01.4), then from 0:02.6 the cellos play the tune on the notes of one chord."
+    },
+    {
+     "t": 7.8,
+     "title": "A note from outside",
+     "text": "At 0:07.8 the cellos sink to a note outside the key (measured: C sharp) and hold it, before the tune moves on at 0:09.8."
+    },
+    {
+     "t": 191.0,
+     "title": "Development",
+     "text": "At 3:11 the music turns quieter and starts to wander: the development, which lasts more than five minutes here."
+    },
+    {
+     "t": 372.5,
+     "title": "A new tune",
+     "text": "At 6:12.5, far into the development, a new, soft tune appears in a far-away key (measured: E minor)."
+    },
+    {
+     "t": 510.5,
+     "title": "The hush",
+     "text": "From 8:30.5 the violins play very softly on two notes, with almost nothing below them."
+    },
+    {
+     "t": 515.6,
+     "title": "Too early",
+     "text": "At 8:35.6 one horn plays the start of the tune while the violins are still on their two other notes. At 8:38.2 the orchestra crashes in.",
+     "ask": "Is the horn early, or on time?"
+    },
+    {
+     "t": 520.8,
+     "title": "Recapitulation",
+     "text": "At 8:40.8 the tune really comes home."
+    },
+    {
+     "t": 724.0,
+     "title": "Coda",
+     "text": "At 12:04 the tune settles quietly at home. Then the music lurches into new keys at 12:11.5 and 12:17.2, loud: the coda starts to develop all over again."
+    },
+    {
+     "t": 828.4,
+     "title": "The tune again and again",
+     "text": "From 13:48 the opening tune comes back four times, about ten seconds apart, louder each time."
+    },
+    {
+     "t": 905.5,
+     "title": "The end",
+     "text": "Hammered chords close the movement; the last at 15:08.5."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Near the end of the development the violins are hushed. Tap when the horn comes in, then when the orchestra crashes in.",
+    "targets": [
+     515600,
+     518200
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap the horn, then the crash"
+   }
+  },
+  {
+   "id": "pathetique",
+   "score_kind": "piano",
+   "source": "score-pathetique-mutopia",
+   "render": "work/beethoven-schubert/pathetique-i",
+   "title": "Piano Sonata No. 8 in C minor, Op. 13, \"Pathétique\": I. Grave – Allegro di molto e con brio",
+   "performer": "Our render: General MIDI piano",
+   "year": "render",
+   "composer": "Ludwig van Beethoven",
+   "composed": "1798",
+   "start": 0.0,
+   "end": null,
+   "lede": "Beethoven had probably finished the main work on the sonata by mid-1798, and titled it \"Grande Sonate pathétique\" himself; it was published in Vienna in 1799.[[bh-op13,henle-op13]] A slow, heavy introduction keeps breaking into the fast music, and the left hand rumbles like an orchestra's low strings. Here the engraved score lights up note by note.[[mutopia-299]]",
+   "rec": "Our render of the Mutopia Project edition no. 299 (Mutopia-2009/09/13-299), typeset by Chris Sawer and Peter Samuelson from the G. Schirmer (1894) and Berners (1908) editions and placed in the public domain by the typesetter: studio renderer, General MIDI piano, at the edition's own tempo marks (eighth note = 66 in the Grave, half note = 144 in the Allegro). The exposition is played once, without its repeat; the edition's spacer bar before the repeat sign is left out, so the bar numbers are those of the printed score.",
+   "score": {
+    "source": "score-pathetique-mutopia",
+    "label": "Mutopia edition no. 299 (public domain), engraved by the studio."
+   },
+   "sections": [
+    {
+     "k": "i",
+     "label": "Grave: slow introduction",
+     "t0": 0.0,
+     "t1": 72.727,
+     "short": "Grave"
+    },
+    {
+     "k": "A",
+     "label": "Allegro: first theme, C minor",
+     "t0": 72.727,
+     "t1": 106.061
+    },
+    {
+     "k": "B",
+     "label": "Second theme, E♭ minor",
+     "t0": 106.061,
+     "t1": 137.727
+    },
+    {
+     "k": "x",
+     "label": "Closing, E♭ major",
+     "t0": 137.727,
+     "t1": 174.394,
+     "short": "close"
+    },
+    {
+     "k": "i",
+     "label": "The Grave breaks in",
+     "t0": 174.394,
+     "t1": 203.485,
+     "short": "Grave"
+    },
+    {
+     "k": "C",
+     "label": "Development",
+     "t0": 203.485,
+     "t1": 251.818
+    },
+    {
+     "k": "A",
+     "label": "Recapitulation",
+     "t0": 251.818,
+     "t1": 335.152,
+     "short": "recap"
+    },
+    {
+     "k": "i",
+     "label": "The Grave, once more",
+     "t0": 335.152,
+     "t1": 364.242,
+     "short": "Grave"
+    },
+    {
+     "k": "x",
+     "label": "Coda",
+     "t0": 364.242,
+     "t1": 379.24,
+     "short": "coda"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "How many times does the slow music come back once the fast music has started?"
+    },
+    {
+     "t": 0.1,
+     "title": "Grave",
+     "text": "A slow, heavy chord in the low and middle register, then dotted rhythms: the introduction, bars 1-10."
+    },
+    {
+     "t": 72.727,
+     "title": "Allegro",
+     "text": "The fast music, bar 11: the right hand climbs while the left hand rumbles in broken octaves, eight notes a bar.",
+     "ask": "What does the left hand do in the fast music?"
+    },
+    {
+     "t": 106.061,
+     "title": "Second theme",
+     "text": "Bar 51: a new theme, with the hands crossing, in a minor key."
+    },
+    {
+     "t": 137.727,
+     "title": "Closing",
+     "text": "Bar 89: the closing music, now in a major key."
+    },
+    {
+     "t": 174.394,
+     "title": "The Grave breaks in",
+     "text": "Bars 133-136: the slow music returns for four bars, starting from a new chord."
+    },
+    {
+     "t": 203.485,
+     "title": "Development",
+     "text": "Bar 137: the fast music again, travelling through other keys."
+    },
+    {
+     "t": 251.818,
+     "title": "Recapitulation",
+     "text": "Bar 195: the fast first theme at home."
+    },
+    {
+     "t": 337.652,
+     "title": "The Grave once more",
+     "text": "Bars 295-298: after a silence, the slow music one last time, quietly."
+    },
+    {
+     "t": 364.242,
+     "title": "Coda",
+     "text": "Bar 299: a last fast rush to the end."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the slow music breaks back into the fast music.",
+    "targets": [
+     174394,
+     337652
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap the slow returns"
+   }
+  },
+  {
+   "id": "erlkonig",
+   "source": "rec-erlkonig-jackson",
+   "title": "Erlkönig, D. 328",
+   "performer": "Michael Jackson, bass-baritone",
+   "year": "2012",
+   "composer": "Franz Schubert (poem by Johann Wolfgang von Goethe)",
+   "composed": "1815",
+   "start": 0.0,
+   "end": null,
+   "lede": "Schubert set Goethe's ballad in 1815 and published it in 1821 as his Opus 1. One singer plays all four characters, the narrator, the father, the son and the Erl-King, over piano triplets that never let up until the last line.[[lumen-erlkonig]] On this recording it is sung a whole tone low, in F minor instead of Schubert's G minor. The singer published his recording on IMSLP in 2012, under a Creative Commons licence.[[imslp-erlkonig]]",
+   "rec": "Michael Jackson, bass-baritone; piano: not named on the source. Sung a whole tone low (F minor instead of G minor). Self-published on IMSLP (file #186613, uploaded 11 March 2012) under Creative Commons Attribution 3.0 (CC BY 3.0); copy on Wikimedia Commons. Used in good faith. Complete song; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Piano introduction",
+     "t0": 0.0,
+     "t1": 25.7,
+     "short": "intro"
+    },
+    {
+     "k": "x",
+     "label": "Narrator",
+     "t0": 25.7,
+     "t1": 58.9,
+     "short": "narrator"
+    },
+    {
+     "k": "A",
+     "label": "Father",
+     "t0": 58.9,
+     "t1": 66.4,
+     "short": "father"
+    },
+    {
+     "k": "B",
+     "label": "Son",
+     "t0": 66.4,
+     "t1": 83.9,
+     "short": "son"
+    },
+    {
+     "k": "A",
+     "label": "Father",
+     "t0": 83.9,
+     "t1": 92.0,
+     "short": "father"
+    },
+    {
+     "k": "C",
+     "label": "Erl-King",
+     "t0": 92.0,
+     "t1": 115.9,
+     "short": "Erl-King"
+    },
+    {
+     "k": "B",
+     "label": "Son: the first cry",
+     "t0": 115.9,
+     "t1": 129.0,
+     "short": "son"
+    },
+    {
+     "k": "A",
+     "label": "Father",
+     "t0": 129.0,
+     "t1": 138.6,
+     "short": "father"
+    },
+    {
+     "k": "C",
+     "label": "Erl-King",
+     "t0": 138.6,
+     "t1": 153.3,
+     "short": "Erl-King"
+    },
+    {
+     "k": "B",
+     "label": "Son: the second cry",
+     "t0": 153.3,
+     "t1": 167.4,
+     "short": "son"
+    },
+    {
+     "k": "A",
+     "label": "Father",
+     "t0": 167.4,
+     "t1": 185.5,
+     "short": "father"
+    },
+    {
+     "k": "C",
+     "label": "Erl-King",
+     "t0": 185.5,
+     "t1": 195.5,
+     "short": "Erl-King"
+    },
+    {
+     "k": "B",
+     "label": "Son: the third cry",
+     "t0": 195.5,
+     "t1": 214.1,
+     "short": "son"
+    },
+    {
+     "k": "x",
+     "label": "Narrator: the ride home",
+     "t0": 214.1,
+     "t1": 232.1,
+     "short": "narrator"
+    },
+    {
+     "k": "x",
+     "label": "The end",
+     "t0": 232.1,
+     "t1": 247.04,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "One singer, four characters. Can you tell who is speaking from the voice and the piano alone?"
+    },
+    {
+     "t": 0.4,
+     "title": "The ride",
+     "text": "The piano's right hand hammers one note in octaves, three to a beat, about seven a second; the left hand rumbles upward."
+    },
+    {
+     "t": 25.7,
+     "title": "Narrator",
+     "text": "About 0:26: the narrator sets the scene. Who rides so late through night and wind? A father with his child."
+    },
+    {
+     "t": 58.9,
+     "title": "Father",
+     "text": "About 0:59: the father, low and steady: my son, why do you hide your face?[[wiki-erlkonig]]",
+     "ask": "Low and steady, or high and frightened?"
+    },
+    {
+     "t": 66.4,
+     "title": "Son",
+     "text": "About 1:06: the son, higher: father, don't you see the Erl-King?"
+    },
+    {
+     "t": 92.0,
+     "title": "Erl-King",
+     "text": "About 1:32: the Erl-King, softly and sweetly, over a lighter piano: a bass note on the beat and soft chords. His three speeches are 8 to 10 dB quieter than the son's cries on this recording."
+    },
+    {
+     "t": 115.9,
+     "title": "The first cry",
+     "text": "At 1:55.9: \"Mein Vater, mein Vater!\" The son's cries are among the loudest moments of the song."
+    },
+    {
+     "t": 153.3,
+     "title": "The second cry",
+     "text": "At 2:33.3 the son cries out again, a step higher."
+    },
+    {
+     "t": 195.5,
+     "title": "The third cry",
+     "text": "At 3:15.5, a step higher still: \"jetzt faßt er mich an\", he's grabbing me now.[[wiki-erlkonig]]"
+    },
+    {
+     "t": 214.1,
+     "title": "The ride home",
+     "text": "About 3:34: the narrator again; the father rides faster."
+    },
+    {
+     "t": 232.1,
+     "title": "War tot",
+     "text": "The hammering stops by 3:52. The last line is sung almost alone, \"In seinen Armen das Kind war tot\", in his arms the child was dead; two loud chords end the song at 4:00.5 and 4:01.5."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the son cries out to his father.",
+    "targets": [
+     115900,
+     153300,
+     195500
+    ],
+    "tolerance_ms": 1500,
+    "label": "Tap the son's cries"
+   }
+  },
+  {
+   "id": "gute-nacht",
+   "source": "rec-gute-nacht-crasnaru",
+   "title": "Winterreise, D. 911: No. 1, \"Gute Nacht\"",
+   "performer": "George-Emil Crasnaru (bass), Valentin Gheorghiu (piano)",
+   "year": "archived 1977",
+   "composer": "Franz Schubert (poem by Wilhelm Müller)",
+   "composed": "1827",
+   "start": 0.0,
+   "end": null,
+   "lede": "The first of the twenty-four songs of Winterreise, composed in 1827 to poems by Wilhelm Müller.[[henle-winterreise]] A traveller leaves a town at night: \"Fremd bin ich eingezogen\", I arrived a stranger.[[oxfordsong-gute-nacht]] Four verses, the same music each time, until the last turns to major. Romanian Radio published the recording under a Creative Commons licence.[[europeana-gute-nacht]]",
+   "rec": "George-Emil Crasnaru (bass), Valentin Gheorghiu (piano). Romanian Radio (Societatea Română de Radiodifuziune), magnetic tape ST 17729 I, added to the Romanian Radio archive in 1977 (recording date not given). Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) from the broadcaster, via Europeana. Used in good faith. Complete song; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Tape lead-in",
+     "t0": 0.0,
+     "t1": 3.25,
+     "short": "tape"
+    },
+    {
+     "k": "A",
+     "label": "Verse 1",
+     "t0": 3.25,
+     "t1": 91.3
+    },
+    {
+     "k": "A",
+     "label": "Verse 2",
+     "t0": 91.3,
+     "t1": 183.9
+    },
+    {
+     "k": "A",
+     "label": "Verse 3",
+     "t0": 183.9,
+     "t1": 276.5
+    },
+    {
+     "k": "B",
+     "label": "Verse 4, in major",
+     "t0": 276.5,
+     "t1": 373.0
+    },
+    {
+     "k": "x",
+     "label": "Ending",
+     "t0": 373.0,
+     "t1": 410.83,
+     "short": "end"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "The tape starts with three seconds of hiss. Then: is each verse new music, or the same?"
+    },
+    {
+     "t": 3.25,
+     "title": "Verse 1",
+     "text": "The piano walks in steady even notes, and the voice follows: \"Fremd bin ich eingezogen\", I arrived a stranger.[[oxfordsong-gute-nacht]]"
+    },
+    {
+     "t": 91.3,
+     "title": "Verse 2",
+     "text": "At 1:31.3 the piano's walk begins again: the same music, to the next verse.",
+     "ask": "Same music, or new?"
+    },
+    {
+     "t": 183.9,
+     "title": "Verse 3",
+     "text": "At 3:03.9, the same music a third time."
+    },
+    {
+     "t": 276.5,
+     "title": "Verse 4: major",
+     "text": "At 4:36.5 the last verse begins. When the voice enters, the music has turned to major (measured: the key correlates with major here, with minor in verses 1 to 3). \"Will dich im Traum nicht stören\", I will not disturb you as you dream.[[oxfordsong-gute-nacht]]"
+    },
+    {
+     "t": 373.0,
+     "title": "Ending",
+     "text": "From 6:13 the music grows quieter; the sound ends at about 6:43."
+    }
+   ]
+  }
+ ],
+ "demos": [
+  {
+   "id": "motif",
+   "title": "The rhythm alone, or with its notes",
+   "block": "idea-motif",
+   "pair": [
+    {
+     "name": "rhythm",
+     "label": "Rhythm on one note",
+     "tempo": 96,
+     "beats": 10,
+     "beat_group": 2,
+     "program": 48,
+     "melody": [
+      [
+       0.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       1,
+       0.5,
+       67,
+       96
+      ],
+      [
+       1.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       2,
+       2,
+       67,
+       100
+      ],
+      [
+       4.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       5.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       6,
+       4,
+       67,
+       100
+      ]
+     ]
+    },
+    {
+     "name": "pitched",
+     "label": "Rhythm with the opening's notes",
+     "tempo": 96,
+     "beats": 10,
+     "beat_group": 2,
+     "program": 48,
+     "melody": [
+      [
+       0.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       1,
+       0.5,
+       67,
+       96
+      ],
+      [
+       1.5,
+       0.5,
+       67,
+       96
+      ],
+      [
+       2,
+       2,
+       63,
+       100
+      ],
+      [
+       4.5,
+       0.5,
+       65,
+       96
+      ],
+      [
+       5,
+       0.5,
+       65,
+       96
+      ],
+      [
+       5.5,
+       0.5,
+       65,
+       96
+      ],
+      [
+       6,
+       4,
+       62,
+       100
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tremolo",
+   "title": "Held octaves or a tremolo",
+   "block": "idea-tremolo",
+   "pair": [
+    {
+     "name": "held",
+     "label": "Left hand holds its octaves",
+     "tempo": 132,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       2,
+       60,
+       88
+      ],
+      [
+       2,
+       1,
+       63,
+       88
+      ],
+      [
+       3,
+       1,
+       65,
+       88
+      ],
+      [
+       4,
+       1,
+       67,
+       90
+      ],
+      [
+       5,
+       1,
+       68,
+       90
+      ],
+      [
+       6,
+       2,
+       71,
+       92
+      ],
+      [
+       8,
+       2,
+       72,
+       94
+      ],
+      [
+       10,
+       1,
+       70,
+       90
+      ],
+      [
+       11,
+       1,
+       68,
+       88
+      ],
+      [
+       12,
+       1,
+       67,
+       88
+      ],
+      [
+       13,
+       1,
+       65,
+       86
+      ],
+      [
+       14,
+       2,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       4,
+       36,
+       70
+      ],
+      [
+       0,
+       4,
+       48,
+       70
+      ],
+      [
+       4,
+       4,
+       43,
+       70
+      ],
+      [
+       4,
+       4,
+       55,
+       70
+      ],
+      [
+       8,
+       4,
+       41,
+       70
+      ],
+      [
+       8,
+       4,
+       53,
+       70
+      ],
+      [
+       12,
+       4,
+       43,
+       70
+      ],
+      [
+       12,
+       4,
+       55,
+       70
+      ]
+     ]
+    },
+    {
+     "name": "tremolo",
+     "label": "Left hand in tremolo",
+     "tempo": 132,
+     "beats": 16,
+     "beat_group": 4,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       2,
+       60,
+       88
+      ],
+      [
+       2,
+       1,
+       63,
+       88
+      ],
+      [
+       3,
+       1,
+       65,
+       88
+      ],
+      [
+       4,
+       1,
+       67,
+       90
+      ],
+      [
+       5,
+       1,
+       68,
+       90
+      ],
+      [
+       6,
+       2,
+       71,
+       92
+      ],
+      [
+       8,
+       2,
+       72,
+       94
+      ],
+      [
+       10,
+       1,
+       70,
+       90
+      ],
+      [
+       11,
+       1,
+       68,
+       88
+      ],
+      [
+       12,
+       1,
+       67,
+       88
+      ],
+      [
+       13,
+       1,
+       65,
+       86
+      ],
+      [
+       14,
+       2,
+       67,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0.0,
+       0.5,
+       36,
+       54
+      ],
+      [
+       0.5,
+       0.5,
+       48,
+       54
+      ],
+      [
+       1.0,
+       0.5,
+       36,
+       54
+      ],
+      [
+       1.5,
+       0.5,
+       48,
+       54
+      ],
+      [
+       2.0,
+       0.5,
+       36,
+       54
+      ],
+      [
+       2.5,
+       0.5,
+       48,
+       54
+      ],
+      [
+       3.0,
+       0.5,
+       36,
+       54
+      ],
+      [
+       3.5,
+       0.5,
+       48,
+       54
+      ],
+      [
+       4.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       4.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       5.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       5.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       6.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       6.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       7.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       7.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       8.0,
+       0.5,
+       41,
+       54
+      ],
+      [
+       8.5,
+       0.5,
+       53,
+       54
+      ],
+      [
+       9.0,
+       0.5,
+       41,
+       54
+      ],
+      [
+       9.5,
+       0.5,
+       53,
+       54
+      ],
+      [
+       10.0,
+       0.5,
+       41,
+       54
+      ],
+      [
+       10.5,
+       0.5,
+       53,
+       54
+      ],
+      [
+       11.0,
+       0.5,
+       41,
+       54
+      ],
+      [
+       11.5,
+       0.5,
+       53,
+       54
+      ],
+      [
+       12.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       12.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       13.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       13.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       14.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       14.5,
+       0.5,
+       55,
+       54
+      ],
+      [
+       15.0,
+       0.5,
+       43,
+       54
+      ],
+      [
+       15.5,
+       0.5,
+       55,
+       54
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verse-mode",
+   "title": "The same verse in minor and in major",
+   "block": "idea-mode",
+   "pair": [
+    {
+     "name": "minor",
+     "label": "The verse in minor",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       1,
+       68,
+       88
+      ],
+      [
+       3,
+       1,
+       67,
+       88
+      ],
+      [
+       4,
+       1,
+       65,
+       86
+      ],
+      [
+       5,
+       1,
+       63,
+       86
+      ],
+      [
+       6,
+       2,
+       62,
+       86
+      ],
+      [
+       8,
+       1,
+       63,
+       88
+      ],
+      [
+       9,
+       1,
+       65,
+       88
+      ],
+      [
+       10,
+       1,
+       67,
+       88
+      ],
+      [
+       11,
+       1,
+       68,
+       88
+      ],
+      [
+       12,
+       1,
+       67,
+       86
+      ],
+      [
+       13,
+       1,
+       65,
+       86
+      ],
+      [
+       14,
+       2,
+       60,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       0.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       0.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       63,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       63,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       59,
+       56
+      ]
+     ]
+    },
+    {
+     "name": "major",
+     "label": "The verse in major",
+     "tempo": 120,
+     "beats": 16,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       1,
+       67,
+       88
+      ],
+      [
+       1,
+       1,
+       67,
+       88
+      ],
+      [
+       2,
+       1,
+       69,
+       88
+      ],
+      [
+       3,
+       1,
+       67,
+       88
+      ],
+      [
+       4,
+       1,
+       65,
+       86
+      ],
+      [
+       5,
+       1,
+       64,
+       86
+      ],
+      [
+       6,
+       2,
+       62,
+       86
+      ],
+      [
+       8,
+       1,
+       64,
+       88
+      ],
+      [
+       9,
+       1,
+       65,
+       88
+      ],
+      [
+       10,
+       1,
+       67,
+       88
+      ],
+      [
+       11,
+       1,
+       69,
+       88
+      ],
+      [
+       12,
+       1,
+       67,
+       86
+      ],
+      [
+       13,
+       1,
+       65,
+       86
+      ],
+      [
+       14,
+       2,
+       60,
+       88
+      ]
+     ],
+     "accomp": [
+      [
+       0.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       0.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       0.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       0.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       1.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       1.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       2.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       2.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       3.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       3.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       4.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       4.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       5.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       5.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       6.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       6.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       47,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       7.0,
+       0.5,
+       62,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       47,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       7.5,
+       0.5,
+       62,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       8.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       8.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       9.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       9.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       10.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       10.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       48,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       55,
+       56
+      ],
+      [
+       11.0,
+       0.5,
+       64,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       48,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       55,
+       56
+      ],
+      [
+       11.5,
+       0.5,
+       64,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       12.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       12.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       13.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       13.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       14.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       14.5,
+       0.5,
+       59,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       43,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       53,
+       56
+      ],
+      [
+       15.0,
+       0.5,
+       59,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       43,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       53,
+       56
+      ],
+      [
+       15.5,
+       0.5,
+       59,
+       56
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "leaning", "home", "away", "away", "leaning", "leaning", "home"],
+  "title": "Beethoven's orchestra, about 1808, and a song at the piano",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Strings",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Plays the storm's figure: three quick notes and a long one, twice, a step apart, then a climb and a fall (bars 1-4).",
+    "more": "The leader of the strings; its lowest string is the G below middle C.[[vsl-violin]] In the Fifth Symphony the violins carry the gentle second theme while the low strings knock out the motif beneath them.",
+    "img": "cs-violin",
+    "img_alt": "A violin seen from the front",
+    "real": {
+     "source": "rec-lark-musopen",
+     "start": 10.8,
+     "end": 28.0,
+     "label": "Musopen String Quartet, 2012: Haydn, \"The Lark\" quartet, opening"
+    }
+   },
+   {
+    "id": "viola",
+    "name": "Viola",
+    "family": "strings",
+    "gm_program": 41,
+    "group": "Strings",
+    "range": [
+     48,
+     93
+    ],
+    "range_text": "C3 to A6",
+    "range_cite": "vsl-viola",
+    "role": "Trembles on one middle note in quick repeated notes through the storm, a string tremolo.",
+    "more": "A little larger and lower than the violin; its lowest string is the C below middle C.[[vsl-viola]] String players make a tremolo with very quick strokes of the bow.[[lilypond-tremolo]] No modern recording of a solo viola that passes the course's checks is in the course yet, so there is no real excerpt.",
+    "img": "cs-viola",
+    "img_alt": "A viola seen from the front"
+   },
+   {
+    "id": "cello",
+    "name": "Cello",
+    "family": "strings",
+    "gm_program": 42,
+    "group": "Strings",
+    "range": [
+     36,
+     81
+    ],
+    "range_text": "C2 to A5",
+    "range_cite": "vsl-cello",
+    "role": "Pounds the root of each chord (the note that names it) in eighth notes through the storm, then holds long notes under the song.",
+    "more": "Held between the knees and played with a bow; its lowest string is the C two octaves below middle C.[[vsl-cello]] In the Eroica the cellos play the opening tune after the two chords.",
+    "img": "cs-cello",
+    "img_alt": "An eighteenth-century Austrian cello seen from the front"
+   },
+   {
+    "id": "bass",
+    "name": "Double bass",
+    "family": "strings",
+    "gm_program": 43,
+    "group": "Strings",
+    "range": [
+     28,
+     67
+    ],
+    "range_text": "E1 to G4 on the four-string bass, down to B0 on a five-string (sounding)",
+    "range_cite": "vsl-double-bass",
+    "written": "Sounds an octave lower than written",
+    "role": "Doubles the cello an octave lower, on every beat of the storm.",
+    "more": "The lowest of the strings; its part is written an octave higher than it sounds.[[vsl-double-bass]] Its lowest notes are lost on most laptop and phone speakers: best on headphones."
+   },
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Woodwinds",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (the modern flute)",
+    "range_cite": "vsl-flute",
+    "role": "Answers the violin's long notes from high above, and doubles the close an octave up.",
+    "more": "Blown across a hole, with no reed.[[vsl-flute]]",
+    "img": "cs-flute",
+    "img_alt": "An eighteenth-century wooden transverse flute"
+   },
+   {
+    "id": "oboe",
+    "name": "Oboe",
+    "family": "woodwind",
+    "gm_program": 68,
+    "group": "Woodwinds",
+    "range": [
+     58,
+     91
+    ],
+    "range_text": "B♭3 to G6 (the modern oboe)",
+    "range_cite": "vsl-oboe",
+    "role": "Doubles the violin's climb and fall in bars 3-4.",
+    "more": "A double reed: two blades of cane vibrate against each other.[[vsl-oboe]] In the Fifth Symphony's recapitulation the orchestra stops and one oboe plays alone, slowly: the excerpt.",
+    "img": "cs-oboe",
+    "img_alt": "An eighteenth-century boxwood oboe with brass keys",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 270.5,
+     "end": 284.5,
+     "label": "Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the oboe alone"
+    }
+   },
+   {
+    "id": "clarinet",
+    "name": "Clarinet",
+    "family": "woodwind",
+    "gm_program": 71,
+    "group": "Woodwinds",
+    "range": [
+     50,
+     94
+    ],
+    "range_text": "Sounds D3 to B♭6 (the modern B♭ clarinet)",
+    "range_cite": "vsl-clarinet",
+    "written": "B-flat instrument: sounds a major second lower than written",
+    "role": "Holds one soft middle note in every bar.",
+    "more": "A single reed on a cylindrical tube.[[vsl-clarinet]]",
+    "img": "cs-clarinet",
+    "img_alt": "A boxwood clarinet with brass keys, late eighteenth century"
+   },
+   {
+    "id": "bassoon",
+    "name": "Bassoon",
+    "family": "woodwind",
+    "gm_program": 70,
+    "group": "Woodwinds",
+    "range": [
+     34,
+     75
+    ],
+    "range_text": "B♭1 to E♭5 (the modern bassoon)",
+    "range_cite": "vsl-bassoon",
+    "role": "Doubles the bass on beats one and three in the storm, then climbs into the song's last bar.",
+    "more": "The bass of the woodwinds.[[vsl-bassoon]] In the Fifth Symphony's recapitulation the horn call comes back on the bassoons, at 5:05.4 on the Fulda recording.[[wiki-sym5]]",
+    "img": "cs-bassoon-whole",
+    "img_alt": "An eighteenth-century wooden bassoon"
+   },
+   {
+    "id": "horn",
+    "name": "Natural horn",
+    "family": "brass",
+    "gm_program": 60,
+    "group": "Brass and drums",
+    "range": [
+     35,
+     77
+    ],
+    "range_text": "Built without valves, a natural horn has far fewer notes than a modern one; the modern horn sounds about B1 to F5",
+    "range_cite": "vsl-horn",
+    "role": "Holds the storm's long notes on G and C, the notes a horn crooked in C plays open, and a long G under the song.",
+    "more": "No valves (they were patented only in 1818): one coiled tube, whose open notes are one harmonic series.[[vsl-horn,wiki-stolzel]] In the Eroica one horn comes in too early, and in the Fifth the horns turn the motif into a call: the excerpt starts with that call, then the strings take over.",
+    "img": "cs-horn",
+    "img_alt": "A brass natural horn with a wide bell and a removable crook",
+    "real": {
+     "source": "rec-sym5-fulda",
+     "start": 42.8,
+     "end": 52.8,
+     "label": "A modern valved horn, standing in for the natural horn. Fulda Symphonic Orchestra, 2002: Beethoven, Fifth Symphony, the horn call (0:43.6), then the strings"
+    }
+   },
+   {
+    "id": "trumpet",
+    "name": "Natural trumpet",
+    "family": "brass",
+    "gm_program": 56,
+    "group": "Brass and drums",
+    "range": [
+     54,
+     84
+    ],
+    "range_text": "Built without valves, a natural trumpet has far fewer notes than a modern one; the modern trumpet in C plays F♯3 to C6",
+    "range_cite": "vsl-trumpet",
+    "role": "Punches the storm's long notes and plays a fanfare into the last bar, only on notes of the harmonic series on C.",
+    "more": "Like the horn, the trumpet of 1808 had no valves: valves for brass instruments were patented only in 1818.[[vsl-trumpet,wiki-stolzel]] The excerpt is a modern performance of Handel, from chapter 3.",
+    "img": "cs-trumpet-whole",
+    "img_alt": "A long brass natural trumpet with no valves",
+    "real": {
+     "source": "rec-hornpipe-usmc",
+     "start": 15.4,
+     "end": 30.0,
+     "label": "Modern valved trumpets, standing in for natural trumpets. Marine Chamber Orchestra, 2017: Handel, Water Music, Alla hornpipe (trumpets and drums, answered by horns)"
+    }
+   },
+   {
+    "id": "timpani",
+    "name": "Timpani",
+    "family": "percussion",
+    "gm_program": 47,
+    "group": "Brass and drums",
+    "range": [
+     36,
+     61
+    ],
+    "range_text": "About C2 to C♯4 across a set of drums",
+    "range_cite": "vsl-timpani",
+    "role": "Tuned to C and G, the home note and its fifth: strokes on the storm's downbeats, a roll on G before the end.",
+    "more": "Kettledrums, tuned to definite notes.[[vsl-timpani]]",
+    "img": "cs-timpani",
+    "img_alt": "A single copper kettledrum with tuning screws around its rim"
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "The song",
+    "range": [
+     24,
+     96
+    ],
+    "range_text": "Six octaves, C1 to C7, the range of the Broadwood piano Beethoven received from London; the sound is General MIDI's modern piano",
+    "range_cite": "sjsu-broadwood",
+    "role": "Accompanies the song: a broken-octave tremolo in the left hand, soft chords on the beat in the right.",
+    "more": "Built in 1817, the Broadwood grand Thomas Broadwood gave Beethoven spanned six octaves; Franz Liszt later gave it to the Hungarian National Museum.[[sjsu-broadwood]] The picture shows a Viennese grand of about 1815-20. No public-domain or open recording of a piano of the time has passed the course's checks yet, so there is no real excerpt.",
+    "img": "bs-piano-bohm",
+    "img_alt": "A grand piano in pale burled wood with gilt borders and gilt eagles on its legs"
+   },
+   {
+    "id": "voice",
+    "name": "Voice (bass)",
+    "family": "voice",
+    "gm_program": 53,
+    "group": "The song",
+    "range": [
+     40,
+     67
+    ],
+    "range_text": "About E2 to G4 (a low male voice)",
+    "role": "Sings a four-bar phrase over the piano in bars 5-8, falling to the home note at the end.",
+    "more": "Schubert's songs are for one voice and piano, and are sung by every kind of voice, often moved up or down to suit it; for Winterreise Schubert himself set the precedent.[[wiki-winterreise]] The song recordings in this chapter are lower than written: Erlkönig by a whole tone, Gute Nacht, which Schubert wrote in D minor, by a major third (measured in B-flat minor, a key in which Peters published the song for lower voices).[[wiki-winterreise]] The excerpt is the first verse of Gute Nacht.",
+    "img": "bs-schubertiade-schwind",
+    "img_alt": "A crowded parlour around a square piano",
+    "real": {
+     "source": "rec-gute-nacht-crasnaru",
+     "start": 10.0,
+     "end": 26.0,
+     "label": "George-Emil Crasnaru (bass), Valentin Gheorghiu (piano), Romanian Radio, archived 1977: Schubert, Gute Nacht, verse 1"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Full orchestra and song",
+    "parts": [
+     "violin",
+     "viola",
+     "cello",
+     "bass",
+     "flute",
+     "oboe",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "trumpet",
+     "timpani",
+     "piano",
+     "voice"
+    ]
+   },
+   {
+    "label": "Strings only",
+    "parts": [
+     "violin",
+     "viola",
+     "cello",
+     "bass"
+    ]
+   },
+   {
+    "label": "The storm's figure",
+    "parts": [
+     "violin",
+     "oboe",
+     "flute"
+    ]
+   },
+   {
+    "label": "Brass and drums",
+    "parts": [
+     "horn",
+     "trumpet",
+     "timpani"
+    ]
+   },
+   {
+    "label": "The low end",
+    "parts": [
+     "cello",
+     "bass",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "A song at the piano",
+    "parts": [
+     "voice",
+     "piano"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1804,
+   "title": "A name scraped out",
+   "text": "After Napoleon proclaims himself emperor in May, Beethoven scrapes \"intitolata Bonaparte\" from the title page of his Third Symphony, leaving a hole in the paper.[[gdm-eroica]]"
+  },
+  {
+   "year": 1808,
+   "title": "The Fifth and the Sixth",
+   "text": "On 22 December, at the Theater an der Wien, Beethoven's Fifth and Sixth Symphonies are first played in one long concert.[[esm-sym5]]"
+  },
+  {
+   "year": 1815,
+   "title": "Erlkönig",
+   "text": "Schubert, aged eighteen, sets Goethe's ballad for one voice and piano; published in 1821 as his Opus 1.[[lumen-erlkonig]]"
+  },
+  {
+   "year": 1824,
+   "title": "The Ninth",
+   "text": "Beethoven's Ninth Symphony, with a choral finale on Schiller's \"An die Freude\", is first performed at the Kärntnertor Theatre in Vienna on 7 May.[[bh-sym9,esm-sym9]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "The sonata-form map of the Fifth Symphony",
+   "block": "deeper-fifth-map"
+  },
+  {
+   "title": "The keys of Erlkönig",
+   "block": "deeper-erlkonig"
+  },
+  {
+   "title": "The map of the Pathétique",
+   "block": "deeper-pathetique"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "Piano Sonata No. 8, \"Pathétique\" (complete)",
+   "who": "Ludwig van Beethoven",
+   "year": "1798",
+   "note": "After the first movement: a slow movement with one of his best-known singing tunes, and a rondo finale.",
+   "hear": "pathetique 72.6-83.5",
+   "hear_label": "the fast music, in our render"
+  },
+  {
+   "work": "Symphony No. 3, \"Eroica\" (complete)",
+   "who": "Ludwig van Beethoven",
+   "year": "1804",
+   "note": "After the long first movement, a funeral march, a scherzo with three horns in its trio, and variations.",
+   "hear": "eroica 509.5-522.5",
+   "hear_label": "the horn that comes in too early"
+  },
+  {
+   "work": "Symphony No. 5 (complete)",
+   "who": "Ludwig van Beethoven",
+   "year": "1808",
+   "note": "Follow the four-note rhythm into the scherzo and on into the finale, where piccolo, contrabassoon and trombones join.",
+   "hear": "sym5 0-6.5",
+   "hear_label": "the opening motif"
+  },
+  {
+   "work": "Symphony No. 6, \"Pastoral\"",
+   "who": "Ludwig van Beethoven",
+   "year": "1808",
+   "note": "Premiered in the same concert as the Fifth: a symphony about the countryside."
+  },
+  {
+   "work": "Symphony No. 9",
+   "who": "Ludwig van Beethoven",
+   "year": "1824",
+   "note": "The symphony that ends with voices: soloists and choir sing Schiller's \"An die Freude\"."
+  },
+  {
+   "work": "Erlkönig",
+   "who": "Franz Schubert",
+   "year": "1815",
+   "note": "Hear it again and follow only the piano: when does the hammering change?",
+   "hear": "erlkonig 91.5-103.5",
+   "hear_label": "the Erl-King"
+  },
+  {
+   "work": "Winterreise (complete)",
+   "who": "Franz Schubert",
+   "year": "1827",
+   "note": "All twenty-four songs of the winter journey, from \"Gute Nacht\" to \"Der Leiermann\".",
+   "hear": "gute-nacht 286.1-300.1",
+   "hear_label": "Gute Nacht, the last verse in major"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1821",
+   "title": "A song of a night ride, a painting of a river",
+   "block": "bridge-1821"
+  },
+  {
+   "kicker": "Bridge · 1827",
+   "title": "A winter journey and a view from a window",
+   "block": "bridge-1827"
+  }
+ ],
+ "meanwhile_from": 1800,
+ "meanwhile_to": 1830,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "painting",
+   "label": "Painting"
+  },
+  {
+   "id": "literature",
+   "label": "Literature and letters"
+  },
+  {
+   "id": "invention",
+   "label": "Science and events"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "heiligenstadt",
+   "lane": "literature",
+   "year": 1802,
+   "title": "The Heiligenstadt letter",
+   "text": "On 6 October 1802, at Heiligenstadt near Vienna, Beethoven writes to his brothers that he is going deaf, a letter he never sends.[[ws-heiligenstadt]]",
+   "img": "mw-heiligenstadt",
+   "alt": "First page of Beethoven's manuscript of the Heiligenstadt Testament, 1802",
+   "bridge": false
+  },
+  {
+   "id": "eroica",
+   "lane": "music",
+   "year": 1804,
+   "title": "The <em>Eroica</em>'s title page",
+   "text": "Beethoven scrapes Bonaparte's name off his new symphony's title page.[[gdm-eroica]]",
+   "img": "bs-eroica-title",
+   "alt": "Handwritten title page with a hole in the paper",
+   "bridge": false
+  },
+  {
+   "id": "hannibal",
+   "lane": "painting",
+   "year": 1812,
+   "title": "Turner's <em>Snow Storm</em>",
+   "text": "J. M. W. Turner exhibits <em>Snow Storm: Hannibal and his Army Crossing the Alps</em>.[[tate-hannibal]]",
+   "img": "bs-turner-hannibal",
+   "alt": "A dark curve of storm cloud over a valley, with a small pale sun",
+   "bridge": false
+  },
+  {
+   "id": "concert-1808",
+   "lane": "music",
+   "year": 1808,
+   "title": "One long concert",
+   "text": "The Fifth and Sixth Symphonies are first played on 22 December at the Theater an der Wien.[[esm-sym5]]",
+   "img": "mw-concert-1808",
+   "alt": "Coloured lithograph of the Theater an der Wien seen from several sides",
+   "bridge": false
+  },
+  {
+   "id": "erlkonig-1815",
+   "lane": "music",
+   "year": 1815,
+   "title": "<em>Erlkönig</em>",
+   "text": "Schubert, eighteen, sets Goethe's ballad for voice and piano.[[lumen-erlkonig]]",
+   "img": "mw-erlkonig-1815",
+   "alt": "Moritz von Schwind's painting of the Erlkönig ride: a father on horseback holding his child",
+   "bridge": false
+  },
+  {
+   "id": "broadwood",
+   "lane": "invention",
+   "year": 1817,
+   "title": "A six-octave piano",
+   "text": "Thomas Broadwood of London gives Beethoven a six-octave grand piano, built that year.[[sjsu-broadwood]]",
+   "bridge": false
+  },
+  {
+   "id": "frankenstein",
+   "lane": "literature",
+   "year": 1818,
+   "title": "<em>Frankenstein</em>",
+   "text": "Mary Shelley's novel is published anonymously in London, in three volumes.[[nlm-frankenstein,cove-frankenstein]]",
+   "img": "bs-frankenstein-1818",
+   "alt": "Printed title page of Frankenstein, volume 1, London, 1818",
+   "bridge": false
+  },
+  {
+   "id": "outing-1820",
+   "lane": "painting",
+   "year": 1820,
+   "title": "Schubert's circle on an outing",
+   "text": "Leopold Kupelwieser paints Schubert's circle crowded into a carriage on a country outing.[[commons-kupelwieser]]",
+   "img": "bs-schubertianer-1820",
+   "alt": "Watercolour of an open carriage crowded with people, two horses prancing",
+   "bridge": false
+  },
+  {
+   "id": "goya",
+   "lane": "painting",
+   "year": 1820,
+   "title": "Goya's Black Paintings",
+   "text": "Francisco Goya paints the dark scenes known as the Black Paintings on the walls of his house, the Quinta del Sordo.[[fga-saturn]]",
+   "img": "mw-goya",
+   "alt": "Goya's painting The Pilgrimage to San Isidro, one of his Black Paintings",
+   "when": "about 1820–23",
+   "bridge": false
+  },
+  {
+   "id": "op1",
+   "lane": "music",
+   "year": 1821,
+   "title": "<em>Erlkönig</em>, Opus 1",
+   "text": "Schubert publishes <em>Erlkönig</em> as his Opus 1.[[lumen-erlkonig]]",
+   "img": "mw-op1",
+   "alt": "Title page of the first edition of Schubert's Erlkönig, Opus 1, Diabelli, 1821",
+   "hear": "erlkonig 0.4-12",
+   "hear_label": "hear the piano before the voice",
+   "bridge": true
+  },
+  {
+   "id": "haywain",
+   "lane": "painting",
+   "year": 1821,
+   "title": "<em>The Hay Wain</em>",
+   "text": "John Constable shows <em>The Hay Wain</em> at the Royal Academy in London.[[ng-haywain]]",
+   "img": "bs-hay-wain",
+   "alt": "A horse-drawn hay cart crossing shallow water beside a cottage",
+   "bridge": true
+  },
+  {
+   "id": "schubertiade",
+   "lane": "music",
+   "year": 1821,
+   "title": "Schubertiades",
+   "text": "Evenings of Schubert's music among his friends become known as Schubertiades; the word is in common use from about 1821.[[wgw-schubertiade]]",
+   "img": "mw-schubertiade",
+   "alt": "Painting of Schubert at the piano among friends at a Schubertiade",
+   "bridge": false
+  },
+  {
+   "id": "ninth",
+   "lane": "music",
+   "year": 1824,
+   "title": "The Ninth",
+   "text": "Beethoven's Ninth Symphony, with its choral finale, is first performed in Vienna on 7 May.[[esm-sym9,wphil-sym9]]",
+   "img": "mw-ninth",
+   "alt": "A page of Beethoven's manuscript of the Ninth Symphony",
+   "bridge": false
+  },
+  {
+   "id": "stockton",
+   "lane": "invention",
+   "year": 1825,
+   "title": "A steam railway opens",
+   "text": "On 27 September, the opening day of the Stockton and Darlington Railway, the locomotive <em>Locomotion</em> draws 33 wagons nine miles from Shildon to Stockton.[[smg-locomotion,smgj-sdr]]",
+   "img": "bs-skerne-1825",
+   "alt": "Watercolour of a stone bridge with one large round arch and two small side arches, with handwritten notes",
+   "bridge": false
+  },
+  {
+   "id": "beethoven-death",
+   "lane": "music",
+   "year": 1827,
+   "title": "Beethoven dies",
+   "text": "Beethoven dies in Vienna on 26 March.[[bh-death]]",
+   "img": "mw-beethoven-death",
+   "alt": "Josef Danhauser's drawing of Beethoven on his deathbed, 1827",
+   "bridge": false
+  },
+  {
+   "id": "winterreise",
+   "lane": "music",
+   "year": 1827,
+   "title": "<em>Winterreise</em>",
+   "text": "Schubert composes the twenty-four songs of <em>Winterreise</em>, to poems by Wilhelm Müller.[[henle-winterreise]]",
+   "img": "mw-winterreise",
+   "alt": "Schubert's manuscript of Der Leiermann, the last song of Winterreise",
+   "hear": "gute-nacht 12-26",
+   "hear_label": "hear its first song",
+   "bridge": true
+  },
+  {
+   "id": "niepce",
+   "lane": "invention",
+   "year": 1827,
+   "title": "The oldest surviving camera photograph",
+   "text": "Nicéphore Niépce records the view from his window on a pewter plate coated with bitumen, after days of exposure.[[hrc-niepce]] The picture shows the original plate in its gilt frame.",
+   "img": "bs-niepce-plate",
+   "alt": "The original Niépce heliograph plate in its gilt frame",
+   "bridge": true
+  },
+  {
+   "id": "schubert-death",
+   "lane": "music",
+   "year": 1828,
+   "title": "Schubert dies",
+   "text": "Schubert dies in Vienna on 19 November, aged thirty-one.[[wgw-schubert]]",
+   "bridge": false
+  },
+  {
+   "id": "lmr",
+   "lane": "invention",
+   "year": 1830,
+   "title": "Liverpool to Manchester",
+   "text": "The Liverpool and Manchester Railway opens on 15 September.[[lm-lmr]]",
+   "img": "mw-lmr",
+   "alt": "Engraving of the Duke of Wellington's train ready to leave Liverpool, 1830",
+   "bridge": false
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Motif",
+   "html": "A short, recognisable group of notes, a rhythm and a shape, that a composer repeats and changes to build a longer piece.[[lilypond-motive]]"
+  },
+  {
+   "term": "Motivic development",
+   "html": "Building music by repeating a motif and changing it: on new notes, in new instruments, cut down to a fragment, or piled up."
+  },
+  {
+   "term": "Development",
+   "html": "The middle stage of sonata form, where fragments of the themes travel through many keys."
+  },
+  {
+   "term": "Recapitulation",
+   "html": "The third stage of sonata form: the exposition's themes return, the second now in the home key too."
+  },
+  {
+   "term": "Coda",
+   "html": "Italian for \"tail\": the closing section of a movement, after its main plan has run its course."
+  },
+  {
+   "term": "Tremolo",
+   "html": "Italian for \"trembling\": a very fast repetition of one note, or a fast back-and-forth between two notes.[[wiki-tremolo,lilypond-tremolo]]"
+  },
+  {
+   "term": "Lied",
+   "html": "German for \"song\" (plural Lieder): an art song, a poem set to music for solo voice and piano.[[lumen-artsong]]"
+  },
+  {
+   "term": "Through-composed",
+   "html": "A song in which each part of the poem gets new music, instead of one tune repeated for every verse.[[lumen-artsong,lumen-erlkonig]]"
+  },
+  {
+   "term": "Strophic",
+   "html": "A song in which every verse of the poem is sung to the same music.[[lumen-artsong]]"
+  },
+  {
+   "term": "Modified strophic",
+   "html": "A strophic song in which the music changes for some verses while the tune stays recognisable.[[lumen-artsong]]"
+  },
+  {
+   "term": "Song cycle",
+   "html": "A group of songs meant to be performed together, in order, so that they tell a story or form one whole.[[lumen-artsong]]"
+  },
+  {
+   "term": "Symphony",
+   "html": "A large work for orchestra in several movements, usually four."
+  }
+ ],
+ "sources": [
+  {
+   "id": "esm-sym5",
+   "text": "Eastman School of Music, Beethoven Symphony Basics, \"Symphony No. 5\" (the concert of 22 December 1808: also the Sixth Symphony, the Fourth Piano Concerto, the Choral Fantasy and parts of the Mass in C; the four-note opening gesture).",
+   "url": "https://www.esm.rochester.edu/beethoven/?p=24"
+  },
+  {
+   "id": "bh-sym5",
+   "text": "Beethoven-Haus Bonn, work page, Symphony No. 5 in C minor, Op. 67 (first performed December 1808, Theater an der Wien, with the Sixth; the \"fate knocks at the door\" story doubtful, from Schindler).",
+   "url": "https://www.beethoven.de/en/work/view/6260401733894144"
+  },
+  {
+   "id": "bso-sym5",
+   "text": "Boston Symphony Orchestra, \"Beethoven: Symphony No. 5\" (the four-note tattoo; the fate quotation \"maybe he said that, maybe not\").",
+   "url": "https://www.bso.org/works/beethoven-symphony-no-5"
+  },
+  {
+   "id": "laphil-sym5",
+   "text": "John Henken, programme note on Symphony No. 5 (Los Angeles Philharmonic / Hollywood Bowl): the four-note rhythmic motif runs through the work; the finale introduces piccolo, three trombones and contrabassoon.",
+   "url": "https://www.hollywoodbowl.com/musicdb/pieces/4017/symphony-no-5-in-c-minor-op-67"
+  },
+  {
+   "id": "bh-eroica",
+   "text": "Beethoven-Haus Bonn, work page, Symphony No. 3, Op. 55 (composed 1803 to early 1804; dedicated to Prince Lobkowitz; private performance at his palace, 1804; the erased title).",
+   "url": "https://www.beethoven.de/en/work/view/5529920004423680"
+  },
+  {
+   "id": "gdm-eroica",
+   "text": "Gesellschaft der Musikfreunde in Wien (Musikverein), archive, \"Beethoven's Eroica\" (the copyist's score with Beethoven's entries; \"intitolata Bonaparte\" scraped out after May 1804, leaving a hole).",
+   "url": "https://musikverein.at/en/archiv/beethovens_eroica/"
+  },
+  {
+   "id": "esm-eroica",
+   "text": "Eastman School of Music, Beethoven Symphony Basics, \"Symphony No. 3\" (first public performance 7 April 1805, Theater an der Wien; expanded the symphonic form to an unprecedented scope).",
+   "url": "https://esm.rochester.edu/beethoven/?p=20"
+  },
+  {
+   "id": "bh-op13",
+   "text": "Beethoven-Haus Bonn, work page, Piano Sonata in C minor, Op. 13 (composed 1797-99; titled \"Grande Sonate pathétique\" by Beethoven; dedicated to Prince Karl Lichnowsky).",
+   "url": "https://www.beethoven.de/en/work/view/6166636289589248"
+  },
+  {
+   "id": "henle-op13",
+   "text": "G. Henle Verlag, preface to the Urtext edition of the Pathétique (the main work probably finished by mid-1798; published in autumn 1799 by Hoffmeister, Vienna).",
+   "url": "https://www.henle.de/media/fc/b2/b2/1697725861/1348-1697725860-sync.pdf"
+  },
+  {
+   "id": "mutopia-299",
+   "text": "Mutopia Project, piece 299: Beethoven, Sonata No. 8 \"Pathétique\", 1st movement (typeset by Chris Sawer and Peter Samuelson from G. Schirmer, 1894, and Berners, 1908; public domain).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=299"
+  },
+  {
+   "id": "bh-sym9",
+   "text": "Beethoven-Haus Bonn, work page, Symphony No. 9, Op. 125 (completed February 1824; first performed 7 May 1824; choral finale on Schiller's \"An die Freude\").",
+   "url": "https://www.beethoven.de/en/work/view/5556714292117504"
+  },
+  {
+   "id": "esm-sym9",
+   "text": "Eastman School of Music, Beethoven Symphony Basics, \"Symphony No. 9\" (7 May 1824, Kärntnertor Theatre).",
+   "url": "https://www.esm.rochester.edu/beethoven/?p=32"
+  },
+  {
+   "id": "wphil-sym9",
+   "text": "Vienna Philharmonic, exhibition (the Ninth's premiere in the Kärntnertor Theatre, 7 May 1824).",
+   "url": "https://www.wienerphilharmoniker.at/en/orchestra/exhibitions/exhibition1"
+  },
+  {
+   "id": "bonn-baptism",
+   "text": "City of Bonn, \"Beethoven's baptismal entry\" (baptised 17 December 1770 in Bonn; birth date unknown).",
+   "url": "https://www.bonn.de/bonn-erleben/beethoven/beethovens-taufeintrag.php?loc=en"
+  },
+  {
+   "id": "ws-heiligenstadt",
+   "text": "Ludwig van Beethoven, Heiligenstädter Testament, German text, Wikisource (\"An für meine Brüder Carl und ...\", \"Heiglnstadt am 6ten october 1802\", postscript 10 October; \"sprecht lauter, schreyt, denn ich bin Taub\"; an unsent letter).",
+   "url": "https://de.wikisource.org/wiki/Heiligenst%C3%A4dter_Testament"
+  },
+  {
+   "id": "bh-stieler",
+   "text": "Beethoven-Haus Bonn, \"Original exhibits\": Joseph Karl Stieler's portrait of Beethoven, 1820, four sittings from February to April 1820, with the manuscript of the Missa solemnis.",
+   "url": "https://www.beethoven.de/en/s/originale-ausstellungsstuecke"
+  },
+  {
+   "id": "bh-stieler-b2389",
+   "text": "Beethoven-Haus Bonn, digital archive, Joseph Karl Stieler, \"Ludwig van Beethoven mit dem Manuskript der Missa solemnis\", oil, Vienna 1820 (original; inventory B 2389).",
+   "url": "https://www.beethoven.de/en/media/view/6093903937667072"
+  },
+  {
+   "id": "bh-death",
+   "text": "Beethoven-Haus Bonn, news, \"BTHVN2027 – the 200th anniversary of Beethoven's death\" (\"Beethoven died in Vienna on 26 March 1827\").",
+   "url": "https://www.beethoven.de/en/news/view/5098763525816320"
+  },
+  {
+   "id": "sjsu-broadwood",
+   "text": "Ira F. Brilliant Center for Beethoven Studies, San José State University, \"Broadwood grand fortepiano\" (Beethoven's Broadwood, built in 1817, a gift from Thomas Broadwood; six octaves, CC to c''''; given by Liszt to the Hungarian National Museum in 1874).",
+   "url": "https://sjsu.edu/beethoven/collection/keyboards/broadwood-grand-fortepiano.php"
+  },
+  {
+   "id": "wgw-schubert",
+   "text": "Wien Geschichte Wiki, \"Franz Schubert\" (born 31 January 1797, Himmelpfortgrund; died 19 November 1828, Wieden; more than 600 songs).",
+   "url": "https://www.geschichtewiki.wien.gv.at/Franz_Schubert"
+  },
+  {
+   "id": "wgw-schubertiade",
+   "text": "Wien Geschichte Wiki, \"Schubertiade\" (meetings of Schubert and his friends, at homes and on outings; the word in common use from about 1821).",
+   "url": "https://www.geschichtewiki.wien.gv.at/Schubertiade"
+  },
+  {
+   "id": "ou-erlkonig",
+   "text": "The Open University, OpenLearn, \"Schubert's Lieder: settings of Goethe's poems\", section 4.4 (Erlkönig, 1815; Goethe's poem from Die Fischerin, 1782; the hammering right hand).",
+   "url": "https://www.open.edu/openlearn/history-the-arts/history-art/schuberts-lieder-settings-goethes-poems/content-section-4.4"
+  },
+  {
+   "id": "lumen-erlkonig",
+   "text": "Music Appreciation (SUNY / Lumen Learning), \"Der Erlkönig\" (composed 1815; fourth version published 1821 as Op. 1; four characters sung by one singer; triplets simulate the horse's galloping; through-composed; the son sings one step higher in each verse).",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/der-erlkonig/"
+  },
+  {
+   "id": "lumen-artsong",
+   "text": "Music Appreciation (SUNY / Lumen Learning), \"Art Song\" (art song; strophic, modified strophic and through-composed; song cycle).",
+   "url": "https://courses.lumenlearning.com/suny-musicapp-medieval-modern/chapter/art-song/"
+  },
+  {
+   "id": "imslp-erlkonig",
+   "text": "IMSLP, \"Erlkönig, D.328 (Schubert, Franz)\" (1815; fourth version published as Op. 1 by Cappi & Diabelli; recording file #186613, Michael Jackson, bass-baritone, CC BY 3.0).",
+   "url": "https://imslp.org/wiki/Erlk%C3%B6nig,_D.328_(Schubert,_Franz)"
+  },
+  {
+   "id": "henle-winterreise",
+   "text": "G. Henle Verlag, \"Winterreise op. 89 D 911\" (composed 1827; 24 songs on poems by Wilhelm Müller; published 1828 by Haslinger).",
+   "url": "https://www.henle.de/Winterreise-op.-89-D-911/HN-1608"
+  },
+  {
+   "id": "oxfordsong-gute-nacht",
+   "text": "Oxford Song, \"Gute Nacht\" (D 911, 1827; text and translation: \"Fremd bin ich eingezogen\", I arrived a stranger; \"Will dich im Traum nicht stören\", I will not disturb you as you dream).",
+   "url": "https://oxfordsong.org/song/gute-nacht"
+  },
+  {
+   "id": "lilypond-motive",
+   "text": "LilyPond Music Glossary, \"motive\" (the briefest intelligible and self-contained fragment of a musical theme).",
+   "url": "https://lilypond.org/doc/v2.27/Documentation/music-glossary/motive"
+  },
+  {
+   "id": "lilypond-tremolo",
+   "text": "LilyPond Music Glossary, \"tremolo\" (quick reiteration of one tone by the bow, or rapid alternation between two notes).",
+   "url": "https://lilypond.org/doc/v2.27/Documentation/music-glossary/tremolo"
+  },
+  {
+   "id": "tate-hannibal",
+   "text": "Tate, J. M. W. Turner, \"Snow Storm: Hannibal and his Army Crossing the Alps\", exhibited 1812 (N00490).",
+   "url": "https://www.tate.org.uk/art/artworks/turner-snow-storm-hannibal-and-his-army-crossing-the-alps-n00490"
+  },
+  {
+   "id": "ng-haywain",
+   "text": "The National Gallery, London, John Constable, \"The Hay Wain\", 1821 (NG1207; shown at the Royal Academy in 1821).",
+   "url": "https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain"
+  },
+  {
+   "id": "fga-saturn",
+   "text": "Fundación Goya en Aragón, \"Saturno devorando a un hijo\" (the Black Paintings, 1820-1823, Quinta del Sordo; Prado).",
+   "url": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660"
+  },
+  {
+   "id": "commons-kupelwieser",
+   "text": "Wikimedia Commons, \"Kupelwieser-Country outing of the Schubertianer, 1820.jpg\" (Leopold Kupelwieser, watercolour, 1820; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Kupelwieser-Country_outing_of_the_Schubertianer,_1820.jpg"
+  },
+  {
+   "id": "nlm-frankenstein",
+   "text": "US National Library of Medicine, \"Frankenstein: Penetrating the Secrets of Nature\", the 1818 title page (three volumes; Lackington, Hughes, Harding, Mavor & Jones).",
+   "url": "https://www.nlm.nih.gov/frankenstein/popup1.html"
+  },
+  {
+   "id": "cove-frankenstein",
+   "text": "COVE Editions, Frankenstein timeline (published 1 January 1818, anonymously).",
+   "url": "https://editions.covecollective.org/node/14088"
+  },
+  {
+   "id": "smg-locomotion",
+   "text": "Science Museum Group Collection, \"Locomotion\" (used on the opening day of the Stockton and Darlington Railway, 27 September 1825).",
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co205767"
+  },
+  {
+   "id": "lm-lmr",
+   "text": "National Museums Liverpool, \"Opening of the Liverpool and Manchester Railway\" (15 September 1830).",
+   "url": "https://liverpoolmuseums.org.uk/stories/opening-of-liverpool-and-manchester-railway"
+  },
+  {
+   "id": "hrc-niepce",
+   "text": "Harry Ransom Center, University of Texas at Austin, \"The Niépce Heliograph\" (made in 1827; bitumen on a polished pewter plate; several days of exposure).",
+   "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
+  },
+  {
+   "id": "wiki-sym5",
+   "text": "\"Symphony No. 5 (Beethoven)\", Wikipedia (the Fate idea \"comes from Beethoven's secretary and factotum Anton Schindler\"; the bassoons take the second theme's horn phrase in the recapitulation; the oboe's adagio recitative).",
+   "url": "https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)"
+  },
+  {
+   "id": "dewiki-sym5",
+   "text": "\"5. Sinfonie (Beethoven)\", German Wikipedia (first movement: exposition bars 1-124, horn motif 59-62, second theme 63-110, closing group 110-124, development 125-242 with the wind-string exchange in diminuendo and the main motif (A-flat, F) fortissimo at bar 240, recapitulation 248, oboe 268, coda 374-502).",
+   "url": "https://de.wikipedia.org/wiki/5._Sinfonie_(Beethoven)"
+  },
+  {
+   "id": "beethovenru-eroica",
+   "text": "beethoven.ru, \"32. 'Eroica', the first of the grand symphonies\" (the copyist's title \"Sinfonia grande intitolata Bonaparte. 1804 im August del Sigr. Louis van Beethoven\"; the words struck out; the copy in the Gesellschaft der Musikfreunde, Vienna).",
+   "url": "https://www.beethoven.ru/en/node/1357"
+  },
+  {
+   "id": "wiki-erlkonig",
+   "text": "\"Erlkönig\", Wikipedia (the Erlking, a king of the fairies who lures the child; the father's streak of fog, wind in dry leaves, grey willows; \"jetzt faßt er mich an\"; \"In seinen Armen das Kind war tot\").",
+   "url": "https://en.wikipedia.org/wiki/Erlk%C3%B6nig"
+  },
+  {
+   "id": "basss-gute-nacht",
+   "text": "Brooklyn Art Song Society, listening notes on \"Gute Nacht\" (the last verse shifts to major before the postlude returns to minor).",
+   "url": "https://brooklynartsongsociety.org/?p=419"
+  },
+  {
+   "id": "wiki-winterreise",
+   "text": "\"Winterreise\", Wikipedia (Gute Nacht in D minor in the autograph; songs transposed for other voices, \"a precedent set by Schubert himself\").",
+   "url": "https://en.wikipedia.org/wiki/Winterreise"
+  },
+  {
+   "id": "ghdi-schwind",
+   "text": "German History in Documents and Images, \"A Schubert Evening at the Home of Josef von Spaun on December 15, 1826 (1868)\" (sepia drawing by Moritz von Schwind; Spaun to the left of Schubert, Johann Michael Vogl to the right).",
+   "url": "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/a-schubert-evening-at-the-home-of-josef-von-spaun-on-december-15-1826-1868"
+  },
+  {
+   "id": "wiki-stolzel",
+   "text": "\"Heinrich Stölzel\", Wikipedia (Stölzel and Blühmel registered a joint valve patent on 12 April 1818).",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_St%C3%B6lzel"
+  },
+  {
+   "id": "wiki-tremolo",
+   "text": "\"Tremolo\", Wikipedia (\"In music, tremolo ... or tremolando ... is a trembling effect\": rapid repetition of a note or alternation between two notes).",
+   "url": "https://en.wikipedia.org/wiki/Tremolo"
+  },
+  {
+   "id": "smgj-sdr",
+   "text": "Science Museum Group Journal, \"Commemorating the past, shaping the future: the jubilee and centenary celebrations of the Stockton and Darlington Railway\" (27 September 1825: Locomotion No. 1 drew 33 wagons nine miles from Shildon to Stockton; the line was not the first public railway, nor the first to use steam).",
+   "url": "https://journal.sciencemuseum.ac.uk/article/commemorating-the-past-shaping-the-future-the-jubilee-and-centenary-celebrations-of-the-stockton-and-darlington-railway/"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "vsl-viola",
+   "text": "Vienna Symphonic Library Academy, \"Viola\" (range C3 to A6).",
+   "url": "https://www.vsl.co.at/academy/strings/viola"
+  },
+  {
+   "id": "vsl-cello",
+   "text": "Vienna Symphonic Library Academy, \"Cello\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/cello"
+  },
+  {
+   "id": "vsl-double-bass",
+   "text": "Vienna Symphonic Library Academy, \"Double bass\" (four strings tuned E1, A1, D2, G2; the five-string instrument reaches down to B0; range B0 to G4; written an octave higher than it sounds).",
+   "url": "https://www.vsl.co.at/en/academy/strings/double-bass"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-oboe",
+   "text": "Vienna Symphonic Library Academy, \"Oboe\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/oboe"
+  },
+  {
+   "id": "vsl-clarinet",
+   "text": "Vienna Symphonic Library Academy, \"Clarinet\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/clarinet"
+  },
+  {
+   "id": "vsl-bassoon",
+   "text": "Vienna Symphonic Library Academy, \"Bassoon\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/bassoon"
+  },
+  {
+   "id": "vsl-horn",
+   "text": "Vienna Symphonic Library Academy, \"Horn in F\" (range and transposition).",
+   "url": "https://www.vsl.co.at/academy/brass/horn-f"
+  },
+  {
+   "id": "vsl-trumpet",
+   "text": "Vienna Symphonic Library Academy, \"Trumpet in C\" (range).",
+   "url": "https://www.vsl.co.at/academy/brass/trumpet-c"
+  },
+  {
+   "id": "vsl-timpani",
+   "text": "Vienna Symphonic Library Academy, \"Timpani\" (range of a set).",
+   "url": "https://www.vsl.co.at/academy/percussion/timpani"
+  },
+  {
+   "id": "fso-oal",
+   "text": "Fulda Symphonic Orchestra, free music page (Wayback Machine, 3 August 2004): \"The music is available under the EFF Open Audio License Version 1.0\"; concert of 10 March 2002 (CD 3).",
+   "url": "http://web.archive.org/web/20040803133202/http://www-plan.cs.colorado.edu/henkel/fso/index-en.html"
+  },
+  {
+   "id": "ia-musopen",
+   "text": "Internet Archive, \"MusopenCollectionAsFlac\" (the Musopen Kickstarter recordings, released to the public domain; Public Domain Mark 1.0; Beethoven, Symphony No. 3).",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac"
+  },
+  {
+   "id": "europeana-gute-nacht",
+   "text": "Europeana, \"Good night\" (Noapte buna), Romanian Radio Broadcasting Company: Schubert, from Winterreise, George-Emil Crasnaru, voice, Valentin Gheorghiu, piano; tape ST 17729 I, archived 1977; CC BY-SA 4.0.",
+   "url": "https://www.europeana.eu/item/937/Culturalia_d93eed81_82ef_47f4_8de0_ca7110aba8be"
+  }
+ ]
+}

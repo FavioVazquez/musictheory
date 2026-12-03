@@ -1,0 +1,37 @@
+{
+ "train.jsonl": {
+  "main1909": 15044,
+  "calib1890": 10764
+ },
+ "val.jsonl": {
+  "main1909": 691,
+  "calib1890": 454
+ },
+ "test.jsonl": {
+  "main1909": 825,
+  "calib1890": 585
+ },
+ "text_train.jsonl": {
+  "main1909": 862512,
+  "calib1890": 730886
+ },
+ "text_val.jsonl": {
+  "main1909": 4217,
+  "calib1890": 3583
+ },
+ "reference_post1911_refused_by_loader": true,
+ "drop_patches": [
+  {
+   "new": "v1.4.1",
+   "calib1890_removed": 92
+  },
+  {
+   "new": "v1.4.2",
+   "removed_lines": 84,
+   "records": {
+    "main1909": 24,
+    "calib1890": 36
+   }
+  }
+ ]
+}

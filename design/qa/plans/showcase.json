@@ -1,0 +1,67 @@
+{
+ "page": "showcase",
+ "url": "http://127.0.0.1:8943/showcase/index.html",
+ "source": "studio 45d8428 public build (frozen)",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 3500,
+ "states": [
+  {
+   "id": "top"
+  },
+  {
+   "id": "made",
+   "hash": "#made"
+  },
+  {
+   "id": "collection",
+   "hash": "#collection"
+  },
+  {
+   "id": "chip-1870",
+   "hash": "#collection",
+   "steps": [
+    {
+     "click": "button.chip",
+     "text": "1870"
+    }
+   ]
+  },
+  {
+   "id": "chip-generated",
+   "hash": "#collection",
+   "steps": [
+    {
+     "click": "button.chip",
+     "text": "^\\s*generated\\s*$"
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "theme",
+   "steps": [
+    {
+     "click": "button.icon-btn"
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "journey",
+   "steps": [
+    {
+     "click": "button",
+     "text": "Hear the journey"
+    },
+    {
+     "wait": 4000
+    }
+   ],
+   "interact": false
+  }
+ ]
+}

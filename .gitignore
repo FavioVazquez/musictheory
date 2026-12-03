@@ -1,0 +1,38 @@
+# Session state: per-machine, reaches worktrees via .worktreeinclude
+handoff/
+CLAUDE.local.md
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# LaTeX build output
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / tool droppings
+.DS_Store
+.cc-writes/
+
+# Training runs, checkpoints and raw downloaded corpora (large, reproducible from manifests)
+runs/
+data/raw/
+*.pt
+*.ckpt
+*.safetensors
+
+# Personal project settings (auto-mode context etc.), never committed
+.claude/settings.local.json
+
+# Third-party snapshots (re-fetch with scripts/fetch-github.sh; pinned in docs/provenance.md)
+third_party/

@@ -1,0 +1,30 @@
+[project]
+name = "studio"
+version = "0.1.0"
+description = "musictheory studio: engraved scores, audio and HTML pages for corpus pieces and generated samples"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "music21>=10.5.2",
+    "numpy>=2.5.4",
+    "pyarrow>=20,<23",
+    "tinysoundfont>=0.3.7",
+    "umap-learn==0.5.11",
+    "verovio==6.4.1",
+]
+
+[project.scripts]
+studio = "studio.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+# tinysoundfont declares pyaudio (live playback, needs portaudio headers); we only render offline.
+override-dependencies = ["pyaudio; sys_platform == 'never'"]

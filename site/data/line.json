@@ -1,0 +1,606 @@
+{
+ "decades": {
+  "1500": 6,
+  "1510": 2,
+  "1520": 1,
+  "1530": 14,
+  "1540": 25,
+  "1550": 768,
+  "1560": 7,
+  "1570": 56,
+  "1580": 501,
+  "1590": 263,
+  "1600": 120,
+  "1610": 142,
+  "1620": 127,
+  "1630": 16,
+  "1640": 11,
+  "1650": 65,
+  "1660": 73,
+  "1670": 45,
+  "1680": 66,
+  "1690": 18,
+  "1700": 13,
+  "1710": 213,
+  "1720": 50,
+  "1730": 101,
+  "1740": 112,
+  "1750": 504,
+  "1760": 64,
+  "1770": 207,
+  "1780": 234,
+  "1790": 262,
+  "1800": 1423,
+  "1810": 257,
+  "1820": 549,
+  "1830": 431,
+  "1840": 1057,
+  "1850": 349,
+  "1860": 284,
+  "1870": 1169,
+  "1880": 1123,
+  "1890": 2587,
+  "1900": 1729
+ },
+ "atlasN": 15044,
+ "built": "2026-11-27T19:15:15.849Z",
+ "atlasBuilt": "2026-11-25T11:00:27Z",
+ "publicBuild": {
+  "built": "2026-11-25T11:00:44Z",
+  "git": "11f63bc72401f72b0b292a707f8c7043d72c111c"
+ },
+ "noModel": false,
+ "pieces": [
+  {
+   "n": 0,
+   "atlas": 12237,
+   "id": "pl-wnifc__humdrum-polish-scores:pl-kk/kern/pl-kk--kk-i-15--018_gallus-iacobus--regnum-mundi",
+   "kind": "real",
+   "vb": [
+    1074,
+    312
+   ],
+   "title": "Regnum mundi",
+   "composer": "Gallus, Iacobus",
+   "year": 1591,
+   "dateNote": "by 1591, the year he died",
+   "era": 1,
+   "voice": "organ",
+   "end_ms": 14822,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 51529
+  },
+  {
+   "n": 1,
+   "atlas": 12042,
+   "id": "pl-wnifc__humdrum-polish-scores:pl-kc/kern/pl-kc--40102-iii-1-saf--001-022_zielenski-mikolaj--offertoria-totius-anni-in-festo-ascensionis-domini-ascendit-deus-in-iubilatione",
+   "kind": "real",
+   "vb": [
+    1170,
+    312
+   ],
+   "title": "Ascendit Deus in iubilatione",
+   "composer": "Zieleński, Mikołaj",
+   "year": 1611,
+   "dateNote": "published 1611",
+   "era": 1,
+   "voice": "organ",
+   "end_ms": 14469,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 45869
+  },
+  {
+   "n": 2,
+   "atlas": 10672,
+   "id": "pl-wnifc__humdrum-polish-scores:d-b/kern/d-b--slg-bohn-ms-mus-111--001-019_jarzebski-adam--canzoni-e-concerti-19-spandesa",
+   "kind": "real",
+   "vb": [
+    1543,
+    314
+   ],
+   "title": "19. Spandesa",
+   "composer": "Jarzębski, Adam",
+   "year": 1627,
+   "dateNote": "published 1627",
+   "era": 1,
+   "voice": "strings",
+   "end_ms": 13180,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 153268
+  },
+  {
+   "n": 3,
+   "atlas": 10712,
+   "id": "pl-wnifc__humdrum-polish-scores:f-pn/kern/f-pn--vm1-979--001-006_buchner-philipp-friedrich--sacrarum-cantionum-o-dulcissime",
+   "kind": "real",
+   "vb": [
+    1052,
+    240
+   ],
+   "title": "O Dulcissime",
+   "composer": "Buchner, Philipp Friedrich",
+   "year": 1656,
+   "dateNote": "published 1656",
+   "era": 2,
+   "voice": "organ",
+   "end_ms": 13635,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 62461
+  },
+  {
+   "n": 4,
+   "atlas": 14933,
+   "id": "pl-wnifc__humdrum-polish-scores:s-uu/kern/s-uu--instr-mus-i-hs-3-11_forster-kaspar--sonata-la-sidon",
+   "kind": "real",
+   "vb": [
+    1247,
+    312
+   ],
+   "title": "Sonata La Sidon",
+   "composer": "Förster, Kaspar",
+   "year": 1668,
+   "dateNote": "published 1668",
+   "era": 2,
+   "voice": "strings",
+   "end_ms": 12000,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 132590
+  },
+  {
+   "n": 5,
+   "atlas": 13104,
+   "id": "pl-wnifc__humdrum-polish-scores:pl-sa/kern/pl-sa--248-a-vii-8_szarzynski-stanislaw-sylwester--veni-sancte-spiritus",
+   "kind": "real",
+   "vb": [
+    1468,
+    312
+   ],
+   "title": "Veni Sancte Spiritus",
+   "composer": "Szarzyński, Stanisław Sylwester",
+   "year": 1697,
+   "dateNote": "published 1697",
+   "era": 2,
+   "voice": "organ",
+   "end_ms": 11998,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 108661
+  },
+  {
+   "n": 6,
+   "atlas": 0,
+   "id": "own/bwv269-aus-meines-herzens-grunde-breitkopf",
+   "kind": "real",
+   "vb": [
+    676,
+    312
+   ],
+   "title": "Aus meines Herzens Grunde",
+   "composer": "Bach, Johann Sebastian",
+   "year": 1750,
+   "dateNote": "by 1750, the year he died",
+   "era": 2,
+   "voice": "organ",
+   "end_ms": 14545,
+   "licence": "CC BY 4.0 (our encoding, own/bwv269-aus-meines-herzens-grunde-breitkopf.krn); the music and the print are public domain",
+   "source": "musictheory/own: Breitkopf 371 Choralgesänge, No. 1",
+   "sourceUrl": "https://archive.org/details/bach-john-sebastian-371-vierstimmige-choral",
+   "bytes": 72884
+  },
+  {
+   "n": 7,
+   "atlas": 9912,
+   "id": "openscore-lieder:Arne,_Thomas/_/A_Favorite_Glee_(To_Soften_Care)/lc29161331",
+   "kind": "real",
+   "vb": [
+    921,
+    312
+   ],
+   "title": "A Favorite Glee",
+   "composer": "Thomas Arne",
+   "year": 1778,
+   "dateNote": "by 1778, the year he died",
+   "era": 3,
+   "voice": "organ",
+   "end_ms": 12220,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder",
+   "bytes": 91442
+  },
+  {
+   "n": 8,
+   "atlas": 10478,
+   "id": "openscore-sq:Mozart,_Wolfgang_Amadeus/String_Quartet_No.14_in_G_major,_K.387_(Op._10,_No._1)/sq7103818",
+   "kind": "real",
+   "vb": [
+    1317,
+    463
+   ],
+   "title": "String Quartet in G major, K. 387",
+   "composer": "Wolfgang Amadeus Mozart",
+   "year": 1791,
+   "dateNote": "by 1791, the year he died",
+   "era": 3,
+   "voice": "strings",
+   "end_ms": 12954,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/StringQuartets",
+   "sourceUrl": "https://github.com/OpenScore/StringQuartets",
+   "bytes": 139805
+  },
+  {
+   "n": 9,
+   "atlas": 9923,
+   "id": "openscore-lieder:Beethoven,_Ludwig_van/6_Lieder,_Op.48/2_Die_Liebe_des_N#U00e4chsten/lc4946378",
+   "kind": "real",
+   "vb": [
+    775,
+    384
+   ],
+   "title": "Die Liebe des Nächsten (6 Lieder, Op.48, no. 2)",
+   "composer": "Ludwig van Beethoven",
+   "year": 1827,
+   "dateNote": "by 1827, the year he died",
+   "era": 4,
+   "voice": "piano",
+   "end_ms": 14375,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder",
+   "bytes": 68860
+  },
+  {
+   "n": 10,
+   "atlas": 9967,
+   "id": "openscore-lieder:Chopin,_Fr#U00e9d#U00e9ric/Op.74/1_#U017byczenie/lc30707789",
+   "kind": "real",
+   "vb": [
+    1176,
+    312
+   ],
+   "title": "Życzenie (Op.74, no. 1)",
+   "composer": "Frédéric Chopin",
+   "year": 1849,
+   "dateNote": "by 1849, the year he died",
+   "era": 4,
+   "voice": "piano",
+   "end_ms": 11818,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder",
+   "bytes": 90043
+  },
+  {
+   "n": 11,
+   "atlas": 14972,
+   "id": "slave-songs-1867:001",
+   "kind": "real",
+   "vb": [
+    1036,
+    96
+   ],
+   "scale": 1.7,
+   "title": "Roll, Jordan, roll.",
+   "composer": "Anonymous / traditional",
+   "year": 1867,
+   "dateNote": "printed in Slave Songs of the United States, 1867",
+   "era": 4,
+   "voice": "organ",
+   "end_ms": 12811,
+   "licence": "CC BY-SA 2.0+ (Marcus Brinkmann 2007 digital edition)",
+   "source": "brinkmann/slave-songs-1867",
+   "sourceUrl": null,
+   "bytes": 43579
+  },
+  {
+   "n": 12,
+   "atlas": 9941,
+   "id": "openscore-lieder:Bizet,_Georges/20_M#U00e9lodies,_Op.21/01_Chanson_d#U2019avril/lc6877413",
+   "kind": "real",
+   "vb": [
+    1455,
+    384
+   ],
+   "title": "Chanson d’avril (20 Mélodies, Op.21, no. 01)",
+   "composer": "Georges Bizet",
+   "year": 1875,
+   "dateNote": "by 1875, the year he died",
+   "era": 4,
+   "voice": "piano",
+   "end_ms": 12222,
+   "licence": "CC0 1.0 (repo LICENSE.txt)",
+   "source": "OpenScore/Lieder",
+   "sourceUrl": "https://github.com/OpenScore/Lieder",
+   "bytes": 221383
+  },
+  {
+   "n": 13,
+   "atlas": 14123,
+   "id": "pl-wnifc__humdrum-polish-scores:pl-wtm/kern/pl-wtm--1891-fp-6305_moszkowski-moritz--laurin-marche",
+   "kind": "real",
+   "vb": [
+    941,
+    240
+   ],
+   "title": "Marche",
+   "composer": "Moszkowski, Moritz",
+   "year": 1896,
+   "dateNote": "published 1896",
+   "era": 4,
+   "voice": "piano",
+   "end_ms": 12856,
+   "licence": "CC BY 4.0 (!!!YEM); file: License CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0)",
+   "source": "pl-wnifc/humdrum-polish-scores",
+   "sourceUrl": "https://github.com/pl-wnifc/humdrum-polish-scores",
+   "bytes": 56495
+  },
+  {
+   "n": 14,
+   "atlas": 10521,
+   "id": "pdmx:QmPofJKXBYyLeFkgBJGG5uDk1pKw2xkfZSnLi7mBGrCQay",
+   "kind": "real",
+   "vb": [
+    1456,
+    260
+   ],
+   "title": "Maple Leaf Rag",
+   "composer": "Joplin, Scott",
+   "year": 1899,
+   "dateNote": "published 1899",
+   "era": 5,
+   "voice": "piano",
+   "end_ms": 13124,
+   "licence": "CC BY 4.0 (PDMX dataset; score marked public domain/CC0)",
+   "source": "pdmx-v9 (zenodo 15571083)",
+   "sourceUrl": "https://zenodo.org/records/15571083",
+   "bytes": 182665
+  },
+  {
+   "n": 15,
+   "id": "showcase/joplin-solace",
+   "kind": "real",
+   "vb": [
+    1612,
+    171
+   ],
+   "title": "Solace",
+   "composer": "Joplin, Scott",
+   "year": 1909,
+   "dateNote": "published 1909",
+   "era": 5,
+   "voice": "piano",
+   "end_ms": 21175,
+   "licence": "Public domain (Mutopia)",
+   "source": "Mutopia Project no. 482, from the 1909 edition",
+   "sourceUrl": "https://www.mutopiaproject.org/",
+   "bytes": 169904
+  },
+  {
+   "label": "research output",
+   "n": 16,
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100004",
+   "kind": "generated",
+   "vb": [
+    1353,
+    96
+   ],
+   "scale": 1.7,
+   "title": "What the model wrote",
+   "composer": "the model",
+   "year": null,
+   "dateNote": "one of the first ten coherent pieces from our first model, unselected",
+   "era": 6,
+   "voice": "piano",
+   "end_ms": 16250,
+   "licence": "ours",
+   "source": "phase-one model, best checkpoint (step 788), temperature 1, no prompt; the line shows the report's list (a): the first ten coherent pieces, unselected, in order; none picked for quality",
+   "sourceUrl": "",
+   "bytes": 45341
+  }
+ ],
+ "samples": [
+  {
+   "label": "research output",
+   "k": 0,
+   "n": "model-0",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100004",
+   "whole": true,
+   "bars": 8,
+   "longBars": null,
+   "vb": [
+    1353,
+    96
+   ],
+   "end_ms": 16250,
+   "staves": 1,
+   "bytes": 45332
+  },
+  {
+   "label": "research output",
+   "k": 1,
+   "n": "model-1",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100005",
+   "whole": true,
+   "bars": 2,
+   "longBars": null,
+   "vb": [
+    279,
+    168
+   ],
+   "end_ms": 2250,
+   "staves": 2,
+   "bytes": 19665
+  },
+  {
+   "label": "research output",
+   "k": 2,
+   "n": "model-2",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100006",
+   "reducedFrom": 30,
+   "whole": true,
+   "bars": 6,
+   "longBars": null,
+   "vb": [
+    1310,
+    171
+   ],
+   "end_ms": 18500,
+   "staves": 2,
+   "bytes": 86774
+  },
+  {
+   "label": "research output",
+   "k": 3,
+   "n": "model-3",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100011",
+   "reducedFrom": 19,
+   "whole": true,
+   "bars": 7,
+   "longBars": null,
+   "vb": [
+    1314,
+    171
+   ],
+   "end_ms": 15750,
+   "staves": 2,
+   "bytes": 103510
+  },
+  {
+   "label": "research output",
+   "k": 4,
+   "n": "model-4",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100012",
+   "reducedFrom": 5,
+   "whole": true,
+   "bars": 7,
+   "longBars": null,
+   "vb": [
+    1385,
+    168
+   ],
+   "end_ms": 19000,
+   "staves": 2,
+   "bytes": 86354
+  },
+  {
+   "label": "research output",
+   "k": 5,
+   "n": "model-5",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100015",
+   "reducedFrom": 29,
+   "whole": true,
+   "bars": 5,
+   "longBars": {
+    "voices": 10,
+    "ratio": 4
+   },
+   "vb": [
+    1166,
+    171
+   ],
+   "end_ms": 14500,
+   "staves": 2,
+   "bytes": 69196
+  },
+  {
+   "label": "research output",
+   "k": 6,
+   "n": "model-6",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100020",
+   "reducedFrom": 27,
+   "whole": true,
+   "bars": 7,
+   "longBars": null,
+   "vb": [
+    2055,
+    175
+   ],
+   "end_ms": 19875,
+   "staves": 2,
+   "bytes": 271663
+  },
+  {
+   "label": "research output",
+   "k": 7,
+   "n": "model-7",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100021",
+   "reducedFrom": 31,
+   "whole": true,
+   "bars": 7,
+   "longBars": null,
+   "vb": [
+    1378,
+    168
+   ],
+   "end_ms": 19000,
+   "staves": 2,
+   "bytes": 98426
+  },
+  {
+   "label": "research output",
+   "k": 8,
+   "n": "model-8",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100032",
+   "reducedFrom": 26,
+   "whole": true,
+   "bars": 2,
+   "longBars": {
+    "voices": 1,
+    "ratio": 11
+   },
+   "vb": [
+    1878,
+    172
+   ],
+   "end_ms": 22562,
+   "staves": 1,
+   "bytes": 42695
+  },
+  {
+   "label": "research output",
+   "k": 9,
+   "n": "model-9",
+   "id": "A-ts0-step788-uncond-t1-k0-p1-m0-s100042",
+   "whole": true,
+   "bars": 1,
+   "longBars": null,
+   "vb": [
+    233,
+    179
+   ],
+   "end_ms": 1500,
+   "staves": 2,
+   "bytes": 16555
+  }
+ ],
+ "samplesRule": {
+  "list": "a",
+  "label": "the first ten coherent pieces, unselected",
+  "report": "writeup/sources/phase1/main1909/report.json",
+  "report_sha256": "000cd3a004bc698bcc00e1cc685b9a783ab8fc1fd3799985c0bf2a65bef9e606",
+  "ids": [
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100004",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100005",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100006",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100011",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100012",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100015",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100020",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100021",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100032",
+   "A-ts0-step788-uncond-t1-k0-p1-m0-s100042"
+  ]
+ }
+}

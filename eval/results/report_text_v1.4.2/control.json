@@ -1,0 +1,7 @@
+{
+ "status": "approved by director 2026-11-23",
+ "report": "runs/report-v1.4.2-control/report.json",
+ "summary": "This report covers the score-only control's arm A (`A_scores_only`), which is descriptive only: it has no baseline pool, no hypothesis is marked supported, and no section 10.1 verdict applies. Its analysed sample is 203 of 6000 generated samples (3.4% of non-copy samples pass both coherence floors, against 84.7% for held-out real pieces). Any comparison with main1909 is descriptive and mixes the absence of prose with 3.6x fewer optimizer updates (section 11).",
+ "exploratory": "None in this report.",
+ "panel": "Not applicable: S6 is a criterion for confirmatory arms (section 10.1), and this report has none."
+}

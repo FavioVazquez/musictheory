@@ -1,0 +1,187 @@
+{
+ "id": "reading-basics",
+ "title": "Reading music: <em>the basics</em>",
+ "plain_title": "Reading music: the basics",
+ "description": "Every sign the Reading music track teaches on one page, in the order a beginner needs them, each with a small example to hear and a link to the lesson where it appears in a real piece.",
+ "plates": "plates.md",
+ "sources": [
+  {
+   "id": "wiki-staff",
+   "text": "\"Staff (music)\", Wikipedia (a brace joins the staves of one instrument, such as a piano).",
+   "url": "https://en.wikipedia.org/wiki/Staff_(music)"
+  },
+  {
+   "id": "wiki-symbols",
+   "text": "\"List of musical symbols\", Wikipedia (variable pedal mark: short vertical lines for the first press and the final release, a horizontal line while the pedal is held, an inverted V where it is released and pressed again at once).",
+   "url": "https://en.wikipedia.org/wiki/List_of_musical_symbols"
+  },
+  {
+   "id": "wiki-c-note",
+   "text": "\"C (musical note)\", Wikipedia (middle C, the fourth C key from the left on a standard 88-key piano keyboard, is C4).",
+   "url": "https://en.wikipedia.org/wiki/C_(musical_note)"
+  },
+  {
+   "id": "wiki-clef",
+   "text": "\"Clef\", Wikipedia (the letters F, C and G as the first clefs, later stylised; the G clef's curl on G4, the F clef's dots around F3, the C clef on middle C, the alto clef for violas).",
+   "url": "https://en.wikipedia.org/wiki/Clef"
+  },
+  {
+   "id": "wiki-ledger",
+   "text": "\"Ledger line\", Wikipedia (a short line above or below the staff, for pitches outside its lines and spaces).",
+   "url": "https://en.wikipedia.org/wiki/Ledger_line"
+  },
+  {
+   "id": "omt-grand-staff",
+   "text": "Mark Gotham et al., Open Music Theory, 2nd ed., \"The Keyboard and the Grand Staff\" (CC BY-SA 4.0).",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.04%3A_The_Keyboard_and_the_Grand_Staff"
+  },
+  {
+   "id": "wiki-spn",
+   "text": "\"Scientific pitch notation\", Wikipedia (middle C is C4; the octave number goes up by one from B to C).",
+   "url": "https://en.wikipedia.org/wiki/Scientific_pitch_notation"
+  },
+  {
+   "id": "zamacois-teoria-1",
+   "text": "Joaquín Zamacois, Teoría de la música, book I (Alcorcón, Madrid: IdeaMúsica Editores, 2007 edition), section 43, \"El sistema francobelga\", pp. 80-81 (the Franco-Belgian octave numbering, which it calls \"el más generalizado entre nosotros\", the most widespread among Spanish musicians: middle C is do 3)."
+  },
+  {
+   "id": "uv-cimi-solfeo",
+   "text": "Universidad Veracruzana, Centro de Iniciación Musical Infantil-Xalapa, Programa de Estudios de Solfeo, August 2018, Solfeo I, objectives 1 and 3 (a beginner's treble-clef octave, \"de Do 5 a Do 6\", and singing \"de Do 5 a La 5\", which places middle C at Do 5).",
+   "url": "https://www.uv.mx/cimi/files/2019/08/Programa-de-Estudios-de-Solfeo.pdf"
+  },
+  {
+   "id": "bcmep-solfeo-3",
+   "text": "Benemérito Conservatorio de Música del Estado de Puebla, Solfeo, Teoría y Dictado Musical 3 Inicial. Para ingresar al nivel Técnico Profesional en Música, school year (ciclo) 2022-2023 (\"Clave de fa en cuarta línea (solo lectura) del do índice 5 al fa índice 3\", which places middle C at Do 5).",
+   "url": "https://1bd46025-6cae-48b9-9bfe-a1a72aab678d.filesusr.com/ugd/c95fbf_62d667e8b6a948b0a0b03b282db5d736.pdf"
+  },
+  {
+   "id": "unsj-lenguaje",
+   "text": "Adriana Fernández, Gabriela Ortega and María Inés Graffigna, Lenguaje Musical. Curso de ingreso al nivel universitario, Universidad Nacional de San Juan, Facultad de Filosofía, Humanidades y Artes, Departamento de Música, n.d., p. 36 (the keyboard marks middle C as Do 4).",
+   "url": "https://www.ffha.unsj.edu.ar/wp-content/uploads/2015/11/LENGUAJE-MUSICAL.pdf"
+  },
+  {
+   "id": "wiki-octave",
+   "text": "\"Octave\", Wikipedia, section \"Ottava alta and bassa\" (8va means play an octave higher than written; a dashed line or bracket shows how far it lasts).",
+   "url": "https://en.wikipedia.org/wiki/Octave"
+  },
+  {
+   "id": "wiki-timesig",
+   "text": "\"Time signature\", Wikipedia (common time, written C, for 4/4; cut time, a C with a vertical stroke, for 2/2).",
+   "url": "https://en.wikipedia.org/wiki/Time_signature"
+  },
+  {
+   "id": "wiki-slur",
+   "text": "\"Slur (music)\", Wikipedia (notes under a slur played without separation, legato; a tie joins notes of the same pitch).",
+   "url": "https://en.wikipedia.org/wiki/Slur_(music)"
+  },
+  {
+   "id": "wiki-anacrusis",
+   "text": "\"Anacrusis\", Wikipedia (notes before the first downbeat; the first bar after an anacrusis is bar 1; the final bar, or the bar before a repeat sign, is shortened to match).",
+   "url": "https://en.wikipedia.org/wiki/Anacrusis"
+  },
+  {
+   "id": "wiki-tuplet",
+   "text": "\"Tuplet\", Wikipedia (a triplet: three notes in the time of two, marked with a 3).",
+   "url": "https://en.wikipedia.org/wiki/Tuplet"
+  },
+  {
+   "id": "omt-halfsteps",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.5 “Half Steps, Whole Steps, and Accidentals”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.05%3A_Half_Steps_Whole_Steps_and_Accidentals"
+  },
+  {
+   "id": "wiki-accidental",
+   "text": "\"Accidental (music)\", Wikipedia (an accidental applies to later notes on the same staff position for the rest of the measure; a bar line ends it except across a tie; courtesy accidentals).",
+   "url": "https://en.wikipedia.org/wiki/Accidental_(music)"
+  },
+  {
+   "id": "omt-major",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.12 “Major Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.12%3A_Major_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "wiki-keysig",
+   "text": "\"Key signature\", Wikipedia (each symbol applies to notes of that name in all octaves; each major key has a relative minor sharing its key signature; no sharps or flats: C major or A minor).",
+   "url": "https://en.wikipedia.org/wiki/Key_signature"
+  },
+  {
+   "id": "omt-minor",
+   "text": "Open Music Theory, 2nd ed. (Gotham et al.), 1.13 “Minor Scales, Scale Degrees, and Key Signatures”.",
+   "url": "https://human.libretexts.org/Bookshelves/Music/Music_Theory/Open_Music_Theory_2e_(Gotham_et_al.)/01%3A_Fundamentals/1.13%3A_Minor_Scales_Scale_Degrees_and_Key_Signatures"
+  },
+  {
+   "id": "wiki-tempo",
+   "text": "\"Tempo\", Wikipedia (tempo words most commonly in Italian, the language of most composers when they became commonplace; tempo giusto, più mosso, tempo primo; ritenuto slower, achieved more immediately than ritardando; poco).",
+   "url": "https://en.wikipedia.org/w/index.php?title=Tempo&oldid=1387373427"
+  },
+  {
+   "id": "wiki-dynamics",
+   "text": "\"Dynamics (music)\", Wikipedia (pp, p, f, ff; dynamics are relative; hairpins: crescendo opens to the right, diminuendo closes).",
+   "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+   "id": "wiki-staccato",
+   "text": "\"Staccato\", Wikipedia (Italian for \"detached\"; a dot above or below the note; shortened and separated from the next).",
+   "url": "https://en.wikipedia.org/wiki/Staccato"
+  },
+  {
+   "id": "wiki-accent",
+   "text": "\"Accent (music)\", Wikipedia (an accent mark indicates a louder dynamic and a stronger attack on a single note; the horizontal wedge > is the most common accent mark).",
+   "url": "https://en.wikipedia.org/wiki/Accent_(music)"
+  },
+  {
+   "id": "wiki-piano-pedals",
+   "text": "\"Piano pedals\", Wikipedia (the damper or sustain pedal, to the right of the others, raises all the dampers so the strings keep vibrating after the keys are released).",
+   "url": "https://en.wikipedia.org/wiki/Piano_pedals"
+  },
+  {
+   "id": "wiki-fingering",
+   "text": "\"Fingering (music)\", Wikipedia (fingers numbered 1 to 5 on each hand, thumb to little finger).",
+   "url": "https://en.wikipedia.org/wiki/Fingering_(music)"
+  },
+  {
+   "id": "wiki-mordent",
+   "text": "\"Mordent\", Wikipedia (a rapid single alternation between the written note, the note above it (upper mordent) and the written note again; the upper mordent is drawn as a short squiggle; the names mordent, inverted mordent and pralltriller have meant different signs in different periods).",
+   "url": "https://en.wikipedia.org/wiki/Mordent"
+  },
+  {
+   "id": "wiki-acciaccatura",
+   "text": "\"Acciaccatura\", Wikipedia (written as a grace note with an oblique stroke through the stem; \"Whether the note should be played before or on the beat is largely a question of taste and performance practice\").",
+   "url": "https://en.wikipedia.org/wiki/Acciaccatura"
+  },
+  {
+   "id": "wiki-repeat",
+   "text": "\"Repeat sign\", Wikipedia (a double bar line with two dots: the passage between the signs is played again).",
+   "url": "https://en.wikipedia.org/wiki/Repeat_sign"
+  },
+  {
+   "id": "wiki-form",
+   "text": "\"Musical form\", Wikipedia, section \"Labeling\" (\"The first statement of a musical idea is designated A. Subsequent contrasting sections are labeled B, C, D, and so on\").",
+   "url": "https://en.wikipedia.org/wiki/Musical_form"
+  },
+  {
+   "id": "wiki-dal-segno",
+   "text": "\"Dal segno\", Wikipedia (D.S., \"from the sign\"; D.S. al fine and D.S. al coda, with the coda sign).",
+   "url": "https://en.wikipedia.org/wiki/Dal_segno"
+  },
+  {
+   "id": "henle-hn165",
+   "text": "Ulrich Konrad, preface to W. A. Mozart, <em>12 Variations on \"Ah, vous dirai-je, Maman\" K. 265 (300e)</em>, G. Henle Verlag, HN 165 (Würzburg, autumn 2005): the tune traced to the 1760s; the French words; Jane Taylor's \"Twinkle, twinkle, little star\"; composed 1781/82 (Köchel's 1776 and Einstein's 1778 datings superseded); first edition Vienna, Christoph Torricella, 1785, titled \"Airs variés pour le Clavecin, ou Forte Piano\", no plate number, two incomplete copies known; Artaria's reprint of 1787 the first titled \"Ah! vous dirai-je Maman\"; the autograph's fragments.",
+   "url": "https://henle.de/media/4c/7b/a4/1690886062/0165-1690886062-sync.pdf"
+  },
+  {
+   "id": "wiki-interval",
+   "text": "\"Interval (music)\", Wikipedia (the distance between two pitches, named by counting letter names: second, third ... seventh, octave).",
+   "url": "https://en.wikipedia.org/wiki/Interval_(music)"
+  },
+  {
+   "id": "mt21c-intervals",
+   "text": "Robert Hutchinson, Music Theory for the 21st-Century Classroom (University of Puget Sound), section 5.1, \"Introduction to Intervals\" (odd-numbered intervals are always line to line or space to space; even-numbered ones line to space).",
+   "url": "https://musictheory.pugetsound.edu/mt21c/IntervalsIntroduction.html"
+  }
+ ],
+ "practice": {
+  "module": "practice",
+  "note": "studio ReadingPractice. {{drills LEAD | ID text | ...}} renders LEAD and links to #practice=ID only when the build has the practice tool (flag); without it the token renders nothing. IDs: treble-N1..N5, bass-N1..N5, grand-N1..N3, keys-K1..K4, rhythm-R1..R7 (intervals-I1.. only once studio says stage 4 is live)"
+ }
+}

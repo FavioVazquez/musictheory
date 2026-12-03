@@ -1,0 +1,32 @@
+%unseen v2-prereg-0.6 c1750-ckpt10-s1
+X:1
+ f3/2 f/2 b/2|[V:3]G,3/2 B,/2 E,K:Bb
+L:1/8
+ B,,|
+ E,V:1 clef=treble-8|[V:3]G,V:2 clef=treble-8
+L:1/8 clef=alto
+M:4/4
+V:1 G,,/2 clef=soprano
+V:2 clef=treble
+M:6/8
+M:2/2
+[V:1]C,16|
+[V:1]A,,8|[V:3]z16||[V:4]z16| clef=bass
+[V:1]z8|
+[V:1]z8 C4-|[V:4]F,16|
+[V:1]z16|[V:2]C16|[V:4]G,16||
+[V:1]A16|[V:2]C16|[V:2]F,16| E8|[V:3]z16|[V:4]z16||[V:2]D16||[V:5]G,,16||[V:6]C8|[V:4]A,,16|
+[V:1]z16|[V:2]z8 C8|[V:5]E,4 C,8| G,12|
+[V:1]A,8 C4|[V:2]B,8|[V:3]G,4|[V:5]G,,4E/2 A,/2 F,|[V:3]B,,2|[V:4]G,2 F, G, z|
+[V:1]z8 G G A2 G F|[V:3]D,4 C,2 B,,2|
+[V:1]G4|[V:2]=B,,|[V:7]_E, A,, B,, B,,|
+[V:1]c4 c B2|[V:3]G8 A,,8|
+[V:1]z8|[V:2]F16|[V:5]F,2 F,2 G,2 A,6|
+[V:1]z6|[V:2]z6|[V:3]E,4 E,,2 F,,4|
+[V:1]z8 A4|[V:3]z8 z4 c2 G2 G|[V:5]a2 ^e2 e4 e4 c2|[V:3]G2 D =C,,2|[V:6]z12|[V:7]z12 G,,2 D,2 B,,2|
+[V:1]e2 e8|[V:2]F2 E2|[V:4]D4 z4 D,4|[V:4]G,,4 D,4 C,4|
+[V:1]z4 B4 G8|[V:3]z4 F4|[V:3]=[V:1]z12|[V:2]z12|[V:3]z12|[V:4]z12|[V:5]z12|[V:6]z12|[V:7]c'8 C,8|[V:3]D16|[V:4]G,8 G,,8 B,,6 D,2|
+[V:1]B2 G2 F2 A4 A4 E|[V:4]D,2 F,2 F,2 G,2|[V:4]G,2 F,2 G,2 C,2 C,2 A,,2 ^A,,4 =A,,2 F,,8|
+[V:1]B8 A4 F2|[V:2]D4 B,2 D8|[V:3]A,4 A,2 B,2 ^C4 E8|[V:2]D,4 C6 D2 D B, C C E C G,|
+[V:1]c B B|[V:2]z4 G8|[V:3]^C,2 B,,2|
+[V:1]z,6 F,, G,,2 D,,2|

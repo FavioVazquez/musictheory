@@ -1,0 +1,9 @@
+{
+  "name": "studio-tools",
+  "private": true,
+  "description": "Headless screenshots of studio pages (dev only).",
+  "dependencies": {
+    "playwright-core": "1.65.0",
+    "verovio": "6.4.1"
+  }
+}

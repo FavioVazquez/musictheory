@@ -1,0 +1,94 @@
+%unseen v2-prereg-0.6 c1750-A-s2
+X:1
+M:4/4
+L:1/8
+K:Gb
+V:1 clef=treble
+V:2 clef=treble
+V:3 clef=alto
+V:4 clef=alto
+[V:1](3b a g (3f g f (3e B A (3G B A|[V:2]z8|[V:3]z8|
+[V:1](3d f e (3d e d c A g f|[V:2]z8|[V:3]z8|
+[V:1]e2 a2- (3a g f (3g a e|[V:2](3c B A (3G A G (3F G F (3E G F|[V:3]z8|
+[V:1](3d e f- (3f g f (3e d e|[V:2](3=G A B (3A B A (3G A B (3c B A|[V:3]z8|
+[V:1](3d e f- (3f g f- (3f g a (3g a b|[V:2](3B A B (3A B A (3G A B (3E F G|[V:3]z8|
+[V:1](3c' =d' e' (3d' e' =d' e' d' (3c' d' c'|[V:2](3:2:2A2 E F2- (3:2:5=A =G A (3B A =G|[V:3]z8|
+[V:1](3d' c' c' (3d' c' b (3a b c' (3d' c' d'|[V:3]F2 B,2 F2 B,2|
+[V:1](3g d' e' (3d' c' b (3:2:5z2 d' d' c' b|[V:2](3b a g f2 (3z f e (3d e f-|[V:3]E,16|
+[V:1](3=g =a b (3:2:5|[V:4](3=g f e (3d e f (3:2:2z2 a g (3f g a|[V:2](3f e d (3G A B (3=c B A (3G A B|
+[V:1](3g f b- (3b _a g (3f g a- (3f _c B|[V:2](3c B d- (3d c B (3A B _c (3B A G|
+[V:1](3c B f- (3f e d (3e f e (3d e f|[V:2](3A G A (3B D B, (3z A, G, (3F, G, A,|
+[V:1](3F G f- (3f e d (3e d c (3d e f-|[V:2](3B, E A, (3G, B, G, (3C B, =A, (3G, A, B,|
+[V:1](3f g a- (3a f g- (3g _f/2 e/2 =d/2 =c/2 =B/2 e'/2 =d/2 =c/2|[V:2](3=D E F- (3F =D G, (3C B, =A,2 (3G, =A, B,|
+[V:1](3=g/2 =a b- (3b a/2 g/2 f/2 (3:2:2=e/2 f g (3c' _b =a|[V:2](3:2:5E,2 F E D2- (3B,/2 C/2 B,/2 (3:2:2=A, (3=A, B, F|
+[V:1](3:2:4d'2 =e'2 z2 (3:2:1d' (3:2:1e'2-|[V:2](3D C =A, (3z =E G, (3F/2 =E =D (3:2:1E (3:2:1D|
+[V:1](3:2:4g2 c f2- (3f =e =d (3=e f A|[V:3]B, (3:2:1F/2 G/2 A/2 (3B/2 A/2 G/2 (3A/2 G/2 F/2 (3=G A _D (3^C =D F|
+[V:1]e2- (3:2:2e2 _d e2- (3e d e|[V:2](3_G _F C D2- (3:2:5B,2 G A E F|
+[V:1](3=d c e- (3:2:5e2 _g f e _d (3c B A|[V:2](3G F E D2- (3D C B, (3C D E-|
+[V:1](3=E f c (3B A G (3A B c (3d =e f|[V:2](3:2:5D C/2 B,/2 =A,/2 =G,/2 F,2- (3F, z F, (3=E, C, =D,-|
+[V:1](3=g f e- (3e f g (3F _g f (3G c =d|[V:2](3B,, C, =D, (3E, F, G, (3F, E, =D, (3C, =D, _E,-|
+[V:1](3:2:4e2 B (3:2:5z c d e f (3g a b (3=a g f|[V:2](3E, F, _G, A,2- (3A, B, C (3B, C =D|
+[V:1](3c' b a g2- (3g f e (3=d3 f|[V:2](3E F G (3D C =B, (3C D E (3C =D E|
+[V:1](3e a f (3f a =d e2 (3z a f (3:2:4f2 =e|[V:2](3D C B, A,2- (3A, B, C (3B, A, G, (3A, B, C|
+[V:1](3f G =d (3f c =d =e2- (3_d =e c|[V:2](3D G, A, (3G, F, E, (3C =D E (3C C B,|
+[V:1](3f e =d e2- (3e d c (3d e f|[V:2]F2- (3F G A (3F =E C (3B, C D|
+[V:1](3e =A G e2- (3e _d c (3d e f (3=B c _d|[V:2](3E F G (3=E F G (3C F E (3B, C[V:1]D8|
+[V:1](3c A G c2- (3c d e (3d c B|[V:2](3C F G (3C G E (3:2:4A2 F G2 A|
+[V:1](3c d e- (3e f g (3_f e d (3_c B A|[V:2]D G C G2- (3:2:4G F E _F (3:2:1E|
+[V:1](3:2:2c2 e (3:2:4c2 B A2- (3A B c|[V:2](3E D C F2- (3:2:5F2 A =D G, A,2-|
+[V:1](3G F G A2- (3:2:5A2 F _A (3G F E|[V:2](3A, B, C D2- (3D C B, C2-|
+[V:1](3F A G A2 (3z F E (3_D E F|[V:2](3:2:1A, __B,2 A, G,2 A,2-|
+[V:1](3E =D E F2 (3z _D C (3B, C D|[V:2](3A, B, C D2- (3D E F (3G F E|
+[V:1](3:2:2C2 F G2- (3G =E F (3B A G||[V:2]E3- (3E F G (3A B G (3F E D|
+[V:1](3E F G (3c B A (3d c B- (3B A G|[V:2]F2 C4 (3B, C D|
+[V:1](3G A B (3A B c (3f d B (3=e d c|[V:2](3C D E F2- (3F G F =E2|
+[V:1](3=d =e f- (3f =e =d (3e f =e (3=d =e =d|[V:2](3F G A (3F G A (3G A G (3A B c|
+[V:1](3A B c- (3c B A (3B c =A (3B c =A|[V:2](3F =E F G2- (3G A =E (3F =E =D|
+[V:1](3d =e f b2- (3b a g (3_g f =e-|[V:2](3D =E F G2- (3G F =E (3F =E =D|
+[V:1](3g f =e f2- (3f =e f (3e d c|[V:2](3:2:5=E D C D2- (3z D C (3B, C D|
+[V:1](3d c B A2- (3A c B- (3B A G|[V:2](3G, A, B, C2 (3z B, C (3D C B,|
+[V:1](3c g d c2- (3c B A (3B c d|[V:2](3C D C A,2- (3A, G, F, G,2-|
+ c2-|[V:2]G2 (3_E G C (3D e d (3__A B c|[V:2](3G, F, E, F,2- (3F, G, F, (3E, F, G,|
+[V:1](3d e f- (3f g a (3_g b _a (3_g f e|[V:2](3B,, C, D, E,2- (3E, F, E, (3D, E, C,|
+[V:1]f4- (3f _g _g (3f e d|[V:2](3D C B,4 A,2-|
+[V:1](3e d c B2- (3:2:5B2 B A B g|[V:2](3A, B, D (3z C B, (3C D G, (3C B, C|
+[V:1]a4- (3a b c' (3f/2 g a|[V:2](3B, C D- (3D F E (3F G A (3B c d|
+[V:1](3_g a d- (3d _e f (3e f g (3=B c d|[V:2](3:2:5G F E A2- (3A G F (3G A B|
+[V:1](3e c A d2- (3_d c B (3c d e|[V:2](3c G A B2- (3B F _G (3A B c|
+[V:1](3f G F f2- (3f _g a (3B c d|[V:2](3B c d- (3d e d (3B c d (3B c B|
+[V:1](3c B A (3B A d (3_e d c (3d c B|[V:2](3A c B A2- (3:2:5A2 F G =E F|
+[V:1](3c B A d2- (3d g f (3e f g|[V:2](3F _G F G2- (3_G E F (3B, C D|
+[V:1](3:2:5f e d f2- (3f g f (3e f e|[V:2](3C B, A, B,2- (3B, C B, (3C B, A,|
+[V:1](3f f _g _a/2 (3_g f e (3_f e d (3=e f e|[V:2](3:2:2D2 C B,2- (3B, C B, (3B, C D|
+[V:1](3_d e f (3g/2 f/2 e/2 g/2 f/2 (3:2:2g/2 f e- (3g/2 f/2 e/2 (3f/2 e/2 d/2|[V:2](3B, C D E2- (3E F E (3D C B,|
+[V:1](3c d c (3f =e d (3:2:1e4- (3:2:2f2 c|[V:2]F F, G, A,2 (3z A,, B,, (3C, B,, =A,,|
+[V:1](3f g a b2 (3g =a g (3:2:2=a2 b-|[V:2](3B,, C, D, (3D C B, (3E, F, E, (3:2:2F,2 D,|
+[V:1](3a g f g2- (3g =a _g (3f e d|[V:2](3E, D, C, (3z F, =A, (3G, F, =E, (3F, G, =A,|
+[V:1](3g f e f2- (3f d =e f2-|[V:2](3B, C B, A,2- (3A, B, A, (3G, F, =E,|
+[V:1](3f =e f- (3f g a (3_g a b (3c' d' c'|[V:2](3B,, C, D, E,2- (3E, G, G, (3F, A, A,|
+[V:1](3b a g f2- (3f e d (3c d ^e|[V:2](3G, A, B,- (3B, C D (3C B, =A, (3B, C B,|
+[V:1](3^e f g =a2 (3b _a g _a2-|[V:2](3:2:1C F E D2- (3D E D (3C B, =A,|
+[V:1](3=e f g c2- (3c g a b2--|[V:2](3B, C D C2- (3C B, A, (3G, F, =E,|
+[V:1](3:2:5b a/2 g/2 f/2 =e/2 f2- (3f b f (3e d =e|[V:2](3D C B, A,2- (3A, G, F, (3G, F, =E,|
+[V:1](3f B f _e2- (3:2:5e2 c B c d|[V:2](3D, F, F, (3z F, A, (3C =B, C (3B, A, G,|
+[V:1](3f d f (3e d c- (3c _a g f2- (3:2:2f c'|[V:2](3:2:2F,2 C, G,2 C (3:2:4E2 D C/2 D/2 (3E/2 D/2 C/2|
+[V:1](3:2:2f2 B G2 g (3:2:4g2 f =e2 f|[V:2](3D C B, C2- (3:2:5C B, C D2-|
+[V:1](3g c =e (3f c =e (3^f =e =d (3_e f g|[V:2](3:2:2D2 C B,2 A, (3A G F (3G A B|
+[V:1](3c =e c (3d =e f (3=B c d (3c B A|[V:2](3A G F G2- (3G F =E (3F G F|
+[V:1](3=B =e d c2- (3:2:5c2 =A B2 c-|[V:2](3F =E F G2- (3G =E F (3G F =E|
+[V:1](3c d e f2- (3:2:5f =e d =e (3^f g =e|[V:2](3D C B, A,2 F (3:2:4A2 B A (3G A B|
+[V:1](3F c B A2- (3A G F (3A B e|[V:2](3c B, A, D2- (3D C B, (3C B, A, (3A, G, A,|
+[V:1](3_E F G A2- (3:2:5A B A B c|[V:2](3B, C D C2- (3C B, A, (3B, A, G,|
+[V:1](3B A G (3A B c (3d c B (3c d e|[V:2](3F, G, A, G,2- (3:2:5]G, F, E, F,2-|
+[V:1](3_B c d c2- (3c B A (3G A =B|[V:2](3^F, =E, D, G,2- (3G, F, =E, (3A, G, F,|
+[V:1](3:2:4c2 _A c2 A (3:2:4g2 f =e2 f|[V:2](3G, F, =E, F,2- (3:2:2G,2 C _B,2|
+[V:1](3:2:4g2 =E c2 A (3:2:4g2 f =e2 f-|[V:2](3E D C B,2 A, (3:2:4E,2 D, C,2 D,|
+[V:1](3:2:5e2 d c f2- (3f c B (3:2:2a2 g|[V:2](3:2:5E A, =B, C2 =B, (3:2:4C G, F, =E, (3F, =E, D,|
+[V:1](3:2:4g2 a b/2 c'/2 d'2- (3d' g f|[V:2](3E, F, G, A,2- (3A, G, F, (3E, D, C,|
+[V:1](3:2:5e =e =B D2 A (3:2:4d c =B (3=A g f|[V:2](3:2:2B,2 A,- (3:2:5A, G, F, D2- (3:2:5D C =B,-|
+[V:1](3:2:4e2 b a =b2 g (3:2:5E2 F G A =B|[V:2](3B, C D E4- (3C D _E (3D C =B, B|
+[V:1](3c =B A =B2 c (3:2:4d2 c D2 G|[V:2]C2 D E2- (3:2:5E2 D C =B, _A,-|
+[V:1](3G f e (3d c =B (3:2:4c =B A =B (3C c =B|[V:2](3F ^F, =A, B,2- (3B, C D (3C =B, A,|
+[V:1](3e c c (3e c d c2- (3c B A|[V:2](3:2:2G,2 A, G,2- (3G, F, E,- (3E, D, C,|
+[V:1](3d f e f2- (3f e d (3e f g|[V:2](3B, A, G, F,2- (3F, G, A, (3G, A, =B,-|
+[V:1](3d c =B

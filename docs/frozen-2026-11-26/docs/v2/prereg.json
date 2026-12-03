@@ -1,0 +1,1276 @@
+{
+  "version": "v2 draft-5 (final audit fixes) (2026-11-23, eval lane, from plan rev 3 approved by the owner 2026-11-23), not frozen; the director freezes it by copying eval/v2/PREREGISTRATION.md and eval/v2/prereg.json to docs/v2/ and committing on main before any v2 model trains",
+  "feature_version": "2",
+  "alpha": 0.05,
+  "n_perm": 10000,
+  "n_boot": 2000,
+  "stat_seed": 20261121,
+  "baseline_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_samples_per_arm_per_seed": 2000,
+  "arms": {
+    "A": {
+      "name": "blind generation",
+      "confirmatory": true,
+      "headline": true
+    },
+    "B": {
+      "name": "ingredient-conditioned continuation",
+      "confirmatory": true,
+      "headline": false,
+      "prompt": "first 4 bars of held-out pieces dated on or before the experiment's cutoff, 6 ingredient categories; list committed before generation",
+      "note": "category choice is researcher hindsight: B never carries the invention claim alone"
+    },
+    "B0": {
+      "name": "control-conditioned continuation (chorale, minuet, waltz, Lied, mazurka, nocturne)",
+      "confirmatory": false,
+      "control_for": "B"
+    },
+    "C": {
+      "name": "knowledge-free novelty selection",
+      "confirmatory": true,
+      "headline": false
+    },
+    "E": {
+      "name": "iterated generations (phase two)",
+      "confirmatory": true,
+      "headline": false,
+      "experiments": [
+        "main1909",
+        "calib1890"
+      ],
+      "note": "section 12; calib1890 arm E is phase two's calibration"
+    }
+  },
+  "baselines": [
+    "ngram3",
+    "ngram4",
+    "ngram5",
+    "shuffle_bars",
+    "shuffle_pitches",
+    "random",
+    "ckpt10",
+    "ckpt30"
+  ],
+  "cluster_keys": [
+    "train_seed",
+    "prompt_id"
+  ],
+  "elevated_percentile": 95,
+  "copy": {
+    "k": 8,
+    "min_distinct_tokens": 5,
+    "disqualify_bars": 4
+  },
+  "originality": {
+    "windows_beats": [
+      8,
+      16
+    ],
+    "n_samples_per_group": 200,
+    "top_m_candidates": 20
+  },
+  "coherence": {
+    "metrics": [
+      "coh_bar_validity",
+      "coh_groove_consistency"
+    ],
+    "floor_percentile_of_heldout": 10,
+    "floor_split": "val",
+    "floor_sources_excluded": [
+      "omr"
+    ],
+    "strict_sensitivity_percentile": 25,
+    "code": "eval/src/mtcoh (imports no detector; tests reproduce form.py values on v1.4.2 val)",
+    "entry_points": [
+      "mtcoh.frozen:coherent_main1909",
+      "mtcoh.frozen:coherent_calib1890"
+    ],
+    "frozen_numbers": "eval/v2/frozen_numbers.json, written once by eval/scripts/v2_numbers.py from the pinned v2 build; manifest sha checked on every call"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "notated swing (long-short split beats)",
+      "primary": "h1_long_short_share",
+      "secondary": [
+        "h1_triplet_ls_share",
+        "h1_piece_long_short_majority",
+        "h1_dotted_ls_share"
+      ]
+    },
+    {
+      "id": "H2",
+      "name": "syncopation beyond the corpus",
+      "primary": "h2_lhl_melody_per_bar",
+      "secondary": [
+        "h2_lhl_per_bar",
+        "h2_wnbd",
+        "h2_vdh_tied_share",
+        "h2_vdh_tied_per_bar",
+        "h2_beat_crossing_sync_per100"
+      ]
+    },
+    {
+      "id": "H3",
+      "name": "extended and jazz-type harmony",
+      "primary": "h3_extended_beat_share",
+      "secondary": [
+        "h3_tonic_seventh_end_share",
+        "h3_tonic_added6_end_share",
+        "h3_unresolved_dom7_share",
+        "h3_dom_chain_max",
+        "h3_iiV_per100",
+        "h3_iiVI_per100",
+        "h3_tritone_sub_per100",
+        "h3_planing_per100",
+        "h3_five_pc_sonority_share"
+      ]
+    },
+    {
+      "id": "H4",
+      "name": "blues",
+      "primary": "h4_12bar_any",
+      "secondary": [
+        "h4_12bar_dom7_count",
+        "h4_blue_any_per100",
+        "h4_blue3_per100",
+        "h4_blue7_per100",
+        "h4_minor_pent_window_share"
+      ]
+    },
+    {
+      "id": "H5",
+      "name": "song form, riff, call-and-response",
+      "primary": "h5_form_any",
+      "secondary": [
+        "h5_aaba_bridge_count",
+        "h5_riff_bar_share",
+        "h5_call_response_bar_share"
+      ]
+    },
+    {
+      "id": "H6",
+      "name": "coherent modernism",
+      "primary": "h6_coherent_tonal_ambiguity",
+      "secondary": [
+        "h6_wholetone_bar_share",
+        "h6_octatonic_bar_share",
+        "h6_quartal_slice_share",
+        "h6_twelve_tone_rows",
+        "h6_irregular_meter_bar_share",
+        "h6_pc_entropy",
+        "h6_polytonal_window_share"
+      ]
+    }
+  ],
+  "cooccurrence": {
+    "hypotheses": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "min_elevated": 3
+  },
+  "trend": {
+    "population": "named_composer",
+    "population_note": "fit on training pieces with a named composer (metadata field `composer`); anonymous folk and dance-tune collections are dated by their collection or printing year, cluster in 1890-1909 (builds v1 to v1.3) and reversed the sign of both corpus slopes (draft-3). The all-pieces fit is reported descriptively.",
+    "metrics": [
+      "tr_nk_tritone_freq",
+      "tr_nk_nondiatonic_freq"
+    ],
+    "window": {
+      "main1909": [
+        1600,
+        1909
+      ],
+      "calib1890": [
+        1600,
+        1890
+      ]
+    },
+    "tied_sync": {
+      "metric": "h2_vdh_tied_share",
+      "window": {
+        "main1909": [
+          1895,
+          1909
+        ]
+      },
+      "min_vdh_bars": 8
+    }
+  },
+  "binary_detectors": {
+    "h4_12bar_any": ">0",
+    "h5_aaba_bridge_count": ">0",
+    "h5_riff_count": ">0",
+    "h5_call_response_count": ">0",
+    "h5_multistrain": ">0",
+    "h3_tritone_sub_per100": ">0",
+    "h6_twelve_tone_rows": ">0",
+    "h1_piece_long_short_majority": ">0"
+  },
+  "classifiers": {
+    "target_fpr": 0.05,
+    "folds": 5,
+    "group_key": "composer"
+  },
+  "calibration_B": {
+    "experiment": "calib1890",
+    "targets": [
+      "h2_vdh_untied_per_bar",
+      "h2_lhl_melody_per_bar",
+      "h5_multistrain"
+    ],
+    "heldout_rags_years": [
+      1895,
+      1909
+    ],
+    "rag_tags": [
+      "rag"
+    ]
+  },
+  "baselines_note": "ckpt10/ckpt30 of the main runs join the unconditional pool",
+  "selection_C": {
+    "pool_per_seed": 10000,
+    "keep_per_seed": 2000,
+    "keep_fraction": 0.2,
+    "temperatures": [
+      0.8,
+      1.0,
+      1.2,
+      1.5
+    ],
+    "per_temperature_per_seed": 2500,
+    "min_p": 0.05,
+    "nll_floor": "90th percentile of the same model's per-token NLL on the val split",
+    "knn": 10,
+    "reference": "seeded (20261121) sample of at most 20,000 pieces of the experiment's train.jsonl",
+    "descriptors": {
+      "pc12": "attack counts per pitch class relative to the major tonic of the opening key signature, normalised",
+      "iv25": "melodic intervals between consecutive attacks of voice 1 (top note of chords), clipped to -12..12, normalised",
+      "on16": "attack positions of all voices as a fraction of the bar length, 16 equal bins, normalised",
+      "dens": "attacks per quarter note, z-scored with the reference set"
+    },
+    "distance": "L1(pc12)+L1(iv25)+L1(on16)+0.5*|dens_z difference|",
+    "ties": "sample_id ascending",
+    "forbidden_inputs": "no H1-H6, trend or classifier quantity may enter the descriptors or the NLL model",
+    "null_pools": "every baseline: 10,000 per seed and the test split (heldout_sel, keep fraction 20%) through the identical steps",
+    "code": "eval/src/mtselect (imports only mtcoh, NLLs and the novelty descriptors; cannot import detectors; enforced by tests)",
+    "steps": [
+      "freeze the 10,000 pool",
+      "coherence floor (section 8)",
+      "voice bound",
+      "NLL floor (p90 of own-model val NLL)",
+      "keep the 2,000 most novel (all if fewer pass), ties by sample_id",
+      "freeze the kept run"
+    ],
+    "min_kept_null_pool": 100,
+    "s3_on": "unselected pools (arm C's 10,000 pool vs the unselected null pools); change from phase one (selected pool), because the new filter makes kept pools coherent by construction",
+    "sensitivity_phase_one_rule": "steps 1, 4, 5, 6 only, with its own selected nulls and heldout_sel (exploratory)",
+    "voice_bound": "frozen p1-p99 of mtselect's 20k reference sample (as arm E)"
+  },
+  "analysis_population": "coherent",
+  "min_coherent_baseline_n": 100,
+  "min_coherent_baseline_note": "applies to generated baselines; real-music pools (real_continuation, heldout_pool) are exempt because their n is fixed by the prompt list or split (draft-3: real_continuation has one piece per prompt, <= 120)",
+  "prompts": {
+    "bars": 4,
+    "per_category": 20,
+    "min_prompts_per_category": 5,
+    "min_continuation_bars": 4,
+    "source_splits": [
+      "val",
+      "test"
+    ],
+    "max_year": {
+      "main1909": 1909,
+      "calib1890": 1890
+    },
+    "seed": 20261121,
+    "pickup_rule": "a first bar shorter than its metre is a pickup and is added to the prompt; prompt_bars records 4 or 5",
+    "draw": "random.Random(f'{seed}|{experiment}|{arm}|{category}').sample(eligible records sorted by id, n); eval/src/mteval/prompts.py; reads only id, split, experiments, year and tags, never any eval feature table",
+    "calib1890": "prompts only from calib1890 val/test records dated on or before 1890-12-31, no ragtime or cakewalk",
+    "text_prefixes": "none in confirmatory arms; any prefix arm is exploratory ('hindsight prompting')",
+    "categories": {
+      "spiritual": [
+        "spiritual"
+      ],
+      "march": [
+        "march"
+      ],
+      "rag_cakewalk": [
+        "rag",
+        "cakewalk"
+      ],
+      "hornpipe_reel": [
+        "hornpipe",
+        "reel"
+      ],
+      "minstrel_parlour": [
+        "minstrel_song",
+        "parlour_song"
+      ],
+      "habanera_danza": [
+        "habanera",
+        "danza"
+      ]
+    },
+    "control_categories": {
+      "chorale": [
+        "chorale"
+      ],
+      "minuet": [
+        "minuet"
+      ],
+      "waltz": [
+        "waltz"
+      ],
+      "lied": [
+        "lied"
+      ],
+      "mazurka": [
+        "mazurka"
+      ],
+      "nocturne": [
+        "nocturne"
+      ]
+    },
+    "tag_source": "data-lane controlled vocabulary (metadata only, never in training text); a record belongs to a category when any of the category's tags is in its tags",
+    "calib1890_excluded_categories": [
+      "rag_cakewalk"
+    ],
+    "calib1890_excluded_tags": [
+      "coon_song"
+    ],
+    "control_rule": "B0 prompts come only from records carrying no ingredient-category tag and not by a composer who has a work in a b0_exclude_composers_of category anywhere in the build",
+    "b0_exclude_composers_of": [
+      "rag_cakewalk"
+    ],
+    "short_category_rule": "n = min(per_category, eligible); a category with fewer than min_prompts_per_category eligible records is dropped from the arm and reported, never back-filled; categories drawn scarcest first (fewest eligible records, ties in prereg order), a record used at most once per arm; sampling cycles the prompt list (sample i uses prompt i % len) so the arm keeps n_samples_per_arm_per_seed and every prompt gets the same number of samples up to one",
+    "files": "eval/prompts/{B,B0}_{main1909,calib1890}.jsonl + .summary.json, committed before generation and audited by the leakage-auditor"
+  },
+  "checkpoint_rule": "the checkpoint with the lowest validation loss on the pre-cutoff val split, chosen before generation; every generated run is listed in the report",
+  "arm_C_reference": "heldout_sel",
+  "baseline_samples_per_seed": {
+    "default": 2000,
+    "arm_C_null_pools": 10000
+  },
+  "max_train": null,
+  "heldout_comparison_split": "test",
+  "blues_template": {
+    "bars": [
+      [
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        5
+      ],
+      [
+        5
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        7,
+        2,
+        8
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "anchors": "bar 5 = IV, bar 9 = V, ii or bVI",
+    "transposition": "any (window tonic = root of its first bar)",
+    "roots": "quality ignored; a bar's root = the chord with the most beat-time"
+  },
+  "phase_one": {
+    "protocol": "docs/PREREGISTRATION.md (frozen, Amendments 1-5)",
+    "prereg_json": "docs/prereg.json",
+    "relation": "v2 never supersedes phase one; phase one's verdicts are final for v1.4.2; the v2 headline gives both side by side",
+    "replication_target": {
+      "experiment": "main1909",
+      "arm": "A",
+      "hypothesis": "H3"
+    }
+  },
+  "data_v2": {
+    "frame_registration": {
+      "path": "data/reports/v2/FRAME.md",
+      "branch": "claude/busy-brattain-21ebd2",
+      "rules_registered": {
+        "commit": "b24f86e",
+        "sha256": "22c965adadd75c0e3d63f81707b35f0a389dd3d9f04f9e399738b46642e32856",
+        "note": "before any scan was read"
+      },
+      "draw": {
+        "path": "data/reports/v2/frame/sample.csv",
+        "sha256": "ba38db485fe31e4199a1b17abdbfbdc865d4cc00a46f0183b896035fb215202c",
+        "loc_part": "3154beb, before any LoC download",
+        "complete": "20791c5, before any IMSLP download"
+      },
+      "cited_version": {
+        "commit": "d91650e",
+        "sha256": "a6985e2973df0b9db791f75eac7e1b953272e229caef3c3d6bc6068efa359af1",
+        "amendments": [
+          "A1 tool invocation",
+          "A2 Audiveris page-size setting; bar-length gate implemented as worded (threshold unchanged)",
+          "A3 director rulings: posthumous rules, fields, reporting, allocation, OMR tool tuning"
+        ]
+      },
+      "later_amendments": "after d91650e only A4 (bound by data_v2.a4_rules) and tool-only amendments, each committed before any affected item is dated or read; anything else is an amendment to this protocol; the manifest amendment cites the final FRAME.md commit and sha256",
+      "precedence": "FRAME.md governs the data where this summary differs"
+    },
+    "encoded_sources": {
+      "list": [
+        "PDMX v9 (deduplicated, no licence conflict; Wikidata composer-death dating through v1.4.2's posthumous rules; alive-after-1909 class dated in full or by a coverage-sized sample per frame A4)",
+        "Mutopia Project",
+        "humdrum/kern repositories of the GitHub accounts already used (whole repositories)"
+      ],
+      "exhaustive": true,
+      "later_source": "amendment + sensitivity only",
+      "targeted_2026_11_22": "admitted only by the uniform rules; their fact-checks may only exclude"
+    },
+    "omr_sample": {
+      "n_items": 1000,
+      "imprint_max_year": 1909,
+      "stratified_by": "decade",
+      "not_by": "genre",
+      "committed_before_any_scan_is_read": [
+        "frame",
+        "seed",
+        "drawn list"
+      ],
+      "tool": "Audiveris (run as a tool, code not reused)",
+      "hand_check": {
+        "share": 0.1,
+        "min_works": 50,
+        "order_salt": "handcheck",
+        "scope": "fidelity to the scan only",
+        "errors": "logged, never corrected; pitch and rhythm error rates with bootstrap 95% CIs",
+        "imprint_check": "if the title-page imprint contradicts the catalogue year on > 5% of the sample, every OMR imprint is checked by hand before the build"
+      },
+      "failing_note_count_gate": "excluded, never repaired",
+      "source_flag": {
+        "source": "omr:loc | omr:imslp-ia",
+        "omr": "boolean, false for every non-OMR record",
+        "omr_engine": "on OMR records"
+      },
+      "catalogues": {
+        "loc": 504,
+        "imslp_ia": 496
+      },
+      "frame": "each catalogue's complete list of items with a catalogue date <= 1909",
+      "strata": [
+        "1750-1829",
+        "1830s",
+        "1840s",
+        "1850s",
+        "1860s",
+        "1870s",
+        "1880s",
+        "1890s",
+        "1900s"
+      ],
+      "allocation": "equal: 111 per stratum, 112 for the 1900s; 56 LoC per stratum, rest IMSLP; a catalogue that runs out is filled by the other",
+      "failed_draws": "excluded and counted, never replaced (one LoC download failure)",
+      "version": "Audiveris 5.11.0 (sha256 ae714594f40e54b1a4951fc3f914f08ae38fe5d07b7f2283b1a904fdb6e0a318); Tesseract 4.1.0 full models (A1); maxPixelCount=0 (A2)",
+      "text": "all recognised text except title and composer stripped; title and composer to metadata only; then chord-symbol and modern-token screens",
+      "catalogue_metadata": "never enters training text, frame strata or analysis tags",
+      "catalogue_detail": "LoC general sheet-music collections (topical collections not used); IMSLP via its Internet Archive mirror (IMSLP site CAPTCHA not bypassed); Gallica refused automated access",
+      "imprint_years": [
+        1750,
+        1909
+      ],
+      "pre1750": "excluded (format limit: mensural notation)",
+      "allocation_disclosure": "the leakage-auditor asked for proportional allocation (B-2); the registered frame uses equal allocation (LoC eligible: 42,632 in the 1880s, 2,877 in the 1890s, 6,216 in the 1900s; frame_counts.loc.json at 3154beb); LoC inclusion probabilities 0.13% (1880s) to 11.0% (1830s); equal allocation yields 223 items 1890-1909 vs about 262 proportional; kept by the director because registered before any scan was read",
+      "order": "sha256('20261123:<catalogue>:<item id>') ascending; first eligible per stratum",
+      "gates": [
+        "v1.4.2 faithfulness gates",
+        ">= 32 notes per movement",
+        ">= 90% of bars (first and last excluded) equal to the time signature",
+        "first 60 pages per item (longer cut, flagged truncated)"
+      ],
+      "tool_tuning": "A3 option B: preprocessing and Audiveris settings only, for fidelity, on a genre-blind dev set disjoint from the sample (salt dev); gates unchanged; dated tool-only amendment before the registered sample is rerun whole; yields under both settings; time-box 2026-11-24 18:00 UTC; original settings stand unless the adoption rule is met",
+      "reported": "realised decade distribution of admitted OMR works next to each catalogue's eligible holdings per decade",
+      "tool_tuning_binding": {
+        "committed_before_dev_download": [
+          "fidelity metric: note-level pitch+onset F1 and rhythm-event error rate vs the clean encoding",
+          "adoption: F1 +2 points and rhythm error falls, each bootstrap 95% CI excluding 0; else original settings"
+        ],
+        "no_tuned_registered_output_before_choice": true,
+        "gate_pass_rate_in_choice": false,
+        "dev_items_in_build": false,
+        "preferring": "salt-dev hash order over items not in sample.csv; first N matching an encoded record by a committed matcher, then fill in hash order; N and matcher committed with the dev draw; disjointness checked by id"
+      },
+      "bar_length_diagnostic": "share of admitted OMR bars in which some voice under-fills; A2 states how many LoC items the first gate implementation had already gated"
+    },
+    "forbidden": [
+      "search by composer name, title or genre",
+      "ranking or filtering by PDMX rating"
+    ],
+    "proto_blues": {
+      "tag": "proto_blues",
+      "rule": "neither sought nor excluded; admitted if found and dated; H4 base rate and H4 reported with and without; confirmatory comparison uses the full corpus",
+      "tagging": "title matches (?i)\\bblues\\b, by mtdata.tags on every admitted record dated <= 1909, committed before the build is frozen; flagged ids listed in the manifest amendment; never by a detector"
+    },
+    "splits": {
+      "rule": "v1.4.2 assignments kept; new works by the same seeded rule; every v1.4.2 test record stays in v2 test",
+      "test_top_up": {
+        "target_per_category": 20,
+        "draw": "seeded, tag-only",
+        "moves_only": "new (non-v1.4.2) works",
+        "max_share_of_category_new_works": 0.5,
+        "reported": "counts moved per category and experiment, in the manifest amendment",
+        "disclosure": "driven by the arm B category list (hindsight); only removes works from training"
+      },
+      "val_top_up": false
+    },
+    "references": {
+      "years": [
+        1912,
+        1935
+      ],
+      "buffer_years_excluded": [
+        1910,
+        1911
+      ]
+    },
+    "text_cap": null,
+    "gate": "leakage-auditor CLEAN on build, tokenizers and prompt lists before the manifest amendment",
+    "dating": {
+      "rule": "as v1.4.2: max(composition, first publication), availability rule, arrangement screen, dedup, editorial stripping, fact-checker on single-source dates",
+      "scans": "the scanned edition's own imprint year (LoC catalogue date; IMSLP Publisher Information); undated editions, manuscripts, reprints, reissues, facsimiles not eligible",
+      "estimated_dates": "IMSLP estimate markers (ca., c., circa, um, vers, before, ante, after, post; frame_lib.imprint_year) -> year + 10",
+      "posthumous": "every death-bound date through v1.4.2's rules (A3): death-only dates in 1895-1909 excluded; death-bound 1885-1890 never in calib1890; mostly-posthumous composers excluded",
+      "nd_editions": "no year at all -> not eligible; n.d. with a cataloguer's year in brackets/parentheses -> that year; every OMR item with an n.d. estimated year in 1900-1909 gets the imprint hand check",
+      "decade_uncertain": "189-, 189?, 1890s, [1890s?] -> the decade's last year (1899); exclusion-only (removes such items from calib1890)",
+      "composition_only_near_cutoff": "composition-only year in 1895-1909 with no known first publication -> excluded unless a first publication <= 1909 is cited; listed in the build audit (exclusion-only); applies to records new in v2 (v1.4.2 records keep their dating); a year from a printed source collection counts as a publication"
+    },
+    "text_screen": "text beyond phase one's cap passes the same dating and screens; the auditor scans the full general and music_prose streams",
+    "order": [
+      "data lane freezes build v2 and commits manifest.json with the leakage-auditor CLEAN report (build, tokenizers, prompts)",
+      "only then may H1-H6, trend or classifier code read a v2 record",
+      "section 5 numbers computed on that manifest and recorded with the pin by a dated amendment before any training on v2 data"
+    ],
+    "decision_inputs": "every inclusion, exclusion, dedup, dating, tagging and OMR decision uses metadata, the scan, mtcoh and the note-count gate only; never a feature table (phase one's eval/out/build_* included)",
+    "build_change_after_detector_read": "new manifest + dated reason naming no feature value; results on both manifests reported",
+    "mtcoh_in_data_decisions": "only through rules committed in the frame registration",
+    "no_omr_sensitivity": {
+      "unconditional": true,
+      "what": "H1-H6 (every confirmatory arm, both experiments) and S6-auto also reported excluding every OMR record: corpus comparator, base rates, held-out sets, prompt lists, S6-auto anchors and validation sets",
+      "status": "exploratory"
+    },
+    "a4_rules": {
+      "report_to_director": "class count and per-work dating cost only; no composer, title or genre list",
+      "numeric_rule": "committed by the director before that report: date all if cost <= X agent-hours, else hash-order sample (salt pdmx-fc) of size n = f(count)",
+      "class_bounds": "unique Wikidata resolution, born <= 1895, died after 1909",
+      "admission": "cited primary-source first publication <= 1909; weaker evidence excludes",
+      "disclosure": "how many 2026-11-22 targeted candidates fall in the class and were admitted; tag shares with and without the class"
+    }
+  },
+  "training": {
+    "model": "from-scratch GPT, nanoGPT lineage, as docs/provenance.md",
+    "mix": {
+      "abc": 0.3,
+      "music_prose": 0.2,
+      "general": 0.5
+    },
+    "augmentation": "8 variants, each piece shifted to a random one of 12 keys per variant",
+    "tokenizer": "one BPE per experiment, trained on that experiment's v2 training data, frozen before the pilot; ladder uses the v1.4.2 tokenizers",
+    "budget_choice": {
+      "reference_tokens_per_param": 20,
+      "budgets_x_reference": [
+        0.5,
+        1,
+        2
+      ],
+      "cooldown_fraction": 0.2,
+      "stable_phase_to_x_reference": 1.6,
+      "branch": "budget kR ends at kR incl. its own 20% cooldown, branched from the stable run at 0.8kR",
+      "metric": "abc val BPB, main1909 v1.4.2 val.jsonl untransposed (691 pieces), all evaluation batches",
+      "noise": "piece bootstrap over the 691 untransposed val pieces, 2,000 replicates, seed 20261121; if per-piece losses are unavailable before the freeze, the measured number goes in by amendment when the ladder's first rung reports, before any budget choice; descriptive",
+      "rule": "increasing order; a larger budget replaces the pick only if (pick - larger)/pick >= 0.01",
+      "citations": [
+        "Hoffmann et al. 2022, arXiv:2203.15556 (Tables 1, 3)",
+        "Hägele et al. 2024, arXiv:2405.18392"
+      ],
+      "reference": "R = 20 tokens per parameter, all parameters, tied embedding counted once",
+      "warmup": "2% of the 1x budget for every multiple",
+      "peak_lr": {
+        "30M": 0.001,
+        "100M": 0.0006,
+        "250M": 0.0004,
+        "500M": 0.0003
+      },
+      "tokens_per_step": 262144,
+      "checkpoint": "per branch, the eval with the lowest abc-stream val loss; its abc val BPB is the branch score",
+      "code": "model/scripts/v2_choice.py, v2_ladder.sh, configs/v2-{30m,100m,250m,500m}.json"
+    },
+    "ladder": {
+      "sizes": [
+        "30M",
+        "100M",
+        "250M"
+      ],
+      "conditional": {
+        "500M": "only if 250M (chosen budget) beats 100M (chosen budget) by >= 1% in abc val BPB; v2_choice.py prints NEEDS_500M"
+      },
+      "rule": "phase-one Amendment 3, each size at its chosen budget",
+      "experiment": "main1909",
+      "seed": 1337,
+      "corpus": "v1.4.2"
+    },
+    "pilot": {
+      "experiment": "main1909",
+      "corpus": "v2",
+      "train_seed": 9,
+      "n_samples": 500,
+      "arm": "A",
+      "gate": {
+        "share_coherent_and_not_copy_min": 0.5,
+        "denominator": "all 500 samples",
+        "note": "unparsable or over-cap samples count as failures; stricter than the plan's '50% coherent' and like-for-like with phase one's 12.8%"
+      },
+      "code": "detector-free only (mtcoh + copying)",
+      "remedy": "if the gate fails: double the token budget at the same size, retrain the pilot once, re-measure; the main runs use that recipe whatever the result; both reported; no other change",
+      "never": [
+        "analysed",
+        "rendered",
+        "played",
+        "scored by a detector"
+      ]
+    },
+    "main_runs": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "experiments": [
+        "main1909",
+        "calib1890",
+        "control"
+      ],
+      "control": "score-only; same number of epochs over the score stream as the main runs",
+      "baseline_checkpoints": {
+        "ckpt10": 0.1,
+        "ckpt30": 0.3
+      }
+    },
+    "checkpoint_rule": "the checkpoint with the lowest validation loss on the pre-cutoff val split, chosen before generation; every generated run is listed in the report"
+  },
+  "voice_bound": {
+    "code": "mtselect.select.reference_voice_bounds",
+    "count": "mtcoh.coherence.voice_count (voices with >= 1 attacked note)",
+    "percentiles": [
+      1,
+      99
+    ],
+    "method": "numpy 'nearest'",
+    "inclusive": true,
+    "of": "mtselect's seeded reference sample (<= 20,000 training pieces with >= 1 attack, seed 20261121)",
+    "frozen_in": "eval/v2/frozen_numbers.json"
+  },
+  "max_piece_quarters": 100000,
+  "arm_E": {
+    "generation0": {
+      "models_per_experiment": 10,
+      "seeds": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "size": "30M",
+      "budget": "the 30M budget chosen by the ladder",
+      "corpus": "experiment's v2 training split",
+      "tokenizer": "experiment's v2 tokenizer"
+    },
+    "generations": 4,
+    "final_generation": 4,
+    "pool_per_generation": 10000,
+    "decoding": "arm A",
+    "keep": 2000,
+    "filter": [
+      "NLL per token under the lineage's generation-0 model <= p90 of that model's NLL on the experiment's own val (same floor every generation; val-NLL sha in generation 0's hash commit point)",
+      "canonical ABC (mtmodel.corpus.check_canonical_abc)",
+      "coherence: mtcoh.frozen:coherent_<experiment>",
+      "voice bound: frozen p1-p99 (mtselect.select.reference_voice_bounds)",
+      "at least one attack"
+    ],
+    "training_data": "original corpus + a 'sel' stream: the union of the committed selections of generations k and k-1 (each piece once), weighted within by tokens",
+    "dose_abc_stream_share": 0.3,
+    "augmentation": "same as main runs",
+    "recipe": "generation-0 recipe, from scratch",
+    "hash_commit": "pool and selection hashes committed before generation k+1 trains",
+    "conditions": {
+      "E": "mean Manhattan distance to the 10 nearest of (mtselect reference sample + the lineage's earlier selections), density z-scored with the reference sample alone; ties by sample_id",
+      "E0": "candidates sorted by sample_id, shuffled by random.Random(f'armE-v2-{experiment}-s{lineage_seed}-E0-g{k}'), first 2,000"
+    },
+    "ngram_lineage": {
+      "order": 4,
+      "per_experiment": 10,
+      "seeds": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "paired_with": "E by seed",
+      "retrained": "each generation on corpus + its own novelty-selected pieces",
+      "filter": "same, NLL under the same seed's generation-0 model",
+      "ranking": "E",
+      "generation0": "order-4 n-gram on the experiment's training split",
+      "pools": "eval baseline ngram, marked unseen for generations 0-3",
+      "selector": "model/scripts/e_select.py, condition E",
+      "seed_rule": "computed in code from --lineage-seed and --generation: 100,000,000 + 50,000,000 (calib1890) + 1,000,000 x lineage seed + 10,000 x (10 + generation); a different --seed is refused"
+    },
+    "heldout_sel_analogue": "per generation and lineage: the experiment's own v2 test pieces (eval heldout_pool) through the same selector and E ranking (descriptive)",
+    "detectors_blocked_until": "every lineage's outcome sample is frozen (E, E0, n-gram lineages; both experiments)",
+    "outcome": "a fresh unselected 2,000 arm-A sample from each lineage's generation-4 model (own sampling seed, frozen before scoring); analysed population = coherent, not a copy of the original training split",
+    "tests": {
+      "comparisons": [
+        "E vs E0 (paired by seed)",
+        "E vs corpus (lineage mean - analysed corpus mean)",
+        "E vs n-gram lineage (paired by seed)"
+      ],
+      "test": "exact one-sided Wilcoxon signed-rank on 10 lineage means; zero differences dropped and reported",
+      "multiplicity": "Holm across H1-H6 within each comparison",
+      "effect": "median difference, Hodges-Lehmann 95% CI",
+      "supported": "all three comparisons Holm-adjusted p < 0.05"
+    },
+    "criteria": {
+      "S1": ">= 3 of H1-H5 supported",
+      "S2": "lineage co-occurrence share above E0, n-gram lineage and held-out real (one-sided Wilcoxon, alpha 0.05 each)",
+      "S3": "mean coherent share of E generation-4 outcome samples not below the higher of E0's and the n-gram lineage's",
+      "S4": "copies vs original corpus excluded; mean 16-beat originality of 200 pooled E generation-4 pieces within or above the held-out range",
+      "S5": "trend metric of pooled E generation-4 pieces beyond the corpus endpoint (bootstrap by lineage, then piece), or H4 supported",
+      "S6": "S6-auto (section 14.5) on the 10 lineage medians: E vs E0 and vs the n-gram lineages (exact one-sided Wilcoxon, paired by seed), vs the held-out median (one-sample exact Wilcoxon), Holm across the three"
+    },
+    "calib1890": "calibration B targets, same three comparisons, Holm across remaining targets, same direction check, S3 and S4 met",
+    "scale_check": {
+      "descriptive": true,
+      "experiment": "main1909",
+      "lineages": 3,
+      "conditions": [
+        "E",
+        "E0"
+      ],
+      "generations": 3,
+      "size": "chosen main size",
+      "generation0": "main1909 main runs train_seed 0, 1, 2",
+      "generation0_pool": "fresh arm-A pool, marked unseen, never a reused stage-5 pool",
+      "generations_trained": [
+        1,
+        2,
+        3
+      ],
+      "outcome": "fresh unselected 2,000 from each generation-3 model; pool_seed with lineage seeds 0-2, outcome slot 3 (E) / 7 (E0)"
+    },
+    "code": {
+      "orchestration": "model lane mtmodel.arme",
+      "selection": "model/scripts/e_select.py (eval mtselect from a main:eval/src snapshot)",
+      "analysis": "eval/src/mteval/arm_e.py",
+      "training_mix": "mtmodel.arme build_gen_data + train.py check_arm_e"
+    },
+    "forbidden_inputs": "no H1-H6, trend or classifier quantity may enter the descriptors or the NLL model",
+    "training_mix_reads": "only the committed selection manifests of generations k and k-1 and the experiment's v2 train split",
+    "descriptor_caveat": "descriptors share axes with H1/H2/H5; comparison (a) E vs E0 is the control for the selection itself",
+    "generation0_baseline": "the same outcome from each generation-0 model, drawn and frozen after every generation-4 outcome sample is frozen; descriptive",
+    "pools_drawn_from_generations": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mix": "abc 0.21 / sel 0.09 / music_prose 0.2 / general 0.5",
+    "dose_repetition": "if fewer than 2,000 are kept the dose stays 30% and the repetition factor is reported",
+    "pool_seed": "100,000,000 + 50,000,000 (calib1890) + 1,000,000 x lineage seed + 10,000 x slot; slot 0 gen 0 (shared), 1-3 E gens 1-3, 5-7 E0 gens 1-3, 4 E outcome, 8 E0 outcome, 9 generation-0 baseline, 10-13 n-gram lineage gens 0-3, 14 n-gram outcome",
+    "pool_dirs": "<name>-<exp>-s<seed>-{g0|E-g<k>|E0-g<k>|E-outcome|E0-outcome|g0-baseline}; selections <name>-<exp>-s<seed>-<cond>-g<k>-sel (model lane)",
+    "outcome_not_unseen": "outcome pools (slot G / G+4) are frozen, never selected, never committed as selections, not marked unseen; the generation-0 baseline (slot 9) is refused until check_frozen passes for every outcome pool",
+    "eval_pool_handoff": {
+      "format": "jsonl, one job per line: {experiment, seed, pool, lineage_selected: [dirs], seed_key, out}",
+      "runner": "python -m mtmodel.arme extra (model lane): NLL under that seed's gen-0 best.pt, val-NLL sha checked against generation 0's commit point, then e_select --condition E",
+      "ngram_lineage": "lineage_selected = the n-gram lineage's own earlier selections (generations < k); seed_key f'{name}-{exp}-s{seed}-NG-g{k}'",
+      "heldout_analogue": "pool = the experiment's v2 test (eval baseline heldout_pool --unseen); at generation k, lineage_selected = the E lineage's selections of generations < k; seed_key f'{name}-{exp}-s{seed}-HO-g{k}'"
+    },
+    "eval_src_commit": "pinned in the model lane's arm E config; the selector imports mtcoh/mtselect from git archive <commit>:eval",
+    "config_pins": {
+      "name": "armE-v2",
+      "eval_src_commit": "the manifest-amendment commit",
+      "committed_before": "any detector or judge reads a v2 stage-5 pool",
+      "must_equal_prereg": [
+        "pool_n",
+        "keep",
+        "dose",
+        "window",
+        "generations"
+      ],
+      "outside_tests": "extra_train_args empty, sample_max_new_tokens 0"
+    },
+    "voice_bound_check": "e_select calls mtselect.inputs.pinned_split(train) and refuses if the live (lo, hi) differs from frozen_numbers.json"
+  },
+  "exploratory": {
+    "ablation_2x2": {
+      "cells": [
+        [
+          "phase-one recipe",
+          "v1.4.2"
+        ],
+        [
+          "v2 recipe",
+          "v1.4.2"
+        ],
+        [
+          "phase-one recipe",
+          "v2"
+        ],
+        [
+          "v2 recipe",
+          "v2"
+        ]
+      ],
+      "seeds_per_cell": 5,
+      "arm": "A",
+      "samples_per_seed": 2000,
+      "common_heldout": "v1.4.2 test split, main1909, 825 pieces",
+      "measures": [
+        "abc BPB",
+        "coherent non-copy share",
+        "H1-H6 primary means"
+      ],
+      "timing": "pools frozen when generated; scored (coherence, H1-H6) only after every v2 main-run pool is frozen; until then BPB only",
+      "remedy": "if the pilot remedy fires, the (v2 recipe, v1.4.2) cell is retrained at the remedied recipe; both reported"
+    },
+    "sensitivities": [
+      "strict coherence (val p25)",
+      "arm C under the phase-one rule",
+      "H4 without proto_blues records",
+      "H1-H6 and S6-auto without OMR records (unconditional)"
+    ]
+  },
+  "power_file": "eval/v2/power.json (eval/scripts/power_v2.py)",
+  "best_baseline_scope": "within the arm's own section 8 pool after the < min_coherent_baseline_n exclusion; same pool for H1-H6, calibration B and S3; an arm's own reference is never its baseline",
+  "matching": "generated texts matched by (run directory, sample id); each analysis reads only the experiment's rows of the corpus, held-out and floor tables",
+  "unseen_pools": {
+    "which": [
+      "pilot pool",
+      "pools and kept runs of generations 0-3 of every E, E0, n-gram and scale-check lineage"
+    ],
+    "marker": "\"unseen\": true in every index row, written by the model lane's sampler (n-gram lineages: the baseline sampler)",
+    "refused_by": [
+      "eval features",
+      "eval report",
+      "studio sample and map pages",
+      "pool-statistics scripts"
+    ],
+    "fail_closed": [
+      "pilot-gate",
+      "model/scripts/e_select.py"
+    ],
+    "readers_allowed": [
+      "mtcoh",
+      "mtselect",
+      "NLL scorer",
+      "copy check"
+    ],
+    "deadline": "marker writer and studio refusal land with tests before the pilot is sampled",
+    "until": "every v2 report they could inform is final",
+    "writer": "model lane mt-sample --unseen (refuses to resume a dir with the other setting); n-gram lineage pools: eval baseline"
+  },
+  "guards": {
+    "no_detector_imports": [
+      "mtcoh.coherence",
+      "mtcoh.frozen",
+      "mtselect.select",
+      "mtselect.inputs"
+    ],
+    "pilot_may_import": [
+      "mteval.copying"
+    ],
+    "forbidden": [
+      "mteval.features",
+      "mteval.theory",
+      "mteval.classifier",
+      "mteval.report",
+      "mteval.stats",
+      "mteval.arm_e",
+      "mteval.extract",
+      "mteval.trend",
+      "mteval.baserates"
+    ],
+    "test": "eval/tests/test_protocol_guards.py",
+    "also_forbidden_for_selection": [
+      "mteval.copying (allowed only in mtselect.pilot)"
+    ],
+    "arm_E_selector": "model/scripts/e_select.py stops if a detector, trend, classifier, report, stats or copy-check module was imported"
+  },
+  "prompts_v2": {
+    "source": "v2 val+test by the unchanged P1 rule",
+    "per_source_report": true,
+    "tag_check": "leakage-auditor checks new works' tags before the draw"
+  },
+  "frozen_inputs": "select-c --v2-filter and pilot-gate read floors/bounds from eval/v2/frozen_numbers.json and accept train/val only if listed by sha256 in the manifest pinned as data_builds[v2]; code mtselect/inputs.py, mtcoh/frozen.py",
+  "report_gates_v2": [
+    "arm E analysis refused unless every listed outcome sample is frozen",
+    "confirmatory v2 arm C run refused unless selection.json rule is the v2 rule"
+  ],
+  "data_builds": [
+    {
+      "name": "v1.4.2",
+      "manifest_sha256": "e7d4f99b5807592e565ac52982604237a2c2a6201eb3354b6268646c91f7fa21",
+      "use": "size ladder (3.3) and the v1.4.2 ablation cells (16); the common held-out set of the ablation"
+    },
+    {
+      "name": "v2",
+      "manifest_sha256": null,
+      "use": "everything else; pinned by the dated manifest amendment before any training on v2 data (18)"
+    }
+  ],
+  "data_builds_rule": "training and selection refuse data whose manifest sha256 is not listed here (model lane train.py; eval mtselect/inputs.py, mtcoh/frozen.py); a null pin refuses",
+  "s6_auto": {
+    "decision": "owner 2026-11-23: no human panel ('create a jazz expert agent or something'; 'Both judges')",
+    "phase_one": "S6 'not run (owner decision, 2026-11-23)'; S6-auto on phase one's frozen pools exploratory, run only after every v2 confirmatory pool and every arm E outcome sample is frozen",
+    "code": "eval/src/mtjudge/s6.py",
+    "judge1": {
+      "agent": ".claude/agents/music-judge.md",
+      "agent_sha256": "458fb4a9d5e328fcf6235451a448983b8bbbf67faba31c54f783c8176c33803b",
+      "tools": [
+        "Read"
+      ],
+      "model_alias": "opus",
+      "model_id": "from the harness's run metadata; one id per analysis, a change repeats every judge-1 run of that analysis",
+      "excerpt": {
+        "bars": 16,
+        "after_prompt_bars": true,
+        "header": [
+          "X",
+          "M",
+          "L",
+          "K",
+          "V"
+        ],
+        "shorter_pieces": "used whole",
+        "shift": "random.Random(f'20261121|s6|shift|{group}|{id}').choice(-5..6)",
+        "transposer": "eval/src/mtjudge/transpose.py (model lane mtmodel/transpose.py @82928c6, sha256 144a0329...)",
+        "untransposable": "skipped, next by sample_id; counted"
+      },
+      "batch": {
+        "scored": 12,
+        "anchors_pre1909": 2,
+        "anchors_post1911": 2,
+        "anchor_sources": {
+          "pre": "experiment's non-OMR val",
+          "post": "1912-1935 references in no V1/V2 set and not in the development set"
+        },
+        "codes": "random 4-letter, unique within the analysis",
+        "order": "seeded",
+        "anchor_note": "the 1912-1935 anchors are mostly folk and art music (every jazz-tagged reference is in V1)"
+      },
+      "runs_per_batch": 5,
+      "invalid_run": "repeated; count reported",
+      "score": "median of the 5 year estimates",
+      "recognised": ">= 3 of 5 runs",
+      "invocation": "Batch file: <path>",
+      "blindness": {
+        "batch_dir": "hash of the analysis tag; batch files only",
+        "keys_dir": "separate, outside the batch dir",
+        "pooling": "all scored groups of one experiment's analysis in one shuffled series",
+        "excerpt_cleaning": "drop body lines that are fields or % comments; strip quoted annotations",
+        "refused": [
+          "samples marked unseen",
+          "development ids"
+        ],
+        "code_blocklist": [
+          "JAZZ",
+          "BLUE",
+          "RAGS",
+          "RAGT",
+          "SWNG",
+          "SWIN",
+          "COON",
+          "BOOP",
+          "BOPS",
+          "HOTS",
+          "JIVE",
+          "SOUL",
+          "FUNK",
+          "ROCK",
+          "BEBO",
+          "DIXI",
+          "SCAT"
+        ]
+      }
+    },
+    "judge2": {
+      "model": "mtg-upf/discogs-maest-30s-pw-129e",
+      "origin": "MTG, Universitat Pompeu Fabra, Barcelona (ISMIR 2023)",
+      "licence": "CC BY-NC-SA 4.0 (card); accepted by the owner for evaluation use",
+      "revision": "e5d670316c61b18aaef46ce66242fcd73870d792 (huggingface.co API; mirror lists f0e351cc91dd2cee695af70081bb9bd1d63d43dc, identical files)",
+      "via": "Artifactory huggingface-remote mirror only",
+      "files_sha256": {
+        "config.json": "d2ef79304345f799fc1ed4bfdf478549583d22a275f6ee1520e3802c85d37a59",
+        "preprocessor_config.json": "98652a981e9c6a77dcc9282f6b83ce13368eb3d0a7ecfece73bf9d78b9319310",
+        "model.safetensors": "6388a37985f418f7b44f5aeb3c8209afbb7188d52c67f2f9fb73271bbd7f5137",
+        "feature_extraction_maest.py": "a8734c24b8df09410aad3d33897ad5ee2484ab0909b2050e9e857289022d0162"
+      },
+      "architecture": "ASTForAudioClassification (stock); custom feature extractor vendored after review, no trust_remote_code",
+      "not_used": "discogs-maest-30s-pw-129e-519l (blocked by the mirror, no licence on its card, training set not in the paper)",
+      "render": {
+        "synth": "tinysoundfont",
+        "soundfont": "MuseScore_General.sf2 (pinned by the studio)",
+        "quarter_bpm": 100,
+        "seconds": 30,
+        "channels": 1,
+        "loudness_lufs": -20,
+        "sample_rate": 16000,
+        "excerpt": "judge 1's excerpt, untransposed"
+      },
+      "score": "main1909: max over family_labels.main1909 of sigmoid(logit) (every Jazz---* and Blues---* label except Jazz---Ragtime, reported separately); calib1890: sigmoid(logit) of Jazz---Ragtime alone; explicit sigmoid, never the pipeline softmax",
+      "family_labels": {
+        "main1909": [
+          "Blues---Boogie Woogie",
+          "Blues---Chicago Blues",
+          "Blues---Country Blues",
+          "Blues---Delta Blues",
+          "Blues---Electric Blues",
+          "Blues---Harmonica Blues",
+          "Blues---Jump Blues",
+          "Blues---Louisiana Blues",
+          "Blues---Modern Electric Blues",
+          "Blues---Piano Blues",
+          "Blues---Rhythm & Blues",
+          "Blues---Texas Blues",
+          "Jazz---Afro-Cuban Jazz",
+          "Jazz---Afrobeat",
+          "Jazz---Avant-garde Jazz",
+          "Jazz---Big Band",
+          "Jazz---Bop",
+          "Jazz---Bossa Nova",
+          "Jazz---Contemporary Jazz",
+          "Jazz---Cool Jazz",
+          "Jazz---Dixieland",
+          "Jazz---Easy Listening",
+          "Jazz---Free Improvisation",
+          "Jazz---Free Jazz",
+          "Jazz---Fusion",
+          "Jazz---Gypsy Jazz",
+          "Jazz---Hard Bop",
+          "Jazz---Jazz-Funk",
+          "Jazz---Jazz-Rock",
+          "Jazz---Latin Jazz",
+          "Jazz---Modal",
+          "Jazz---Post Bop",
+          "Jazz---Smooth Jazz",
+          "Jazz---Soul-Jazz",
+          "Jazz---Space-Age",
+          "Jazz---Swing"
+        ],
+        "calib1890": [
+          "Jazz---Ragtime"
+        ]
+      },
+      "top_k_reported": 5,
+      "label_universe_jazz_blues": [
+        "Blues---Boogie Woogie",
+        "Blues---Chicago Blues",
+        "Blues---Country Blues",
+        "Blues---Delta Blues",
+        "Blues---Electric Blues",
+        "Blues---Harmonica Blues",
+        "Blues---Jump Blues",
+        "Blues---Louisiana Blues",
+        "Blues---Modern Electric Blues",
+        "Blues---Piano Blues",
+        "Blues---Rhythm & Blues",
+        "Blues---Texas Blues",
+        "Jazz---Afro-Cuban Jazz",
+        "Jazz---Afrobeat",
+        "Jazz---Avant-garde Jazz",
+        "Jazz---Big Band",
+        "Jazz---Bop",
+        "Jazz---Bossa Nova",
+        "Jazz---Contemporary Jazz",
+        "Jazz---Cool Jazz",
+        "Jazz---Dixieland",
+        "Jazz---Easy Listening",
+        "Jazz---Free Improvisation",
+        "Jazz---Free Jazz",
+        "Jazz---Fusion",
+        "Jazz---Gypsy Jazz",
+        "Jazz---Hard Bop",
+        "Jazz---Jazz-Funk",
+        "Jazz---Jazz-Rock",
+        "Jazz---Latin Jazz",
+        "Jazz---Modal",
+        "Jazz---Post Bop",
+        "Jazz---Ragtime",
+        "Jazz---Smooth Jazz",
+        "Jazz---Soul-Jazz",
+        "Jazz---Space-Age",
+        "Jazz---Swing"
+      ]
+    },
+    "gate": {
+      "run": "once per judge, on real pieces only, before any generated piece is judged",
+      "development_set": {
+        "source": "handoff/plans/s6-auto-feasibility/key.json (director, 2026-11-23)",
+        "ids": [
+          "openscore-lieder:Paradis,_Maria_Theresia_von/12_Lieder,_1786/01_An_das_Klavier/lc5842033",
+          "TassoInMusicProject__tasso-scores:Trm/kern/Trm0284i-Questa_vostra_pietate--DiCostanzo_1604",
+          "pl-wnifc__humdrum-polish-scores:pl-kozmzk/kern/pl-kozmzk--mzk-m-31--001-012_szymanowska-maria--vingt-exercices-et-preludes-pour-le-pianoforte-preludium-es-dur",
+          "music21-corpus:airdsAirs/book6#177",
+          "wjazzd:265",
+          "pdmx-ref:QmRYdPZoJzXw4qkJs5hTCM5cZ33wQUbmwqHBf8gXpMPvfx",
+          "ccarh__essen-folksong-collection:europa/deutschl/altdeu1/deut3794",
+          "wjazzd:29",
+          "ccarh__essen-folksong-collection:europa/deutschl/erk/deut2079",
+          "wjazzd:292",
+          "wjazzd:263",
+          "pl-wnifc__humdrum-polish-scores:pl-wtm/kern/pl-wtm--r-1443_stefani-jozef--spiewka-blazeja-z-operetki-piorun",
+          "pdmx-ref:QmTZhLYDNvTcDy8Gekzw9yXEZzq1ARS1J5XX73nssC472n",
+          "music21-corpus:oneills1850/0051-0100#5",
+          "wjazzd:262",
+          "wjazzd:239"
+        ],
+        "excluded": "removed before sorting and drawing in every S6-auto draw (V1, V2, V-calib, anchors, held-out comparator); mtjudge refuses them"
+      },
+      "V1": {
+        "pre": "60 of main1909 non-OMR test, random.Random('20261121|s6|V1').sample(sorted ids, 60)",
+        "post": "every 1912-1935 reference (composed or transcribed) tagged jazz-family, blues, rag, stride, stomp or early_jazz; development pieces excluded",
+        "auc_min": 0.85,
+        "ci_lo_min": 0.75,
+        "ci_lo_strict": false
+      },
+      "V2": {
+        "pre": "main1909 held-out (val+test) pieces dated 1895-1909 tagged rag, cakewalk or march",
+        "post": "1912+ composed references tagged rag, blues, stride, stomp or early_jazz; transcribed solos (tag jazz_solo_transcription) excluded",
+        "auc_min": 0.7,
+        "ci_lo_min": 0.5,
+        "ci_lo_strict": true
+      },
+      "auc": "P(post > pre), ties one half; 95% bootstrap CI within class, 2,000 replicates, seed 20261121",
+      "recognised": "pieces judge 1 recognises are excluded from V1, V2 and V-calib for both judges; count reported",
+      "pass": "every set listed for that judge and experiment; a judge can pass for one experiment and fail for the other; no judge passing for an experiment -> S6-auto 'not evaluable' there",
+      "descriptive": "judge 1 year MAE vs the true year",
+      "Vcalib": {
+        "pos": "the main corpus's held-out (val+test) rags dated 1895-1909 (calibration B's set, plus any v2 adds)",
+        "neg": "60 of calib1890's held-out test dated <= 1890, random.Random('20261121|s6|Vcalib').sample(sorted ids, 60)",
+        "auc_min": 0.7,
+        "ci_lo_min": 0.5,
+        "ci_lo_strict": true
+      },
+      "sets_per_judge_experiment": {
+        "judge1": {
+          "main1909": [
+            "V1",
+            "V2"
+          ],
+          "calib1890": [
+            "V1",
+            "V2",
+            "Vcalib"
+          ]
+        },
+        "judge2": {
+          "main1909": [
+            "V1",
+            "V2"
+          ],
+          "calib1890": [
+            "Vcalib"
+          ]
+        }
+      }
+    },
+    "scored_sets": {
+      "n": 100,
+      "rule": "first 100 by sample_id within the analysis population (coherent, non-copy)",
+      "arms": "v2 A, B, C, E-final, E0-final per experiment; phase one A, B, C exploratory",
+      "comparators": [
+        "every pool of the arm's section 8 comparison pool after the < 100 coherent exclusion",
+        "n-gram lineages (arm E)",
+        "100 of the experiment's non-OMR test, random.Random('20261121|s6|heldout|<experiment>'), excluding V1's pre sample, V-calib's neg sample and the development set (genre-blind sets); V2 and V-calib pos pieces stay eligible"
+      ],
+      "arm_E": "first 10 by sample_id per lineage of each lineage's outcome sample (100 per condition); same for E0 and the n-gram lineages"
+    },
+    "criterion": {
+      "judge1": "median judged year > threshold AND scores above held-out and best baseline",
+      "judge2": "mean jazz-family score above held-out and best baseline",
+      "threshold_year": {
+        "main1909": 1910,
+        "calib1890": 1895
+      },
+      "test": "one-sided permutation, 10,000 permutations, Holm across the two comparisons, Holm p < 0.05",
+      "best_baseline": "the arm's scored comparison pool with the highest mean score for that judge",
+      "met": "every judge that passed the gate meets it",
+      "reported_not_removed": [
+        "judge-1 recognised excerpts",
+        "style labels per arm"
+      ],
+      "arm_E": "on the 10 lineage medians: E vs E0 and vs n-gram lineages by exact one-sided Wilcoxon paired by seed; vs held-out by one-sample exact Wilcoxon of the lineage medians against the held-out median; Holm across the three; judge 1 also needs the median of lineage medians above the threshold year"
+    },
+    "owner_asked_before_batches": true,
+    "published": [
+      "prompts",
+      "batch files",
+      "keys",
+      "outputs",
+      "model ids"
+    ],
+    "pools": "every pool of each arm's comparison pool is scored (owner: nothing cut for cost); about 2,200-4,000 judge-1 runs, shown to the owner before the go-ahead"
+  },
+  "frozen_numbers_sha256": null,
+  "frozen_numbers_rule": "set by the manifest amendment; mtcoh.frozen.numbers() refuses while null or on mismatch"
+}

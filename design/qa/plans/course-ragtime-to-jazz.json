@@ -1,0 +1,2139 @@
+{
+ "url": "http://127.0.0.1:8945/ragtime-to-jazz/index.html",
+ "widths": [
+  1440,
+  390
+ ],
+ "stops": 0.5,
+ "settle": 4000,
+ "states": [
+  {
+   "id": "play-ring-01",
+   "steps": [
+    {
+     "click": "button.ring",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-01",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-02",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-03",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-04",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-05",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-06",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-07",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-08",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-09",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-10",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-11",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 11,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-12",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 12,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-13",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 13,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-notclass-14",
+   "steps": [
+    {
+     "click": "button:not([class])",
+     "nth": 14,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-01",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-02",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-03",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-04",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-05",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-06",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-07",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-08",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-09",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-10",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-mark-11",
+   "steps": [
+    {
+     "click": "button.sp-mark",
+     "nth": 11,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-01",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-02",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-03",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-04",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-05",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-06",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-07",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-08",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-09",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-10",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sp-clip-11",
+   "steps": [
+    {
+     "click": "button.sp-clip",
+     "nth": 11,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-01",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-02",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-03",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-04",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-05",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-06",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-07",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-08",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-09",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-10",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-11",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 11,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-12",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 12,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-13",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 13,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-14",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 14,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-15",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 15,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-16",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 16,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-17",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 17,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-18",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 18,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-19",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 19,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-20",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 20,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-choose-o-21",
+   "steps": [
+    {
+     "click": "button.choose-o",
+     "nth": 21,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-cg-tab-01",
+   "steps": [
+    {
+     "click": "button.cg-tab",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-cg-tab-02",
+   "steps": [
+    {
+     "click": "button.cg-tab",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-cg-tab-03",
+   "steps": [
+    {
+     "click": "button.cg-tab",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-cg-tab-04",
+   "steps": [
+    {
+     "click": "button.cg-tab",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-ring-01",
+   "steps": [
+    {
+     "click": "button.sm-lg-ring",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-show-01",
+   "steps": [
+    {
+     "click": "button.sm-lg-show",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-01",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-02",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-03",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-04",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-05",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-06",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-07",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-08",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-09",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-lg-li-10",
+   "steps": [
+    {
+     "click": "button.sm-lg-li",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-01",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-02",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-03",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-04",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-05",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-06",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-07",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-08",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 8,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-09",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 9,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-10",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 10,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-11",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 11,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-12",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 12,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-13",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 13,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-14",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 14,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-15",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 15,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-16",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 16,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-17",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 17,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-18",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 18,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-19",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 19,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-20",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 20,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-btn-21",
+   "steps": [
+    {
+     "click": "button.sm-ie-btn",
+     "nth": 21,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-01",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-02",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-03",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-04",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-05",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-06",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-chip-07",
+   "steps": [
+    {
+     "click": "button.sm-ie-chip",
+     "nth": 7,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-01",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-02",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 2,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-03",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 3,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-04",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 4,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-05",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 5,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-sm-ie-pad-06",
+   "steps": [
+    {
+     "click": "button.sm-ie-pad",
+     "nth": 6,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-mode-01",
+   "steps": [
+    {
+     "click": "button.mode",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "play-cv-all-01",
+   "steps": [
+    {
+     "click": "button.cv-all",
+     "nth": 1,
+     "after": 300
+    },
+    {
+     "wait": 3000
+    }
+   ],
+   "interact": false
+  },
+  {
+   "id": "view-000",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 0 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-001",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 1 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-002",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 2 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-003",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 3 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-004",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 4 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-005",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 5 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-006",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 6 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-007",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 7 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-008",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 8 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-009",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 9 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-010",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 10 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-011",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 11 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-012",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 12 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-013",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 13 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-014",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 14 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-015",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 15 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-016",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 16 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-017",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 17 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-018",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 18 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-019",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 19 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-020",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 20 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-021",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 21 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-022",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 22 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-023",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 23 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-024",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 24 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-025",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 25 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-026",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 26 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-027",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 27 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-028",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 28 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-029",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 29 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-030",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 30 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-031",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 31 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-032",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 32 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-033",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 33 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-034",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 34 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-035",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 35 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-036",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 36 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-037",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 37 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-038",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 38 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-039",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 39 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-040",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 40 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-041",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 41 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-042",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 42 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-043",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 43 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-044",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 44 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-045",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 45 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-046",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 46 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-047",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 47 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  },
+  {
+   "id": "view-048",
+   "steps": [
+    {
+     "eval": "scrollTo({ top: 48 * innerHeight, behavior: 'instant' })"
+    },
+    {
+     "wait": 900
+    }
+   ],
+   "capture": false
+  }
+ ]
+}

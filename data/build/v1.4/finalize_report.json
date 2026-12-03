@@ -1,0 +1,23 @@
+{
+ "train.jsonl": {
+  "main1909": 15044,
+  "calib1890": 10764
+ },
+ "val.jsonl": {
+  "main1909": 691,
+  "calib1890": 454
+ },
+ "test.jsonl": {
+  "main1909": 825,
+  "calib1890": 585
+ },
+ "text_train.jsonl": {
+  "main1909": 862536,
+  "calib1890": 731036
+ },
+ "text_val.jsonl": {
+  "main1909": 4217,
+  "calib1890": 3585
+ },
+ "reference_post1911_refused_by_loader": true
+}

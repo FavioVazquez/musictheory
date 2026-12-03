@@ -1,0 +1,325 @@
+{
+ "base": "build/v1.4.2",
+ "records": {
+  "train": 20314,
+  "train:main1909": 20314,
+  "train:calib1890": 15778,
+  "val": 932,
+  "val:main1909": 932,
+  "val:calib1890": 679,
+  "test": 1109,
+  "test:main1909": 1109,
+  "test:calib1890": 853,
+  "reference_post1911": 578
+ },
+ "notes": {
+  "train": 15127383,
+  "train:main1909": 15127383,
+  "train:calib1890": 14067003,
+  "val": 584169,
+  "val:main1909": 584169,
+  "val:calib1890": 541097,
+  "test": 623489,
+  "test:main1909": 623489,
+  "test:calib1890": 565583,
+  "reference_post1911": 111794
+ },
+ "new_works_scanned": 12628,
+ "new_set_counts": {
+  "train": 5796,
+  "excluded": 6428,
+  "reference": 402,
+  "buffer": 2
+ },
+ "new_by_source_split": {
+  "MutopiaProject/MutopiaProject test": 69,
+  "MutopiaProject/MutopiaProject train": 1032,
+  "MutopiaProject/MutopiaProject val": 49,
+  "WolfgangDrescher/chaminade-album-des-enfants train": 10,
+  "WolfgangDrescher/chaminade-album-des-enfants val": 1,
+  "WolfgangDrescher/faure-dolly-suite train": 1,
+  "WolfgangDrescher/kittel-24-chorales train": 1,
+  "WolfgangDrescher/lassus-bicinia test": 1,
+  "WolfgangDrescher/lassus-bicinia train": 10,
+  "WolfgangDrescher/lassus-bicinia val": 1,
+  "WolfgangDrescher/lassus-tricinium-project test": 34,
+  "WolfgangDrescher/lassus-tricinium-project train": 901,
+  "WolfgangDrescher/lassus-tricinium-project val": 22,
+  "WolfgangDrescher/mendelssohn-choral-works train": 19,
+  "WolfgangDrescher/mendelssohn-choral-works val": 3,
+  "WolfgangDrescher/schiorring-choral-bog train": 10,
+  "WolfgangDrescher/schiorring-choral-bog val": 1,
+  "WolfgangDrescher/schubert-dances test": 4,
+  "WolfgangDrescher/schubert-dances train": 12,
+  "WolfgangDrescher/schubert-dances val": 1,
+  "WolfgangDrescher/schumann-album-fuer-die-jugend train": 1,
+  "WolfgangDrescher/schumann-kinderszenen train": 1,
+  "WolfgangDrescher/schumann-kinderszenen val": 1,
+  "WolfgangDrescher/tchaikovsky-childrens-album train": 1,
+  "WolfgangDrescher/tchaikovsky-the-seasons test": 1,
+  "WolfgangDrescher/tchaikovsky-the-seasons train": 2,
+  "WolfgangDrescher/tchaikovsky-the-seasons val": 1,
+  "craigsapp/creighton-nova-scotia reference_post1911": 151,
+  "craigsapp/densmore-teton-sioux reference_post1911": 244,
+  "craigsapp/scriabin reference_post1911": 7,
+  "craigsapp/scriabin test": 1,
+  "craigsapp/scriabin train": 20,
+  "craigsapp/vivaldi-op6 train": 3,
+  "omr test": 1,
+  "omr train": 5,
+  "omr val": 3,
+  "pdmx-v9 (zenodo 15571083) test": 174,
+  "pdmx-v9 (zenodo 15571083) train": 3239,
+  "pdmx-v9 (zenodo 15571083) val": 158,
+  "pl-wnifc/mikolaj-gomolka-psalms train": 2
+ },
+ "new_reasons": {
+  "train": 5796,
+  "source excluded": 2546,
+  "composer without dates": 734,
+  "split integrity": 564,
+  "duplicate of WolfgangDrescher__lassus-tricinium-project": 439,
+  "reference": 402,
+  "canonicalization failed": 389,
+  "dated only by composer death within 1895-1909 (needs a compo": 336,
+  "near-duplicate of mutopia": 204,
+  "near-duplicate of pdmx": 160,
+  "duplicate of pl-wnifc__humdrum-polish-scores": 146,
+  "anonymous work without dated source": 139,
+  "duplicate of mutopia": 105,
+  "duplicate of pdmx": 92,
+  "near-duplicate of asap": 57,
+  "composition date only (1895) in 1895-1909 with no cited firs": 32,
+  "only an upper bound in the reference window (not dated)": 30,
+  "near-duplicate of ccarh__essen-folksong-collection": 25,
+  "duplicate of humdrum-tools__inventions": 24,
+  "near-duplicate of humdrum-tools__inventions": 24,
+  "near-duplicate of humdrum-tools__bach-wtc": 21,
+  "duplicate of humdrum-tools__bach-wtc": 21,
+  "duplicate of craigsapp__art-of-the-fugue": 20,
+  "near-duplicate of music21-corpus": 19,
+  "duplicate of DDMAL__Flexible_harmonic_chorale_annotations": 17,
+  "near-duplicate of pl-wnifc__humdrum-chopin-first-editions": 17,
+  "near-duplicate of openscore-lieder": 15,
+  "composition date only (1903) in 1895-1909 with no cited firs": 15,
+  "near-duplicate of DDMAL__Flexible_harmonic_chorale_annotatio": 14,
+  "near-duplicate of musedata__humdrum-bach-brandenburg": 14,
+  "duplicate of asap": 13,
+  "near-duplicate of craigsapp__beethoven-piano-sonatas": 13,
+  "composer whose works were mostly first published long after ": 13,
+  "near-duplicate of openscore-sq": 12,
+  "near-duplicate of craigsapp__mozart-piano-sonatas": 12,
+  "near-duplicate of craigsapp__art-of-the-fugue": 11,
+  "found later date": 11,
+  "near-duplicate of benory__1520s-project-scores": 11,
+  "duplicate of SEILSdataset__SEILSdataset": 10,
+  "duplicate of benory__1520s-project-scores": 8
+ },
+ "log": {
+  "mutopia": 1565,
+  "omr": 1556,
+  "omr_handcheck_failed": 8,
+  "omr_imprint_moved_later": 1,
+  "pdmx": 6085,
+  "kern_v2": 3448,
+  "found_later_date": 43,
+  "found_arrangement": 119,
+  "already_in_v142_by_id": 26,
+  "title_genre_rejected": 0,
+  "dedup": {
+   "exact_dup_of_v142": 288,
+   "exact_dup_among_new": 638,
+   "near_dup_new_removed": 671,
+   "near_dup_v142_restored": 48,
+   "near_dup_total_marked": 719
+  },
+  "split": {
+   "new_in_v142_cluster": 1519,
+   "direct_base_splits:1": 1024,
+   "new_in_mixed_split_cluster": 1323,
+   "direct_base_splits:0": 5328,
+   "direct_base_splits:2": 8,
+   "new_components_touching_two_v142_splits": 9,
+   "new_works_in_components_touching_two_v142_splits": 564,
+   "a5_multi_split_components:excluded_train_and_heldout": 9,
+   "a5_multi_split_works:excluded_train_and_heldout": 564,
+   "policy:component-heldout:train": 4520,
+   "policy:component-heldout:test": 1594,
+   "policy:component-heldout:val": 246,
+   "policy:component-heldout:cross_split_new_new_links": 0,
+   "policy:component-heldout:cross_split_new_v142_links": 19453,
+   "policy:component-heldout:new_train_linked_to_v142_heldout": 0,
+   "policy:component-heldout:new_heldout_linked_to_v142_train": 19447,
+   "policy:direct-heldout:train": 5821,
+   "policy:direct-heldout:test": 292,
+   "policy:direct-heldout:val": 247,
+   "policy:direct-heldout:cross_split_new_new_links": 103,
+   "policy:direct-heldout:cross_split_new_v142_links": 9,
+   "policy:direct-heldout:new_train_linked_to_v142_heldout": 0,
+   "policy:direct-heldout:new_heldout_linked_to_v142_train": 9,
+   "policy:seeded:train": 5841,
+   "policy:seeded:test": 278,
+   "policy:seeded:val": 241,
+   "policy:seeded:cross_split_new_new_links": 0,
+   "policy:seeded:cross_split_new_v142_links": 39,
+   "policy:seeded:new_train_linked_to_v142_heldout": 31,
+   "policy:seeded:new_heldout_linked_to_v142_train": 8,
+   "policy:new-components:train": 5275,
+   "policy:new-components:val": 254,
+   "policy:new-components:test": 831,
+   "policy:new-components:cross_split_new_new_links": 0,
+   "policy:new-components:cross_split_new_v142_links": 816,
+   "policy:new-components:new_train_linked_to_v142_heldout": 0,
+   "policy:new-components:new_heldout_linked_to_v142_train": 815,
+   "policy:amendment5:train": 5275,
+   "policy:amendment5:val": 241,
+   "policy:amendment5:test": 280,
+   "policy:amendment5:excluded": 564,
+   "policy:amendment5:cross_split_new_new_links": 0,
+   "policy:amendment5:cross_split_new_v142_links": 0,
+   "policy:amendment5:new_train_linked_to_v142_heldout": 0,
+   "policy:amendment5:new_heldout_linked_to_v142_train": 0,
+   "links_new_new": 75868,
+   "links_new_v142": 19659,
+   "split:train": 5275,
+   "split:val": 241,
+   "split:test": 280,
+   "split:excluded": 564
+  },
+  "mixed_policy": "amendment5",
+  "topup": {
+   "spiritual": {
+    "held_out_test": 20,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "march": {
+    "held_out_test": 24,
+    "moved_new": 0,
+    "new_in_category": 28
+   },
+   "rag": {
+    "held_out_test": 6,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "cakewalk": {
+    "held_out_test": 0,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "hornpipe": {
+    "held_out_test": 21,
+    "moved_new": 0,
+    "new_in_category": 4
+   },
+   "reel": {
+    "held_out_test": 31,
+    "moved_new": 0,
+    "new_in_category": 5
+   },
+   "minstrel_song": {
+    "held_out_test": 4,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "parlour_song": {
+    "held_out_test": 7,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "habanera": {
+    "held_out_test": 0,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "danza": {
+    "held_out_test": 0,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "chorale": {
+    "held_out_test": 20,
+    "moved_new": 0,
+    "new_in_category": 20
+   },
+   "minuet": {
+    "held_out_test": 20,
+    "moved_new": 1,
+    "new_in_category": 61
+   },
+   "waltz": {
+    "held_out_test": 20,
+    "moved_new": 1,
+    "new_in_category": 35
+   },
+   "lied": {
+    "held_out_test": 51,
+    "moved_new": 0,
+    "new_in_category": 0
+   },
+   "mazurka": {
+    "held_out_test": 21,
+    "moved_new": 0,
+    "new_in_category": 8
+   },
+   "nocturne": {
+    "held_out_test": 5,
+    "moved_new": 3,
+    "new_in_category": 7
+   }
+  },
+  "v142_tags_removed": {
+   "craigsapp__beethoven-string-quartets:kern/quartet13-4": [
+    "danza"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/01_With_wisdom,_goodness,_grace/lc6679725": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/02_Out_in_the_windy_West/lc6681689": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/03_Hark!_The_world_is_full_of_thy_praise/lc6682890": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/04_For_all_the_wonder_of_thy_regal_day/lc6683117": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/05_The_seaboards_are_her_mantle#U2019s_hem/lc6683352": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/06_Who_can_dwell_with_greatness/lc6683493": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/07_Lady_on_the_Silver_Throne/lc6684909": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/08_A_Century#U2019s_Penultimate/lc6550942": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/09_With_still_increasing_blessings/lc6685238": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/10_To_her_beneath_whose_stedfast_star/lc6686265": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/11_A_thousand_years,_by_sea_and_land/lc6688176": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/12_Flora#U2019s_Queen/lc6688667": [
+    "chorale"
+   ],
+   "openscore-lieder:Parratt,_Walter/Choral_Songs_in_Honour_of_Her_Majesty_Queen_Victoria/13_The_Triumph_of_Victoria/lc6690090": [
+    "chorale"
+   ]
+  },
+  "v142_excluded_arranger": {
+   "pdmx:QmP459Gg8em3qE6QpfaoCogABdTCaPp16WSM2ZP41nUu4o": "test"
+  },
+  "v142_records_written": 16735,
+  "v142_records_in_input": 16735,
+  "v142_records_changed_split": 0
+ },
+ "proto_blues_ids": [],
+ "seconds": 642
+}

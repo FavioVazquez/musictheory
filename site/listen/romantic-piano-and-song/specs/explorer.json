@@ -1,0 +1,1981 @@
+{
+ "schema": "instrument-explorer/1",
+ "title": "A Paris piano of about 1840, a song, and Berlioz's orchestra",
+ "samples": "samples/{program}/{midi}.js",
+ "instruments": [
+  {
+   "id": "piano",
+   "name": "Piano (Érard, about 1840)",
+   "family": "keyboard",
+   "gm_program": 0,
+   "range": [
+    21,
+    105
+   ],
+   "role_html": "Plays the dance in bars 1-4, its loudest note on beat two, over a bare low fifth on every downbeat; then accompanies the song.",
+   "demo": [
+    [
+     0,
+     375,
+     69
+    ],
+    [
+     0,
+     1500,
+     45
+    ],
+    [
+     0,
+     1500,
+     52
+    ],
+    [
+     375,
+     500,
+     71
+    ],
+    [
+     500,
+     1000,
+     72
+    ],
+    [
+     1000,
+     1500,
+     76
+    ],
+    [
+     1500,
+     1875,
+     74
+    ],
+    [
+     1500,
+     3000,
+     45
+    ],
+    [
+     1500,
+     3000,
+     52
+    ],
+    [
+     1875,
+     2000,
+     72
+    ],
+    [
+     2000,
+     2500,
+     71
+    ],
+    [
+     2500,
+     3000,
+     69
+    ],
+    [
+     3000,
+     3375,
+     72
+    ],
+    [
+     3000,
+     4500,
+     45
+    ],
+    [
+     3000,
+     4500,
+     52
+    ],
+    [
+     3375,
+     3500,
+     74
+    ],
+    [
+     3500,
+     4000,
+     76
+    ],
+    [
+     4000,
+     4500,
+     81
+    ],
+    [
+     4500,
+     5000,
+     80
+    ],
+    [
+     4500,
+     6000,
+     45
+    ],
+    [
+     4500,
+     6000,
+     52
+    ],
+    [
+     5000,
+     5500,
+     76
+    ],
+    [
+     5500,
+     6000,
+     69
+    ],
+    [
+     6000,
+     6500,
+     48
+    ],
+    [
+     6500,
+     7000,
+     60
+    ],
+    [
+     6500,
+     7000,
+     64
+    ],
+    [
+     6500,
+     7000,
+     67
+    ],
+    [
+     7000,
+     7500,
+     60
+    ],
+    [
+     7000,
+     7500,
+     64
+    ],
+    [
+     7000,
+     7500,
+     67
+    ],
+    [
+     7500,
+     8000,
+     45
+    ],
+    [
+     8000,
+     8500,
+     60
+    ],
+    [
+     8000,
+     8500,
+     64
+    ],
+    [
+     8000,
+     8500,
+     69
+    ],
+    [
+     8500,
+     9000,
+     60
+    ],
+    [
+     8500,
+     9000,
+     64
+    ],
+    [
+     8500,
+     9000,
+     69
+    ],
+    [
+     9000,
+     9500,
+     43
+    ],
+    [
+     9500,
+     10000,
+     59
+    ],
+    [
+     9500,
+     10000,
+     62
+    ],
+    [
+     9500,
+     10000,
+     65
+    ],
+    [
+     10000,
+     10500,
+     59
+    ],
+    [
+     10000,
+     10500,
+     62
+    ],
+    [
+     10000,
+     10500,
+     65
+    ],
+    [
+     10500,
+     11000,
+     48
+    ],
+    [
+     11000,
+     11500,
+     60
+    ],
+    [
+     11000,
+     11500,
+     64
+    ],
+    [
+     11000,
+     11500,
+     67
+    ],
+    [
+     11500,
+     12000,
+     60
+    ],
+    [
+     11500,
+     12000,
+     64
+    ],
+    [
+     11500,
+     12000,
+     67
+    ],
+    [
+     16500,
+     18000,
+     36
+    ],
+    [
+     16500,
+     18000,
+     48
+    ],
+    [
+     16500,
+     18000,
+     60
+    ],
+    [
+     16500,
+     18000,
+     64
+    ],
+    [
+     16500,
+     18000,
+     67
+    ]
+   ],
+   "group": "Piano and voice",
+   "range_text": "Seven octaves, A0 to A7, the compass of an Érard grand of the 1850s in the Horniman Museum; the sound is General MIDI's modern piano",
+   "more_html": "Érard patented the double escapement in 1821, an action that lets a note be struck again quickly; Liszt and Mendelssohn favoured Érard's pianos, Chopin those of his Paris rival Pleyel.<sup class=\"c\"><a href=\"#src-10\">10</a></sup> The excerpt is the opening of Chopin's nocturne from scene 1. Range: Seven octaves, A0 to A7, the compass of an Érard grand of the 1850s in the Horniman Museum; the sound is General MIDI's modern piano.<sup class=\"c\"><a href=\"#src-10\">10</a></sup>",
+   "image": {
+    "src": "media/rp-erard-1840.jpg",
+    "alt": "A grand piano with its lid propped open, in golden satinwood on gilded legs",
+    "credit": "Grand pianoforte by Érard, made in London, about 1840 (The Metropolitan Museum of Art, 59.76; gift of Mrs. Henry McSweeney, 1959), Sébastien Érard (firm), c. 1840. CC0 (The Metropolitan Museum of Art open access; Commons file page permission: Cc-zero)."
+   },
+   "recording": {
+    "src": "media/real-piano.mp3",
+    "label": "A modern recording, not an Érard of 1840. Frank Lévy, about 2014: Chopin, Nocturne Op. 9 No. 2, opening",
+    "credit_html": "Chopin, Nocturne in E-flat major, Op. 9 No. 2 (complete), Musopen \"Set Chopin Free\" recording. Frank Lévy (piano); produced by Musopen, about 2014. CC0 1.0 (public domain dedication): Musopen's \"Set Chopin Free\" recording (about 2014), released into the public domain by Musopen; Frank Lévy, piano; plain gain only."
+   }
+  },
+  {
+   "id": "voice",
+   "name": "Voice (bass)",
+   "family": "voice",
+   "gm_program": 53,
+   "range": [
+    40,
+    67
+   ],
+   "role_html": "Sings a four-bar phrase in bars 5-8 over the piano's bass notes and soft chords.",
+   "demo": [
+    [
+     6000,
+     6500,
+     55
+    ],
+    [
+     6500,
+     7000,
+     60
+    ],
+    [
+     7000,
+     7500,
+     62
+    ],
+    [
+     7500,
+     8500,
+     64
+    ],
+    [
+     8500,
+     9000,
+     62
+    ],
+    [
+     9000,
+     9500,
+     65
+    ],
+    [
+     9500,
+     10000,
+     64
+    ],
+    [
+     10000,
+     10500,
+     62
+    ],
+    [
+     10500,
+     12000,
+     60
+    ]
+   ],
+   "group": "Piano and voice",
+   "range_text": "About E2 to G4 (a low male voice)",
+   "more_html": "Schumann's songs are for one voice and piano. The excerpt is the first verse of Dichterliebe from scene 5.",
+   "recording": {
+    "src": "media/real-voice.mp3",
+    "label": "Pompeiu Hărășteanu (bass), Ilinca Dumitrescu (piano), Romanian Radio, 2010: Schumann, Dichterliebe No. 1, verse 1",
+    "credit_html": "Schumann, Dichterliebe, Op. 48 (complete cycle in one file; the chapter uses No. 1, \"Im wunderschönen Monat Mai\", 0-103.5 s), Romanian Radio archive DVD-FM-111, live, Mogoșoaia Palace, 5 September 2010. Pompeiu Hărășteanu (bass), Ilinca Dumitrescu (piano); musical director Călin Ioachimescu; producer Societatea Română de Radiodifuziune, 2010-09-05. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-111, Mogoșoaia Palace, 5 September 2010), published by the broadcaster through Europeana; Pompeiu Hărășteanu, Ilinca Dumitrescu; plain gain only."
+   }
+  },
+  {
+   "id": "violin",
+   "name": "Violin",
+   "family": "strings",
+   "gm_program": 40,
+   "range": [
+    55,
+    105
+   ],
+   "role_html": "Plays the long tune of bars 9-12, with the flute an octave above.",
+   "demo": [
+    [
+     12000,
+     12750,
+     72
+    ],
+    [
+     12750,
+     13000,
+     76
+    ],
+    [
+     13000,
+     13500,
+     79
+    ],
+    [
+     13500,
+     14500,
+     81
+    ],
+    [
+     14500,
+     15000,
+     79
+    ],
+    [
+     15000,
+     15500,
+     77
+    ],
+    [
+     15500,
+     16000,
+     76
+    ],
+    [
+     16000,
+     16500,
+     74
+    ],
+    [
+     16500,
+     18000,
+     72
+    ]
+   ],
+   "group": "Strings",
+   "range_text": "G3 to A7",
+   "more_html": "The leader of the strings; its lowest string is the G below middle C.<sup class=\"c\"><a href=\"#src-46\">46</a></sup> The excerpt is the start of Mendelssohn's concerto from scene 4: two seconds of orchestra, then the solo violin. Range: G3 to A7.<sup class=\"c\"><a href=\"#src-46\">46</a></sup>",
+   "image": {
+    "src": "media/cs-violin.jpg",
+    "alt": "A violin seen from the front",
+    "credit": "Violin \"The Gould\", Cremona, 1693 (The Metropolitan Museum of Art), Antonio Stradivari, 1693. CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-violin.mp3",
+    "label": "Alexandru Tomescu, Romanian Radio, 2015: Mendelssohn, Violin Concerto, opening",
+    "credit_html": "Mendelssohn, Violin Concerto in E minor, Op. 64 (complete in one 28:35 file; the chapter's track is the first movement and the bassoon's held note, 0-818.0 s), Romanian Radio archive DVD-FM-1143, live, Radio Hall, Bucharest, 16 October 2015. Alexandru Tomescu (violin), National Radio Orchestra (Orchestra Națională Radio), cond. Mihail Agafița; music director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2015-10-16. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-1143, Radio Hall, 16 October 2015), published by the broadcaster through Europeana; Alexandru Tomescu, National Radio Orchestra, Mihail Agafița; plain gain only."
+   }
+  },
+  {
+   "id": "viola",
+   "name": "Viola",
+   "family": "strings",
+   "gm_program": 41,
+   "range": [
+    48,
+    93
+   ],
+   "role_html": "Holds soft inner notes under the tune of bars 9-12.",
+   "demo": [
+    [
+     12000,
+     13500,
+     55
+    ],
+    [
+     13500,
+     15000,
+     57
+    ],
+    [
+     15000,
+     16500,
+     55
+    ],
+    [
+     16500,
+     18000,
+     55
+    ]
+   ],
+   "group": "Strings",
+   "range_text": "C3 to A6",
+   "more_html": "A little larger and lower than the violin.<sup class=\"c\"><a href=\"#src-47\">47</a></sup> No solo viola passage is in this chapter's recordings, so there is no real excerpt. Range: C3 to A6.<sup class=\"c\"><a href=\"#src-47\">47</a></sup>",
+   "image": {
+    "src": "media/cs-viola.jpg",
+    "alt": "A viola seen from the front",
+    "credit": "Viola, 1757 (The Metropolitan Museum of Art), Robert Horne, 1757. CC0 (The Metropolitan Museum of Art open access)."
+   }
+  },
+  {
+   "id": "cello",
+   "name": "Cello",
+   "family": "strings",
+   "gm_program": 42,
+   "range": [
+    36,
+    81
+   ],
+   "role_html": "Holds the drone, a low A, through the dance; long bass notes under the song; the roots of the chords in bars 9-12.",
+   "demo": [
+    [
+     0,
+     6000,
+     45
+    ],
+    [
+     6000,
+     7500,
+     48
+    ],
+    [
+     7500,
+     9000,
+     45
+    ],
+    [
+     9000,
+     10500,
+     43
+    ],
+    [
+     10500,
+     12000,
+     48
+    ],
+    [
+     12000,
+     13500,
+     48
+    ],
+    [
+     13500,
+     15000,
+     53
+    ],
+    [
+     15000,
+     16500,
+     55
+    ],
+    [
+     16500,
+     18000,
+     48
+    ]
+   ],
+   "group": "Strings",
+   "range_text": "C2 to A5",
+   "more_html": "Held between the knees and played with a bow.<sup class=\"c\"><a href=\"#src-48\">48</a></sup> No solo cello passage is in this chapter's recordings, so there is no real excerpt. Range: C2 to A5.<sup class=\"c\"><a href=\"#src-48\">48</a></sup>",
+   "image": {
+    "src": "media/cs-cello.jpg",
+    "alt": "An eighteenth-century Austrian cello seen from the front",
+    "credit": "Violoncello, Austria, 18th century (The Metropolitan Museum of Art), Anonymous (Austria), 18th century. CC0 (The Metropolitan Museum of Art open access)."
+   }
+  },
+  {
+   "id": "bass",
+   "name": "Double bass",
+   "family": "strings",
+   "gm_program": 43,
+   "range": [
+    28,
+    67
+   ],
+   "role_html": "Doubles the drone an octave below the cello, then the bass of bars 9-12.",
+   "demo": [
+    [
+     0,
+     6000,
+     33
+    ],
+    [
+     12000,
+     13500,
+     36
+    ],
+    [
+     13500,
+     15000,
+     41
+    ],
+    [
+     15000,
+     16500,
+     43
+    ],
+    [
+     16500,
+     18000,
+     36
+    ]
+   ],
+   "group": "Strings",
+   "range_text": "E1 to G4 on the four-string bass, down to B0 on a five-string (sounding)",
+   "more_html": "The lowest of the strings.<sup class=\"c\"><a href=\"#src-49\">49</a></sup> Its lowest notes are lost on most laptop and phone speakers: best on headphones. Range: E1 to G4 on the four-string bass, down to B0 on a five-string (sounding).<sup class=\"c\"><a href=\"#src-49\">49</a></sup>",
+   "written": "Sounds an octave lower than written"
+  },
+  {
+   "id": "flute",
+   "name": "Flute",
+   "family": "woodwind",
+   "gm_program": 73,
+   "range": [
+    59,
+    98
+   ],
+   "role_html": "Plays the long tune of bars 9-12 an octave above the violin.",
+   "demo": [
+    [
+     12000,
+     12750,
+     84
+    ],
+    [
+     12750,
+     13000,
+     88
+    ],
+    [
+     13000,
+     13500,
+     91
+    ],
+    [
+     13500,
+     14500,
+     93
+    ],
+    [
+     14500,
+     15000,
+     91
+    ],
+    [
+     15000,
+     15500,
+     89
+    ],
+    [
+     15500,
+     16000,
+     88
+    ],
+    [
+     16000,
+     16500,
+     86
+    ],
+    [
+     16500,
+     18000,
+     84
+    ]
+   ],
+   "group": "Woodwinds",
+   "range_text": "B3 to D7 (the modern flute)",
+   "more_html": "Blown across a hole, with no reed.<sup class=\"c\"><a href=\"#src-50\">50</a></sup> In the excerpt, flute and violins play the idée fixe at its first appearance, in the Symphonie fantastique's first movement. Range: B3 to D7 (the modern flute).<sup class=\"c\"><a href=\"#src-50\">50</a></sup>",
+   "image": {
+    "src": "media/cs-flute.jpg",
+    "alt": "An eighteenth-century wooden transverse flute",
+    "credit": "Transverse flute in C, France, 18th century (The Metropolitan Museum of Art), Anonymous (France), 18th century. CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-flute.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, Romanian Radio, 2010: Berlioz, Symphonie fantastique I, the idée fixe on flute and violins",
+    "credit_html": "Berlioz, Symphonie fantastique, Op. 14 (complete symphony in one 51:10 file; the chapter's track is IV and the start of V, 2169.5-2600.0 s; explorer excerpts from I, III and IV), Romanian Radio archive DVD-FM-173, live, Radio Hall, Bucharest, 12 November 2010. National Radio Orchestra (Orchestra Națională Radio), cond. Tiberiu Soare; musical director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2010-11-12. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-173, Radio Hall, 12 November 2010), published by the broadcaster through Europeana; National Radio Orchestra, Tiberiu Soare; plain gain only."
+   }
+  },
+  {
+   "id": "oboe",
+   "name": "Oboe",
+   "family": "woodwind",
+   "gm_program": 68,
+   "range": [
+    58,
+    91
+   ],
+   "role_html": "Holds notes in the middle of the chords in bars 9-12.",
+   "demo": [
+    [
+     12000,
+     13500,
+     64
+    ],
+    [
+     13500,
+     15000,
+     65
+    ],
+    [
+     15000,
+     16500,
+     65
+    ],
+    [
+     16500,
+     18000,
+     64
+    ]
+   ],
+   "group": "Woodwinds",
+   "range_text": "B♭3 to G6 (the modern oboe)",
+   "more_html": "A double reed.<sup class=\"c\"><a href=\"#src-51\">51</a></sup> In the excerpt, from the Symphonie fantastique's third movement, an oboe answers the cor anglais from a distance. Range: B♭3 to G6 (the modern oboe).<sup class=\"c\"><a href=\"#src-51\">51</a></sup>",
+   "image": {
+    "src": "media/cs-oboe.jpg",
+    "alt": "An eighteenth-century boxwood oboe with brass keys",
+    "credit": "Oboe, Britain, about 1770-90 (The Metropolitan Museum of Art), Thomas Collier, c. 1770-1790. CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-oboe.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the distant oboe's answer",
+    "credit_html": "Berlioz, Symphonie fantastique, Op. 14 (complete symphony in one 51:10 file; the chapter's track is IV and the start of V, 2169.5-2600.0 s; explorer excerpts from I, III and IV), Romanian Radio archive DVD-FM-173, live, Radio Hall, Bucharest, 12 November 2010. National Radio Orchestra (Orchestra Națională Radio), cond. Tiberiu Soare; musical director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2010-11-12. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-173, Radio Hall, 12 November 2010), published by the broadcaster through Europeana; National Radio Orchestra, Tiberiu Soare; plain gain only."
+   }
+  },
+  {
+   "id": "cor-anglais",
+   "name": "Cor anglais",
+   "family": "woodwind",
+   "gm_program": 69,
+   "range": [
+    52,
+    81
+   ],
+   "role_html": "Shadows the falling end of the tune in bars 11-12, below it.",
+   "demo": [
+    [
+     15000,
+     15500,
+     65
+    ],
+    [
+     15500,
+     16000,
+     64
+    ],
+    [
+     16000,
+     16500,
+     62
+    ],
+    [
+     16500,
+     18000,
+     60
+    ]
+   ],
+   "group": "Woodwinds",
+   "range_text": "Sounds E3 to A5",
+   "more_html": "A lower cousin of the oboe, with a pear-shaped bell; Berlioz did much to give it its place in the orchestra, and wrote for it in the Symphonie fantastique.<sup class=\"c\"><a href=\"#src-52\">52</a></sup> The excerpt opens the third movement: the cor anglais alone. Range: Sounds E3 to A5.<sup class=\"c\"><a href=\"#src-52\">52</a></sup>",
+   "written": "Sounds a fifth lower than written",
+   "recording": {
+    "src": "media/real-cor-anglais.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, opening",
+    "credit_html": "Berlioz, Symphonie fantastique, Op. 14 (complete symphony in one 51:10 file; the chapter's track is IV and the start of V, 2169.5-2600.0 s; explorer excerpts from I, III and IV), Romanian Radio archive DVD-FM-173, live, Radio Hall, Bucharest, 12 November 2010. National Radio Orchestra (Orchestra Națională Radio), cond. Tiberiu Soare; musical director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2010-11-12. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-173, Radio Hall, 12 November 2010), published by the broadcaster through Europeana; National Radio Orchestra, Tiberiu Soare; plain gain only."
+   }
+  },
+  {
+   "id": "clarinet",
+   "name": "Clarinet",
+   "family": "woodwind",
+   "gm_program": 71,
+   "range": [
+    50,
+    94
+   ],
+   "role_html": "Holds one soft middle note in each bar of the dream.",
+   "demo": [
+    [
+     12000,
+     13500,
+     60
+    ],
+    [
+     13500,
+     15000,
+     60
+    ],
+    [
+     15000,
+     16500,
+     59
+    ],
+    [
+     16500,
+     18000,
+     60
+    ]
+   ],
+   "group": "Woodwinds",
+   "range_text": "Sounds D3 to B♭6 (the modern B♭ clarinet)",
+   "more_html": "A single reed on a cylindrical tube.<sup class=\"c\"><a href=\"#src-53\">53</a></sup> In the excerpt from scene 6 it plays the idée fixe softly until the crash cuts it off. Range: Sounds D3 to B♭6 (the modern B♭ clarinet).<sup class=\"c\"><a href=\"#src-53\">53</a></sup>",
+   "written": "B-flat instrument: sounds a major second lower than written",
+   "image": {
+    "src": "media/cs-clarinet.jpg",
+    "alt": "A boxwood clarinet with brass keys",
+    "credit": "Clarinet, Britain, late 18th or early 19th century (The Metropolitan Museum of Art), Valentine Metzler, late 18th or early 19th century. CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-clarinet.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique IV, the idée fixe on clarinet, then the crash",
+    "credit_html": "Berlioz, Symphonie fantastique, Op. 14 (complete symphony in one 51:10 file; the chapter's track is IV and the start of V, 2169.5-2600.0 s; explorer excerpts from I, III and IV), Romanian Radio archive DVD-FM-173, live, Radio Hall, Bucharest, 12 November 2010. National Radio Orchestra (Orchestra Națională Radio), cond. Tiberiu Soare; musical director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2010-11-12. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-173, Radio Hall, 12 November 2010), published by the broadcaster through Europeana; National Radio Orchestra, Tiberiu Soare; plain gain only."
+   }
+  },
+  {
+   "id": "bassoon",
+   "name": "Bassoon",
+   "family": "woodwind",
+   "gm_program": 70,
+   "range": [
+    34,
+    75
+   ],
+   "role_html": "Holds the drone's upper note through the dance, then doubles the bass of bars 9-12.",
+   "demo": [
+    [
+     0,
+     6000,
+     52
+    ],
+    [
+     12000,
+     13500,
+     48
+    ],
+    [
+     13500,
+     15000,
+     53
+    ],
+    [
+     15000,
+     16500,
+     55
+    ],
+    [
+     16500,
+     18000,
+     48
+    ]
+   ],
+   "group": "Woodwinds",
+   "range_text": "B♭1 to E♭5 (the modern bassoon)",
+   "more_html": "The bass of the woodwinds.<sup class=\"c\"><a href=\"#src-54\">54</a></sup> In the excerpt Mendelssohn's first movement ends and one bassoon holds its note on alone.<sup class=\"c\"><a href=\"#src-16\">16</a></sup> Range: B♭1 to E♭5 (the modern bassoon).<sup class=\"c\"><a href=\"#src-54\">54</a></sup>",
+   "image": {
+    "src": "media/cs-bassoon-whole.jpg",
+    "alt": "An eighteenth-century wooden bassoon",
+    "credit": "Bassoon in C, Switzerland, 1771 (The Metropolitan Museum of Art), whole instrument; Wikimedia Commons 1280 px rendering, Jeanneret workshop, 1771. CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-bassoon.mp3",
+    "label": "Romanian Radio, 2015: Mendelssohn, Violin Concerto, end of the first movement: one bassoon holds on (13:31)",
+    "credit_html": "Mendelssohn, Violin Concerto in E minor, Op. 64 (complete in one 28:35 file; the chapter's track is the first movement and the bassoon's held note, 0-818.0 s), Romanian Radio archive DVD-FM-1143, live, Radio Hall, Bucharest, 16 October 2015. Alexandru Tomescu (violin), National Radio Orchestra (Orchestra Națională Radio), cond. Mihail Agafița; music director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2015-10-16. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-1143, Radio Hall, 16 October 2015), published by the broadcaster through Europeana; Alexandru Tomescu, National Radio Orchestra, Mihail Agafița; plain gain only."
+   }
+  },
+  {
+   "id": "horn",
+   "name": "Valved horn",
+   "family": "brass",
+   "gm_program": 60,
+   "range": [
+    35,
+    77
+   ],
+   "role_html": "Plays inner notes in bars 9-12, sliding through C♯, a note a natural horn in C could not play open.",
+   "demo": [
+    [
+     12000,
+     13500,
+     64
+    ],
+    [
+     13500,
+     15000,
+     65
+    ],
+    [
+     15000,
+     15500,
+     62
+    ],
+    [
+     15500,
+     16000,
+     61
+    ],
+    [
+     16000,
+     16500,
+     62
+    ],
+    [
+     16500,
+     18000,
+     60
+    ]
+   ],
+   "group": "Brass and drums",
+   "range_text": "Sounds about B1 to F5 (the modern horn)",
+   "more_html": "Valves were patented in 1818; they let the horn play every note of the scale instead of one harmonic series.<sup class=\"c\"><a href=\"#src-55\">55</a></sup> No horn solo is in this chapter's recordings, so there is no real excerpt. Range: Sounds about B1 to F5 (the modern horn).<sup class=\"c\"><a href=\"#src-56\">56</a></sup>"
+  },
+  {
+   "id": "ophicleide",
+   "name": "Ophicleide",
+   "family": "brass",
+   "gm_program": 58,
+   "range": [
+    26,
+    67
+   ],
+   "role_html": "Holds the bass of bars 9-12 (played here by a tuba sound: General MIDI has no ophicleide).",
+   "demo": [
+    [
+     12000,
+     13500,
+     36
+    ],
+    [
+     13500,
+     15000,
+     41
+    ],
+    [
+     15000,
+     16500,
+     43
+    ],
+    [
+     16500,
+     18000,
+     36
+    ]
+   ],
+   "group": "Brass and drums",
+   "range_text": "The course plays a General MIDI tuba as a stand-in; the range shown is the bass tuba's, D1 to G4",
+   "more_html": "A brass bass with keys on its side-holes, widely used from 1821 to the end of the century; Berlioz wrote for it, and later replaced it with the new bass tuba, patented in Berlin in 1835.<sup class=\"c\"><a href=\"#src-57\">57</a></sup> No recording of an ophicleide is in the course, so there is no real excerpt. Range: The course plays a General MIDI tuba as a stand-in; the range shown is the bass tuba's, D1 to G4.<sup class=\"c\"><a href=\"#src-57\">57</a></sup>",
+   "image": {
+    "src": "media/rp-ophicleide.jpg",
+    "alt": "A tall brass ophicleide with a wide bell at the top and a row of keys",
+    "credit": "Bass ophicleide in C, about 1825 (The Metropolitan Museum of Art), Maker not named, c. 1825. CC0 (The Metropolitan Museum of Art open access; Commons licence CC0)."
+   }
+  },
+  {
+   "id": "timpani",
+   "name": "Timpani",
+   "family": "percussion",
+   "gm_program": 47,
+   "range": [
+    36,
+    61
+   ],
+   "role_html": "Tuned to C and G: strokes on the downbeats of bars 9-11, a roll on G, C to end.",
+   "demo": [
+    [
+     12000,
+     12500,
+     36
+    ],
+    [
+     13500,
+     14000,
+     36
+    ],
+    [
+     15000,
+     15500,
+     43
+    ],
+    [
+     15750,
+     15875,
+     43
+    ],
+    [
+     15875,
+     16000,
+     43
+    ],
+    [
+     16000,
+     16125,
+     43
+    ],
+    [
+     16125,
+     16250,
+     43
+    ],
+    [
+     16250,
+     16375,
+     43
+    ],
+    [
+     16375,
+     16500,
+     43
+    ],
+    [
+     16500,
+     17250,
+     36
+    ]
+   ],
+   "group": "Brass and drums",
+   "range_text": "About C2 to C♯4 across a set of drums",
+   "more_html": "Kettledrums, tuned to definite notes.<sup class=\"c\"><a href=\"#src-58\">58</a></sup> The excerpt ends the Symphonie fantastique's third movement: the cor anglais alone, then a long rumbling roll. Range: About C2 to C♯4 across a set of drums.<sup class=\"c\"><a href=\"#src-58\">58</a></sup>",
+   "image": {
+    "src": "media/cs-timpani.jpg",
+    "alt": "A single copper kettledrum with tuning screws around its rim",
+    "credit": "Kettledrum, probably Germany, late 18th century (?) (The Metropolitan Museum of Art), Anonymous (probably Germany), late 18th century (?). CC0 (The Metropolitan Museum of Art open access)."
+   },
+   "recording": {
+    "src": "media/real-timpani.mp3",
+    "label": "National Radio Orchestra, Tiberiu Soare, 2010: Berlioz, Symphonie fantastique III, the end",
+    "credit_html": "Berlioz, Symphonie fantastique, Op. 14 (complete symphony in one 51:10 file; the chapter's track is IV and the start of V, 2169.5-2600.0 s; explorer excerpts from I, III and IV), Romanian Radio archive DVD-FM-173, live, Radio Hall, Bucharest, 12 November 2010. National Radio Orchestra (Orchestra Națională Radio), cond. Tiberiu Soare; musical director Viorel Ioachimescu; sound engineer Octavian Reu; producer Societatea Română de Radiodifuziune, 2010-11-12. CC BY-SA 4.0, used in good faith: Romanian Radio's own live recording (archive DVD-FM-173, Radio Hall, 12 November 2010), published by the broadcaster through Europeana; National Radio Orchestra, Tiberiu Soare; plain gain only."
+   }
+  }
+ ],
+ "ensemble_demo": {
+  "notes": [
+   [
+    0,
+    375,
+    69,
+    "piano"
+   ],
+   [
+    0,
+    1500,
+    45,
+    "piano"
+   ],
+   [
+    0,
+    1500,
+    52,
+    "piano"
+   ],
+   [
+    0,
+    6000,
+    33,
+    "bass"
+   ],
+   [
+    0,
+    6000,
+    45,
+    "cello"
+   ],
+   [
+    0,
+    6000,
+    52,
+    "bassoon"
+   ],
+   [
+    375,
+    500,
+    71,
+    "piano"
+   ],
+   [
+    500,
+    1000,
+    72,
+    "piano"
+   ],
+   [
+    1000,
+    1500,
+    76,
+    "piano"
+   ],
+   [
+    1500,
+    1875,
+    74,
+    "piano"
+   ],
+   [
+    1500,
+    3000,
+    45,
+    "piano"
+   ],
+   [
+    1500,
+    3000,
+    52,
+    "piano"
+   ],
+   [
+    1875,
+    2000,
+    72,
+    "piano"
+   ],
+   [
+    2000,
+    2500,
+    71,
+    "piano"
+   ],
+   [
+    2500,
+    3000,
+    69,
+    "piano"
+   ],
+   [
+    3000,
+    3375,
+    72,
+    "piano"
+   ],
+   [
+    3000,
+    4500,
+    45,
+    "piano"
+   ],
+   [
+    3000,
+    4500,
+    52,
+    "piano"
+   ],
+   [
+    3375,
+    3500,
+    74,
+    "piano"
+   ],
+   [
+    3500,
+    4000,
+    76,
+    "piano"
+   ],
+   [
+    4000,
+    4500,
+    81,
+    "piano"
+   ],
+   [
+    4500,
+    5000,
+    80,
+    "piano"
+   ],
+   [
+    4500,
+    6000,
+    45,
+    "piano"
+   ],
+   [
+    4500,
+    6000,
+    52,
+    "piano"
+   ],
+   [
+    5000,
+    5500,
+    76,
+    "piano"
+   ],
+   [
+    5500,
+    6000,
+    69,
+    "piano"
+   ],
+   [
+    6000,
+    6500,
+    48,
+    "piano"
+   ],
+   [
+    6000,
+    6500,
+    55,
+    "voice"
+   ],
+   [
+    6000,
+    7500,
+    48,
+    "cello"
+   ],
+   [
+    6500,
+    7000,
+    60,
+    "piano"
+   ],
+   [
+    6500,
+    7000,
+    60,
+    "voice"
+   ],
+   [
+    6500,
+    7000,
+    64,
+    "piano"
+   ],
+   [
+    6500,
+    7000,
+    67,
+    "piano"
+   ],
+   [
+    7000,
+    7500,
+    60,
+    "piano"
+   ],
+   [
+    7000,
+    7500,
+    62,
+    "voice"
+   ],
+   [
+    7000,
+    7500,
+    64,
+    "piano"
+   ],
+   [
+    7000,
+    7500,
+    67,
+    "piano"
+   ],
+   [
+    7500,
+    8000,
+    45,
+    "piano"
+   ],
+   [
+    7500,
+    8500,
+    64,
+    "voice"
+   ],
+   [
+    7500,
+    9000,
+    45,
+    "cello"
+   ],
+   [
+    8000,
+    8500,
+    60,
+    "piano"
+   ],
+   [
+    8000,
+    8500,
+    64,
+    "piano"
+   ],
+   [
+    8000,
+    8500,
+    69,
+    "piano"
+   ],
+   [
+    8500,
+    9000,
+    60,
+    "piano"
+   ],
+   [
+    8500,
+    9000,
+    62,
+    "voice"
+   ],
+   [
+    8500,
+    9000,
+    64,
+    "piano"
+   ],
+   [
+    8500,
+    9000,
+    69,
+    "piano"
+   ],
+   [
+    9000,
+    9500,
+    43,
+    "piano"
+   ],
+   [
+    9000,
+    9500,
+    65,
+    "voice"
+   ],
+   [
+    9000,
+    10500,
+    43,
+    "cello"
+   ],
+   [
+    9500,
+    10000,
+    59,
+    "piano"
+   ],
+   [
+    9500,
+    10000,
+    62,
+    "piano"
+   ],
+   [
+    9500,
+    10000,
+    64,
+    "voice"
+   ],
+   [
+    9500,
+    10000,
+    65,
+    "piano"
+   ],
+   [
+    10000,
+    10500,
+    59,
+    "piano"
+   ],
+   [
+    10000,
+    10500,
+    62,
+    "piano"
+   ],
+   [
+    10000,
+    10500,
+    62,
+    "voice"
+   ],
+   [
+    10000,
+    10500,
+    65,
+    "piano"
+   ],
+   [
+    10500,
+    11000,
+    48,
+    "piano"
+   ],
+   [
+    10500,
+    12000,
+    48,
+    "cello"
+   ],
+   [
+    10500,
+    12000,
+    60,
+    "voice"
+   ],
+   [
+    11000,
+    11500,
+    60,
+    "piano"
+   ],
+   [
+    11000,
+    11500,
+    64,
+    "piano"
+   ],
+   [
+    11000,
+    11500,
+    67,
+    "piano"
+   ],
+   [
+    11500,
+    12000,
+    60,
+    "piano"
+   ],
+   [
+    11500,
+    12000,
+    64,
+    "piano"
+   ],
+   [
+    11500,
+    12000,
+    67,
+    "piano"
+   ],
+   [
+    12000,
+    12500,
+    36,
+    "timpani"
+   ],
+   [
+    12000,
+    12750,
+    72,
+    "violin"
+   ],
+   [
+    12000,
+    12750,
+    84,
+    "flute"
+   ],
+   [
+    12000,
+    13500,
+    36,
+    "bass"
+   ],
+   [
+    12000,
+    13500,
+    36,
+    "ophicleide"
+   ],
+   [
+    12000,
+    13500,
+    48,
+    "bassoon"
+   ],
+   [
+    12000,
+    13500,
+    48,
+    "cello"
+   ],
+   [
+    12000,
+    13500,
+    55,
+    "viola"
+   ],
+   [
+    12000,
+    13500,
+    60,
+    "clarinet"
+   ],
+   [
+    12000,
+    13500,
+    64,
+    "horn"
+   ],
+   [
+    12000,
+    13500,
+    64,
+    "oboe"
+   ],
+   [
+    12750,
+    13000,
+    76,
+    "violin"
+   ],
+   [
+    12750,
+    13000,
+    88,
+    "flute"
+   ],
+   [
+    13000,
+    13500,
+    79,
+    "violin"
+   ],
+   [
+    13000,
+    13500,
+    91,
+    "flute"
+   ],
+   [
+    13500,
+    14000,
+    36,
+    "timpani"
+   ],
+   [
+    13500,
+    14500,
+    81,
+    "violin"
+   ],
+   [
+    13500,
+    14500,
+    93,
+    "flute"
+   ],
+   [
+    13500,
+    15000,
+    41,
+    "bass"
+   ],
+   [
+    13500,
+    15000,
+    41,
+    "ophicleide"
+   ],
+   [
+    13500,
+    15000,
+    53,
+    "bassoon"
+   ],
+   [
+    13500,
+    15000,
+    53,
+    "cello"
+   ],
+   [
+    13500,
+    15000,
+    57,
+    "viola"
+   ],
+   [
+    13500,
+    15000,
+    60,
+    "clarinet"
+   ],
+   [
+    13500,
+    15000,
+    65,
+    "horn"
+   ],
+   [
+    13500,
+    15000,
+    65,
+    "oboe"
+   ],
+   [
+    14500,
+    15000,
+    79,
+    "violin"
+   ],
+   [
+    14500,
+    15000,
+    91,
+    "flute"
+   ],
+   [
+    15000,
+    15500,
+    43,
+    "timpani"
+   ],
+   [
+    15000,
+    15500,
+    62,
+    "horn"
+   ],
+   [
+    15000,
+    15500,
+    65,
+    "cor-anglais"
+   ],
+   [
+    15000,
+    15500,
+    77,
+    "violin"
+   ],
+   [
+    15000,
+    15500,
+    89,
+    "flute"
+   ],
+   [
+    15000,
+    16500,
+    43,
+    "bass"
+   ],
+   [
+    15000,
+    16500,
+    43,
+    "ophicleide"
+   ],
+   [
+    15000,
+    16500,
+    55,
+    "bassoon"
+   ],
+   [
+    15000,
+    16500,
+    55,
+    "cello"
+   ],
+   [
+    15000,
+    16500,
+    55,
+    "viola"
+   ],
+   [
+    15000,
+    16500,
+    59,
+    "clarinet"
+   ],
+   [
+    15000,
+    16500,
+    65,
+    "oboe"
+   ],
+   [
+    15500,
+    16000,
+    61,
+    "horn"
+   ],
+   [
+    15500,
+    16000,
+    64,
+    "cor-anglais"
+   ],
+   [
+    15500,
+    16000,
+    76,
+    "violin"
+   ],
+   [
+    15500,
+    16000,
+    88,
+    "flute"
+   ],
+   [
+    15750,
+    15875,
+    43,
+    "timpani"
+   ],
+   [
+    15875,
+    16000,
+    43,
+    "timpani"
+   ],
+   [
+    16000,
+    16125,
+    43,
+    "timpani"
+   ],
+   [
+    16000,
+    16500,
+    62,
+    "cor-anglais"
+   ],
+   [
+    16000,
+    16500,
+    62,
+    "horn"
+   ],
+   [
+    16000,
+    16500,
+    74,
+    "violin"
+   ],
+   [
+    16000,
+    16500,
+    86,
+    "flute"
+   ],
+   [
+    16125,
+    16250,
+    43,
+    "timpani"
+   ],
+   [
+    16250,
+    16375,
+    43,
+    "timpani"
+   ],
+   [
+    16375,
+    16500,
+    43,
+    "timpani"
+   ],
+   [
+    16500,
+    17250,
+    36,
+    "timpani"
+   ],
+   [
+    16500,
+    18000,
+    36,
+    "bass"
+   ],
+   [
+    16500,
+    18000,
+    36,
+    "ophicleide"
+   ],
+   [
+    16500,
+    18000,
+    36,
+    "piano"
+   ],
+   [
+    16500,
+    18000,
+    48,
+    "bassoon"
+   ],
+   [
+    16500,
+    18000,
+    48,
+    "cello"
+   ],
+   [
+    16500,
+    18000,
+    48,
+    "piano"
+   ],
+   [
+    16500,
+    18000,
+    55,
+    "viola"
+   ],
+   [
+    16500,
+    18000,
+    60,
+    "clarinet"
+   ],
+   [
+    16500,
+    18000,
+    60,
+    "cor-anglais"
+   ],
+   [
+    16500,
+    18000,
+    60,
+    "horn"
+   ],
+   [
+    16500,
+    18000,
+    60,
+    "piano"
+   ],
+   [
+    16500,
+    18000,
+    64,
+    "oboe"
+   ],
+   [
+    16500,
+    18000,
+    64,
+    "piano"
+   ],
+   [
+    16500,
+    18000,
+    67,
+    "piano"
+   ],
+   [
+    16500,
+    18000,
+    72,
+    "violin"
+   ],
+   [
+    16500,
+    18000,
+    84,
+    "flute"
+   ]
+  ],
+  "loop_ms": 18000,
+  "chords": [
+   {
+    "t_ms": 0,
+    "end_ms": 1500,
+    "label": "Am",
+    "job": "home"
+   },
+   {
+    "t_ms": 1500,
+    "end_ms": 3000,
+    "label": "E",
+    "job": "leaning home"
+   },
+   {
+    "t_ms": 3000,
+    "end_ms": 4500,
+    "label": "Am",
+    "job": "home"
+   },
+   {
+    "t_ms": 4500,
+    "end_ms": 6000,
+    "label": "E",
+    "job": "leaning home"
+   },
+   {
+    "t_ms": 6000,
+    "end_ms": 7500,
+    "label": "C",
+    "job": "new home"
+   },
+   {
+    "t_ms": 7500,
+    "end_ms": 9000,
+    "label": "Am",
+    "job": "away"
+   },
+   {
+    "t_ms": 9000,
+    "end_ms": 10500,
+    "label": "G7",
+    "job": "leaning home"
+   },
+   {
+    "t_ms": 10500,
+    "end_ms": 12000,
+    "label": "C",
+    "job": "new home"
+   },
+   {
+    "t_ms": 12000,
+    "end_ms": 13500,
+    "label": "C",
+    "job": "new home"
+   },
+   {
+    "t_ms": 13500,
+    "end_ms": 15000,
+    "label": "F",
+    "job": "away"
+   },
+   {
+    "t_ms": 15000,
+    "end_ms": 16500,
+    "label": "G7",
+    "job": "leaning home"
+   },
+   {
+    "t_ms": 16500,
+    "end_ms": 18000,
+    "label": "C",
+    "job": "new home"
+   }
+  ],
+  "presets": [
+   {
+    "label": "Everyone",
+    "ids": [
+     "piano",
+     "voice",
+     "violin",
+     "viola",
+     "cello",
+     "bass",
+     "flute",
+     "oboe",
+     "cor-anglais",
+     "clarinet",
+     "bassoon",
+     "horn",
+     "ophicleide",
+     "timpani"
+    ]
+   },
+   {
+    "label": "The dance and its drone",
+    "ids": [
+     "piano",
+     "cello",
+     "bass",
+     "bassoon"
+    ]
+   },
+   {
+    "label": "A song at the piano",
+    "ids": [
+     "voice",
+     "piano"
+    ]
+   },
+   {
+    "label": "The long tune",
+    "ids": [
+     "flute",
+     "violin",
+     "cor-anglais"
+    ]
+   },
+   {
+    "label": "The low end",
+    "ids": [
+     "ophicleide",
+     "bass",
+     "cello",
+     "bassoon",
+     "timpani"
+    ]
+   }
+  ]
+ }
+}

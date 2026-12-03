@@ -1,0 +1,15 @@
+{
+"checkpoints": {
+"runs/c1750main-c1750-v1-c1750-scores-30m-1x-s1/ckpt/frac_0.10.pt": "9202f948dd7d52d9bbb3bfaa6dd7db25a966ee0bab400f9f8252113215ee54d8"
+},
+"counts": {
+"ckpt10|1": 1
+},
+"created": "2026-12-01",
+"index_sha256": "ff36fefe4909f82f6b46a5826f0efca74e56b3eca3b783bb2d1296c3b34d6d1a",
+"n": 1,
+"run": "c1750-null-ckpt10C-selN-s1",
+"samples": {
+"ckpt10-ts1-step77-uncond-t1-k0-p1-m0.05-s21621034": "be335789e0160a62fa203de4f437f594e725719091cb69a8c332ead00e347379"
+}
+}

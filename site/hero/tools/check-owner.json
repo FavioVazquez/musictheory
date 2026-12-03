@@ -1,0 +1,106 @@
+[
+ {
+  "name": "c-start",
+  "w": 1440,
+  "h": 900,
+  "steps": [
+   {
+    "wait": 5000
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "c-start-m",
+  "w": 390,
+  "h": 844,
+  "mobile": true,
+  "steps": [
+   {
+    "wait": 5000
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "c-star",
+  "w": 1440,
+  "h": 900,
+  "query": "?debug#at=sky",
+  "steps": [
+   {
+    "wait": 4000
+   },
+   {
+    "eval": "new Promise((r) => { const f = () => (document.documentElement.classList.contains('line-ready') ? r() : setTimeout(f, 100)); f(); })",
+    "wait": 500
+   },
+   {
+    "eval": "(async () => { const s = window.__sky; await new Promise((r) => setTimeout(r, 1500)); const N = s.names; let pick = null;\n  for (let i = 0; i < s.pts.n && !pick; i += 37) if (N && N.plays[i]) { const [x, y] = s.starXY(i); if (x > 80 && x < innerWidth - 300 && y > 100 && y < innerHeight * 0.6) { const h = s.pick(x, y); if (h && h.i != null && N.plays[h.i]) pick = [x, y, h.i]; } }\n  if (!pick) { document.title = 'no star'; return; }\n  window.dispatchEvent(new PointerEvent('pointermove', { clientX: pick[0], clientY: pick[1], pointerType: 'mouse', bubbles: true }));\n  await new Promise((r) => setTimeout(r, 300));\n  document.elementFromPoint(pick[0], pick[1]).dispatchEvent(new MouseEvent('click', { clientX: pick[0], clientY: pick[1], bubbles: true }));\n  await new Promise((r) => setTimeout(r, 1500));\n  document.title = JSON.stringify({ star: pick[2], title: N.title[pick[2]], tip: document.querySelector('.sky-tip').innerText, voices: window.__sound.voices ? window.__sound.voices.size : -1, on: window.__sound.on }); })()",
+    "wait": 200,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "c-doors",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "eval": "document.getElementById('doors').scrollIntoView()",
+    "wait": 1500
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "c-sky-m",
+  "w": 390,
+  "h": 844,
+  "mobile": true,
+  "query": "#at=sky",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ },
+ {
+  "name": "c-doors-m",
+  "w": 390,
+  "h": 844,
+  "mobile": true,
+  "query": "#at=sky",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "eval": "document.getElementById('doors').scrollIntoView()",
+    "wait": 1500
+   },
+   {
+    "wait": 10,
+    "shot": "a"
+   }
+  ]
+ }
+]

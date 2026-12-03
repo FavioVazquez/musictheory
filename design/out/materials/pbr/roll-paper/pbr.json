@@ -1,0 +1,19 @@
+{
+ "metalness": 0.0,
+ "roughness_range": [
+  0.82,
+  0.9
+ ],
+ "transmission_encoding": "transmission.webp * 0.2 = fraction of an open hole",
+ "measured": {
+  "paper_vs_open_hole_linear": "paper 0.050, hole core 0.438 (median, linear) -> paper passes ~10% (upper bound ~11%)",
+  "transmitted_tint_srgb": [
+   0.33,
+   0.23,
+   0.1
+  ]
+ },
+ "source": "bne/RP_5194_rollo.jpg (archive.org RP5194, Public Domain Mark); perforations filled, no musical content",
+ "normal_strength": "low on purpose",
+ "front_colour": "era roll token (design/tokens.css --era-roll), not measured: the scan is backlit"
+}

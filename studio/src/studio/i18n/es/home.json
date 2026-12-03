@@ -1,0 +1,20 @@
+{
+ "home.door.ready_count.one": "{ready} de {total} página lista",
+ "home.door.ready_count.other": "{ready} de {total} páginas listas",
+ "home.footer.pending.one": "{n} pendiente",
+ "home.footer.pending.other": "{n} pendientes",
+ "home.footer.public_build": "versión pública: partituras y sonido solo para piezas con licencia abierta",
+ "home.footer.ready.one": "{n} página lista",
+ "home.footer.ready.other": "{n} páginas listas",
+ "home.footer.text": "{site} · {ready}, {preview} en vista previa, {pending}{withheld} · generado el {built} · las páginas solo muestran datos: los números y los veredictos son los de los propios informes{extra}",
+ "home.footer.withheld": ", {n} fuera del sitio público",
+ "home.nav.aria": "Puertas",
+ "home.public.desc_model_samples": "{desc} Resultado del modelo: ver la advertencia en DATA_LICENSES.md.",
+ "home.public.desc_withheld": "{desc} Resultado del modelo, fuera del sitio público.",
+ "home.status.pending": "Pendiente",
+ "home.status.preview": "Vista previa · prueba",
+ "home.status.ready": "Lista",
+ "home.status.withheld": "Fuera del sitio público",
+ "home.theme.aria": "Cambiar a modo oscuro",
+ "home.title": "{site} · {heading}"
+}

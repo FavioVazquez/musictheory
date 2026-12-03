@@ -1,0 +1,21 @@
+{
+ "world": "4",
+ "name": "tint-stone-edge",
+ "file": "loc/pga-12612u.tif",
+ "crop": [
+  150,
+  200,
+  1024,
+  1024
+ ],
+ "size": 1024,
+ "kind": "print",
+ "tile": false,
+ "strength": 4,
+ "sha256_raw": "0bd0ab7758eead20c9945e38f476f3d5086f82ebd0280e506583dc4b5585fdb8",
+ "mean_srgb": [
+  0.8738,
+  0.768,
+  0.6589
+ ]
+}

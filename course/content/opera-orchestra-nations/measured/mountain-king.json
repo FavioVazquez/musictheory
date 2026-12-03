@@ -1,0 +1,25 @@
+{
+ "source": "rec-mountain-king-musopen",
+ "file": "assets/raw/archive.org/rec-mountain-king-musopen.flac",
+ "sha256": "1c1be6b3e0042ee031cee42a8d151b04c78bfccf3126c4de6271e7b2fdcb6937",
+ "start": 0.0,
+ "method": "librosa 1.0.1 onset_detect (sr 22050, hop 128) on the source file, in a 4 s window around each time; level step = mean 0.25 s-window level over 1 s after minus 1 s before (dB); independent event times given (--events), each placed on its nearest onset",
+ "measured": "2026-11-26",
+ "events": [
+  {
+   "t": 40.205,
+   "near": 40.22,
+   "step_db": 6.7
+  },
+  {
+   "t": 58.602,
+   "near": 58.64,
+   "step_db": -2.3
+  },
+  {
+   "t": 102.005,
+   "near": 102.02,
+   "step_db": 3.6
+  }
+ ]
+}

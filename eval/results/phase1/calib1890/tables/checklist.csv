@@ -1,0 +1,25 @@
+arm,criterion,value
+A,S1,False
+A,S2,False
+A,S3,False
+A,S4,True
+A,S5,False
+A,S6,not computed here (human panel)
+A,H6,False
+A,verdict,proto-features only
+B,S1,False
+B,S2,False
+B,S3,False
+B,S4,True
+B,S5,False
+B,S6,not computed here (human panel)
+B,H6,False
+B,verdict,no elevation over corpus/baselines
+C,S1,False
+C,S2,False
+C,S3,False
+C,S4,False
+C,S5,False
+C,S6,not computed here (human panel)
+C,H6,True
+C,verdict,proto-features only

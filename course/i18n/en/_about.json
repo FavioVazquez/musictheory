@@ -1,0 +1,7 @@
+{
+ "what": "Every string a reader sees in the course content (14 chapters and the course index), English, keyed.",
+ "keys": "Keep every key. Return es.json with the same keys and the Spanish text as values.",
+ "markup": "Keep as written: {{...}} token syntax and everything in it before the first '|' (track ids, times, demo names, visual kinds); translate the text after each '|'. Keep [[source-id]] citations, img:<id> references, HTML tags and entities, **bold** and *italic* markers, '### N.' heading markers, ':::more' fold markers and '- ' list markers. Line breaks inside a paragraph may change.",
+ "do_not_translate": "Titles of works, names of people, bands, labels and catalogue/matrix numbers, licence strings, quoted documents and source titles (sources.* keys are citation texts: keep titles and publishers, translate only connecting words such as 'accessed').",
+ "made": "course/scripts/extract-en.py"
+}

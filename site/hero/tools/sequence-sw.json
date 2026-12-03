@@ -1,0 +1,326 @@
+[
+ {
+  "name": "seq-1591",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1591",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1627",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1627",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1668",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1668",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1750",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1750",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1778",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1778",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1827",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1827",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1867",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1867",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1899",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1899",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-1909",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=1909",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-bar",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=bar",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-after",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=after",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-sky15",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky15",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-sky35",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky35",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-sky55",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky55",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-sky75",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky75",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-sky",
+  "w": 1440,
+  "h": 900,
+  "query": "#at=sky",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ },
+ {
+  "name": "seq-mobile-sky",
+  "w": 390,
+  "h": 844,
+  "mobile": true,
+  "query": "#at=sky",
+  "steps": [
+   {
+    "wait": 9000
+   },
+   {
+    "wait": 400,
+    "shot": "a"
+   },
+   {
+    "eval": "document.title = document.documentElement.dataset.tier + ' ' + (document.documentElement.dataset.gpu || '')",
+    "wait": 10
+   }
+  ]
+ }
+]

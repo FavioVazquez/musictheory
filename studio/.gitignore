@@ -1,0 +1,10 @@
+# SoundFonts are fetched, not committed: bash scripts/fetch-soundfont.sh (sandbox off)
+soundfonts/
+# Headless Chromium for screenshots (tools/shot.mjs)
+.browsers/
+tools/node_modules/
+# Rendered pages, screenshots and the audio cache (rebuild with `make showcase`)
+out/
+sources/raw/
+# The public site tree (studio site --public), mounted by the release export
+out-public/

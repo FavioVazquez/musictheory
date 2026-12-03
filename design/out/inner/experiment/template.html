@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Experiment · musictheory: could a machine that has heard only music written before 1910 invent jazz?</title>
+<meta name="description" content="The experiment: a language model trained from scratch on music written before 1910, the cutoff, the four rules we hold ourselves to, and what the model has written so far.">
+<meta name="theme-color" content="#0e1420">
+<!-- design still (design lane, 2026-11-24): Experiment landing, INNER-SECTIONS.md section 6. Built by build.py from
+     template.html; do not edit index.html by hand. Static: no script. -->
+<link rel="stylesheet" href="../../../tokens.css">
+<style>
+@font-face { font-family: "Newsreader"; font-style: italic; src: url("fonts/newsreader-latin-standard-italic.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+/* ---- this page: the machine, on the night ground ---- */
+:root {
+  color-scheme: dark;
+  --night: var(--sky-ground);
+  --star: var(--sky-star);
+  --star-2: color-mix(in oklab, var(--sky-star) 82%, var(--sky-ground));
+  --star-3: color-mix(in oklab, var(--sky-star) 64%, var(--sky-ground));   /* muted, still AA on the night */
+  --hair: color-mix(in oklab, var(--sky-star) 20%, var(--sky-ground));
+  --hair-2: color-mix(in oklab, var(--sky-star) 34%, var(--sky-ground));
+  --model: var(--color-after-on-dark);          /* the model's ink on the night */
+  --model-on-paper: oklch(56% 0.19 33);         /* the same ink on light roll paper (the bible's light value) */
+  --roll: var(--sky-star);                      /* roll paper: star-ink, so everything before the bar stays star-ink */
+  --roll-ink: oklch(22% 0.025 255);             /* printing on the roll */
+  --roll-ink-2: oklch(38% 0.025 255);
+  --bar-thin: 2px; --bar-gap: 4px; --bar-thick: 6px; --bar-w: 12px;
+  --q-h: 420px;                                  /* the question's block; the spine starts under it */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--night); }
+body { margin: 0; background: var(--night); color: var(--star); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55;
+  font-optical-sizing: auto; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+h1, h2, h3, p, ol, ul, figure { margin: 0; padding: 0; }
+h1, h2, h3 { font-weight: 380; text-wrap: balance; font-variation-settings: "opsz" 72; }
+p { text-wrap: pretty; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; border-radius: 2px; }
+.mono { font-family: var(--font-figure); font-size: var(--text-xs); letter-spacing: 0.04em; line-height: 1.5; }
+.label { font-family: var(--font-figure); font-size: var(--text-xs); letter-spacing: 0.04em; text-transform: uppercase; color: var(--star-3); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.page { position: relative; max-width: var(--container); margin: 0 auto; }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); padding: 0 var(--gutter); }
+
+/* ---- shared chrome: the hero's .bar, unchanged in structure, on the night ---- */
+.bar { position: absolute; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: 26px var(--gutter) 0; }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; font-size: 1.15rem; font-weight: 560; letter-spacing: -0.01em; }
+.mark { width: 28px; height: 20px; }
+.mark-staff { stroke: currentColor; stroke-width: 1; fill: none; opacity: 0.55; }
+.mark-bar { stroke: var(--model); stroke-width: 1.6; }
+/* the centre line is the question again; as on the home page it shows once the big question has scrolled away */
+.question { position: absolute; left: 50%; top: calc(50% + 13px); translate: -50% -50%; font-size: 1.02rem; font-style: italic; color: var(--star-2); white-space: nowrap; opacity: 0; }
+.doors-nav { display: flex; gap: 34px; font-size: 1.05rem; }
+@media (max-width: 1100px) { .question { display: none; } }
+.doors-nav a { text-decoration: none; position: relative; padding: 6px 0; }
+.doors-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; }
+.doors-nav a:hover::after, .doors-nav a[aria-current="page"]::after { transform: scaleX(1); }
+
+/* ---- the spine: the double bar, thin then thick, between columns 8 and 9 ---- */
+.spined { position: relative; }
+.spine { position: absolute; top: 0; bottom: 0; z-index: 2; pointer-events: none; width: var(--bar-w);
+  left: calc(var(--gutter) + (100% - 2 * var(--gutter) - 11 * var(--gap-columns)) * 8 / 12 + 7.5 * var(--gap-columns) - var(--bar-w) / 2);
+  border-left: var(--bar-thin) solid var(--model); border-right: var(--bar-thick) solid var(--model);
+  transform-origin: 50% 0; animation: draw-down 2.2s var(--ease-out) 200ms both; }
+@keyframes draw-down { from { transform: scaleY(0); } }
+@media (prefers-reduced-motion: reduce) { .spine { animation: none; } }
+
+/* ---- 1. the question ---- */
+.q-block { height: var(--q-h); display: grid; align-content: end; justify-items: center; padding: 0 var(--gutter) 44px; text-align: center; }
+.q-block h1 { font-size: var(--text-display); line-height: 1.04; letter-spacing: -0.022em; max-width: 14.2em; }
+.s1 { height: calc(100svh - var(--q-h)); min-height: 440px; grid-template-rows: auto 1fr auto; }
+.split { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; padding-top: 2px; font-style: italic; font-size: var(--text-xl); line-height: 1.2; letter-spacing: -0.006em; }
+.split .l { grid-column: 3 / 9; text-align: right; padding-right: 14px; }
+.split .r { grid-column: 9 / 13; padding-left: 14px; color: var(--star-2); }
+.sky { grid-column: 1 / 9; position: relative; margin: 36px 0 0; }
+.sky svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.sky path { fill: none; stroke: var(--star); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.sky .st-s { stroke-width: 1.3px; opacity: 0.5; }
+.sky .st-m { stroke-width: 1.9px; opacity: 0.72; }
+.sky .st-l { stroke-width: 2.8px; opacity: 0.92; }
+.sky-axis { grid-column: 1 / 9; display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0 28px; border-top: 1px solid var(--hair); margin-top: 10px; color: var(--star-3); }
+.sky-axis .end { color: var(--star-2); text-align: right; }
+
+/* rail: columns 1 and 2 hold each screen's name */
+.rail { grid-column: 1 / 3; color: var(--star-3); padding-top: 0.7em; }
+.screen { padding-top: var(--space-4xl); }
+
+/* ---- 2. the cutoff ---- */
+.s2 h2, .s3 h2, .s4 h2 { grid-column: 3 / 9; font-size: var(--text-section); line-height: 1.06; letter-spacing: -0.018em; padding-right: 24px; }
+.s2 .body { grid-column: 3 / 8; margin-top: var(--space-lg); color: var(--star-2); }
+.corpus { grid-column: 1 / 9; margin-top: var(--space-3xl); }
+.corpus-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; }
+.corpus-head .n { font-family: var(--font-figure); font-size: var(--text-2xl); letter-spacing: 0.01em; line-height: 1; }
+.corpus-head .what { color: var(--star-3); }
+.hist { position: relative; height: 200px; }
+.hist svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hist rect { fill: var(--star); transform-box: fill-box; transform-origin: center; transform: scaleX(0.7); }
+.hist .peak { position: absolute; top: -4px; transform: translateX(-100%); padding-right: 12px; color: var(--star-2); white-space: nowrap; text-align: right; }
+.centuries { list-style: none; position: relative; height: 46px; border-top: 1px solid var(--star-3); }
+.centuries li { position: absolute; left: var(--x); top: 0; display: grid; padding: 8px 0 0 7px; border-left: 1px solid var(--star-3); height: 100%; }
+.centuries .c-y { color: var(--star-2); }
+.centuries .c-n { color: var(--star-3); }
+.centuries li:last-child { left: auto; right: 0; border-left: 0; border-right: 1px solid var(--star-3); padding: 8px 7px 0 0; text-align: right; }
+.unwritten { grid-column: 9 / 13; align-self: end; position: relative; padding-left: 14px; }
+.unwritten .w { color: var(--star-2); font-style: italic; font-size: var(--text-lg); line-height: 1.25; }
+.unwritten .label { margin-top: 6px; }
+.unwritten-fill { position: absolute; left: 14px; right: 0; bottom: calc(46px + 1px); height: 1px; background: none; }
+
+/* ---- 3. the rules, as a punched roll; how each is checked sits in the margin column, right of the bar ---- */
+.s3 .lede { grid-column: 3 / 8; margin-top: var(--space-md); color: var(--star-2); }
+.rules { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; list-style: none; margin-top: var(--space-2xl); }
+.rule { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
+.rule .paper { grid-column: 1 / 9; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gap-columns) / 2 + var(--bar-w) / 2 + 3px);
+  background: var(--roll); color: var(--roll-ink); display: grid; grid-template-columns: calc(var(--gutter) + 2 * (100% - var(--gutter) - 7 * var(--gap-columns)) / 8 + 2 * var(--gap-columns)) 1fr; padding: 0 28px 28px 0; }
+.rule + .rule .paper { border-top: 1px solid oklch(22% 0.025 255 / 0.16); }
+.rule .slots { grid-column: 1 / -1; height: 64px; margin: 16px 0 14px var(--gutter); }
+.rule .slots svg { display: block; width: 100%; height: 100%; }
+.rule .slots rect { fill: var(--night); }
+.rule .num { padding: 0.55em 0 0 var(--gutter); color: var(--roll-ink-2); font-family: var(--font-figure); font-size: var(--text-xs); letter-spacing: 0.04em; }
+.rule h3 { font-size: var(--text-xl); line-height: 1.15; letter-spacing: -0.012em; }
+.rule .why { margin-top: 6px; max-width: 34em; color: var(--roll-ink); }
+.rule .check { grid-column: 9 / 13; padding: 98px 0 0 14px; color: var(--star-2); }
+.rule .check .label { margin-bottom: 6px; }
+.rule .check .src { margin-top: 8px; color: var(--star-3); }
+.roll-credit { grid-column: 3 / 9; margin-top: 14px; color: var(--star-3); }
+
+/* ---- 4. what it has written so far ---- */
+.s4 .lede { grid-column: 3 / 8; margin-top: var(--space-md); font-style: italic; font-size: var(--text-lg); line-height: 1.35; color: var(--star-2); }
+.s4 .why-not { grid-column: 3 / 8; margin-top: var(--space-xl); color: var(--star-2); }
+.s4 .count { grid-column: 3 / 8; margin-top: 10px; color: var(--star-3); }
+.s4 .pending { grid-column: 3 / 8; margin-top: var(--space-xl); padding-top: 10px; border-top: 1px solid var(--hair-2); color: var(--star-2); }
+.after { grid-column: 9 / 13; grid-row: 1 / span 6; align-self: start; }
+.roll-model { position: relative; margin: 6px calc(-1 * var(--gutter)) 0 calc(-1 * var(--gap-columns) / 2 + var(--bar-w) / 2); height: __ROLL_H__px;
+  background: var(--roll); overflow: hidden; }
+.roll-model svg { position: absolute; left: 0; top: 0; display: block; }
+.roll-model rect { fill: var(--model-on-paper); }
+.roll-caption { margin-top: 10px; color: var(--star-3); }
+.prov { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--hair); color: var(--star-2); }
+.facts { margin-top: 4px; color: var(--star-3); }
+.hbar { display: none; }
+
+/* side by side: Solace's opening and the sample on one time axis, mirrored across the bar (columns 5-8 | 9-12) */
+.sbs { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; row-gap: var(--space-lg); margin-top: var(--space-4xl); }
+.sbs-head { grid-column: 1 / 5; padding-right: 24px; }
+.sbs-head h3 { font-size: var(--text-2xl); line-height: 1.08; letter-spacing: -0.015em; }
+.sbs-head p { margin-top: 10px; color: var(--star-2); font-size: var(--text-sm); line-height: 1.5; max-width: 24em; }
+.col-h { align-self: end; padding-bottom: 8px; border-bottom: 1px solid var(--hair-2); }
+.col-h .t { display: block; font-style: italic; font-size: var(--text-lg); line-height: 1.2; color: var(--star); }
+.col-h .label { display: block; margin-top: 4px; }
+.o-s { grid-column: 5 / 9; }
+.o-m { grid-column: 9 / 13; }   /* same width as .o-s, so the time axis is one scale */
+.row-l { grid-column: 1 / 5; align-self: center; color: var(--star-2); }
+.row-l .label { display: block; margin-top: 2px; }
+.cap { display: none; }
+
+/* one now-line for every view: the same time (0:05.0), the same x within each column */
+:root { --now: __NOW_PCT__; --v1: oklch(52% 0.09 250); --v2: oklch(50% 0.09 157); }
+.light { position: absolute; top: 0; bottom: 0; left: var(--now); width: 16px; translate: -50% 0; pointer-events: none; }
+.light::after { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: var(--playhead-width); translate: -50% 0; background: var(--playhead-core); }
+.on-paper .light { background: oklch(from var(--era-paper) calc(l + 0.06) c h); }
+.on-roll .light { background: oklch(from var(--era-roll) calc(l + 0.07) c h); }
+.on-star .light { background: oklch(from var(--roll) calc(l + 0.05) c h); }
+.on-night .light { background: oklch(from var(--night) calc(l + 0.06) c h); }
+
+.eng { fill: currentColor; }
+.eng path, .eng polygon, .eng rect, .eng ellipse { stroke: currentColor; }
+/* Solace: world V ink on its cover paper, a plate with a printer's-green title band */
+.plate { position: relative; background: var(--era-paper); color: var(--era-ink); box-shadow: var(--shadow-lift); }
+.plate .band { display: flex; align-items: baseline; justify-content: space-between; padding: 8px 14px 6px; background: var(--era-accent); color: var(--era-paper); }
+.plate .band .ti { font-family: var(--era-display); font-size: 1.5rem; line-height: 1; letter-spacing: 0.04em; }
+.plate .band .cr { font-family: var(--era-credit); font-size: 1.25rem; line-height: 1; letter-spacing: 0.02em; }
+.win { position: relative; overflow: hidden; }
+.win .eng { position: absolute; z-index: 1; }
+.plate .win { height: 186px; }
+.plate .eng { top: 6px; left: calc(var(--now) - __SOL_X__px); width: __SOL_W__px; height: __SOL_H__px; }
+.eng-solace .note.lit.v1 { color: var(--v1); }
+.eng-solace .note.lit.v2 { color: var(--v2); }
+/* the sample: vermilion on the night; the staff in star-ink */
+.night-strip { position: relative; margin-top: 40px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
+.night-strip .win { height: 124px; }
+.night-strip .eng { top: 14px; left: calc(var(--now) - __MOD_X__px); width: __MOD_W__px; height: __MOD_H__px; color: var(--model); }
+.eng-model g.staff > path, .eng-model g.barLine path { stroke: var(--star-3); }
+.eng-model g.clef { fill: var(--star-3); }
+
+/* the notes as data: pitch against time, one axis for both */
+.data { position: relative; height: __DATA_H__px; }
+.data svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: 1; }
+.data.on-roll { background: var(--era-roll); }
+.data.on-star { background: var(--roll); }
+.data rect.v1, .data rect.v2 { fill: var(--era-slot); }
+.data rect.v1.lit { fill: var(--v1); }
+.data rect.v2.lit { fill: var(--v2); }
+.data rect.m { fill: var(--model-on-paper); }
+.lit-tag { position: absolute; z-index: 2; left: calc(var(--now) + 10px); translate: 0 -50%; font-family: var(--font-figure); font-size: 0.6875rem; letter-spacing: 0.04em; line-height: 1; white-space: nowrap; }
+.lit-tag { background: var(--era-roll); padding: 2px 4px; }
+.lit-tag.v1 { color: var(--v1); } .lit-tag.v2 { color: var(--v2); }
+.ticks { list-style: none; position: relative; height: 22px; margin-top: 6px; color: var(--star-3); }
+.ticks li { position: absolute; left: var(--x); top: 0; translate: -50% 0; }
+.ticks li:first-child { translate: 0 0; }
+.ticks li:last-child { translate: -100% 0; }
+
+/* the sound: the player, one each */
+.transport { display: flex; align-items: center; justify-content: space-between; }
+.play { display: inline-flex; align-items: center; gap: 12px; border: 0; padding: 0; background: none; color: var(--star); font: inherit; font-size: 1.05rem; cursor: pointer; }
+.ring { width: 40px; height: 40px; display: block; }
+.ring circle { fill: none; stroke: currentColor; stroke-width: 1; }
+.ring path { stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
+.time { color: var(--star-2); }
+.credit { color: var(--star-3); }
+
+/* ---- 5. three ways on: the home page's door row, small ---- */
+.s5 { padding-top: var(--space-4xl); }
+.ways { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; border-top: 1px solid var(--star); }
+.ways h2 { grid-column: 1 / -1; }
+.door { grid-column: span 4; display: grid; align-content: space-between; gap: 40px; min-height: 220px; padding: 22px 24px 30px 0; text-decoration: none; position: relative; }
+.door + .door { padding-left: 0; }
+.door:nth-child(2)::after { content: ""; position: absolute; top: 0; bottom: 0; right: calc(var(--gap-columns) / -2); width: 1px; background: var(--hair-2); }
+.door:nth-child(3) { padding-left: 14px; }
+.door-k { font-size: clamp(1.9rem, 1.2rem + 1.6vw, 2.75rem); letter-spacing: -0.025em; line-height: 0.95; font-variation-settings: "opsz" 72; font-weight: 380; }
+.door-d { max-width: 22rem; color: var(--star-2); }
+.door .label { display: block; margin-bottom: 10px; }
+.door:hover .door-k { font-weight: 560; }
+
+/* ---- footer: one staff rule closed by the double bar, then three columns ---- */
+.foot { padding: var(--space-3xl) var(--gutter) var(--space-2xl); }
+.staff-rule { position: relative; height: calc(4 * var(--staff-gap) + 1px); margin-right: var(--bar-w);
+  background: repeating-linear-gradient(to bottom, var(--hair-2) 0 1px, transparent 1px var(--staff-gap)); }
+.staff-rule::after { content: ""; position: absolute; top: 0; bottom: 0; right: calc(var(--bar-w) * -1); width: var(--bar-w); border-left: var(--bar-thin) solid var(--model); border-right: var(--bar-thick) solid var(--model); }
+.foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-lg); color: var(--star-3); }
+.foot-cols h4 { margin: 0 0 6px; font: inherit; color: var(--star-2); text-transform: uppercase; }
+.foot-cols p { margin: 0; }
+.mode { margin-top: 14px; border: 0; background: none; padding: 0; font: inherit; color: var(--star-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; cursor: pointer; }
+.cutoff-col p.big { font-family: var(--font-body); font-style: italic; font-size: var(--text-lg); letter-spacing: 0; line-height: 1.3; color: var(--star); }
+
+/* ---- phone: the spine holds screen 1; below it each figure carries its own double bar, and text never crosses one ---- */
+@media (max-width: 760px) {
+  :root { --gutter: 20px; --gap-columns: 12px; --q-h: 316px; --bar-thin: 1.5px; --bar-gap: 3px; --bar-thick: 4.5px; --bar-w: 9px; }
+  .bar { padding-top: 16px; }
+  .doors-nav { gap: 14px; font-size: 0.98rem; }
+  .brand span { display: none; }
+  .q-block { padding-bottom: 28px; }
+  .q-block h1 { font-size: clamp(2.1rem, 1.2rem + 3.6vw, 2.6rem); line-height: 1.06; }
+  .s1 { min-height: 420px; }
+  .spine { bottom: auto; height: max(420px, calc(100svh - var(--q-h))); }
+  .split { font-size: 1.12rem; line-height: 1.22; }
+  .split .l { grid-column: 1 / 9; padding-right: 10px; }
+  .split .r { padding-left: 10px; }
+  .sky { margin-top: 22px; }
+  .sky-axis { padding-bottom: 20px; }
+  .sky-axis span:nth-child(2) { display: none; }
+  .rail { display: none; }
+  .screen { padding-top: var(--space-3xl); }
+  .s2 h2, .s3 h2, .s4 h2, .s2 .body, .s3 .lede, .s4 .lede, .s4 .why-not, .s4 .count, .s4 .pending, .roll-credit, .corpus, .unwritten { grid-column: 1 / -1; }
+  .s2 h2, .s3 h2, .s4 h2 { font-size: 1.85rem; padding-right: 0; }
+  .corpus { position: relative; padding-right: calc(var(--bar-w) + 10px); }
+  .corpus::after { content: ""; position: absolute; right: 0; top: 52px; bottom: 0; width: var(--bar-w); border-left: var(--bar-thin) solid var(--model); border-right: var(--bar-thick) solid var(--model); }
+  .corpus-head { flex-direction: column; gap: 4px; }
+  .centuries .c-n { display: none; }
+  .centuries li { padding-left: 3px; font-size: 0.6875rem; }
+  .unwritten { padding-left: 0; margin-top: var(--space-lg); }
+  .unwritten .w { font-size: 1.05rem; }
+  .unwritten > div { display: none; }
+  .rule .paper { grid-column: 1 / -1; grid-template-columns: 1fr; padding: 0 16px 22px var(--gutter); margin-right: 0; }
+  .rule .slots { margin-left: 0; height: 52px; }
+  .rule .num { padding: 0 0 4px; }
+  .rule h3 { font-size: 1.35rem; }
+  .rule .check { grid-column: 1 / -1; padding: 14px 0 26px; }
+  .after { grid-column: 1 / -1; grid-row: auto; margin-top: var(--space-xl); }
+  .hbar { display: block; grid-column: 1 / -1; height: var(--bar-w); border-top: var(--bar-thin) solid var(--model); border-bottom: var(--bar-thick) solid var(--model); margin: var(--space-lg) calc(-1 * var(--gutter)) 0; }
+  .roll-model { margin: 0 calc(-1 * var(--gutter)); }
+  .sbs { row-gap: 14px; margin-top: var(--space-3xl); }
+  .sbs-head, .row-l, .o-s, .o-m { grid-column: 1 / -1; }
+  .o-m { padding-left: 0; }
+  .row-l { display: none; }
+  .cap { display: block; margin-bottom: 6px; }
+  .night-strip { margin-top: 0; }
+  .sbs-head { order: 0; } .o-s { order: 1; } .sbs .hbar { order: 2; margin-top: 18px; } .o-m { order: 3; }
+  .plate .band .ti { font-size: 1.25rem; } .plate .band .cr { font-size: 1.05rem; }
+  .ways { grid-template-columns: 1fr; }
+  .door { grid-column: 1; min-height: 0; padding: 18px 0 22px; border-bottom: 1px solid var(--hair); }
+  .door:nth-child(3) { padding-left: 0; }
+  .door:nth-child(2)::after { display: none; }
+  .foot-cols { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../../../out/_b_c9bd54f/site/hero/index.html" aria-label="musictheory, the home page">
+    <svg class="mark" viewBox="0 0 28 20" aria-hidden="true"><path d="M1 4H27M1 8H27M1 12H27M1 16H27" class="mark-staff"/><path d="M19 1V19M21.5 1V19" class="mark-bar"/></svg>
+    <span>musictheory</span>
+  </a>
+  <p class="question" aria-hidden="true">Could a machine that has heard only music written before 1910 invent jazz?</p>
+  <nav class="doors-nav" aria-label="The three parts of the site">
+    <a href="../listen/">Listen</a>
+    <a href="../explore/">Explore</a>
+    <a href="./" aria-current="page">Experiment</a>
+  </nav>
+</header>
+
+<main class="page">
+  <!-- 1. the question -->
+  <section class="q-block" aria-labelledby="q">
+    <h1 id="q">Could a machine that has heard only music written before 1910 invent jazz?</h1>
+  </section>
+
+  <div class="spined">
+    <div class="spine" aria-hidden="true"></div>
+
+    <section class="grid s1" aria-label="The line">
+      <p class="split"><span class="l">The model knows everything to the left.</span> <span class="r">What will it make on the right?</span></p>
+      <figure class="sky" aria-label="Every score in the corpus, by year: 15,044 points, the last of them in 1909">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+          <path class="st-s" d="__STARS_S__"/>
+          <path class="st-m" d="__STARS_M__"/>
+          <path class="st-l" d="__STARS_L__"/>
+        </svg>
+      </figure>
+      <p class="sky-axis mono"><span>1500</span><span>Each point is one score in the corpus, by its year. Higher points are longer pieces.</span><span class="end">1909</span></p>
+    </section>
+
+    <!-- 2. the cutoff -->
+    <section class="grid screen s2" aria-labelledby="cutoff-h">
+      <p class="rail label">The cutoff</p>
+      <h2 id="cutoff-h">Nothing written after 31&nbsp;December 1909 goes in.</h2>
+      <p class="body">Nothing written after 31 December 1909 goes into the model: no later scores, no later books, no recordings. The people who lived then had the same ingredients, and within a decade or two they were playing music nobody had heard before.</p>
+      <figure class="corpus" aria-label="The corpus by decade">
+        <div class="corpus-head"><span class="n">__N__</span><span class="what mono">scores in the corpus, every one dated on or before 31 December 1909</span></div>
+        <div class="hist">
+          <svg viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+__HIST__
+          </svg>
+          <p class="peak mono" style="left: __MAXDEC_X__">1890s, the most: __MAXDEC__</p>
+        </div>
+        <ol class="centuries mono" aria-label="Scores per century">
+__CENTURIES__
+        </ol>
+      </figure>
+      <div class="unwritten">
+        <p class="w">what the model will write</p>
+        <p class="label">1910 onward · nothing yet in the corpus, by rule</p>
+        <div style="height: 47px"></div>
+      </div>
+    </section>
+
+    <!-- 3. how we keep it honest -->
+    <section class="grid screen s3" aria-labelledby="rules-h">
+      <p class="rail label">The rules</p>
+      <h2 id="rules-h">How we keep it honest</h2>
+      <p class="lede">Four rules, fixed before the model wrote a note.</p>
+      <ol class="rules">
+        <li class="rule">
+          <div class="paper" style="clip-path: __TORN1__">
+            <div class="slots" aria-hidden="true"><svg viewBox="0 0 840 64" preserveAspectRatio="none">__ROW1__</svg></div>
+            <span class="num">01</span>
+            <div><h3>It starts from nothing.</h3>
+              <p class="why">The model begins as random numbers and learns its own vocabulary from the old scores. No pretrained model, no borrowed weights, no modern tokenizer.</p></div>
+          </div>
+          <!-- source, docs/INTENT.md, no-cheating rule 1: "**From scratch.** Random-initialized weights; tokenizer trained only on the filtered corpus. No pretrained model, embedding or tokenizer of any kind."
+               source, docs/provenance.md, line 3: "Every external repository we use, pinned by commit." -->
+          <aside class="check"><p class="label">How it is checked</p>
+            <p class="mono">Random-initialized weights; the tokenizer trained only on the filtered corpus. Every external repository used is pinned by commit.</p>
+            <p class="src mono">The charter, rule 1 · the provenance list</p></aside>
+        </li>
+        <li class="rule">
+          <div class="paper" style="clip-path: __TORN2__">
+            <div class="slots" aria-hidden="true"><svg viewBox="0 0 840 64" preserveAspectRatio="none">__ROW2__</svg></div>
+            <span class="num">02</span>
+            <div><h3>Nothing after the line.</h3>
+              <p class="why">Every piece is dated by when it was composed or first published. If we cannot date it, it stays out. Modern editors’ additions, such as chord symbols, are removed.</p></div>
+          </div>
+          <!-- source, docs/INTENT.md, no-cheating rule 2: "By composition or first-publication date; undated items are excluded, not guessed."
+               source, docs/INTENT.md, no-cheating rule 6: "The `leakage-auditor` agent runs on every corpus build, tokenizer and prompt set, and its report is committed next to the data manifest." -->
+          <aside class="check"><p class="label">How it is checked</p>
+            <p class="mono">Undated items are excluded, not guessed. A leakage audit runs on every corpus build, tokenizer and prompt set, and its report is committed next to the data manifest.</p>
+            <p class="src mono">The charter, rules 2 and 6</p></aside>
+        </li>
+        <li class="rule">
+          <div class="paper" style="clip-path: __TORN3__">
+            <div class="slots" aria-hidden="true"><svg viewBox="0 0 840 64" preserveAspectRatio="none">__ROW3__</svg></div>
+            <span class="num">03</span>
+            <div><h3>Judged blind.</h3>
+              <p class="why">The tests that look for jazz run only after the model’s pieces are frozen and recorded. Listeners who judge them are not told what we hope to hear.</p></div>
+          </div>
+          <!-- source, docs/INTENT.md, no-cheating rule 4: "Before scoring, commit the generations' hashes and the evaluation protocol to git (pre-registration). Detectors never rank, filter or steer what the model produces or trains on." -->
+          <aside class="check"><p class="label">How it is checked</p>
+            <p class="mono">Before scoring, the generations’ hashes and the evaluation protocol are committed to git. Detectors never rank, filter or steer what the model produces or trains on.</p>
+            <p class="src mono">The charter, rule 4</p></aside>
+        </li>
+        <li class="rule">
+          <div class="paper" style="clip-path: __TORN4__">
+            <div class="slots" aria-hidden="true"><svg viewBox="0 0 840 64" preserveAspectRatio="none">__ROW4__</svg></div>
+            <span class="num">04</span>
+            <div><h3>Failure counts.</h3>
+              <p class="why">If the model writes only music from before 1910, that is the finding, and we will report it as plainly as a success.</p></div>
+          </div>
+          <!-- source, docs/INTENT.md, "What counts as a result": "Measurable features of jazz and its relatives (...) appear in generations significantly more often than in the training data and in baselines (shuffled-data model, n-gram model)." and "We report everything: rates, effect sizes, confidence intervals, failures and examples, chosen in advance." -->
+          <aside class="check"><p class="label">How it is checked</p>
+            <p class="mono">Against the training data and two baselines, a shuffled-data model and an n-gram model. Reported: rates, effect sizes, confidence intervals, failures and examples, chosen in advance.</p>
+            <p class="src mono">The charter, what counts as a result</p></aside>
+        </li>
+      </ol>
+      <p class="roll-credit mono">Roll punched from the opening twelve bars of Solace, Scott Joplin, 1909, the last piece before the line · Mutopia Project no. 482 · public domain</p>
+    </section>
+
+    <!-- 4. what it has written so far -->
+    <section class="grid screen s4" aria-labelledby="wrote-h">
+      <p class="rail label">The model</p>
+      <h2 id="wrote-h">What it has written so far</h2>
+      <p class="lede">One of ten samples from our first model, which heard nothing written after 1909.</p>
+      <p class="why-not">The other nine are not on this public site. The model learned from a corpus of which about half is licensed for research use only, so what it wrote is kept with the project’s research pages.</p>
+      <p class="count mono">__N_RESTRICTED__ of the __N__ scores are research-only; __N_OPEN__ are open.</p>
+      <p class="pending mono">Public display of this sample: pending the director’s ruling.</p>
+
+      <div class="hbar" aria-hidden="true"></div>
+      <div class="after">
+        <figure class="roll-model" aria-label="The model's sample as a piano roll: __NOTES__ notes in __BARS__ bars">
+          <svg width="__ROLL_W__" height="__ROLL_H__" viewBox="0 0 __ROLL_W__ __ROLL_H__" aria-hidden="true"><g transform="translate(22 0)">__ROLL__</g></svg>
+        </figure>
+        <p class="roll-caption mono">The sample on the roll: across is time, up is pitch.</p>
+        <p class="prov mono">phase one · best checkpoint (step 788) · temperature 1 · no prompt · not picked for quality</p>
+        <p class="facts mono">__BARS__ bars · __NOTES__ notes · piano</p>
+      </div>
+
+      <div class="sbs" role="group" aria-labelledby="sbs-h">
+        <div class="sbs-head">
+          <h3 id="sbs-h">Side by side</h3>
+          <p>The last piece before the line and the model’s sample, on one time axis and one pitch axis. The light is the same moment in both, five seconds in. Each voice is ink until the light reaches it, and only there takes its own colour.</p>
+        </div>
+        <p class="col-h o-s"><span class="t">Solace</span><span class="label">Scott Joplin · 1909 · bars 1 to __SOL_BARS__</span></p>
+        <p class="hbar" aria-hidden="true"></p>
+        <p class="col-h o-m"><span class="t">What the model wrote</span><span class="label">phase one · bars 1 to __BARS__</span></p>
+
+        <p class="row-l">The notation<span class="label">as engraved</span></p>
+        <figure class="o-s" aria-label="Solace, the opening, engraved">
+          <p class="cap label">The notation</p>
+          <div class="plate on-paper" data-era="5">
+            <div class="band"><span class="ti">SOLACE</span><span class="cr">Music by Scott Joplin</span></div>
+            <div class="win"><span class="light"></span>__SOL_ENG__</div>
+          </div>
+        </figure>
+        <figure class="o-m" aria-label="The model's sample, engraved">
+          <p class="cap label">The notation</p>
+          <div class="night-strip on-night"><div class="win"><span class="light"></span>__MOD_ENG__</div></div>
+        </figure>
+
+        <p class="row-l">The notes as data<span class="label">pitch against time · __LO__ to __HI__</span></p>
+        <figure class="o-s" data-era="5" aria-label="Solace's notes, pitch against time">
+          <p class="cap label">Pitch against time</p>
+          <div class="data on-roll"><span class="light"></span>
+            <svg viewBox="0 0 1625 __DATA_H__" preserveAspectRatio="none" aria-hidden="true">__SOL_DATA__</svg>
+            <span class="lit-tag v1" style="top: __LIT1_Y__">right hand · __LIT1__</span>
+            <span class="lit-tag v2" style="top: __LIT2_Y__">left hand · __LIT2__</span>
+          </div>
+          <ol class="ticks mono" aria-hidden="true">__TICKS__</ol>
+        </figure>
+        <figure class="o-m" data-era="5" aria-label="The model's notes, pitch against time">
+          <p class="cap label">Pitch against time</p>
+          <div class="data on-star"><span class="light"></span>
+            <svg viewBox="0 0 1625 __DATA_H__" preserveAspectRatio="none" aria-hidden="true">__MOD_DATA__</svg>
+          </div>
+          <ol class="ticks mono" aria-hidden="true">__TICKS__</ol>
+        </figure>
+
+        <p class="row-l">The sound<span class="label">piano, in the browser</span></p>
+        <div class="o-s transport" role="group" aria-label="Player: Solace">
+          <button class="play" type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19.5"/><path d="M12.5 20h1.6M16.4 16.2v7.6M20.2 14v12M24 16.8v6.4M27.4 18.6v2.8"/></svg><span>Play</span></button>
+          <span class="time mono">0:05 / 0:16</span>
+        </div>
+        <div class="o-m transport" role="group" aria-label="Player: What the model wrote">
+          <button class="play" type="button" aria-pressed="false"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19.5"/><path d="M12.5 20h1.6M16.4 16.2v7.6M20.2 14v12M24 16.8v6.4M27.4 18.6v2.8"/></svg><span>Play</span></button>
+          <span class="time mono">0:05 / 0:16</span>
+        </div>
+
+        <p class="credit mono o-s">Mutopia Project no. 482, from the 1909 edition · public domain · engraved with Verovio</p>
+        <p class="credit mono o-m">Our phase-one model · engraved with Verovio</p>
+      </div>
+    </section>
+
+    <!-- 5. three ways on -->
+    <section class="grid s5" aria-labelledby="ways-h">
+      <h2 id="ways-h" class="visually-hidden">Three ways on</h2>
+      <nav class="ways" aria-label="Three ways on">
+        <a class="door" href="showcase/"><span><span class="label">The corpus</span><span class="door-k">Showcase</span></span><span class="door-d">Hear what the model learned from: open-licence scores, engraved and played in the browser.</span></a>
+        <a class="door" href="compare/"><span><span class="label">Two pieces</span><span class="door-k">Compare</span></span><span class="door-d">Put two pieces side by side.</span></a>
+        <a class="door" href="notes/"><span><span class="label">The method</span><span class="door-k">Research notes</span></span><span class="door-d">The charter, how each piece was dated, and the evaluation protocol fixed before any scoring.</span></a>
+      </nav>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="staff-rule" aria-hidden="true"></div>
+  <div class="foot-cols mono">
+    <div><h4>Sources and licences</h4><p>Corpus: __N__ scores, __N_OPEN__ open-licence, __N_RESTRICTED__ research-only. Roll: Solace, Mutopia Project no. 482, public domain. Sample: our phase-one model.</p></div>
+    <div><h4>How it was made</h4><p>Chart, points and rolls drawn from the corpus data and the sample’s notes; staff engraved with Verovio. Type: Newsreader and IBM Plex Mono (SIL OFL).</p><button class="mode" type="button">Light / Dark</button></div>
+    <div class="cutoff-col"><h4>The cutoff</h4><p class="big">Nothing after 31 December 1909</p></div>
+  </div>
+</footer>
+</body>
+</html>

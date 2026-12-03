@@ -1,0 +1,32 @@
+2026-11-24 23:15:20 UTC v2-tok: start (pid 3738228)
+2026-11-24 23:15:20 UTC v2-tok: no build_data scope listed
+2026-11-24 23:15:20 UTC v2-tok: manifest.json sha256 9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b OK
+OK train.jsonl f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6 105863126
+OK calib1890/train.jsonl 7995031fa256596e63d4f109b53dc3194bae7b7eca07a9e77c1710d28e524ebd 96700138
+OK calib1890/text_train.jsonl f8a9ae0059c5539014d59aebd835b4d1f5985c161d0b6466d3443a135ff5defe 16233679451
+OK text_train.jsonl 05606ca76d1f5fdf683012a35099fd15aeb77a093828403d71e7ab47490a104c 23964782414
+2026-11-24 23:15:38 UTC v2-tok: all 4 inputs match the manifest (sha256 + bytes)
+2026-11-24 23:15:38 UTC v2-tok: build main1909 (TOKENIZER_ONLY=1, THREADS=8)
+canary -> data/build/v2/train.jsonl data/build/v2/text_train.jsonl
+canary: data/build/v2/train.jsonl clean (20314 records, 0.00G chars, 1 s)
+canary: data/build/v2/text_train.jsonl clean (862477 records, 23.22G chars, 316 s)
+tokenizer -> runs/data/v2-main1909/tok/tokenizer.json
+tokenizer only: 645c3738bcbb955df39462e76f04c512764fd7f57cb3873129c4f74b0963fc8c  runs/data/v2-main1909/tok/tokenizer.json
+2026-11-24 23:26:32 UTC v2-tok: build main1909 exited 0
+2026-11-24 23:26:34 UTC v2-tok: no build_data scope listed
+2026-11-24 23:26:34 UTC v2-tok: build calib1890 (TOKENIZER_ONLY=1, THREADS=8)
+using data/build/v2/calib1890 (per-experiment subset)
+canary -> data/build/v2/calib1890/train.jsonl data/build/v2/calib1890/text_train.jsonl
+canary: data/build/v2/calib1890/train.jsonl clean (15778 records, 0.00G chars, 1 s)
+canary: data/build/v2/calib1890/text_train.jsonl clean (730822 records, 15.75G chars, 217 s)
+tokenizer -> runs/data/v2-calib1890/tok/tokenizer.json
+tokenizer only: d1c0d8bf085bf5ec7ac822d7737c9c91a3b6354f7dfe442bf5343c432533482f  runs/data/v2-calib1890/tok/tokenizer.json
+2026-11-24 23:34:12 UTC v2-tok: build calib1890 exited 0
+2026-11-24 23:34:14 UTC v2-tok: no build_data scope listed
+2026-11-24 23:34:14 UTC v2-tok: manifest.json sha256 9d5b5100230df336cbe562db9c35b0764077b37d8acefb06d0176b7dc795bc0b OK
+OK train.jsonl f581c534f2c9a894cef246123f5c09b12b298630f29fa805f581770c019a6be6 105863126
+OK calib1890/train.jsonl 7995031fa256596e63d4f109b53dc3194bae7b7eca07a9e77c1710d28e524ebd 96700138
+OK calib1890/text_train.jsonl f8a9ae0059c5539014d59aebd835b4d1f5985c161d0b6466d3443a135ff5defe 16233679451
+OK text_train.jsonl 05606ca76d1f5fdf683012a35099fd15aeb77a093828403d71e7ab47490a104c 23964782414
+2026-11-24 23:34:32 UTC v2-tok: all 4 inputs match the manifest (sha256 + bytes)
+2026-11-24 23:34:32 UTC v2-tok: DONE

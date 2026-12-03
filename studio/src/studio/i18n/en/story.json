@@ -1,0 +1,18 @@
+{
+ "story.exp.calib1890": "Calibration · cutoff 31 Dec 1890 · the ragtime test",
+ "story.exp.control": "Descriptive control · scores-only model",
+ "story.exp.main1909": "Main experiment · cutoff 31 Dec 1909",
+ "story.group.ckpt10": "the same model at 10% of training",
+ "story.group.ckpt30": "the same model at 30% of training",
+ "story.group.heldout_pre1910": "real pieces dated before 1910, held out from training",
+ "story.group.ngram3": "n-gram over canonical-ABC tokens, order 3",
+ "story.group.ngram4": "n-gram over canonical-ABC tokens, order 4",
+ "story.group.ngram5": "n-gram over canonical-ABC tokens, order 5",
+ "story.group.random": "uniform-random notes in valid bars (metres, lengths and voice counts drawn from the corpus)",
+ "story.group.real_continuation": "the real continuation of each arm B prompt",
+ "story.group.shuffle_bars": "bar-shuffled training pieces",
+ "story.group.shuffle_pitches": "pitch-shuffled training pieces (rhythm kept)",
+ "story.prompt_check.file_not_found": "file not found",
+ "story.sample_label.hindsight": "Research output · chosen by detector score (hindsight), not by ear",
+ "story.sample_label.unselected": "Research output · one of the first ten by sample_id · not picked for quality"
+}

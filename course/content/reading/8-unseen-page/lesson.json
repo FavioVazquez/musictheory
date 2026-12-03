@@ -1,0 +1,165 @@
+{
+ "id": "reading-8-unseen-page",
+ "number": "R8",
+ "page": {
+  "title": "A page you have <em>never seen</em>",
+  "kicker": "Reading music · Lesson 8",
+  "description": "Read a piano page no lesson has shown you, a short dance of about 1860, with the routine a reader uses on any new score: scan, count, find the road map, keep going.",
+  "promise": "Read an unseen page on your own: scan it first, count 6/8 in two, follow D.C. and Fine, and read both hands together, before you hear it."
+ },
+ "tracks": [
+  {
+   "id": "la-native",
+   "render": "work/reading/la-native",
+   "render_pending": true,
+   "source": "score-la-native-mutopia679",
+   "title": "La Native, third figure of the Lancers Quadrilles",
+   "performer": "Score played by computer",
+   "year": "",
+   "composer": "Anonymous",
+   "composed": "printed about 1860",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "A short dance for piano from a set of quadrilles printed as \"Duval (of Dublin)'s Second Set\", in a seventh edition of about 1860; the edition names no composer.[[mutopia-679]] 6/8, D major, a pickup and 16 bars, with D.C. and Fine.",
+   "rec": "Score played by computer: the Mutopia Project's edition (piece 679, public domain), typeset by Martin Usher from the original sheet music; piano. No recording of it under a free licence was found. It plays the road map: to the D.C. at the end of bar 16, then from the beginning to Fine.",
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "At Fine, the end of bar 8. Scan first: two sharps (D major: it ends on D), 6 over 8 (two beats), a pickup, and the words Fine (bar 8) and D.C. (bar 16).",
+     "ask": "Where does the piece stop the second time through?"
+    },
+    {
+     "t": 14.176,
+     "title": "Fine",
+     "text": "The word Fine over the double bar line: the end, the second time through."
+    },
+    {
+     "t": 30.0,
+     "title": "D.C.",
+     "text": "D.C. over the last note: back to the beginning, then stop at Fine."
+    }
+   ]
+  },
+  {
+   "id": "wilder-reiter",
+   "render": "work/reading/wilder-reiter",
+   "render_pending": true,
+   "source": "score-wilder-reiter-mutopia655",
+   "title": "Wilder Reiter (Wild Rider), Album für die Jugend, Op. 68 No. 8",
+   "performer": "Score played by computer",
+   "year": "",
+   "composer": "Robert Schumann",
+   "composed": "1848",
+   "features": [
+    "tap",
+    "slow"
+   ],
+   "lede": "Schumann's piece from his Album for the Young, 1848: A minor, 6/8, the left hand moving between two clefs.[[mutopia-655]]",
+   "rec": "Score played by computer: the Mutopia Project's edition (piece 655) by Philippe Hézaine, from the Peters edition, licensed under Creative Commons Attribution-ShareAlike 2.5[[cc-by-sa-2.5]]; our engraving of it is shared under the same licence. Piano; it plays the repeat, bars 1 to 8 twice.",
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "A cold read: the guide adds nothing more while it plays. Scan the page first, as on La Native: the clefs, and where the lower staff changes clef; the key signature, and any sharps or flats inside the bars; the time signature; the pickup; the repeat sign. Then answer each question from the score before you press play."
+    }
+   ]
+  }
+ ],
+ "demos": [],
+ "deeper": [
+  {
+   "title": "D.S., the sign and the coda",
+   "block": "deeper-dc"
+  },
+  {
+   "title": "Where these pages come from",
+   "block": "deeper-source"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Sight-reading",
+   "html": "Reading and playing music you have never seen before, at first sight."
+  },
+  {
+   "term": "Compound time",
+   "html": "A metre whose beats each split into three, not two: 6/8 has two beats, each three eighth notes long."
+  },
+  {
+   "term": "D.C. (da capo)",
+   "html": "\"From the head\": go back to the beginning of the piece and play again, usually to the word Fine."
+  },
+  {
+   "term": "Fine",
+   "html": "\"End\": where the piece stops after a D.C. or D.S. sends you back."
+  },
+  {
+   "term": "Broken chord",
+   "html": "The notes of a chord played one after another instead of together."
+  },
+  {
+   "term": "Grace notes (grace note)",
+   "html": "Small notes printed before a main note and played quickly, just before it or on its beat (players differ); they are not counted in the bar."
+  }
+ ],
+ "sources": [
+  {
+   "id": "mutopia-679",
+   "text": "The Mutopia Project, piece 679, \"La Native\", third figure of \"The Lancer's Quadrilles\" (\"Duval (of Dublin)'s Second Set\", seventh edition, about 1860), anonymous, for piano, typeset by Martin Usher from the original sheet music; public domain (LilyPond source, 2006).",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=679"
+  },
+  {
+   "id": "mutopia-655",
+   "text": "The Mutopia Project, piece 655, Robert Schumann, \"Wilder Reiter\" (Le cavalier sauvage), Album für die Jugend Op. 68 No. 8 (1848), typeset by Philippe Hézaine from the Peters edition; Creative Commons Attribution-ShareAlike 2.5 (LilyPond source, 2007). The score engraved from it for this lesson is shared under the same licence, credited to Philippe Hézaine and the Mutopia Project.",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=655"
+  },
+  {
+   "id": "cc-by-sa-2.5",
+   "text": "Creative Commons Attribution-ShareAlike 2.5 Generic licence.",
+   "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "id": "wiki-keysig",
+   "text": "\"Key signature\", Wikipedia (each symbol applies to notes of that name in all octaves; each major key has a relative minor sharing its key signature; no sharps or flats: C major or A minor).",
+   "url": "https://en.wikipedia.org/wiki/Key_signature"
+  },
+  {
+   "id": "wiki-anacrusis",
+   "text": "\"Anacrusis\", Wikipedia (notes before the first downbeat; the first bar after an anacrusis is bar 1; the final bar, or the bar before a repeat sign, is shortened to match).",
+   "url": "https://en.wikipedia.org/wiki/Anacrusis"
+  },
+  {
+   "id": "wiki-timesig",
+   "text": "\"Time signature\", Wikipedia (common time, written C, for 4/4; cut time, a C with a vertical stroke, for 2/2).",
+   "url": "https://en.wikipedia.org/wiki/Time_signature"
+  },
+  {
+   "id": "wiki-dal-segno",
+   "text": "\"Dal segno\", Wikipedia (D.S., \"from the sign\"; D.S. al fine and D.S. al coda, with the coda sign).",
+   "url": "https://en.wikipedia.org/wiki/Dal_segno"
+  },
+  {
+   "id": "wiki-arpeggio",
+   "text": "\"Arpeggio\", Wikipedia, section \"In musical notation\" (a very rapid arpeggiated chord may be written with a wavy vertical line in front of the chord; typically played from the lowest to the highest note).",
+   "url": "https://en.wikipedia.org/wiki/Arpeggio"
+  },
+  {
+   "id": "wiki-ledger",
+   "text": "\"Ledger line\", Wikipedia (a short line above or below the staff, for pitches outside its lines and spaces).",
+   "url": "https://en.wikipedia.org/wiki/Ledger_line"
+  },
+  {
+   "id": "wiki-acciaccatura",
+   "text": "\"Acciaccatura\", Wikipedia (written as a grace note with an oblique stroke through the stem; \"Whether the note should be played before or on the beat is largely a question of taste and performance practice\").",
+   "url": "https://en.wikipedia.org/wiki/Acciaccatura"
+  },
+  {
+   "id": "wiki-dynamics",
+   "text": "\"Dynamics (music)\", Wikipedia (pp, p, f, ff; dynamics are relative; hairpins: crescendo opens to the right, diminuendo closes; \"sfz or sf, standing for sforzando and meaning \\\"suddenly very loud\\\", which only applies to a given beat\").",
+   "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  }
+ ]
+}

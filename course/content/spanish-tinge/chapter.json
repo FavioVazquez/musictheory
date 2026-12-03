@@ -1,0 +1,3566 @@
+{
+ "id": "spanish-tinge",
+ "number": 9,
+ "page": {
+  "outcomes": ["feel the habanera's step: long, short, even, even", "count the tresillo's three strokes, spaced three, three, two", "hear a dance's first tune keep coming home"],
+  "title": "The Spanish tinge: <em>Latin America and the Caribbean</em>",
+  "span": [
+   1840,
+   1920
+  ],
+  "kicker": "1840–1920",
+  "description": "Listen to Latin America and the Caribbean from 1840 to 1920: the habanera and the tresillo, a Cuban danzón whose first tune keeps coming home, a tango sung by its composer, a choro from Rio, and the habanera bass in Scott Joplin's Solace, with period records, our renders and demos.",
+  "promise": "Hear the habanera's long-short step and the three strokes of the tresillo inside it, a dance whose first tune keeps coming home, a choro group's flute, guitar and cavaquinho, and the habanera under a ragtime composer's tune.",
+  "hero": {
+   "img": "st-avenida-central",
+   "alt": "A wide new boulevard running into the distance, with young trees, lamp posts, a domed corner building and tram rails curving past horse carts",
+   "caption": "The Avenida Central (now Avenida Rio Branco), Rio de Janeiro: photograph by Marc Ferrez, 1900-1910, Instituto Moreira Salles (Wikimedia Commons, public domain).[[commons-avenida]] Look at the tram rails curving past the horse carts, the young trees and lamp posts, and the building at the right lettered INSTRUCÇÃO GRATUITA, free schooling."
+  },
+  "stats": [
+   [
+    4,
+    "period records, 1907–1915"
+   ],
+   [
+    2,
+    "renders with their scores"
+   ],
+   [
+    4,
+    "rhythm demos"
+   ],
+   [
+    8,
+    "instruments to play"
+   ]
+  ],
+  "era_line": [
+   {
+    "year": 1845,
+    "label": "Gottschalk in Paris",
+    "pos": 6
+   },
+   {
+    "year": 1854,
+    "label": "Gottschalk in Cuba",
+    "pos": 18
+   },
+   {
+    "year": 1859,
+    "label": "La paloma",
+    "pos": 24
+   },
+   {
+    "year": 1863,
+    "label": "El arreglito",
+    "pos": 29
+   },
+   {
+    "year": 1868,
+    "label": "Ten Years' War",
+    "pos": 35
+   },
+   {
+    "year": 1875,
+    "label": "Danzas cubanas",
+    "pos": 44
+   },
+   {
+    "year": 1879,
+    "label": "The first danzón",
+    "pos": 49
+   },
+   {
+    "year": 1888,
+    "label": "Azul...",
+    "pos": 60
+   },
+   {
+    "year": 1893,
+    "label": "Brejeiro",
+    "pos": 66
+   },
+   {
+    "year": 1895,
+    "label": "Corta-jaca",
+    "pos": 69
+   },
+   {
+    "year": 1903,
+    "label": "El choclo",
+    "pos": 79
+   },
+   {
+    "year": 1907,
+    "label": "Villoldo records",
+    "pos": 84
+   },
+   {
+    "year": 1909,
+    "label": "Solace",
+    "pos": 86
+   },
+   {
+    "year": 1913,
+    "label": "Tango craze",
+    "pos": 91
+   },
+   {
+    "year": 1914,
+    "label": "Catete, St. Louis Blues",
+    "pos": 93
+   }
+  ],
+  "story_heading": "Six scenes, eighty years",
+  "listen_heading": "Six tracks: four records from 1907–1915, and two renders",
+  "ideas_heading": "The habanera, the tresillo and the cinquillo",
+  "ideas_intro": "Three short pieces written for the course, each played twice with exactly one thing changed: listen for what is different. A fourth sits in scene 2.",
+  "band_heading": "Play a dance band of Havana, Rio and Buenos Aires",
+  "meanwhile_heading": "The same years, elsewhere",
+  "think_heading": "Finding your way through a danzón, out loud",
+  "close_heading": "What your ears can do now"
+ },
+ "music_by": "Antonio Romeu's orchestra, Ángel Villoldo, Chiquinha Gonzaga, James Reese Europe and Scott Joplin",
+ "roundel": {
+  "img": "st-gonzaga-1877",
+  "alt": "Chiquinha Gonzaga, photographed in 1877",
+  "caption": "Chiquinha Gonzaga, photographed in 1877"
+ },
+ "play_label": "Play the danzón",
+ "tracks": [
+  {
+   "id": "percheros",
+   "source": "rec-percheros-romeu-moliner-lp",
+   "title": "Percheros y colgadores (danzón)",
+   "performer": "Orquesta de Antonio Romeu",
+   "year": "1915",
+   "composer": "M. A. Delgado",
+   "composed": "by 1915",
+   "start": 0.0,
+   "end": null,
+   "lede": "A Cuban danzón by M. A. Delgado, recorded by Antonio Romeu's orchestra for Victor on 25 August 1915.[[fiu-danzon,ia-percheros]] Its first tune comes back again and again between new parts, the shape the danzón has had since Miguel Faílde's first one of 1879.[[fw4066,fiu-danzon]] Made after this site's cutoff of 1909: history here.",
+   "rec": "Orquesta de Antonio Romeu, Victor 67679, matrix B-16378, recorded 25 August 1915 (Díaz Ayala's discography; the Internet Archive item gives 24 August). Transfer from the original 78 rpm disc by a collector (\"old78collector\"), Internet Archive, Public Domain Mark. Public domain (US: published before 1926). Complete. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 6.6 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "The first tune, played twice",
+     "t0": 2.02,
+     "t1": 24.46,
+     "short": "first tune"
+    },
+    {
+     "k": "B",
+     "label": "New music",
+     "t0": 24.46,
+     "t1": 47.1,
+     "short": "new"
+    },
+    {
+     "k": "A",
+     "label": "The first tune comes home",
+     "t0": 47.1,
+     "t1": 69.88,
+     "short": "first tune"
+    },
+    {
+     "k": "C",
+     "label": "Different new music",
+     "t0": 69.88,
+     "t1": 92.08,
+     "short": "new"
+    },
+    {
+     "k": "A",
+     "label": "Home a third time",
+     "t0": 92.08,
+     "t1": 114.5,
+     "short": "first tune"
+    },
+    {
+     "k": "D",
+     "label": "A longer new part",
+     "t0": 114.5,
+     "t1": 147.11,
+     "short": "new"
+    },
+    {
+     "k": "E",
+     "label": "The last part, to the end",
+     "t0": 147.11,
+     "t1": 171.81,
+     "short": "last"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Learn the first tune. Each time it comes back after new music, tap. How many times does it come home?"
+    },
+    {
+     "t": 2.02,
+     "title": "The first tune",
+     "text": "At 0:02 the orchestra starts its first tune, and from about 0:13 plays it a second time.",
+     "ask": "Can you hum its first few notes?"
+    },
+    {
+     "t": 24.46,
+     "title": "New music",
+     "text": "At 0:24.5 a different tune begins."
+    },
+    {
+     "t": 47.1,
+     "title": "Home",
+     "text": "At 0:47.1 the first tune is back, after about twenty-two seconds away.",
+     "ask": "Did you recognise it before this cue?"
+    },
+    {
+     "t": 69.88,
+     "title": "Different new music",
+     "text": "At 1:09.9 new music again, and not the same new music as at 0:24.5."
+    },
+    {
+     "t": 92.08,
+     "title": "Home a third time",
+     "text": "At 1:32.1 the first tune returns for the third time."
+    },
+    {
+     "t": 114.5,
+     "title": "A longer part",
+     "text": "At 1:54.5 another new part, which runs about half a minute, longer than the others."
+    },
+    {
+     "t": 147.11,
+     "title": "The last part",
+     "text": "At 2:27.1 the record changes again, more than anywhere else in it, and this last part runs to the end at 2:49.7.",
+     "ask": "Does the first tune come back at the end?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the first tune comes home after new music.",
+    "targets": [
+     47100,
+     92080
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap when the first tune returns"
+   }
+  },
+  {
+   "id": "la-paloma",
+   "score_kind": "ensemble",
+   "score_staves": [{"name": "Voice", "short": "V."}, {"name": "Piano, right hand", "short": "Pno. r.h."}, {"name": "Piano, left hand", "short": "Pno. l.h."}],
+   "source": "score-la-paloma-lisbon",
+   "render": "work/spanish-tinge/la-paloma",
+   "title": "La paloma (canción habanera)",
+   "performer": "Our render: the voice's tune on a General MIDI clarinet, with piano",
+   "year": "render",
+   "composer": "Sebastián Iradier",
+   "composed": "1859; this edition Lisbon, [187-]",
+   "lede": "Iradier's song was first published in Madrid in 1859.[[bnf-paloma]] This is our render of a later edition, printed in Lisbon by Sassetti in the 1870s:[[bnp-paloma]] the singer's tune is played on a clarinet, the piano as printed. No early recording of the song was clear enough to use here, so the score lights up as it plays.",
+   "rec": "Our render of the studio's engraving of the Lisbon edition by Sassetti, [187-] (Biblioteca Nacional de Portugal, mp-519-10-a; Public Domain Mark): the voice on a General MIDI clarinet, the piano on General MIDI piano (MuseScore_General SoundFont), at quarter = 72, the studio's choice for the print's \"Ayre de tango. Allegro.\" Played once through: the print's repeat for verses 2 to 4 and its held notes are not played.",
+   "score": {
+    "source": "score-la-paloma-lisbon",
+    "label": "Engraved by the studio from the Lisbon edition by Sassetti, [187-] (Biblioteca Nacional de Portugal, public domain); in bars 52 and 60 the F natural is the course's reading, where the print shows no sign."
+   },
+   "sections": [
+    {
+     "k": "i",
+     "label": "Piano introduction",
+     "t0": 0.0,
+     "t1": 20.417,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "Verse: \"Cuando salí de la Habana\"",
+     "t0": 20.417,
+     "t1": 52.083,
+     "short": "verse"
+    },
+    {
+     "k": "B",
+     "label": "Refrain: \"Si a tu ventana llega una paloma\"",
+     "t0": 52.083,
+     "t1": 77.083,
+     "short": "refrain"
+    },
+    {
+     "k": "C",
+     "label": "\"Ay! chinita que si\"",
+     "t0": 77.083,
+     "t1": 102.083,
+     "short": "chinita"
+    },
+    {
+     "k": "x",
+     "label": "Closing section: \"yo no te enseñau\"",
+     "t0": 102.083,
+     "t1": 130.0,
+     "short": "closing"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Count eight quick pulses to each bar, as in scene 1, and listen to the piano's left hand: which of them does the low note strike?"
+    },
+    {
+     "t": 0.417,
+     "title": "The habanera from the first bar",
+     "text": "From 0:00.4 the left hand plays the habanera in nearly every bar: a low note held, a short one, then two even notes.[[bnp-paloma]]",
+     "ask": "Is it the second version from scene 1, the one that limps?"
+    },
+    {
+     "t": 13.75,
+     "title": "A quick run, then the bass alone",
+     "text": "At 0:13.8 a quick three-note fall in the right hand; from 0:15.4 the left hand plays on alone, three bars, until the tune comes in."
+    },
+    {
+     "t": 20.417,
+     "title": "The tune comes in",
+     "text": "At 0:20.4 the singer's tune, here on a clarinet: \"Cuando salí de la Habana\", \"When I left Havana\". The habanera goes on underneath."
+    },
+    {
+     "t": 52.083,
+     "title": "The refrain",
+     "text": "At 0:52.1 the refrain: \"Si a tu ventana llega una paloma\", \"If a dove comes to your window\", the dove of the title."
+    },
+    {
+     "t": 77.083,
+     "title": "A new tune",
+     "text": "At 1:17.1 a new tune, \"Ay! chinita que si\" (so spelt in the print), with the habanera still under it."
+    },
+    {
+     "t": 83.75,
+     "title": "The bass stops",
+     "text": "At 1:23.8 the left hand holds one chord under the singer's \"ay!\", then stops while the tune sings on (the print marks it col canto, the piano following the singer); at 1:27.1 the habanera starts again. In this edition the same happens at 1:37.1.[[bnp-paloma]]",
+     "ask": "What do you miss when the bass stops?"
+    },
+    {
+     "t": 102.083,
+     "title": "The closing section",
+     "text": "At 1:42.1 a quick patter of words; the bass, doubled in octaves on its C chords, keeps the habanera rhythm until the last chord at 2:08.8. In the print the song goes back for verses 2 to 4 and ends with this section each time; the render plays it once."
+    }
+   ]
+  },
+  {
+   "id": "el-choclo",
+   "form_label": "strains",
+   "source": "rec-elchoclo-banda-moliner-lp",
+   "title": "El choclo (tango)",
+   "performer": "Buenos Aires municipal band",
+   "year": "1907",
+   "composer": "Ángel Villoldo",
+   "composed": "1903 or 1905",
+   "start": 0.0,
+   "end": null,
+   "lede": "Villoldo's tango, dated 1903 or 1905,[[tt-premiere]] played by the band of the city of Buenos Aires and recorded in 1907.[[commons-elchoclo-banda]] Three strains, each about twenty-five seconds long, and then all three again.",
+   "rec": "Banda Municipal de Buenos Aires (\"Buenos Aires City Band\" on Wikimedia Commons), recorded 1907 (label and matrix not known; the Commons file gives no disc number). Wikimedia Commons, public domain in the US (recording published before 1926) and in Argentina. Complete. For this course, the surface noise is reduced with a neural denoiser for historical records (Moliner and Välimäki), and what is left above 3.7 kHz is filtered out.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First strain",
+     "t0": 0.0,
+     "t1": 26.06,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second strain",
+     "t0": 26.06,
+     "t1": 51.23,
+     "short": "second"
+    },
+    {
+     "k": "C",
+     "label": "Third strain",
+     "t0": 51.23,
+     "t1": 76.0,
+     "short": "third"
+    },
+    {
+     "k": "A",
+     "label": "First strain again",
+     "t0": 76.0,
+     "t1": 101.29,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second strain again",
+     "t0": 101.29,
+     "t1": 126.1,
+     "short": "second"
+    },
+    {
+     "k": "C",
+     "label": "Third strain, to the end",
+     "t0": 126.1,
+     "t1": 153.73,
+     "short": "third"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Count the strains: how many different tunes does the band play before the first one comes back?"
+    },
+    {
+     "t": 0.3,
+     "title": "The first strain",
+     "text": "From the first second the band plays the first strain. At 0:13.4 it starts again from the same notes, then goes somewhere new."
+    },
+    {
+     "t": 25.59,
+     "title": "A stop, then a second strain",
+     "text": "At 0:25.6 the band stops for half a second; at 0:26.1 a second strain begins."
+    },
+    {
+     "t": 32.3,
+     "title": "Stops inside the strain",
+     "text": "In this strain the band stops every four bars: at 0:32.3, 0:38.3 and 0:44.8.",
+     "ask": "Did you hear the gaps?"
+    },
+    {
+     "t": 50.67,
+     "title": "A third strain",
+     "text": "At 0:50.7 another stop, and at 0:51.2 a third strain."
+    },
+    {
+     "t": 75.42,
+     "title": "The first strain comes back",
+     "text": "At 1:15.4 a stop, and at 1:16 the first strain comes back. The band now plays all three strains again, in the same order.",
+     "ask": "How many strains came before the return?"
+    },
+    {
+     "t": 149.95,
+     "title": "The end",
+     "text": "At 2:29.9 a last stop, and one chord ends the record at 2:30.3."
+    }
+   ]
+  },
+  {
+   "id": "cubanita",
+   "source": "rec-cubanita-grupo",
+   "title": "Cubanita (habanera)",
+   "performer": "Grupo Chiquinha Gonzaga (Antonio Passos, flute; Tute, guitar; Nelson Alves, cavaquinho)",
+   "year": "1908",
+   "composer": "Chiquinha Gonzaga",
+   "composed": "1898",
+   "start": 0.0,
+   "end": null,
+   "lede": "Gonzaga wrote \"Cubanita\", a habanera, in 1898. Here a choro group named after her plays it: flute, guitar and cavaquinho, recorded in 1908.[[commons-cubanita]]",
+   "rec": "Grupo Chiquinha Gonzaga: Antonio Passos, flute; Tute, guitar; Nelson Alves, cavaquinho. Recorded 1908 (label and number not yet found). Wikimedia Commons, public domain in Brazil and in the US (published before 1926). A filtered transfer. Complete; plain gain only.",
+   "sections": [
+    {
+     "k": "i",
+     "label": "Opening chords",
+     "t0": 0.0,
+     "t1": 5.68,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 5.68,
+     "t1": 27.98,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second section",
+     "t0": 27.98,
+     "t1": 47.35,
+     "short": "second"
+    },
+    {
+     "k": "i",
+     "label": "Opening chords",
+     "t0": 47.35,
+     "t1": 51.83,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 51.83,
+     "t1": 72.5,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second section",
+     "t0": 72.5,
+     "t1": 91.4,
+     "short": "second"
+    },
+    {
+     "k": "i",
+     "label": "Opening chords",
+     "t0": 91.4,
+     "t1": 96.26,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 96.26,
+     "t1": 117.14,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second section",
+     "t0": 117.14,
+     "t1": 135.68,
+     "short": "second"
+    },
+    {
+     "k": "i",
+     "label": "Opening chords",
+     "t0": 135.68,
+     "t1": 140.34,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 140.34,
+     "t1": 160.87,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Half the second section",
+     "t0": 160.87,
+     "t1": 171.03,
+     "short": "second"
+    },
+    {
+     "k": "i",
+     "label": "Opening chords",
+     "t0": 171.03,
+     "t1": 175.37,
+     "short": "chords"
+    },
+    {
+     "k": "A",
+     "label": "First section, to the end",
+     "t0": 175.37,
+     "t1": 196.02,
+     "short": "first"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Which instrument has the tune? And listen for a moment when two of the three players stop."
+    },
+    {
+     "t": 4.0,
+     "title": "The flute alone",
+     "text": "At 0:04 the guitar and cavaquinho stop, and the flute holds a high note by itself; at 0:05.7 all three begin the first section.",
+     "ask": "Which instrument is on top?"
+    },
+    {
+     "t": 15.56,
+     "title": "Alone again",
+     "text": "At 0:15.6, halfway through the first section, the flute is left alone once more; all three go on at 0:17.1."
+    },
+    {
+     "t": 27.98,
+     "title": "The second section",
+     "text": "At 0:28 a second section begins."
+    },
+    {
+     "t": 46.65,
+     "title": "A stop, then the opening again",
+     "text": "At 0:46.6 the group stops for a split second, plays its opening chords at 0:47.4, and at 0:51.8 the first section comes back.",
+     "ask": "Did you hear the stop before it?"
+    },
+    {
+     "t": 91.1,
+     "title": "And again",
+     "text": "At 1:31.1 another stop, the opening chords, and the first section from 1:36.3: the group plays the whole piece again."
+    },
+    {
+     "t": 169.85,
+     "title": "The last time",
+     "text": "At 2:49.8 the longest stop; the first section returns for the last time at 2:55.4 and ends the record at 3:14.3.",
+     "ask": "How many times did you hear the first section?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the opening chords come back, after a split-second stop.",
+    "targets": [
+     47350,
+     91400,
+     135680,
+     171030
+    ],
+    "tolerance_ms": 600,
+    "label": "Tap when the opening chords return"
+   }
+  },
+  {
+   "id": "odeon",
+   "source": "rec-odeon-nazareth",
+   "title": "Odeon (Brazilian tango)",
+   "performer": "Ernesto Nazareth, piano; Pedro de Alcântara, piccolo",
+   "year": "1912",
+   "composer": "Ernesto Nazareth",
+   "composed": "1909 or 1910",
+   "start": 2.6,
+   "end": null,
+   "lede": "Nazareth published his tango for piano in Rio in 1909 or 1910, and recorded it only in 1912, at the piano, with Pedro de Alcântara on piccolo; the disc is dated 1913.[[ims-odeon,commons-odeon-audio]] Made after this site's cutoff of 1909: history here.",
+   "rec": "Ernesto Nazareth, piano; Pedro de Alcântara, piccolo. Recorded 1912 (Instituto Moreira Salles); disc Odeon R 108791, dated 1913 (Discografia Brasileira). Wikimedia Commons, public domain in Brazil and in the US (published before 1926). From 2.6 s (a fragment of speech before the music is left out); plain gain only.",
+   "sections": [
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 2.6,
+     "t1": 21.71,
+     "short": "first"
+    },
+    {
+     "k": "A",
+     "label": "First section again",
+     "t0": 21.71,
+     "t1": 38.85,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second section",
+     "t0": 38.85,
+     "t1": 56.12,
+     "short": "second"
+    },
+    {
+     "k": "B",
+     "label": "Second section again",
+     "t0": 56.12,
+     "t1": 73.24,
+     "short": "second"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 73.24,
+     "t1": 90.19,
+     "short": "first"
+    },
+    {
+     "k": "C",
+     "label": "Third section",
+     "t0": 90.19,
+     "t1": 106.86,
+     "short": "third"
+    },
+    {
+     "k": "C",
+     "label": "Third section again",
+     "t0": 106.86,
+     "t1": 123.23,
+     "short": "third"
+    },
+    {
+     "k": "A",
+     "label": "First section",
+     "t0": 123.23,
+     "t1": 140.2,
+     "short": "first"
+    },
+    {
+     "k": "A",
+     "label": "First section again",
+     "t0": 140.2,
+     "t1": 157.11,
+     "short": "first"
+    },
+    {
+     "k": "B",
+     "label": "Second section",
+     "t0": 157.11,
+     "t1": 174.24,
+     "short": "second"
+    },
+    {
+     "k": "B",
+     "label": "Second section again",
+     "t0": 174.24,
+     "t1": 191.36,
+     "short": "second"
+    },
+    {
+     "k": "A",
+     "label": "First section, to the end",
+     "t0": 191.36,
+     "t1": 208.64,
+     "short": "first"
+    }
+   ],
+   "cues": [
+    {
+     "t": 2.6,
+     "title": "Before you play",
+     "text": "Learn the first section, and tap each time it comes back. This is the composer himself at the piano."
+    },
+    {
+     "t": 4.13,
+     "title": "The first section",
+     "text": "At 0:01.5 Nazareth begins the first section, and at 0:19.1 he plays it again."
+    },
+    {
+     "t": 38.85,
+     "title": "A second section",
+     "text": "At 0:36.2 a second section, played twice."
+    },
+    {
+     "t": 72.76,
+     "title": "A stop, then home",
+     "text": "At 1:10.2 the music stops for a split second, and at 1:10.6 the first section comes back.",
+     "ask": "Did you hear the stop before it?"
+    },
+    {
+     "t": 90.19,
+     "title": "A third section",
+     "text": "At 1:27.6 a third section, in a major key, played twice."
+    },
+    {
+     "t": 122.8,
+     "title": "Home, and round again",
+     "text": "At 2:00.2 another stop, and the first section from 2:00.6; then the first two sections again, as at the start."
+    },
+    {
+     "t": 190.9,
+     "title": "Home, to the end",
+     "text": "At 3:08.3 a last stop; the first section returns for the last time at 3:08.8 and ends the record at 3:25.4.",
+     "ask": "Which section ends the record?"
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap each time the first section comes back.",
+    "targets": [
+     21710,
+     73240,
+     123230,
+     140200,
+     191360
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap when the first section returns"
+   }
+  },
+  {
+   "id": "solace",
+   "score_kind": "piano",
+   "form_label": "strains",
+   "source": "score-solace-mutopia",
+   "render": "work/spanish-tinge/solace",
+   "title": "Solace: A Mexican Serenade",
+   "performer": "Our render, General MIDI piano",
+   "year": "render",
+   "composer": "Scott Joplin",
+   "composed": "1909",
+   "lede": "Joplin's \"Solace\" was published in New York in 1909, with the subtitle \"A Mexican Serenade\".[[imslp-solace]] Its left hand steps in the habanera rhythm under a ragtime composer's tune. No recording from before 1926 was found, so this is our render of the score, which lights up as it plays.",
+   "rec": "Our render of the Mutopia Project edition no. 482 (typeset from the 1909 original; public domain), repeats played as written out; General MIDI piano from the MuseScore_General SoundFont, at quarter = 72 (\"Very slow march time\").",
+   "score": {
+    "source": "score-solace-mutopia",
+    "label": "Mutopia Project edition no. 482 (public domain), engraved by the studio, with the repeats written out so the score follows the render."
+   },
+   "sections": [
+    {
+     "k": "i",
+     "label": "Introduction",
+     "t0": 0.0,
+     "t1": 6.667,
+     "short": "intro"
+    },
+    {
+     "k": "A",
+     "label": "First strain: the habanera bass",
+     "t0": 6.667,
+     "t1": 33.333,
+     "short": "A"
+    },
+    {
+     "k": "A",
+     "label": "First strain again",
+     "t0": 33.333,
+     "t1": 60.0,
+     "short": "A"
+    },
+    {
+     "k": "B",
+     "label": "Second strain",
+     "t0": 60.0,
+     "t1": 86.667,
+     "short": "B"
+    },
+    {
+     "k": "B",
+     "label": "Second strain again",
+     "t0": 86.667,
+     "t1": 113.333,
+     "short": "B"
+    },
+    {
+     "k": "A",
+     "label": "First strain returns",
+     "t0": 113.333,
+     "t1": 140.0,
+     "short": "A"
+    },
+    {
+     "k": "C",
+     "label": "Third strain, in F major",
+     "t0": 140.0,
+     "t1": 166.667,
+     "short": "C"
+    },
+    {
+     "k": "C",
+     "label": "Third strain again",
+     "t0": 166.667,
+     "t1": 193.333,
+     "short": "C"
+    },
+    {
+     "k": "D",
+     "label": "Fourth strain",
+     "t0": 193.333,
+     "t1": 220.0,
+     "short": "D"
+    },
+    {
+     "k": "D",
+     "label": "Fourth strain again",
+     "t0": 220.0,
+     "t1": 246.667,
+     "short": "D"
+    }
+   ],
+   "cues": [
+    {
+     "t": 0.0,
+     "title": "Before you play",
+     "text": "Listen to the low notes of the piano's left hand. Do they step evenly, or long-short? (If you read music, the lower staff shows it.)"
+    },
+    {
+     "t": 6.667,
+     "title": "The habanera in the left hand",
+     "text": "From 0:06.7 the left hand plays a long note, a short one and two even notes in most bars, under a tune that runs in quick notes across the beat.",
+     "ask": "Can you clap the left hand's rhythm?"
+    },
+    {
+     "t": 33.333,
+     "title": "Again",
+     "text": "At 0:33.3 the first strain is played again."
+    },
+    {
+     "t": 60.0,
+     "title": "Second strain",
+     "text": "At 1:00 the second strain."
+    },
+    {
+     "t": 113.333,
+     "title": "The first strain returns",
+     "text": "At 1:53.3 the first strain comes back, once."
+    },
+    {
+     "t": 140.0,
+     "title": "A new key",
+     "text": "At 2:20 the third strain, in F major, with a key signature of one flat."
+    },
+    {
+     "t": 193.333,
+     "title": "Fourth strain",
+     "text": "At 3:13.3 the fourth and last strain, played twice."
+    }
+   ],
+   "quiz": {
+    "prompt_html": "Tap when the first strain comes back after the second strain.",
+    "targets": [
+     113333
+    ],
+    "tolerance_ms": 700,
+    "label": "Tap when the first strain returns"
+   }
+  }
+ ],
+ "demos": [
+  {
+   "id": "habanera-step",
+   "title": "Even steps, or the habanera",
+   "block": "idea-habanera",
+   "changes": "the place of the second stroke: on pulse 3 (four even notes) or on pulse 4 (the habanera); the same low note, the same ticks on 1 and 5",
+   "pair": [
+    {
+     "name": "even",
+     "label": "Even: strokes on 1, 3, 5, 7",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       2,
+       50,
+       92
+      ],
+      [
+       2,
+       2,
+       50,
+       92
+      ],
+      [
+       4,
+       2,
+       50,
+       92
+      ],
+      [
+       6,
+       2,
+       50,
+       92
+      ],
+      [
+       8,
+       2,
+       50,
+       92
+      ],
+      [
+       10,
+       2,
+       50,
+       92
+      ],
+      [
+       12,
+       2,
+       50,
+       92
+      ],
+      [
+       14,
+       2,
+       50,
+       92
+      ],
+      [
+       16,
+       2,
+       50,
+       92
+      ],
+      [
+       18,
+       2,
+       50,
+       92
+      ],
+      [
+       20,
+       2,
+       50,
+       92
+      ],
+      [
+       22,
+       2,
+       50,
+       92
+      ],
+      [
+       24,
+       2,
+       50,
+       92
+      ],
+      [
+       26,
+       2,
+       50,
+       92
+      ],
+      [
+       28,
+       2,
+       50,
+       92
+      ],
+      [
+       30,
+       2,
+       50,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       86,
+       40
+      ],
+      [
+       4,
+       1,
+       86,
+       40
+      ],
+      [
+       8,
+       1,
+       86,
+       40
+      ],
+      [
+       12,
+       1,
+       86,
+       40
+      ],
+      [
+       16,
+       1,
+       86,
+       40
+      ],
+      [
+       20,
+       1,
+       86,
+       40
+      ],
+      [
+       24,
+       1,
+       86,
+       40
+      ],
+      [
+       28,
+       1,
+       86,
+       40
+      ]
+     ]
+    },
+    {
+     "name": "habanera",
+     "label": "Habanera: strokes on 1, 4, 5, 7",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       3,
+       50,
+       92
+      ],
+      [
+       3,
+       1,
+       50,
+       92
+      ],
+      [
+       4,
+       2,
+       50,
+       92
+      ],
+      [
+       6,
+       2,
+       50,
+       92
+      ],
+      [
+       8,
+       3,
+       50,
+       92
+      ],
+      [
+       11,
+       1,
+       50,
+       92
+      ],
+      [
+       12,
+       2,
+       50,
+       92
+      ],
+      [
+       14,
+       2,
+       50,
+       92
+      ],
+      [
+       16,
+       3,
+       50,
+       92
+      ],
+      [
+       19,
+       1,
+       50,
+       92
+      ],
+      [
+       20,
+       2,
+       50,
+       92
+      ],
+      [
+       22,
+       2,
+       50,
+       92
+      ],
+      [
+       24,
+       3,
+       50,
+       92
+      ],
+      [
+       27,
+       1,
+       50,
+       92
+      ],
+      [
+       28,
+       2,
+       50,
+       92
+      ],
+      [
+       30,
+       2,
+       50,
+       92
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       86,
+       40
+      ],
+      [
+       4,
+       1,
+       86,
+       40
+      ],
+      [
+       8,
+       1,
+       86,
+       40
+      ],
+      [
+       12,
+       1,
+       86,
+       40
+      ],
+      [
+       16,
+       1,
+       86,
+       40
+      ],
+      [
+       20,
+       1,
+       86,
+       40
+      ],
+      [
+       24,
+       1,
+       86,
+       40
+      ],
+      [
+       28,
+       1,
+       86,
+       40
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "three-three-two",
+   "title": "The habanera, or the tresillo",
+   "block": "idea-tresillo",
+   "changes": "the stroke on pulse 5: played (the habanera) or left out (the tresillo, 3+3+2); claves, with the same soft tick on 1 and 5",
+   "pair": [
+    {
+     "name": "habanera-claves",
+     "label": "Habanera: 1, 4, 5, 7",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       1,
+       75,
+       100
+      ],
+      [
+       3,
+       1,
+       75,
+       100
+      ],
+      [
+       4,
+       1,
+       75,
+       100
+      ],
+      [
+       6,
+       1,
+       75,
+       100
+      ],
+      [
+       8,
+       1,
+       75,
+       100
+      ],
+      [
+       11,
+       1,
+       75,
+       100
+      ],
+      [
+       12,
+       1,
+       75,
+       100
+      ],
+      [
+       14,
+       1,
+       75,
+       100
+      ],
+      [
+       16,
+       1,
+       75,
+       100
+      ],
+      [
+       19,
+       1,
+       75,
+       100
+      ],
+      [
+       20,
+       1,
+       75,
+       100
+      ],
+      [
+       22,
+       1,
+       75,
+       100
+      ],
+      [
+       24,
+       1,
+       75,
+       100
+      ],
+      [
+       27,
+       1,
+       75,
+       100
+      ],
+      [
+       28,
+       1,
+       75,
+       100
+      ],
+      [
+       30,
+       1,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       42,
+       50
+      ],
+      [
+       4,
+       1,
+       42,
+       50
+      ],
+      [
+       8,
+       1,
+       42,
+       50
+      ],
+      [
+       12,
+       1,
+       42,
+       50
+      ],
+      [
+       16,
+       1,
+       42,
+       50
+      ],
+      [
+       20,
+       1,
+       42,
+       50
+      ],
+      [
+       24,
+       1,
+       42,
+       50
+      ],
+      [
+       28,
+       1,
+       42,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "tresillo",
+     "label": "Tresillo: 1, 4, 7 (3+3+2)",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       1,
+       75,
+       100
+      ],
+      [
+       3,
+       1,
+       75,
+       100
+      ],
+      [
+       6,
+       1,
+       75,
+       100
+      ],
+      [
+       8,
+       1,
+       75,
+       100
+      ],
+      [
+       11,
+       1,
+       75,
+       100
+      ],
+      [
+       14,
+       1,
+       75,
+       100
+      ],
+      [
+       16,
+       1,
+       75,
+       100
+      ],
+      [
+       19,
+       1,
+       75,
+       100
+      ],
+      [
+       22,
+       1,
+       75,
+       100
+      ],
+      [
+       24,
+       1,
+       75,
+       100
+      ],
+      [
+       27,
+       1,
+       75,
+       100
+      ],
+      [
+       30,
+       1,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       42,
+       50
+      ],
+      [
+       4,
+       1,
+       42,
+       50
+      ],
+      [
+       8,
+       1,
+       42,
+       50
+      ],
+      [
+       12,
+       1,
+       42,
+       50
+      ],
+      [
+       16,
+       1,
+       42,
+       50
+      ],
+      [
+       20,
+       1,
+       42,
+       50
+      ],
+      [
+       24,
+       1,
+       42,
+       50
+      ],
+      [
+       28,
+       1,
+       42,
+       50
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "solace-bass",
+   "title": "Joplin's tune over two basses",
+   "block": "idea-solace",
+   "changes": "the rhythm of the bass: four even notes a bar, or Joplin's habanera (long, short, even, even); the same tune and the same bass notes, from Solace, bars 5-8",
+   "pair": [
+    {
+     "name": "solace-even",
+     "label": "Even bass",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.25,
+       71,
+       82
+      ],
+      [
+       0.25,
+       0.25,
+       70,
+       78
+      ],
+      [
+       0.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       0.75,
+       0.5,
+       67,
+       80
+      ],
+      [
+       1.25,
+       0.25,
+       68,
+       76
+      ],
+      [
+       1.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       1.75,
+       0.25,
+       70,
+       78
+      ],
+      [
+       2,
+       0.25,
+       71,
+       82
+      ],
+      [
+       2.25,
+       0.25,
+       77,
+       80
+      ],
+      [
+       2.5,
+       0.25,
+       79,
+       80
+      ],
+      [
+       2.75,
+       0.5,
+       77,
+       80
+      ],
+      [
+       3.25,
+       0.25,
+       79,
+       78
+      ],
+      [
+       3.5,
+       0.25,
+       77,
+       78
+      ],
+      [
+       3.75,
+       0.25,
+       71,
+       78
+      ],
+      [
+       4,
+       0.25,
+       72,
+       82
+      ],
+      [
+       4.25,
+       0.25,
+       71,
+       78
+      ],
+      [
+       4.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       4.75,
+       0.5,
+       67,
+       80
+      ],
+      [
+       5.25,
+       0.25,
+       68,
+       76
+      ],
+      [
+       5.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       5.75,
+       0.25,
+       71,
+       78
+      ],
+      [
+       6,
+       0.25,
+       72,
+       82
+      ],
+      [
+       6.25,
+       0.25,
+       79,
+       80
+      ],
+      [
+       6.5,
+       0.25,
+       81,
+       80
+      ],
+      [
+       6.75,
+       0.5,
+       79,
+       80
+      ],
+      [
+       7.25,
+       0.25,
+       81,
+       78
+      ],
+      [
+       7.5,
+       0.25,
+       79,
+       78
+      ],
+      [
+       7.75,
+       0.25,
+       73,
+       78
+      ]
+     ],
+     "accomp": [
+      [
+       2.25,
+       0.25,
+       74,
+       64
+      ],
+      [
+       2.5,
+       0.25,
+       73,
+       64
+      ],
+      [
+       2.75,
+       0.5,
+       74,
+       64
+      ],
+      [
+       3.25,
+       0.25,
+       73,
+       64
+      ],
+      [
+       3.5,
+       0.25,
+       74,
+       64
+      ],
+      [
+       6.25,
+       0.25,
+       76,
+       64
+      ],
+      [
+       6.5,
+       0.25,
+       75,
+       64
+      ],
+      [
+       6.75,
+       0.5,
+       76,
+       64
+      ],
+      [
+       7.25,
+       0.25,
+       75,
+       64
+      ],
+      [
+       7.5,
+       0.25,
+       76,
+       64
+      ],
+      [
+       0,
+       0.5,
+       50,
+       72
+      ],
+      [
+       0.5,
+       0.5,
+       55,
+       66
+      ],
+      [
+       1,
+       0.5,
+       59,
+       64
+      ],
+      [
+       1,
+       0.5,
+       65,
+       64
+      ],
+      [
+       1.5,
+       0.5,
+       50,
+       68
+      ],
+      [
+       2,
+       0.5,
+       43,
+       72
+      ],
+      [
+       2.5,
+       0.5,
+       55,
+       66
+      ],
+      [
+       3,
+       0.5,
+       59,
+       64
+      ],
+      [
+       3,
+       0.5,
+       65,
+       64
+      ],
+      [
+       3.5,
+       0.5,
+       51,
+       68
+      ],
+      [
+       4,
+       0.5,
+       52,
+       72
+      ],
+      [
+       4.5,
+       0.5,
+       55,
+       66
+      ],
+      [
+       5,
+       0.5,
+       60,
+       64
+      ],
+      [
+       5,
+       0.5,
+       64,
+       64
+      ],
+      [
+       5.5,
+       0.5,
+       55,
+       68
+      ],
+      [
+       6,
+       0.5,
+       48,
+       72
+      ],
+      [
+       6.5,
+       0.5,
+       55,
+       66
+      ],
+      [
+       7,
+       0.5,
+       60,
+       64
+      ],
+      [
+       7,
+       0.5,
+       64,
+       64
+      ],
+      [
+       7.5,
+       0.5,
+       52,
+       68
+      ]
+     ]
+    },
+    {
+     "name": "solace-habanera",
+     "label": "Joplin's habanera bass",
+     "tempo": 72,
+     "beats": 8,
+     "beat_group": 2,
+     "program": 0,
+     "melody": [
+      [
+       0,
+       0.25,
+       71,
+       82
+      ],
+      [
+       0.25,
+       0.25,
+       70,
+       78
+      ],
+      [
+       0.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       0.75,
+       0.5,
+       67,
+       80
+      ],
+      [
+       1.25,
+       0.25,
+       68,
+       76
+      ],
+      [
+       1.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       1.75,
+       0.25,
+       70,
+       78
+      ],
+      [
+       2,
+       0.25,
+       71,
+       82
+      ],
+      [
+       2.25,
+       0.25,
+       77,
+       80
+      ],
+      [
+       2.5,
+       0.25,
+       79,
+       80
+      ],
+      [
+       2.75,
+       0.5,
+       77,
+       80
+      ],
+      [
+       3.25,
+       0.25,
+       79,
+       78
+      ],
+      [
+       3.5,
+       0.25,
+       77,
+       78
+      ],
+      [
+       3.75,
+       0.25,
+       71,
+       78
+      ],
+      [
+       4,
+       0.25,
+       72,
+       82
+      ],
+      [
+       4.25,
+       0.25,
+       71,
+       78
+      ],
+      [
+       4.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       4.75,
+       0.5,
+       67,
+       80
+      ],
+      [
+       5.25,
+       0.25,
+       68,
+       76
+      ],
+      [
+       5.5,
+       0.25,
+       69,
+       78
+      ],
+      [
+       5.75,
+       0.25,
+       71,
+       78
+      ],
+      [
+       6,
+       0.25,
+       72,
+       82
+      ],
+      [
+       6.25,
+       0.25,
+       79,
+       80
+      ],
+      [
+       6.5,
+       0.25,
+       81,
+       80
+      ],
+      [
+       6.75,
+       0.5,
+       79,
+       80
+      ],
+      [
+       7.25,
+       0.25,
+       81,
+       78
+      ],
+      [
+       7.5,
+       0.25,
+       79,
+       78
+      ],
+      [
+       7.75,
+       0.25,
+       73,
+       78
+      ]
+     ],
+     "accomp": [
+      [
+       2.25,
+       0.25,
+       74,
+       64
+      ],
+      [
+       2.5,
+       0.25,
+       73,
+       64
+      ],
+      [
+       2.75,
+       0.5,
+       74,
+       64
+      ],
+      [
+       3.25,
+       0.25,
+       73,
+       64
+      ],
+      [
+       3.5,
+       0.25,
+       74,
+       64
+      ],
+      [
+       6.25,
+       0.25,
+       76,
+       64
+      ],
+      [
+       6.5,
+       0.25,
+       75,
+       64
+      ],
+      [
+       6.75,
+       0.5,
+       76,
+       64
+      ],
+      [
+       7.25,
+       0.25,
+       75,
+       64
+      ],
+      [
+       7.5,
+       0.25,
+       76,
+       64
+      ],
+      [
+       0,
+       1.5,
+       50,
+       72
+      ],
+      [
+       0.75,
+       0.25,
+       55,
+       66
+      ],
+      [
+       1,
+       0.5,
+       59,
+       64
+      ],
+      [
+       1,
+       0.5,
+       65,
+       64
+      ],
+      [
+       1.5,
+       0.5,
+       50,
+       68
+      ],
+      [
+       2,
+       1.5,
+       43,
+       72
+      ],
+      [
+       2.75,
+       0.25,
+       55,
+       66
+      ],
+      [
+       3,
+       0.5,
+       59,
+       64
+      ],
+      [
+       3,
+       0.5,
+       65,
+       64
+      ],
+      [
+       3.5,
+       0.5,
+       51,
+       68
+      ],
+      [
+       4,
+       1.5,
+       52,
+       72
+      ],
+      [
+       4.75,
+       0.25,
+       55,
+       66
+      ],
+      [
+       5,
+       0.5,
+       60,
+       64
+      ],
+      [
+       5,
+       0.5,
+       64,
+       64
+      ],
+      [
+       5.5,
+       0.5,
+       55,
+       68
+      ],
+      [
+       6,
+       1.5,
+       48,
+       72
+      ],
+      [
+       6.75,
+       0.25,
+       55,
+       66
+      ],
+      [
+       7,
+       0.5,
+       60,
+       64
+      ],
+      [
+       7,
+       0.5,
+       64,
+       64
+      ],
+      [
+       7.5,
+       0.5,
+       52,
+       68
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinquillo",
+   "title": "The tresillo, or the cinquillo",
+   "block": "idea-cinquillo",
+   "changes": "two strokes added on pulses 3 and 6: the tresillo (1, 4, 7) becomes the cinquillo (1, 3, 4, 6, 7); claves, with the same soft tick on 1 and 5",
+   "pair": [
+    {
+     "name": "tresillo-plain",
+     "label": "Tresillo: 1, 4, 7",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       1,
+       75,
+       100
+      ],
+      [
+       3,
+       1,
+       75,
+       100
+      ],
+      [
+       6,
+       1,
+       75,
+       100
+      ],
+      [
+       8,
+       1,
+       75,
+       100
+      ],
+      [
+       11,
+       1,
+       75,
+       100
+      ],
+      [
+       14,
+       1,
+       75,
+       100
+      ],
+      [
+       16,
+       1,
+       75,
+       100
+      ],
+      [
+       19,
+       1,
+       75,
+       100
+      ],
+      [
+       22,
+       1,
+       75,
+       100
+      ],
+      [
+       24,
+       1,
+       75,
+       100
+      ],
+      [
+       27,
+       1,
+       75,
+       100
+      ],
+      [
+       30,
+       1,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       42,
+       50
+      ],
+      [
+       4,
+       1,
+       42,
+       50
+      ],
+      [
+       8,
+       1,
+       42,
+       50
+      ],
+      [
+       12,
+       1,
+       42,
+       50
+      ],
+      [
+       16,
+       1,
+       42,
+       50
+      ],
+      [
+       20,
+       1,
+       42,
+       50
+      ],
+      [
+       24,
+       1,
+       42,
+       50
+      ],
+      [
+       28,
+       1,
+       42,
+       50
+      ]
+     ]
+    },
+    {
+     "name": "cinquillo",
+     "label": "Cinquillo: 1, 3, 4, 6, 7",
+     "tempo": 288,
+     "beats": 32,
+     "beat_group": 8,
+     "program": "drums",
+     "melody": [
+      [
+       0,
+       1,
+       75,
+       100
+      ],
+      [
+       2,
+       1,
+       75,
+       100
+      ],
+      [
+       3,
+       1,
+       75,
+       100
+      ],
+      [
+       5,
+       1,
+       75,
+       100
+      ],
+      [
+       6,
+       1,
+       75,
+       100
+      ],
+      [
+       8,
+       1,
+       75,
+       100
+      ],
+      [
+       10,
+       1,
+       75,
+       100
+      ],
+      [
+       11,
+       1,
+       75,
+       100
+      ],
+      [
+       13,
+       1,
+       75,
+       100
+      ],
+      [
+       14,
+       1,
+       75,
+       100
+      ],
+      [
+       16,
+       1,
+       75,
+       100
+      ],
+      [
+       18,
+       1,
+       75,
+       100
+      ],
+      [
+       19,
+       1,
+       75,
+       100
+      ],
+      [
+       21,
+       1,
+       75,
+       100
+      ],
+      [
+       22,
+       1,
+       75,
+       100
+      ],
+      [
+       24,
+       1,
+       75,
+       100
+      ],
+      [
+       26,
+       1,
+       75,
+       100
+      ],
+      [
+       27,
+       1,
+       75,
+       100
+      ],
+      [
+       29,
+       1,
+       75,
+       100
+      ],
+      [
+       30,
+       1,
+       75,
+       100
+      ]
+     ],
+     "accomp": [
+      [
+       0,
+       1,
+       42,
+       50
+      ],
+      [
+       4,
+       1,
+       42,
+       50
+      ],
+      [
+       8,
+       1,
+       42,
+       50
+      ],
+      [
+       12,
+       1,
+       42,
+       50
+      ],
+      [
+       16,
+       1,
+       42,
+       50
+      ],
+      [
+       20,
+       1,
+       42,
+       50
+      ],
+      [
+       24,
+       1,
+       42,
+       50
+      ],
+      [
+       28,
+       1,
+       42,
+       50
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "band": {
+  "chord_jobs": ["home", "home", "leaning", "leaning", "leaning", "leaning", "home", "home", "away", "away", "home", "home", "leaning", "leaning", "home", "home"],
+  "title": "Dance bands of Havana, Rio and Buenos Aires, about 1910",
+  "ensemble": "ensemble.py",
+  "instruments": [
+   {
+    "id": "flute",
+    "name": "Flute",
+    "family": "woodwind",
+    "gm_program": 73,
+    "group": "Choro group",
+    "range": [
+     59,
+     98
+    ],
+    "range_text": "B3 to D7 (the modern flute)",
+    "range_cite": "vsl-flute",
+    "role": "Plays the tune in bars 1-8, over the habanera bass.",
+    "more": "In Cubanita (scene 5) the flute is played by Antonio Passos.[[commons-cubanita]] The excerpt is the flautist Agenor Bens in Joaquim Callado's \"Cruzes, minha prima!\", recorded in 1913, after this site's cutoff, with Arthur Camilo at the piano; a filtered transfer.[[commons-cruzes]]",
+    "img": "card-flute",
+    "img_alt": "Colour lithograph of a woman playing the flute, 1888 cigarette card",
+    "real": {
+     "source": "rec-cruzes-bens",
+     "start": 1.0,
+     "end": 16.0,
+     "label": "Agenor Bens (flute), 1913: Callado, \"Cruzes, minha prima!\""
+    }
+   },
+   {
+    "id": "cavaquinho",
+    "name": "Cavaquinho",
+    "family": "plucked",
+    "gm_program": 25,
+    "group": "Choro group",
+    "range_text": "Four strings tuned D4 G4 B4 D5",
+    "role": "Strums chords high up, on the cinquillo: pulses 1, 3, 4, 6 and 7 of each bar.",
+    "more": "A small guitar with four strings; the Metropolitan Museum's Portuguese cavaco of the nineteenth century, pictured here, is one.[[met-cavaco]] Its four strings are tuned D4, G4, B4 and D5.[[wiki-stringed-tunings]] Nelson Alves plays it in Cubanita (scene 5).[[commons-cubanita]] No clip with the cavaquinho alone was found, so there is no real excerpt; the sound is General MIDI's steel-string guitar.",
+    "img": "st-cavaco",
+    "img_alt": "A small guitar-shaped instrument with a round, flat head pierced for four pegs, only one string left (black-and-white photograph)"
+   },
+   {
+    "id": "guitar",
+    "name": "Guitar",
+    "family": "plucked",
+    "gm_program": 24,
+    "group": "Choro group",
+    "range": [
+     40,
+     83
+    ],
+    "range_text": "E2 to B5 (six strings tuned E2 A2 D3 G3 B3 E4, 19 frets on a classical guitar; sounding, written an octave higher)",
+    "range_cite": "wiki-guitar-tunings,wiki-guitar",
+    "role": "Plays the habanera bass in every bar: a long note, a short one, then two even notes.",
+    "more": "Tute plays the guitar in Cubanita (scene 5).[[commons-cubanita]] No clip with the guitar clear enough was found (the only period guitar record measured, Agustín Barrios's Habanera of 1923, is too noisy), so there is no real excerpt. The guitar pictured, by Pedro Fuentes of Zaragoza, was made before 1858.[[met-guitar]]",
+    "img": "st-guitar",
+    "img_alt": "A small guitar with a slotted head and six strings, its top edged with bands of wooden mosaic, a mosaic ring round the sound hole and an oval mosaic band round the bridge"
+   },
+   {
+    "id": "bandoneon",
+    "name": "Bandoneón",
+    "family": "keyboard",
+    "gm_program": 23,
+    "group": "Tango band",
+    "range": [
+     36,
+     93
+    ],
+    "range_text": "C2 to A6 (the 142-tone bandoneón of the tango bands)",
+    "range_cite": "caccia-bandoneon",
+    "role": "Holds soft chords in bars 1-8, then answers the violin's tune in bars 10, 12, 14 and 16.",
+    "more": "A square instrument worked by bellows, with rows of buttons at each end. It was played in the Río de la Plata from about 1870 and joined the tango bands a little before 1910.[[tt-bandoneon]] The excerpt is a modern recording of a bandoneón, published on Wikimedia Commons by Poniol60 in 2011.[[commons-bandoneon-audio]]",
+    "img": "st-bandoneon",
+    "img_alt": "A square bellows instrument in red-brown wood, with round metal-rimmed holes at each end and a hand strap",
+    "real": {
+     "source": "rec-bandoneon-poniol60",
+     "start": 0.0,
+     "end": 17.5,
+     "label": "A bandoneón, recorded by Poniol60, 2011 (CC BY-SA 3.0)"
+    }
+   },
+   {
+    "id": "violin",
+    "name": "Violin",
+    "family": "strings",
+    "gm_program": 40,
+    "group": "Tango band",
+    "range": [
+     55,
+     105
+    ],
+    "range_text": "G3 to A7",
+    "range_cite": "vsl-violin",
+    "role": "Takes the tune in bars 9-16.",
+    "more": "The excerpt is Gabriel Croitoru playing Villoldo's \"El choclo\" with Horia Mihail at the piano, recorded by Romanian Radio in 2015.[[eu-elchoclo]]",
+    "img": "card-violin",
+    "img_alt": "Colour lithograph of a woman playing the violin, 1888 cigarette card",
+    "real": {
+     "source": "rec-elchoclo-croitoru",
+     "start": 1.0,
+     "end": 16.0,
+     "label": "Gabriel Croitoru (violin), Romanian Radio, 2015: Villoldo, El choclo"
+    }
+   },
+   {
+    "id": "piano",
+    "name": "Piano",
+    "family": "keyboard",
+    "gm_program": 0,
+    "group": "Piano",
+    "range": [
+     21,
+     108
+    ],
+    "range_text": "A0 to C8 (88 keys)",
+    "range_cite": "wiki-piano",
+    "role": "Holds each bar's bass note an octave down and strikes chords on pulses 5 and 7.",
+    "more": "Ernesto Nazareth published his \"tangos brasileiros\" for piano, \"Brejeiro\" in 1893 and \"Odeon\" in 1909 or 1910.[[ims-brejeiro,ims-odeon,ims-bio]] The excerpt is Nazareth himself at the piano in \"Odeon\", with Pedro de Alcântara on piccolo, recorded in 1912, after this site's cutoff; the disc, Odeon 108791, is dated 1913.[[ims-odeon,commons-odeon-audio]]",
+    "img": "card-piano",
+    "img_alt": "Colour lithograph of a woman seated at a piano, 1888 cigarette card",
+    "real": {
+     "source": "rec-odeon-nazareth",
+     "start": 10.0,
+     "end": 25.0,
+     "label": "Ernesto Nazareth (piano) and Pedro de Alcântara (piccolo), recorded 1912 (disc dated 1913): Nazareth, \"Odeon\""
+    }
+   },
+   {
+    "id": "guiro",
+    "name": "Güiro",
+    "family": "percussion",
+    "gm_program": "drums",
+    "group": "Percussion",
+    "range": null,
+    "range_text": "Unpitched",
+    "range_cite": null,
+    "role": "Scrapes a long stroke on each beat and two short ones between.",
+    "more": "A gourd cut with a band of parallel grooves, scraped with a stick; the Metropolitan Museum's güiro, made in Cuba in the late nineteenth century, is pictured here.[[met-guiro]] The güiro played in the Cuban danzón orchestras.[[fw4066,fiu-danzon]] The only open clip found lasts eight seconds, too short for the explorer, so there is no real excerpt.",
+    "img": "st-guiro",
+    "img_alt": "A long orange gourd with a curled neck, its belly cut with a band of parallel grooves"
+   },
+   {
+    "id": "claves",
+    "name": "Claves",
+    "family": "percussion",
+    "gm_program": "drums",
+    "group": "Percussion",
+    "range": null,
+    "range_text": "Unpitched",
+    "range_cite": null,
+    "role": "Plays the tresillo in every bar: pulses 1, 4 and 7.",
+    "more": "Two short wooden sticks struck together; chapter 13 plays the clave rhythm on them. The excerpt is a recording of claves published on Wikimedia Commons as public domain.[[commons-claves]] The photograph is by Hannes Grobe (CC BY 3.0, via Wikimedia Commons).[[commons-claves-img]]",
+    "img": "st-claves",
+    "img_alt": "Two smooth round sticks of dark brown wood, crossed one over the other",
+    "real": {
+     "source": "rec-claves-commons",
+     "start": 0.0,
+     "end": 13.0,
+     "label": "Claves (Wikimedia Commons, public domain)"
+    }
+   }
+  ],
+  "presets": [
+   {
+    "label": "Everyone",
+    "parts": [
+     "flute",
+     "violin",
+     "bandoneon",
+     "cavaquinho",
+     "guitar",
+     "piano",
+     "guiro",
+     "claves"
+    ]
+   },
+   {
+    "label": "Choro group",
+    "parts": [
+     "flute",
+     "cavaquinho",
+     "guitar"
+    ]
+   },
+   {
+    "label": "Tango band",
+    "parts": [
+     "bandoneon",
+     "violin",
+     "guitar",
+     "piano"
+    ]
+   },
+   {
+    "label": "The three rhythms",
+    "parts": [
+     "guitar",
+     "claves",
+     "cavaquinho"
+    ]
+   },
+   {
+    "label": "Bass and claves",
+    "parts": [
+     "guitar",
+     "claves"
+    ]
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "year": 1879,
+   "title": "The first danzón",
+   "text": "On 1 January, at the Liceo in Matanzas, Cuba, Miguel Faílde's <em>Las alturas de Simpson</em> is first played: generally accepted as the first danzón.[[fw4066,ecu-failde]]"
+  },
+  {
+   "year": 1893,
+   "title": "Brejeiro",
+   "text": "In Rio de Janeiro, Ernesto Nazareth publishes \"Brejeiro\", his first \"tango brasileiro\" for piano.[[ims-brejeiro]]"
+  },
+  {
+   "year": 1903,
+   "title": "El choclo",
+   "text": "A programme of 7 February from El Americano, a Buenos Aires restaurant, lists a piece by Ángel Villoldo that may be his tango \"El choclo\", which other authors date 1905; the story of its first night is a legend.[[tt-premiere]]"
+  },
+  {
+   "year": 1913,
+   "title": "The tango craze",
+   "text": "The tango, danced in Paris since about 1911, becomes a craze there; in New York, on 29 December, James Reese Europe's orchestra records Brazilian dance music. Both come after this site's cutoff.[[benn-tango,loc-amapa]]"
+  },
+  {
+   "year": 1914,
+   "title": "Corta-jaca at the palace",
+   "text": "On 26 October, after this site's cutoff, Nair de Teffé, the president's wife, plays Chiquinha Gonzaga's \"Corta-jaca\" at the Palácio do Catete in Rio; on 7 November it is attacked in the Senate.[[nascimento-cortajaca,marcilio-maxixe]]"
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Three rhythms on eight pulses",
+   "block": "deeper-cells"
+  },
+  {
+   "title": "The danzón's form, 1879 to 1915",
+   "block": "deeper-danzon"
+  },
+  {
+   "title": "Solace, strain by strain",
+   "block": "deeper-solace"
+  }
+ ],
+ "key_works": [
+  {
+   "work": "La paloma",
+   "who": "Sebastián Iradier",
+   "year": "1859",
+   "note": "The song, first published in Madrid, that took the habanera around the world.[[bnf-paloma]]"
+  },
+  {
+   "work": "El arreglito",
+   "who": "Sebastián Iradier",
+   "year": "1863",
+   "note": "The \"chanson havanaise\" on which Bizet based Carmen's Habanera (chapter 7).[[menestrel-1863,concise-yradier]]"
+  },
+  {
+   "work": "Danzas cubanas",
+   "who": "Ignacio Cervantes",
+   "year": "1875–95",
+   "note": "About forty-five short Cuban dances for piano.[[ac-cervantes]]"
+  },
+  {
+   "work": "Las alturas de Simpson",
+   "who": "Miguel Faílde",
+   "year": "1879",
+   "note": "Generally accepted as the first danzón.[[fw4066]]"
+  },
+  {
+   "work": "Percheros y colgadores",
+   "who": "M. A. Delgado; Orquesta de Antonio Romeu",
+   "year": "1915 (record)",
+   "note": "The danzón of scene 3, whole.[[ia-percheros]]",
+   "hear": "percheros 41-54",
+   "hear_label": "the first tune comes home"
+  },
+  {
+   "work": "Brejeiro",
+   "who": "Ernesto Nazareth",
+   "year": "1893",
+   "note": "Nazareth's first \"tango brasileiro\" for piano.[[ims-brejeiro]]"
+  },
+  {
+   "work": "Corta-jaca (Gaúcho)",
+   "who": "Chiquinha Gonzaga",
+   "year": "1895",
+   "note": "Written for the stage, published in 1899, a hit in 1904.[[nascimento-cortajaca]]"
+  },
+  {
+   "work": "El choclo",
+   "who": "Ángel Villoldo",
+   "year": "1903 or 1905",
+   "note": "Villoldo's tango, played by the Buenos Aires municipal band on the record of scene 4, made in 1907; Villoldo himself recorded it the same year, in its first version with words.[[tt-premiere,commons-elchoclo-banda,commons-elchoclo-villoldo]]"
+  },
+  {
+   "work": "Odeon",
+   "who": "Ernesto Nazareth",
+   "year": "1909 or 1910",
+   "note": "Heard in the band explorer with Nazareth himself at the piano.[[ims-odeon,commons-odeon-audio]]"
+  },
+  {
+   "work": "Solace: A Mexican Serenade",
+   "who": "Scott Joplin",
+   "year": "1909",
+   "note": "A rag-shaped piece with a habanera in the left hand (scene 6).[[imslp-solace]]"
+  },
+  {
+   "work": "St. Louis Blues",
+   "who": "W. C. Handy",
+   "year": "1914",
+   "note": "A blues with a strain over a tango rhythm; chapter 12 plays it.[[freeland-stlouis]]"
+  }
+ ],
+ "bridges": [
+  {
+   "kicker": "Bridge · 1909",
+   "title": "A Mexican serenade in New York, a tango in Rio",
+   "block": "bridge-1909"
+  },
+  {
+   "kicker": "Bridge · 1914",
+   "title": "A blues in Memphis, a tango at the palace",
+   "block": "bridge-1914"
+  }
+ ],
+ "meanwhile_from": 1840,
+ "meanwhile_to": 1920,
+ "meanwhile_lanes": [
+  {
+   "id": "music",
+   "label": "Music"
+  },
+  {
+   "id": "literature",
+   "label": "Literature"
+  },
+  {
+   "id": "cities",
+   "label": "Cities and theatres"
+  },
+  {
+   "id": "history",
+   "label": "History"
+  }
+ ],
+ "meanwhile": [
+  {
+   "id": "pleyel",
+   "lane": "music",
+   "year": 1845,
+   "title": "Gottschalk in Paris",
+   "text": "Louis Moreau Gottschalk, born in New Orleans in 1829 and in Paris since 1842, makes his debut at the Salle Pleyel on 2 April.[[ah-gottschalk,ecu-gottschalk]]",
+   "img": "gottschalk-brady",
+   "alt": "Photograph of Louis Moreau Gottschalk",
+   "bridge": false
+  },
+  {
+   "id": "gottschalk-cuba",
+   "lane": "music",
+   "year": 1854,
+   "title": "Gottschalk in Cuba",
+   "text": "Gottschalk's first stay in Cuba lasts into 1855; from early 1857 to early 1862 he tours the Caribbean, often staying in Havana.[[yale-gottschalk,ah-gottschalk,64p-gottschalk,ecu-gottschalk]]",
+   "img": "gottschalk-brady",
+   "alt": "Photograph of Louis Moreau Gottschalk",
+   "when": "1854–55",
+   "bridge": false
+  },
+  {
+   "id": "paloma",
+   "lane": "music",
+   "year": 1859,
+   "title": "\"La paloma\"",
+   "text": "Sebastián Iradier's song is first published in Madrid; a French edition follows in Paris in 1864.[[bnf-paloma]]",
+   "img": "mw-paloma",
+   "alt": "Cover of a Lisbon collection of Spanish songs, printed in the 1870s, that lists La paloma as no. 14",
+   "hear": "la-paloma 0-13.75",
+   "hear_label": "hear its opening, Lisbon edition",
+   "bridge": false
+  },
+  {
+   "id": "arreglito",
+   "lane": "music",
+   "year": 1863,
+   "title": "\"El arreglito\"",
+   "text": "A Paris music journal announces Iradier's \"chanson havanaise\", about 1863; Bizet's Habanera of 1875 is based on it.[[menestrel-1863,concise-yradier]]",
+   "when": "about 1863",
+   "bridge": false
+  },
+  {
+   "id": "ten-years",
+   "lane": "history",
+   "year": 1868,
+   "title": "The Ten Years' War",
+   "text": "On 10 October a war for Cuba's independence from Spain begins.[[loc-1898]]",
+   "img": "mw-ten-years",
+   "alt": "Engraving of Catalan volunteers embarking for Cuba, after Tomàs Padró",
+   "bridge": false
+  },
+  {
+   "id": "gottschalk-death",
+   "lane": "music",
+   "year": 1869,
+   "title": "Gottschalk dies in Rio",
+   "text": "Gottschalk dies on 18 December at Tijuca, near Rio de Janeiro.[[64p-gottschalk,ecu-gottschalk]]",
+   "img": "mw-gottschalk-death",
+   "alt": "Portrait of Louis Moreau Gottschalk",
+   "bridge": false
+  },
+  {
+   "id": "cervantes",
+   "lane": "music",
+   "year": 1875,
+   "title": "Cervantes's <em>Danzas cubanas</em>",
+   "text": "Ignacio Cervantes begins a series of about forty-five short Cuban dances for piano, written up to 1895.[[ac-cervantes]]",
+   "when": "1875–95",
+   "bridge": false
+  },
+  {
+   "id": "simpson",
+   "lane": "music",
+   "year": 1879,
+   "title": "<em>Las alturas de Simpson</em>",
+   "text": "On 1 January Miguel Faílde's danzón is first played at the Liceo in Matanzas, Cuba: generally accepted as the first danzón.[[fw4066,ecu-failde]]",
+   "bridge": false
+  },
+  {
+   "id": "bras-cubas",
+   "lane": "literature",
+   "year": 1881,
+   "title": "<em>Brás Cubas</em>",
+   "text": "Machado de Assis's novel <em>Memórias póstumas de Brás Cubas</em> appears as a book, after its serial of 1880.[[brown-machado]]",
+   "bridge": false
+  },
+  {
+   "id": "azul",
+   "lane": "literature",
+   "year": 1888,
+   "title": "Darío's <em>Azul...</em>",
+   "text": "Rubén Darío's book of stories and poems is published in Valparaíso, Chile.[[mch-azul]]",
+   "img": "mw-azul",
+   "alt": "Cover of the first edition of Rubén Darío's Azul..., Valparaíso, 1888",
+   "bridge": false
+  },
+  {
+   "id": "brejeiro",
+   "lane": "music",
+   "year": 1893,
+   "title": "\"Brejeiro\"",
+   "text": "Ernesto Nazareth publishes his first \"tango brasileiro\" for piano with Fontes & Cia.[[ims-brejeiro,imslp-brejeiro]]",
+   "img": "st-nazareth-1908",
+   "fit": "tall",
+   "alt": "Ernesto Nazareth, photographed in 1908",
+   "bridge": false
+  },
+  {
+   "id": "avenida-mayo",
+   "lane": "cities",
+   "year": 1894,
+   "title": "The Avenida de Mayo",
+   "text": "Buenos Aires opens its new avenue on 9 July.[[ba-avmayo]]",
+   "img": "mw-avenida-mayo",
+   "alt": "Photograph of the Avenida de Mayo, Buenos Aires",
+   "bridge": false
+  },
+  {
+   "id": "war-1895",
+   "lane": "history",
+   "year": 1895,
+   "title": "War again in Cuba",
+   "text": "On 24 February the war for independence resumes.[[loc-1898]]",
+   "img": "mw-war-1895",
+   "alt": "Drawing of a Spanish column attacking Cuban insurgents, 1895",
+   "bridge": false
+  },
+  {
+   "id": "zizinha",
+   "lane": "music",
+   "year": 1895,
+   "title": "<em>Zizinha Maxixe</em>",
+   "text": "Chiquinha Gonzaga writes \"Corta-jaca\" for this operetta.[[nascimento-cortajaca,marcilio-maxixe]]",
+   "img": "st-gonzaga-1877",
+   "alt": "Photograph of Chiquinha Gonzaga, 1877",
+   "bridge": false
+  },
+  {
+   "id": "casmurro",
+   "lane": "literature",
+   "year": 1899,
+   "title": "<em>Dom Casmurro</em>",
+   "text": "Machado de Assis publishes the novel.[[brown-machado]]",
+   "img": "mw-casmurro",
+   "alt": "Portrait photograph of Machado de Assis",
+   "bridge": false
+  },
+  {
+   "id": "gaucho",
+   "lane": "music",
+   "year": 1899,
+   "title": "\"Gaúcho\" in print",
+   "text": "In April Gonzaga's tango for piano is published in Rio by Casa Vieira Machado; it is the piece later called \"Corta-jaca\".[[nascimento-cortajaca]]",
+   "bridge": false
+  },
+  {
+   "id": "choclo",
+   "lane": "music",
+   "year": 1903,
+   "title": "\"El choclo\"",
+   "text": "A programme of 7 February from El Americano, a Buenos Aires restaurant, lists a \"danza criolla\" by Villoldo, maybe \"El choclo\"; other authors date the tango 1905.[[tt-premiere]]",
+   "img": "mw-choclo",
+   "alt": "First page of the first edition of El choclo, in the Rio magazine O Malho, 1913",
+   "when": "1903 or 1905",
+   "hear": "el-choclo 0-14",
+   "hear_label": "hear the 1907 record",
+   "bridge": false
+  },
+  {
+   "id": "sarmiento",
+   "lane": "music",
+   "year": 1906,
+   "title": "\"La morocha\" at sea",
+   "text": "Copies of the tango \"La morocha\" (music by Enrique Saborido, words by Villoldo) travel the world aboard the Argentine training frigate Sarmiento.[[tt-paris,tt-villoldo]]",
+   "bridge": false
+  },
+  {
+   "id": "gath-chaves",
+   "lane": "music",
+   "year": 1907,
+   "title": "Tango records made in Paris",
+   "text": "The Buenos Aires store Gath & Chaves sends Villoldo, Gobbi and Flora Rodríguez to Paris to record.[[benn-tango]]",
+   "bridge": false
+  },
+  {
+   "id": "colon",
+   "lane": "cities",
+   "year": 1908,
+   "title": "The Teatro Colón",
+   "text": "Buenos Aires opens its new opera house on 25 May.[[arg-colon]]",
+   "img": "mw-colon",
+   "alt": "Photograph of the Teatro Colón, Buenos Aires",
+   "bridge": false
+  },
+  {
+   "id": "solace",
+   "lane": "music",
+   "year": 1909,
+   "title": "\"Solace\"",
+   "text": "Scott Joplin's \"Mexican Serenade\" is published in New York.[[imslp-solace]]",
+   "img": "joplin",
+   "alt": "Portrait photograph of Scott Joplin",
+   "hear": "solace 6.67-20.00",
+   "hear_label": "hear its first strain",
+   "bridge": true
+  },
+  {
+   "id": "odeon",
+   "lane": "music",
+   "year": 1909,
+   "title": "\"Odeon\"",
+   "text": "Nazareth's tango for piano is published in Rio, in 1909 or 1910.[[ims-odeon,ims-bio]]",
+   "when": "1909 or 1910",
+   "img": "st-odeon-label",
+   "alt": "The orange paper label of Odeon Record no. 108791: \"Odeon\", Tango, Flauta e piano, Pedro Ancantara e Nazareth",
+   "bridge": true
+  },
+  {
+   "id": "ban",
+   "lane": "music",
+   "year": 1914,
+   "title": "A ban in Paris",
+   "text": "In January the Archbishop of Paris bans the tango, after the craze of 1913.[[benn-tango]]",
+   "bridge": false
+  },
+  {
+   "id": "st-louis",
+   "lane": "music",
+   "year": 1914,
+   "title": "\"St. Louis Blues\"",
+   "text": "In September W. C. Handy writes the song in Memphis, with a strain over a tango rhythm.[[loc-stlouis-blog,freeland-stlouis]]",
+   "img": "stlouis-cover-1914",
+   "alt": "Sheet-music cover of W. C. Handy's The St. Louis Blues",
+   "bridge": true
+  },
+  {
+   "id": "catete",
+   "lane": "music",
+   "year": 1914,
+   "title": "Corta-jaca at the palace",
+   "text": "On 26 October Nair de Teffé plays it at a reception in the Palácio do Catete.[[nascimento-cortajaca]]",
+   "bridge": true
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Habanera",
+   "html": "A Cuban dance and song in a slow two, named after Havana, over a bass rhythm of a long note, a short one and two even notes.[[cod-habanera,wiki-habanera]]"
+  },
+  {
+   "term": "Tresillo",
+   "html": "A rhythm of three strokes over eight quick pulses, on pulses 1, 4 and 7, spaced 3+3+2: the habanera with its third stroke left out and the second held over.[[sfln069]]"
+  },
+  {
+   "term": "Cinquillo",
+   "html": "A rhythm of five strokes over eight quick pulses, on pulses 1, 3, 4, 6 and 7: long, short, long, short, long; a rhythm at the heart of the Cuban danza and danzón.[[sfln069,fw4066]]"
+  },
+  {
+   "term": "Rondo",
+   "html": "A form that keeps returning to one tune between contrasting episodes: A B A C A."
+  },
+  {
+   "term": "Danzón",
+   "html": "A Cuban couple dance, and its music, whose first section returns between new ones; Miguel Faílde's \"Las alturas de Simpson\" of 1879 is generally accepted as the first.[[fw4066,fiu-danzon]]"
+  },
+  {
+   "term": "Strain",
+   "html": "One self-contained section of a march, cakewalk or rag, usually sixteen bars."
+  },
+  {
+   "term": "Tango",
+   "html": "A couple dance and song from Buenos Aires and the Río de la Plata; by 1913 it was the rage of the Paris ballrooms.[[benn-tango,commons-elchoclo-villoldo,tt-bandoneon]]"
+  },
+  {
+   "term": "Bandoneón",
+   "html": "A square instrument worked by bellows, with rows of buttons at each end; in the Río de la Plata from about 1870, and in tango bands from a little before 1910.[[tt-bandoneon]]"
+  },
+  {
+   "term": "Choro",
+   "html": "In Rio de Janeiro, a small instrumental group, often flute, guitar and cavaquinho, and the music it played.[[iphan-choro,snl-choro,commons-cubanita]]"
+  },
+  {
+   "term": "Maxixe",
+   "html": "A couple dance of Rio de Janeiro in the late nineteenth century, and the music played for it.[[marcilio-maxixe,nascimento-cortajaca]]"
+  },
+  {
+   "term": "Cavaquinho",
+   "html": "A small guitar with four strings, from Portugal, played in Brazil's choro groups.[[met-cavaco,commons-cubanita]]"
+  },
+  {
+   "term": "Spanish tinge",
+   "html": "Jelly Roll Morton's name, in his Library of Congress interviews of 1938, for the Latin American rhythms, such as the habanera, that he said jazz needed.[[ecu-rounder,mjr-p62]]"
+  },
+  {
+   "term": "Syncopation",
+   "html": "Accents or note starts that fall between the beats, or a note held across a beat."
+  }
+ ],
+ "sources": [
+  {
+   "id": "bnp-paloma",
+   "text": "Biblioteca Nacional de Portugal, mp-519-10-a: Yradier, \"La paloma\", canción habanera, Lisbon: Sassetti & C.a, [187-], plate S. e C.a 747 (the edition the course plays; Public Domain Mark).",
+   "url": "https://purl.pt/40845"
+  },
+  {
+   "id": "bne-paloma",
+   "text": "Biblioteca Nacional de España, Biblioteca Digital Hispánica bdh0000162173 (shelfmark MP 361 4): Yradier, \"La paloma\", canción americana, Madrid, calle del Príncipe nº 16; no date printed (the catalogue dates it 1859).",
+   "url": "http://bdh-rd.bne.es/viewer.vm?id=0000162173"
+  },
+  {
+   "id": "nascimento-cortajaca",
+   "text": "Nascimento, article on \"Corta-jaca\", Revista do Instituto de Estudos Brasileiros, no. 67 (2017), pp. 39-40 (composed 1895 for the operetta Zizinha Maxixe, \"and not in 1914\"; first edition April 1899 as \"Gaúcho\", Casa Vieira Machado; a hit in the revue Cá e lá, 1904; played at the Palácio do Catete on 26 October 1914, programme in A Rua, 6 November 1914).",
+   "url": "https://revistas.usp.br/rieb/article/download/137563/133191/265956"
+  },
+  {
+   "id": "marcilio-maxixe",
+   "text": "Marcílio, thesis on the maxixe, UNESP (2009), pp. 51-55 (Corta-jaca 1895 and 1904; Rui Barbosa in the Senate, 147th session, 7 November 1914, Diário do Congresso Nacional, 8 November 1914, p. 2789).",
+   "url": "https://repositorio.unesp.br/bitstreams/59d37b47-7a0d-4f98-aae7-1250fc4aac2a/download"
+  },
+  {
+   "id": "cravo-gonzaga",
+   "text": "Dicionário Cravo Albin da Música Popular Brasileira, \"Chiquinha Gonzaga\" (17 October 1847 - 28 February 1935; gives 1897 for Corta-jaca, against the 1895 of the two studies above).",
+   "url": "https://dicionariompb.com.br/artista/chiquinha-gonzaga/"
+  },
+  {
+   "id": "menestrel-1863",
+   "text": "Le Ménestrel (Paris: Heugel), volumes 30-31 (Minkoff reprint, 1972), on Google Books: the snippet shows \"Iradier El Arreglito chanson havanaise\"; no issue date seen (snippet view only).",
+   "url": "https://books.google.com/books?id=EdAJAQAAMAAJ"
+  },
+  {
+   "id": "bnf-paloma",
+   "text": "Bibliothèque nationale de France, catalogue: Yradier, \"La paloma\" (\"published first in Spanish in Madrid (1859), then in French in Paris (1864)\").",
+   "url": "https://catalogue.bnf.fr/ark:/12148/cb426309168"
+  },
+  {
+   "id": "concise-yradier",
+   "text": "The Concise Oxford Dictionary of Music, \"Yradier (Iradier), Sebastián\", via Encyclopedia.com (1809-1865; Bizet adapted his \"El arreglito\" for Carmen's Habanera).",
+   "url": "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/yradier-iradier-sebastian"
+  },
+  {
+   "id": "ims-brejeiro",
+   "text": "Instituto Moreira Salles, Ernesto Nazareth 150 anos, \"Brejeiro\" (published 1893 by Fontes & Cia., his first \"tango brasileiro\").",
+   "url": "https://ernestonazareth150anos.com.br/works/view/31"
+  },
+  {
+   "id": "ims-odeon",
+   "text": "Instituto Moreira Salles, Ernesto Nazareth 150 anos, \"Odeon\" (about 1909, Casa Mozart, paid for by the author; recorded only in 1912, by the composer with Pedro de Alcântara on piccolo: \"gravada apenas em 1912, pelo próprio compositor juntamente com Pedro de Alcântara ao flautim\").",
+   "url": "https://ernestonazareth150anos.com.br/works/view/136"
+  },
+  {
+   "id": "ims-bio",
+   "text": "Instituto Moreira Salles, Ernesto Nazareth 150 anos, biography (PDF) (born 20 March 1863; \"Odeon\" 1910; died February 1934).",
+   "url": "https://ernestonazareth150anos.com.br/files/uploads/texts/text_332.pdf"
+  },
+  {
+   "id": "imslp-brejeiro",
+   "text": "IMSLP, \"Brejeiro (Nazareth, Ernesto)\" (Fontes & Cia., [1893], plate F 128 C).",
+   "url": "https://imslp.org/wiki/Brejeiro_(Nazareth,_Ernesto)"
+  },
+  {
+   "id": "tt-premiere",
+   "text": "Todo Tango, \"The legend of a premiere\" (El choclo: \"some authors place the event in 1903 while others, in 1905\"; a programme of 7 February 1903 with a Villoldo \"danza criolla\"; the El Americano story first told in 1965).",
+   "url": "https://www.todotango.com/english/history/chronicle/161/The-legend-of-a-premiere/"
+  },
+  {
+   "id": "tt-villoldo",
+   "text": "Todo Tango, \"Ángel Villoldo\", biography (16 February 1861 - 14 October 1919; \"'La morocha', with simple lyrics and made in a hurry for the composer Enrique Saborido\").",
+   "url": "https://www.todotango.com/english/artists/biography/51/angel-Villoldo/"
+  },
+  {
+   "id": "tt-bandoneon",
+   "text": "Todo Tango, \"The Bandoneon in the River Plate, Part II\" (in the Río de la Plata from about 1870; in tango \"a little before the Centennial (1910)\").",
+   "url": "https://www.todotango.com/english/history/chronicle/202/The-Bandoneon-in-the-River-Plate-Part-II/"
+  },
+  {
+   "id": "benn-tango",
+   "text": "Benn, article on the tango in Paris, Cambridge University Press (2025), core reader (established in Paris dancing by 1911; a craze by 1913; the Archbishop of Paris's ban, January 1914; Gath & Chaves sent Gobbi, Flora Rodríguez and Villoldo to Paris to record in 1907).",
+   "url": "https://www.cambridge.org/core/product/319F143BF6A23EB9EC1EAE9995C969BC/core-reader"
+  },
+  {
+   "id": "iphan-choro",
+   "text": "Iphan and Acamufec, \"Choro: instrução técnica do processo de registro do choro como patrimônio cultural do Brasil\" (Rio de Janeiro, February 2023), PDF: p. 10, \"O choro carioca é um gênero resultante dessa confluência de habilidades instrumentais\" (quoting Sodré 2019, p. 135); p. 31, \"grupos de flauta, violão e cavaquinho que darão início ao choro\".",
+   "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/DossietcnicodoChoro.pdf"
+  },
+  {
+   "id": "snl-choro",
+   "text": "Store norske leksikon, \"choro\", by Jan Sverre Knudsen (OsloMet), updated 15 September 2025 (a mainly instrumental Brazilian genre that arose in Rio de Janeiro in the second half of the nineteenth century; traditional instruments include the cavaquinho, the flute and the clarinet).",
+   "url": "https://snl.no/choro"
+  },
+  {
+   "id": "tt-paris",
+   "text": "Todo Tango, \"From La morocha to El Garrón: tango conquers Paris\" (La morocha, music by Enrique Saborido; copies aboard the frigate Sarmiento, 1906).",
+   "url": "https://www.todotango.com/english/history/chronicle/379/From-La-morocha-to-El-Garron-Tango-conquers-Paris/"
+  },
+  {
+   "id": "fw4066",
+   "text": "Smithsonian Folkways Recordings, notes to the album FW 4066 (PDF) (Miguel Faílde, 1852-1921; Las alturas de Simpson, 1879, \"generally accepted as being the first danzón to be composed\", in the form A B A C, though the danzón had been danced in Matanzas \"at least twenty years before\"; the orchestras; the cinquillo; the contradanza became the danza, the danza habanera and then the habanera; Romeu's orchestra \"una de las primeras charangas francesas\").",
+   "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04066.pdf"
+  },
+  {
+   "id": "fiu-danzon",
+   "text": "Díaz Ayala Cuban and Latin American Popular Music Collection, Florida International University, \"El danzón\" (PDF) (forms ABAB, then ABAC, then ABACAD; the típica's line-up; the charanga; Romeu's band a charanga francesa, its line-up (flute, piano, violins and a low wind instrument) described from his records of 1916-1925, \"danzones clásicos, de seis partes\"; the Romeu discography, PDF p. 19: \"B 16378 | 8-25-15 | Vi-67679 | Percheros y colgadores (M.A.Delgado)\", that is Victor 67679, matrix B-16378, 25 August 1915).",
+   "url": "https://latinpop.fiu.edu/IV%20El%20danzon.pdf"
+  },
+  {
+   "id": "ecu-failde",
+   "text": "EcuRed, \"Miguel Faílde\" (the first danzón, 1 January 1879, Liceo de Matanzas).",
+   "url": "https://www.ecured.cu/Miguel_Faílde"
+  },
+  {
+   "id": "sfln069",
+   "text": "Smithsonian Folkways, teacher's guide SFLN069 (PDF), pp. 6-7 (the habanera rhythm: a dotted eighth, a sixteenth and two eighths; the tresillo ties the sixteenth to the next eighth, 3+3+2; the cinquillo spelled out).",
+   "url": "https://folkways-media.si.edu/docs/folkways/lessons/SFLN069_teacher_guide.pdf"
+  },
+  {
+   "id": "ecu-gottschalk",
+   "text": "EcuRed, \"Louis Moreau Gottschalk\" (born New Orleans 8 May 1829, died 18 December 1869; in Paris from 1841, against American Heritage's \"at thirteen\"; left Cuba in 1862).",
+   "url": "https://www.ecured.cu/Louis_Moreau_Gottschalk"
+  },
+  {
+   "id": "64p-gottschalk",
+   "text": "64 Parishes (Louisiana Endowment for the Humanities), \"Louis Moreau Gottschalk\" (his Caribbean years, 1857-62; died at Tijuca, Rio de Janeiro).",
+   "url": "https://64parishes.org/entry/louis-moreau-gottschalk"
+  },
+  {
+   "id": "yale-gottschalk",
+   "text": "Yale School of Music, \"On the trail of Gottschalk\" (2010) (first stay in Cuba, 1854-55).",
+   "url": "https://music.yale.edu/2010/12/05/on-the-trail-of-gottschalk"
+  },
+  {
+   "id": "ah-gottschalk",
+   "text": "American Heritage, \"Chopin called him king of pianists\" (arrived in Paris at thirteen, so in 1842; Salle Pleyel debut, 2 April 1845; later years \"roaming about the Antilles\").",
+   "url": "https://www.americanheritage.com/chopin-called-him-king-pianists"
+  },
+  {
+   "id": "ac-cervantes",
+   "text": "AllClassical, research note on Cervantes, Danzas cubanas (about 45 danzas, 1875-95, after Grove).",
+   "url": "https://research.allclassical.org/composer/cervantes-ignacio/danzas-cubanas/"
+  },
+  {
+   "id": "freeland-stlouis",
+   "text": "David Freeland, essay on \"St. Louis Blues\" for the Library of Congress National Recording Registry (PDF) (Pace & Handy, Memphis; the bridge \"shifted to a tango rhythm\").",
+   "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/St-Louis-Blues_Freeland.pdf"
+  },
+  {
+   "id": "loc-stlouis-blog",
+   "text": "Library of Congress, Now See Hear! blog, \"Bessie Smith in St. Louis Blues (RKO, 1929)\" (2017) (written September 1914; Handy's \"tango introduction\").",
+   "url": "https://blogs.loc.gov/now-see-hear/2017/04/bessie-smith-in-st-louis-blues-rko-1929/"
+  },
+  {
+   "id": "ecu-rounder",
+   "text": "East Carolina University library catalogue: Jelly Roll Morton, the Library of Congress recordings by Alan Lomax (Rounder) (recorded at the Coolidge Auditorium, Library of Congress, May, June and December 1938; tracks titled \"The Spanish tinge\").",
+   "url": "https://librarycatalog.ecu.edu/catalog/3704653"
+  },
+  {
+   "id": "mjr-p62",
+   "text": "Alan Lomax, Mister Jelly Roll (1950), p. 62: Morton's words on \"tinges of Spanish\" and \"the right seasoning\", as Lomax edited them (an unofficial page scan; to be checked against a library copy) (weak).",
+   "url": "https://WWW.TRADITIONALMUSIC.CO.UK/jelly-roll/jelly-roll%20-%200162.htm"
+  },
+  {
+   "id": "usco-pre1972",
+   "text": "U.S. Copyright Office, \"Pre-1972 sound recordings\" (protection terms for recordings first published 1947-1956).",
+   "url": "https://www.copyright.gov/music-modernization/pre1972-soundrecordings/"
+  },
+  {
+   "id": "lahm-circle",
+   "text": "Louis Armstrong House Museum, on Circle Records, which began issuing the Library of Congress Morton recordings in 1947 (\"much of\" the material).",
+   "url": "https://www.louisarmstronghouse.org/?p=4657"
+  },
+  {
+   "id": "loc-1898",
+   "text": "Library of Congress, research guide \"The World of 1898: Cuba\" (the Ten Years' War from 10 October 1868; war resumed 24 February 1895).",
+   "url": "https://guides.loc.gov/world-of-1898/cuba-overview"
+  },
+  {
+   "id": "brown-machado",
+   "text": "Brown University Library, Brasiliana, \"More Machado\" (Memórias póstumas de Brás Cubas, serialised 1880, book 1881; Dom Casmurro, 1899).",
+   "url": "https://library.brown.edu/create/brasiliana/more-machado/"
+  },
+  {
+   "id": "ba-avmayo",
+   "text": "Buenos Aires city government, \"La Avenida de Mayo cumple 125 años\" (opened 9 July 1894).",
+   "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/la-avenida-de-mayo-cumple-125-anos"
+  },
+  {
+   "id": "arg-colon",
+   "text": "Government of Argentina, \"Teatro Colón: 116 años de historia\" (opened 25 May 1908).",
+   "url": "https://www.argentina.gob.ar/noticias/teatro-colon-116-anos-de-historia"
+  },
+  {
+   "id": "mch-azul",
+   "text": "Memoria Chilena, Rubén Darío, Azul... (Valparaíso, 1888).",
+   "url": "https://www.memoriachilena.gob.cl/602/w3-article-3699.html"
+  },
+  {
+   "id": "imslp-solace",
+   "text": "IMSLP, \"Solace (Joplin, Scott)\" (\"A Mexican Serenade\"; New York: Seminary Music Co., 1909).",
+   "url": "https://imslp.org/wiki/Solace_(Joplin,_Scott)"
+  },
+  {
+   "id": "ia-percheros",
+   "text": "Internet Archive, \"Orquesta de Antonio Romeu - Percheros y Colgadores\" (an early Cuban danzón by M. A. Delgado, dated there 24 August 1915, against Díaz Ayala's 25 August (fiu-danzon); transfer from the 78 rpm disc by old78collector; Public Domain Mark).",
+   "url": "https://archive.org/details/OrquestaDeAntonioRomeu-PercherosYColgadores"
+  },
+  {
+   "id": "commons-elchoclo-banda",
+   "text": "Wikimedia Commons, \"El Choclo-Villoldo.ogg\" (\"El choclo\", tango by Ángel Villoldo, interpreter the Buenos Aires City Band, recorded 1907; public domain in the US and Argentina).",
+   "url": "https://commons.wikimedia.org/wiki/File:El_Choclo-Villoldo.ogg"
+  },
+  {
+   "id": "commons-elchoclo-villoldo",
+   "text": "Wikimedia Commons, \"Villoldo-El Choclo (1907).ogg\" (\"El choclo\", tango by Ángel Villoldo, performed by himself, first lyric version, recorded 1907; public domain in the US and Argentina).",
+   "url": "https://commons.wikimedia.org/wiki/File:Villoldo-El_Choclo_(1907).ogg"
+  },
+  {
+   "id": "commons-cubanita",
+   "text": "Wikimedia Commons, \"06 CUBANITA (Chiquinha Gonzaga) - Grupo Chiquinha Gonzaga 1908.ogg\" (choro habanera \"Cubanita\", composed by Chiquinha Gonzaga in 1898, played by the Grupo Chiquinha Gonzaga: Antonio Passos, flute; Tute, guitar; Nelson Alves, cavaquinho; recorded 1908; public domain in Brazil).",
+   "url": "https://commons.wikimedia.org/wiki/File:06_CUBANITA_(Chiquinha_Gonzaga)_-_Grupo_Chiquinha_Gonzaga_1908.ogg"
+  },
+  {
+   "id": "commons-cortajaca",
+   "text": "Wikimedia Commons, \"Corta jaca 1912.ogg\" (Corta-jaca, composed 1895 by Chiquinha Gonzaga, played by the Grupo Chiquinha Gonzaga: Antonio Passos, flute; Tute, guitar; Nelson Alves, cavaquinho; recorded 1910-1912; PD-Brazil-media) (weak for the facts: a file page; a lead for the disc, Columbia matrix 11781, comes from a DAHR search snippet only and is unverified).",
+   "url": "https://commons.wikimedia.org/wiki/File:Corta_jaca_1912.ogg"
+  },
+  {
+   "id": "loc-amapa",
+   "text": "Library of Congress, National Jukebox: Europe's Society Orchestra, \"Amapa\" (Juca Storoni), Victor matrix C-14248-1, 29 Dec 1913.",
+   "url": "https://www.loc.gov/item/jukebox-134234/"
+  },
+  {
+   "id": "mutopia-482",
+   "text": "The Mutopia Project, Joplin, \"Solace\", piece no. 482 (typeset from the original of 1909; LilyPond 2.19.15; \"Placed in the public domain by the typesetter\"; tempo marking \"Very slow march time\").",
+   "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=482"
+  },
+  {
+   "id": "commons-cruzes",
+   "text": "Wikimedia Commons, \"Cruzes, minha prima! Agenor bens Joaquim Callado.ogg\" (choro polka by Joaquim Callado, recorded 1913 by Agenor Bens, flute, and Arthur Camilo, piano; PD-Brazil-media).",
+   "url": "https://commons.wikimedia.org/wiki/File:Cruzes,_minha_prima!_Agenor_bens_Joaquim_Callado.ogg"
+  },
+  {
+   "id": "commons-odeon-audio",
+   "text": "Wikimedia Commons, \"Odeon.ogg\" (\"Odeon\" by Ernesto Nazareth, played by the composer, piano, and Pedro de Alcântara, piccolo; disc Odeon R 108791, dated 1913, as in Discografia Brasileira; the label reads \"Flauta e piano\"; IMS dates the recording 1912, ims-odeon).",
+   "url": "https://commons.wikimedia.org/wiki/File:Odeon.ogg"
+  },
+  {
+   "id": "commons-bandoneon-audio",
+   "text": "Wikimedia Commons, \"Bandoneón.ogg\" (\"Sonido del bandoneón\", Poniol60, 6 September 2011; own work, CC BY-SA 3.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Bandone%C3%B3n.ogg"
+  },
+  {
+   "id": "eu-elchoclo",
+   "text": "Europeana, Villoldo, El choclo, Horia Mihail (piano) and Gabriel Croitoru (violin) (Romanian Radio DVD-FM-1125, Radio Hall, 3 October 2015; CC BY-SA 4.0).",
+   "url": "https://www.europeana.eu/item/937/Culturalia_2ed4cc79_74b7_4e87_9aab_4d0dc765a446"
+  },
+  {
+   "id": "commons-claves",
+   "text": "Wikimedia Commons, \"Claves.ogg\" (the sound of claves; released into the public domain by its author).",
+   "url": "https://commons.wikimedia.org/wiki/File:Claves.ogg"
+  },
+  {
+   "id": "commons-avenida",
+   "text": "Wikimedia Commons, \"Avenida Central, atual Avenida Rio Branco\" (photograph by Marc Ferrez (died 1923), dated 1900-1910 (Wikidata Q65621488 stores the decade only); Instituto Moreira Salles digitisation of a glass negative; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Avenida_Central,_atual_Avenida_Rio_Branco.jpg"
+  },
+  {
+   "id": "commons-bandoneon-img",
+   "text": "Wikimedia Commons, \"Halle (Saale), Händelhaus, wechseltöniges Bandoneon\" (an instrument of 1900, Händel-Haus, Halle; photograph by Dguendel, 2023, CC BY 4.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Halle_(Saale),_H%C3%A4ndelhaus,_wechselt%C3%B6niges_Bandoneon.jpg"
+  },
+  {
+   "id": "commons-claves-img",
+   "text": "Wikimedia Commons, \"Claves hg.jpg\" (claves, photograph by Hannes Grobe, own work, dated 2 May 2010 on the file page; CC BY 3.0).",
+   "url": "https://commons.wikimedia.org/wiki/File:Claves_hg.jpg"
+  },
+  {
+   "id": "met-guitar",
+   "text": "The Metropolitan Museum of Art, Guitar, Pedro Fuentes, Spain, before 1858, object 503432 (Open Access, CC0).",
+   "url": "https://www.metmuseum.org/art/collection/search/503432"
+  },
+  {
+   "id": "met-guiro",
+   "text": "The Metropolitan Museum of Art, Güiro, Cuba, late 19th century, object 501289 (Open Access, CC0).",
+   "url": "https://www.metmuseum.org/art/collection/search/501289"
+  },
+  {
+   "id": "met-cavaco",
+   "text": "The Metropolitan Museum of Art, Cavaco, Portugal, 19th century (Open Access, CC0).",
+   "url": "https://www.metmuseum.org/art/collection/search/500557"
+  },
+  {
+   "id": "commons-gonzaga-1877",
+   "text": "Wikimedia Commons, \"Chiquinha Gonzaga-1877.jpg\" (photograph, 1877; public domain).",
+   "url": "https://commons.wikimedia.org/wiki/File:Chiquinha_Gonzaga-1877.jpg"
+  },
+  {
+   "id": "cod-habanera",
+   "text": "The Concise Oxford Dictionary of Music, \"habanera\", via Encyclopedia.com (a slow Cuban song and dance, named after Havana, in simple duple time and dotted rhythm).",
+   "url": "https://www.encyclopedia.com/literature-and-arts/performing-arts/music-history/habanera"
+  },
+  {
+   "id": "wiki-habanera",
+   "text": "Wikipedia, \"Habanera (music)\" (now redirects to \"Contradanza\") (contradanza criolla; 2/4; the habanera rhythm as a bass ostinato; Bizet's habanera from Yradier's \"El Arreglito\") (weak).",
+   "url": "https://en.wikipedia.org/wiki/Habanera_(music)"
+  },
+  {
+   "id": "loc-mustard",
+   "text": "Library of Congress, National Jukebox: Europe's Society Orchestra, \"Too Much Mustard\", Victor 35359, 29 Dec 1913.",
+   "url": "https://www.loc.gov/item/jukebox-134232/"
+  },
+  {
+   "id": "st-europe-orch",
+   "text": "The Syncopated Times, \"Europe's Society Orchestra\" (Victor contract, personnel of the 1913-14 sessions).",
+   "url": "https://syncopatedtimes.com/europes-society-orchestra/"
+  },
+  {
+   "id": "vsl-flute",
+   "text": "Vienna Symphonic Library Academy, \"Concert flute\" (range).",
+   "url": "https://www.vsl.co.at/academy/woodwinds/concert-flute"
+  },
+  {
+   "id": "vsl-violin",
+   "text": "Vienna Symphonic Library Academy, \"Violin\" (range).",
+   "url": "https://www.vsl.co.at/academy/strings/violin"
+  },
+  {
+   "id": "wiki-piano",
+   "text": "\"Piano\", Wikipedia (88 keys, A0 to C8).",
+   "url": "https://en.wikipedia.org/wiki/Piano"
+  },
+  {
+   "id": "wiki-guitar-tunings",
+   "text": "\"Guitar tunings\", Wikipedia (standard tuning E2 A2 D3 G3 B3 E4; guitar music is written an octave higher than it sounds).",
+   "url": "https://en.wikipedia.org/wiki/Guitar_tunings"
+  },
+  {
+   "id": "wiki-guitar",
+   "text": "\"Guitar\", Wikipedia (a classical guitar's fingerboard has 19 frets).",
+   "url": "https://en.wikipedia.org/wiki/Guitar"
+  },
+  {
+   "id": "caccia-bandoneon",
+   "text": "Omar Caccia, \"Writing for Bandoneon: A Guide for Composers\" (the 142-tone bandoneón: C2 to A6; a standard 142 also has B6, but no B♭6).",
+   "url": "https://www.omarcaccia.com/writing-for-bandoneon-a-guide-for-composers/"
+  },
+  {
+   "id": "wiki-stringed-tunings",
+   "text": "\"Stringed instrument tunings\", Wikipedia (cavaquinho: D4 G4 B4 D5).",
+   "url": "https://en.wikipedia.org/wiki/Stringed_instrument_tunings"
+  }
+ ]
+}
