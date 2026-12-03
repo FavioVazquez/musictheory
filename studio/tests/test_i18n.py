@@ -54,6 +54,12 @@ def test_pseudo_marks_every_run_of_text():
 
 
 def test_quoted_namespaces_match_the_files_they_quote():
+    import pytest
+    from studio.site import STORY_REPORTS
+    # q_story quotes the phase-one evaluation reports, which live only on the build box (site.STORY_REPORTS); without
+    # them the quoted texts are a subset and the file would read as drifted (the public repository, director 2026-12-03)
+    if not all((d / "report.json").exists() for d in STORY_REPORTS.values()):
+        pytest.skip("q_story needs the box-only evaluation reports (site.STORY_REPORTS)")
     for ns in i18n.QUOTED:
         f = i18n.DIR / "en" / f"{ns}.json"
         assert f.exists(), f"{f.name} missing: run tools/i18n_bundle.py content"

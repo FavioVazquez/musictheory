@@ -221,6 +221,8 @@ Five short rounds on the prelude's score. Turn "Note names" off first. No score 
 
 {{practice read bwv846 35.68-40.0 | Bar 9, lower staff (bass clef), before you hear it: name the left hand's two notes. | A and C* | F and A | C and E | A, on the top line of the bass staff, and C on one ledger line above it: middle C, the same C the upper staff writes on one ledger line below. Press play to hear them.}}
 
+{{drills To keep reading both staves of a piano score: | grand-N1 the grand staff | grand-N2 with ledger lines}}
+
 @@ idea-pattern-or-chord
 Bach's bars 1 to 4, played by computer twice at the same speed. First as written, each half bar's five notes
 spread out one after another; then the same five notes struck together as one chord. Only the timing of the notes

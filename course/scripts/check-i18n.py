@@ -69,6 +69,10 @@ def data_findings():
             out.append(f"ui: {k}: no Spanish")
         elif sorted(PH.findall(v)) != sorted(PH.findall(ues[k])):
             out.append(f"ui: {k}: placeholders differ ({PH.findall(v)} vs {PH.findall(ues[k])})")
+        # a no-break space the English keeps before a separator ("1909 · ...": the date never ends a line alone) is
+        # kept in Spanish too (i18n-es SHIP check P3: it was lost in a retyped bar.note; week 1)
+        elif " ·" in v and " ·" not in ues[k]:
+            out.append(f"ui: {k}: the English keeps a no-break space before '·', the Spanish does not")
     return out, len(names)
 
 

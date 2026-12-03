@@ -1,6 +1,7 @@
 """v2_chain.sh stage order, the conditional 500M rung, stop-on-failure and resume, with stub scripts (no GPU)."""
 
 import os
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -121,6 +122,7 @@ def test_chain_waits_for_ladder(tmp_path):
 def test_chain_dry_run(tmp_path):
     runs, calls, env = setup(tmp_path)
     env["MAIN_RUNS_SH"] = str(SCRIPTS / "main_runs.sh")
+    env["DATA_ROOT"] = str(runs / "data")  # main_runs.sh reads these, not the checkout's runs/data (off the box)
     for d in ("v1.4.2-main1909", f"{D}"):
         (runs / "data" / d).mkdir(parents=True, exist_ok=True)
         (runs / "data" / d / "meta.json").write_text("{}")
@@ -204,6 +206,7 @@ def run_main(tmp_path, env, *args):
     return subprocess.CompletedProcess(args, rc, out.read_text(), err.read_text())
 
 
+@pytest.mark.skipif(not shutil.which("flock"), reason="main_runs.sh serializes launches with flock (util-linux)")
 def test_main_runs_stops_on_interrupted_run(tmp_path):
     runs, calls, env = stub_main_env(tmp_path, "interrupted")
     r = run_main(tmp_path, env, "30m", "v1.4.2", "main1909:3", "main1909:4")

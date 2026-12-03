@@ -164,8 +164,9 @@ the files the owner picked as better in blind listening; the measure tells stati
 ## The experiment, in every chapter (director, owner decision 2026-11-26)
 
 Every chapter closes, after its credits and before the chapter links, with one plain line from the template: the
-site's bigger experiment (a model that learns music only from before 1910) is still running, and its results come
-later, on the Experiment page. Chapter 13 says the same in its opening. No chapter quotes, describes or plays any
+site's bigger experiment asks whether a language model that learned music only from before 1910 can move toward jazz,
+and its results are on the Experiment page. Phase one, v2 and Experiment C are final; a third attempt is in
+preparation. Chapter 13 points to the same page in its opening. No chapter quotes, describes or plays any
 output of the current experiments.
 
 ## Two languages (owner via the director, 2026-11-28: an English and a Spanish version of every published page)

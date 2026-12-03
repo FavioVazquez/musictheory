@@ -245,6 +245,8 @@ Seven short rounds: five on *Für Elise*, then two on the key signatures of Chop
 
 {{practice read k525 6.857-13.714 | Mozart's key signature has one sharp, F♯. Which major scale needs F♯ and no other sharp or flat? | G major* | D major | F major | G major: from G the pattern whole, whole, half, whole, whole, whole, half needs F♯ as its seventh note and white keys for all the others. D major needs C♯ as well, and F major needs B♭. Press play to hear Mozart in G major.}}
 
+{{drills To keep reading sharps, flats and key signatures: | treble-N4 notes with sharps and flats | keys-K1 keys up to three sharps or flats | keys-K2 every major key}}
+
 @@ demo-elise-dsharp
 The opening of *Für Elise*, from the pickup to the A at the first ending, twice. First as Beethoven wrote it, with D♯;
 then with each of its four D♯s played as a plain D. The left hand, the tempo and the loudness stay the same, and so does

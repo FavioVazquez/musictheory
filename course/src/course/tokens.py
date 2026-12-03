@@ -183,7 +183,7 @@ class Tokens:
         # starts a bar or more earlier, so it can be heard. A bars:A-B target whose last bar ends on a D.C. / D.S.
         # follows the jump as written (to Fine, or the end), and Play says so (course-review's gate walk, P2-G1 and
         # L8 ex-v7). Sign and staff targets cover their shown systems' bars the same way.
-        jump = None
+        jump, play_from = None, None
         seq = sorted(sc["measures"], key=lambda m: m[2])
         if ch["bars"] and re.match(r"^bars:", type_):
             a, b = ch["bars"]
@@ -195,7 +195,10 @@ class Tokens:
         i0 = next((i for i, m in enumerate(seq) if a is not None and str(m[1]) == str(a)), None)
         t0 = seq[i0][2] if i0 is not None else (on[0] if on else 0.0)
         if jump:
-            t1 = first_t.get(str(b + 1), dur)
+            # to Fine: the next bar's first onset, or (the D.C. ends the piece) the last note's end plus 0.5 s (its ring), not the
+            # record's end (L8 ex-v7: a 4.3 s silent tail after Fine; studio's SHIP gate, week 1)
+            last_off = max((n[2] for n in sc.get("notes", [])), default=dur)
+            t1 = first_t.get(str(b + 1), min(dur, last_off + 0.5))
         else:
             t1 = dur
             for m in seq[(i0 + 1 if i0 is not None else 0):]:
@@ -206,11 +209,15 @@ class Tokens:
             while k is not None and k > 0 and t1 - t0 < 1.0:
                 k -= 1
                 t0 = seq[k][2]
+            if k != i0 and ch["bars"] and str(seq[k][1]).isdigit() and int(seq[k][1]) < ch["bars"][0]:
+                play_from = int(seq[k][1])      # Play starts a bar or more earlier: its words name the bars it plays
         if t1 <= t0:
             t1 = dur
         notes = [[n[0], n[1], n[2]] for n in sc.get("notes", []) if n[0] in ch["notes"]]
         y0, h = ch["vb"]
         words = _ex.strings(ch["bars"], LANG, jump)      # one bar, a range, or none known (i18n-es b2372e0); a D.C./D.S. named
+        if play_from is not None:      # course-review SHIP P3-S2 (L4 ex-v25: "Play this bar", bars 7-8 played; week 1)
+            words["play"] = _ex.strings((play_from, ch["bars"][1]), LANG, jump)["play"]
         aria = words["aria"]
         more = (f' <a class="hl-more" href="#lg" data-sm-highlight="{esc(ref)} {esc(type_)}">{esc(words["more"])}</a>'
                 if ch["more"] else "")
@@ -246,7 +253,9 @@ class Tokens:
             vid = self._id("v")
             ans = (f'<figcaption class="vis-answer" hidden><span class="vis-answer-k mono">{Th("tokens.answer_label", LANG)}</span> {_md(answer)}</figcaption>'
                    if answer.strip() else "")
-            at = next((x[3:] for x in rest[1:] if re.match(r"^at:\d+$", x)), None)      # at:N: show the system with bar N
+            # at:N: show the system with bar N; at:A-B: the systems with bars A to B (design SHIP P2-1, week 1)
+            from . import excerpt as _exm
+            at = next((x[3:] for x in rest[1:] if _exm.AT_RE.match(x)), None)
             ex = self._excerpt(bid, ref, rest[0], vid, at)
             return (f'<figure class="vis vis-highlight" id="{vid}"{self.era}{f" data-hl-ex=ex-{vid}" if ex else ""}><span class="vis-target">{_md(target)}</span>'
                     f'{ex}<button type="button" class="hl-btn" data-sm-highlight="{esc(ref)} {esc(rest[0])}">{Th("tokens.highlight_button", LANG)}</button>{ans}</figure>'), True

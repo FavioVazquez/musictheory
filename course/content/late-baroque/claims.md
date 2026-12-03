@@ -262,8 +262,9 @@ Fact-check wording
   [brit-sequence] (new source; Britannica refused automated fetches, URL as given by the fact-check)
 - Concerto: a piece for a soloist and an orchestra taking turns (scene 1, glossary). [brit-concerto] (new source;
   same note)
-- WTC title page caption cites the autograph, D-B Mus.ms. Bach P 415. [bachdigital-p415] (new source; host did not
-  resolve from here, URL as given by the fact-check)
+- WTC title page caption cites the autograph, D-B Mus.ms. Bach P 415. [bachdigital-p415] (2026-12-03: Bach Digital's
+  Leipzig host went internal and www.bach-digital.de refused connections; now IMSLP's WTC I page, whose holograph entry
+  reads "Holograph manuscript, 1722-23 ... Staatsbibliothek zu Berlin (D-B): Mus. ms. Bach P 415", scan by D-B)
 - Chapter 1 set the song-like aria against recitative (its scene 3); in Handel's operas the da capo aria ...
   [brit-da-capo, brit-opera-seria]
 - Grimaldi caption: "its sides painted with dark leaf patterns on gold". (fact-check)

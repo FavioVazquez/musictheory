@@ -12,8 +12,8 @@ not.
 
 | key | text | file:line(s) | kind |
 |---|---|---|---|
-| `bar.note` | 31 December 1909&nbsp;· This site’s experiment: a computer model that learned music only from before this line. | src/course/page.py:22, src/course/page.py:23, src/course/page.py:32, src/course/page.py:236, src/course/page.py:237, src/course/page.py:239, src/course/page.py:249, src/course/page.py:1079, src/course/page.py:1121 | visible |
-| `bar.note_sky` | 31 December 1909&nbsp;· Everything in this chapter came after this line. This site’s experiment stops at it: a computer model that learned music only from before it. | src/course/page.py:26, src/course/page.py:27, src/course/page.py:250 | visible |
+| `bar.note` | 31 December 1909&nbsp;· This site’s experiment: a language model that learned music only from before this line. | src/course/page.py:22, src/course/page.py:23, src/course/page.py:32, src/course/page.py:236, src/course/page.py:237, src/course/page.py:239, src/course/page.py:249, src/course/page.py:1079, src/course/page.py:1121 | visible |
+| `bar.note_sky` | 31 December 1909&nbsp;· Everything in this chapter came after this line. This site’s experiment stops at it: a language model that learned music only from before it. | src/course/page.py:26, src/course/page.py:27, src/course/page.py:250 | visible |
 | `bar.see_what_it_wrote` | See what it wrote → | src/course/page.py:32, src/course/page.py:250 | visible (link) |
 | `borrowed.chapter_ref` | chapter {n} | src/course/build.py:735 | visible (link text in tokens.from_chapter) |
 | `borrowed.rendered_rec` | {title}, {composer}, a score played by computer | src/course/build.py:730 | visible |
@@ -21,7 +21,7 @@ not.
 | `card.mark_aria` | {n}: {label}, {start} to {end} | src/course/page.py:532 | aria-label |
 | `card.record_kicker` | The record | src/course/page.py:536 | visible |
 | `card.strip_aria` | Where this scene's clips fall in the record | src/course/page.py:538 | aria-label |
-| `chapter.end_experiment` | This site's bigger experiment, a computer model that learns music only from before 1910, is still running. Its results come later, on the {experiment_link} page. | content/_template/chapter.html:76 | visible ({experiment_link} = chrome.door_experiment as a link) |
+| `chapter.end_experiment` | This site's bigger experiment asks whether a language model that learned music only from before 1910 can move toward jazz. Its results are on the {experiment_link} page. | content/_template/chapter.html:76 | visible ({experiment_link} = chrome.door_experiment as a link) |
 | `chapter.label` | Chapter {n} | src/course/page.py:255, src/course/page.py:1104, src/course/page.py:1108 | visible |
 | `chapter.label_span` | Chapter {n}&nbsp;· {span} | src/course/page.py:1030, src/course/page.py:1038, src/course/page.py:1042, src/course/page.py:1048, src/course/page.py:1108, src/course/page.py:1109, src/course/page.py:1110 | visible |
 | `chapter.label_span_title` | Chapter {n}, {span} | src/course/page.py:997 | title attribute |
@@ -30,7 +30,7 @@ not.
 | `chrome.door_experiment` | Experiment | content/_template/chapter.html:28, content/_template/chapter.html:76, content/_template/index.html:27, src/course/page.py:1081 | visible (nav, and link text in chapter.end_experiment / index.after_in_experiment) |
 | `chrome.door_explore` | Explore | content/_template/chapter.html:27, content/_template/index.html:26 | visible |
 | `chrome.door_listen` | Listen | content/_template/chapter.html:26, content/_template/index.html:25 | visible |
-| `chrome.doors_aria` | The three parts of the site | content/_template/chapter.html:25, content/_template/index.html:24 | aria-label |
+| `chrome.doors_aria` | The parts of the site | content/_template/chapter.html:25, content/_template/index.html:24 | aria-label |
 | `chrome.mode_toggle` | Light / Dark | content/_template/chapter.html:96, content/_template/index.html:73 | visible |
 | `chrome.rail_aria` | On this page | content/_template/chapter.html:36 | aria-label |
 | `chrome.skip_link` | Skip to the content | content/_template/chapter.html:17, content/_template/index.html:16 | visible (on focus) |
@@ -41,8 +41,8 @@ not.
 | `common.stop` | Stop | src/web/course.js:494, content/_template/index.html:121 | visible (button label while playing) |
 | `cover.all_dates` | All {n} dates ↓ | src/course/page.py:226 | visible (button) |
 | `cover.begin_story` | Begin the story | src/course/page.py:217, src/course/page.py:221 | visible (default go_label; ' ↓' appended at 217) |
-| `cover.count_lessons_one` | {n} short lesson | src/course/page.py:174 | visible |
-| `cover.count_lessons_other` | {n} short lessons | src/course/page.py:174 | visible |
+| `cover.count_lessons_one` | {n} scene | src/course/page.py:174 | visible |
+| `cover.count_lessons_other` | {n} scenes | src/course/page.py:174 | visible |
 | `cover.count_modern_recordings_one` | {n} modern recording | src/course/page.py:183 | visible |
 | `cover.count_modern_recordings_other` | {n} modern recordings | src/course/page.py:183 | visible |
 | `cover.count_old_recordings_one` | {n} old recording | src/course/page.py:181 | visible |
@@ -100,7 +100,7 @@ not.
 | `heading.turning_default` | Moments that changed the music | src/course/page.py:316 | visible (h2 default) |
 | `index.after_1909` | After 1909 | src/course/page.py:1080 | visible |
 | `index.after_in_experiment` | in {experiment_link} | src/course/page.py:1081 | visible |
-| `index.before_the_line` | Before the line | src/course/page.py:1117 | visible |
+| `index.before_the_line` | Start here | src/course/page.py:1117 | visible |
 | `index.count_instruments` | {n} instruments | src/course/page.py:950 | visible (no singular form in code) |
 | `index.count_recordings` | {n} recordings | src/course/page.py:949 | visible (no singular form in code) |
 | `index.count_scenes` | {n} scenes | src/course/page.py:949 | visible (no singular form in code) |
@@ -180,7 +180,7 @@ not.
 | `vis.tap_prompt_default` | Tap with the music | src/web/course.js:628 | visible (studio module, via spec JSON) (SpotIt prompt fallback) |
 | `works.more_to_look_up` | More works to look up&nbsp;· {n} | src/course/page.py:373 | visible (<summary>) |
 | `world.1.name` | Part-books | src/course/page.py:639, src/course/page.py:1072 | visible (lean list) |
-| `world.1.note` | The top of four voices, in lozenge heads; each voice had its own book. | src/course/page.py:647, src/course/page.py:1070, src/course/page.py:1072 | visible |
+| `world.1.note` | The top of four voices, in diamond-shaped notes; each singer had a book with only their own part. | src/course/page.py:647, src/course/page.py:1070, src/course/page.py:1072 | visible |
 | `world.1.plate` | PART-BOOKS<i>canto</i> | src/course/page.py:641, src/course/page.py:1076 | visible (HTML) |
 | `world.2.name` | The copper plate | src/course/page.py:639, src/course/page.py:1072 | visible (lean list) |
 | `world.2.note` | Three voices enter lowest first; the top voice comes in last, here. | src/course/page.py:649, src/course/page.py:1070, src/course/page.py:1072 | visible |
@@ -188,10 +188,10 @@ not.
 | `world.3.name` | The neoclassical plate | src/course/page.py:639, src/course/page.py:1072 | visible (lean list; world 3 has no note, so not shown today) |
 | `world.3.plate` | The Neoclassical Plate | src/course/page.py:641, src/course/page.py:1076 | visible |
 | `world.4.name` | The lithographed cover | src/course/page.py:640, src/course/page.py:1072 | visible (lean list) |
-| `world.4.note` | It opens on one seven-note chord, E-flat major, across both hands. | src/course/page.py:652, src/course/page.py:1070, src/course/page.py:1072 | visible |
+| `world.4.note` | It opens on one big chord, both hands together. | src/course/page.py:652, src/course/page.py:1070, src/course/page.py:1072 | visible |
 | `world.4.plate` | The Lithographed Cover | src/course/page.py:642, src/course/page.py:1076 | visible |
 | `world.5.name` | The ragtime cover and the roll | src/course/page.py:640, src/course/page.py:1072 | visible (lean list) |
-| `world.5.note` | This octave lands a sixteenth after the beat: “between the beats”. | src/course/page.py:654, src/course/page.py:1070, src/course/page.py:1072 | visible |
+| `world.5.note` | These notes land just after the beat: ragtime's push between the beats. | src/course/page.py:654, src/course/page.py:1070, src/course/page.py:1072 | visible |
 | `world.5.plate` | The Ragtime Cover and the Roll | src/course/page.py:642, src/course/page.py:1076 | visible |
 | `years.range` | {from} to {to} | src/course/page.py:164, src/course/page.py:172, src/course/page.py:389, src/course/page.py:958, src/course/page.py:1030, src/course/page.py:1069, content/_template/index.html:23 | visible |
 | `years.range_compact` | {from}–{to} | src/course/page.py:1030 | visible (index card kicker) |

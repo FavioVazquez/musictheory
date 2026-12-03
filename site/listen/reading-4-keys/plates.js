@@ -12,7 +12,7 @@
   var boxes = document.querySelectorAll('.rp-box.rp-wide');
   function fade(box) {
     var max = box.scrollWidth - box.clientWidth, x = box.scrollLeft, f = [];
-    if (max > 1) { if (x > 1) f.push('l'); if (x < max - 1) f.push('r'); }
+    if (max > 1) { if (x > 0.5) f.push('l'); if (x < max - 0.5) f.push('r'); }   // a 9 px scroll (p-dots 289 in 280 at 320) shows both at 1 px
     if (f.length) box.setAttribute('data-fade', f.join(' ')); else box.removeAttribute('data-fade');
   }
   function fit(box) {
@@ -65,31 +65,77 @@
     try { c.clip.stop(); } catch (e) { /* gone */ }
     reset(c.fig);
   }
+  // a tapped note plays from the decoded file on the bus's Web Audio output, not by seeking an <audio> (studio's tap-level
+  // finding, 2026-12-02): Chrome lands a deep seek a little off (taps from 13 s on came out 1.0-2.7 dB under), and a fade
+  // in starting on the onset cost fast attacks 1.5-2.5 dB. The clip starts PRE = 45 ms before the onset (a tap sprite has
+  // at least 0.1 s of silence before each note), so its 0.03 s fade in is over before the attack, and it ends at the
+  // note's end with MTSound's 0.15 s fade out inside it. Q-TAP holds every tap to this clip computed from the file.
+  var PRE = 0.045, FI = 0.03, FO = S.FADE_OUT || 0.15, dec = {};
+  function load(src) {
+    if (!dec[src]) dec[src] = fetch(src).then(function (r) { return r.arrayBuffer(); }).then(function (b) {
+      return new Promise(function (res, rej) { S.context().decodeAudioData(b, res, rej); });
+    });
+    return dec[src];
+  }
+  function tapClip(src, a, z, onEnd) {      // a, z in seconds; returns {stop()}
+    var c = S.context(), out = S.output(), over = false, node = null, g = null, owner = null;
+    var end = function () { if (over) return; over = true; S.release(owner); onEnd(); };
+    var me = {
+      stop: function () {
+        if (over) return;
+        if (g) { var t = c.currentTime; g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(g.gain.value, t); g.gain.linearRampToValueAtTime(0, t + FO); }
+        var nd = node; setTimeout(function () { try { if (nd) nd.stop(); } catch (e) { /* gone */ } }, FO * 1000 + 30);
+        end();
+      }
+    };
+    owner = S.claim({ fadeOut: me.stop });
+    if (c.state !== 'running') c.resume();
+    load(src).then(function (buf) {
+      if (over) return;
+      var t0 = Math.max(0, a - PRE), dur = Math.max(0.1, Math.min(z, buf.duration) - t0), s = c.currentTime + 0.02;
+      g = c.createGain(); g.connect(out);
+      node = c.createBufferSource(); node.buffer = buf; node.connect(g);
+      g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(1, s + FI);
+      g.gain.setValueAtTime(1, s + Math.max(FI, dur - FO)); g.gain.linearRampToValueAtTime(0, s + dur);
+      node.onended = end;
+      node.start(s, t0, dur);
+    }, end);
+    return me;
+  }
   function play(fig, t0, t1, id, src) {
     stop();
-    var me = { fig: fig };
-    // a tap's note starts at once (fadeIn 0.03 s, studio's playClip option): the bus's 0.5 s fade-in left a short tapped
-    // note 3.5-11.6 dB under the same note in Play (studio's sound gate on cc81a3e); a Play keeps the bus's fade
-    me.clip = S.playClip(src || fig.getAttribute('data-src'), t0, t1, {
-      fadeIn: id ? 0.03 : undefined,
-      onEnd: function () { if (cur === me) cur = null; reset(fig); }
-    });
+    var me = { fig: fig }, done = function () { if (cur === me) cur = null; reset(fig); };
+    // a tap: its note alone, from the decoded file (above); a Play: the whole sound through the bus's clip, its fade kept
+    if (id) me.clip = tapClip(src || fig.getAttribute('data-src'), t0 / 1000, t1 / 1000, done);
+    else me.clip = S.playClip(src || fig.getAttribute('data-src'), t0, t1, { onEnd: done });
     cur = me;
     if (id) mark(fig, id);
     else { fig.querySelector('.rp-play').setAttribute('aria-pressed', 'true'); fig.classList.add('is-playing'); }
   }
 
-  // a tap a little off the notehead (a finger, a thin stem) still finds its note: the nearest within 10 px
-  function near(t, e) {
-    var svg = t.closest('figure.rd-plate[data-src] svg.rp-svg'); if (!svg) return null;
-    var best = null, bd = 1e9, gs = svg.querySelectorAll('g.note[data-id]');
-    for (var i = 0; i < gs.length; i++) {
-      var r = gs[i].getBoundingClientRect();
-      var dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right), dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
-      var d = Math.max(dx, dy);
-      if (d <= 10 && d < bd) { bd = d; best = gs[i]; }
+  // the note a tap means (studio on ES basics p-accidentals, 2026-12-02: a tap on a5's head hit a bare path, and a4's
+  // g.note box, wider for its longer ES label, covered a5's head, so a4 played): every note is measured by its notehead's
+  // box (its g's box when it has no head), within 10 px, and a tie goes to the nearest head centre. A tap on a head plays
+  // that head's note; with no head within 10 px, the nearest note by its whole box (a stem, an accidental, a label).
+  // course.js's score excerpts pick the same way (its pick()).
+  function pick(t, e, root) {
+    var h = t.closest('g.notehead'), own = h && h.closest('g.note[data-id]');
+    if (own && root.contains(own)) return own;
+    var gs = root.querySelectorAll('g.note[data-id]');
+    // first by heads; with no head within 10 px, by whole notes (a tap on a stem's middle, a label, a group's centre)
+    function near(byHead) {
+      var best = null, bd = 1e9, bc = 1e9;
+      for (var i = 0; i < gs.length; i++) {
+        var hd = gs[i].querySelector('g.notehead'), r = ((byHead && hd) || gs[i]).getBoundingClientRect();
+        if (!r.width && !r.height) continue;
+        var d = Math.max(Math.max(r.left - e.clientX, 0, e.clientX - r.right), Math.max(r.top - e.clientY, 0, e.clientY - r.bottom));
+        if (d > 10) continue;
+        var hr = (hd || gs[i]).getBoundingClientRect(), c = Math.hypot(e.clientX - (hr.left + hr.right) / 2, e.clientY - (hr.top + hr.bottom) / 2);
+        if (d < bd - 0.5 || (d <= bd + 0.5 && c < bc)) { bd = d; bc = c; best = gs[i]; }
+      }
+      return best;
     }
-    return best;
+    return near(true) || near(false);
   }
   document.addEventListener('click', function (e) {
     var t = e.target;
@@ -101,7 +147,8 @@
       play(fig, 0, null, null);     // muted: MTSound's capture handler asked first (data-mt-play)
       return;
     }
-    var g = t.closest('figure.rd-plate[data-src] g.note[data-id]') || near(t, e);
+    var svg = t.closest('figure.rd-plate[data-src] svg.rp-svg');
+    var g = svg && pick(t, e, svg);
     if (!g) return;
     var f = g.closest('figure.rd-plate'), id = g.getAttribute('data-id'), ns = notes(f), n = null;
     // the note alone from the plate's tap sprite (each note rendered on its own, at the plate's gain), when it has one

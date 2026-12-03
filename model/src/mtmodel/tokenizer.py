@@ -32,8 +32,8 @@ from pathlib import Path
 
 from tokenizers import Regex, Tokenizer, decoders, models, pre_tokenizers, trainers
 
-from .corpus import (check_path, file_sha256, input_record, iter_records, record_mode_and_body, repo_relative,
-                     stable_split)
+from .corpus import (check_path, file_sha256, held_out_record, input_record, iter_records, record_mode_and_body,
+                     repo_relative, stable_split)
 
 PAD, EOS = "<pad>", "<eos>"
 MODE_TOKENS = {"text": "<text>", "abc": "<abc>"}
@@ -188,7 +188,7 @@ def portable_paths(info: dict) -> dict:
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--input", action="append", required=True, help="corpus jsonl (repeatable); train split only")
-    ap.add_argument("--experiment", choices=["main1909", "calib1890"], required=True)
+    ap.add_argument("--experiment", choices=["main1909", "calib1890", "c1750"], required=True)
     ap.add_argument("--vocab-size", type=int, default=16384)
     ap.add_argument("--min-frequency", type=int, default=2)
     ap.add_argument("--mix", default="", help="e.g. abc=0.5,text=0.5 (by characters); default: everything")
@@ -209,7 +209,8 @@ def main(argv: list[str] | None = None) -> None:
     meta = save_tokenizer(tok, args.out, args.experiment, requested_vocab_size=args.vocab_size,
                           inputs=inputs, mix=mix,
                           exclude_val_frac=args.exclude_val_frac,
-                          max_record_chars=args.max_record_chars, sample=counts)
+                          max_record_chars=args.max_record_chars, sample=counts,
+                          held_out=held_out_record(args.input))
     print(json.dumps(meta, indent=2))
 
 

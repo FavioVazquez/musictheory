@@ -1,0 +1,51 @@
+{
+ "source": "eval/src/mteval/halves.py content_hash",
+ "halves_sha256": "002e4d438237e4d28ae24a2440e9500581cffe32dba57843ff8cd0f5d0b9a0e4",
+ "cases": [
+  {
+   "name": "plain",
+   "abc": "X:1\nM:4/4\nL:1/8\nK:C\nCDEF GABc|c2B2 A2G2|\n",
+   "content_hash": "559ee5b85cd15837c1c14555a29c6a29c29404dc09b9ab68cd39c11b3b3bc29c"
+  },
+  {
+   "name": "other headers",
+   "abc": "X:7\nM:C\nL:1/4\nQ:1/4=96\nK:G\nCDEF GABc|c2B2 A2G2|",
+   "content_hash": "559ee5b85cd15837c1c14555a29c6a29c29404dc09b9ab68cd39c11b3b3bc29c"
+  },
+  {
+   "name": "v3 header",
+   "abc": "X:1\n%v3h voices=1 bars=b2 metre=4/4\nM:4/4\nL:1/8\nK:C\nCDEF GABc|c2B2 A2G2|\n",
+   "content_hash": "559ee5b85cd15837c1c14555a29c6a29c29404dc09b9ab68cd39c11b3b3bc29c"
+  },
+  {
+   "name": "crlf, trailing spaces, blank lines",
+   "abc": "X:1\r\nK:C\r\nCDEF GABc|  \r\n\r\nc2B2 A2G2|\t\r\n",
+   "content_hash": "c818dd5aff650d28fb52e49e450164733e21405ffb0c5686fd7b240b780a1d17"
+  },
+  {
+   "name": "comment lines",
+   "abc": "X:1\n%%MIDI program 1\nK:C\n% a note\nCDEF GABc|\nc2B2 A2G2|",
+   "content_hash": "c818dd5aff650d28fb52e49e450164733e21405ffb0c5686fd7b240b780a1d17"
+  },
+  {
+   "name": "voices",
+   "abc": "X:1\nM:3/4\nL:1/8\nV:1\nV:2 clef=bass\nK:Bb\n[V:1] B2 c2 d2|\n[V:2] B,,2 F,2 D,2|\n",
+   "content_hash": "6dfdd31e39567786e0602c929b82223bbacf2f1084473b600cdc828dc8548cbf"
+  },
+  {
+   "name": "inline fields",
+   "abc": "X:1\nK:D\nDEF|[K:G] GAB|[M:3/4] c3|",
+   "content_hash": "020020ffd088360191784e938ce2f2577708e32c8eae49b2064f808c5bd82b48"
+  },
+  {
+   "name": "different body",
+   "abc": "X:1\nK:C\nCDEF GABc|c2B2 A2G3|\n",
+   "content_hash": "389b812bd06114aafc7982fc3588593870f4378495b9b0090d431c746b7744c7"
+  },
+  {
+   "name": "empty body",
+   "abc": "X:1\nK:C\n",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ ]
+}

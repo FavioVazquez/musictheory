@@ -382,7 +382,7 @@ def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=main.__doc__)
     ap.add_argument("files", nargs="+")
     ap.add_argument("--workers", type=int, default=8)
-    ap.add_argument("--experiment", choices=["main1909", "calib1890"],
+    ap.add_argument("--experiment", choices=["main1909", "calib1890", "c1750"],
                     help="also refuse years after this experiment's cutoff in a date context")
     a = ap.parse_args(argv)
     from .corpus import CUTOFFS, check_path

@@ -687,8 +687,9 @@ document.addEventListener('click', ev => { const b = ev.target.closest('.vis-hig
       const el = ms && svg.querySelector(`g.measure[data-id="${CSS.escape(ms[0])}"]`);
       // bar A 24 px inside the box's left edge (§3), unless it opens its system (the clef, key and time stay in view)
       if (el && box.scrollWidth > box.clientWidth + 1 && el !== (el.closest('g.system') || svg).querySelector('g.measure')) {
-        const r = el.getBoundingClientRect(), b = box.getBoundingClientRect();
-        box.scrollTo({ left: box.scrollLeft + r.left - b.left - 24, behavior: 'instant' });
+        // not for a nudge under 16 px (design's gate on cc81a3e, P3: short scrolls of 3-21 px read as a twitch; week 1)
+        const r = el.getBoundingClientRect(), b = box.getBoundingClientRect(), dx = r.left - b.left - 24;
+        if (Math.abs(dx) >= 16) box.scrollTo({ left: box.scrollLeft + dx, behavior: 'instant' });
       }
       ex._lg = { scoreBox: box, measures: spec.score.measures || [], spec: { id: '\u0000ex' }, _hl: null, userUntil: 0 };
       ex.classList.add('built');
@@ -718,6 +719,12 @@ document.addEventListener('click', ev => { const b = ev.target.closest('.vis-hig
         if (ex._btn === btn) { unlight(ex); return; }
         unlight(ex);
         light(ex, type); ex._btn = btn; btn.setAttribute('aria-pressed', 'true');
+        // a lit sign on screen (course-review SHIP P3-S1: pressed with the button low in a phone's window, the signs lit
+        // above it): the box already brought the first into its own view; when none is in the window either, the page
+        // brings the first in, as little as it takes (block 'nearest'). The page stays put whenever one is in view.
+        const lit = $$('.sm-hl', ex), bx = $('.rp-box', ex).getBoundingClientRect();
+        const seen = e => { const q = e.getBoundingClientRect(); return q.width + q.height > 0 && q.right > bx.left + 1 && q.left < bx.right - 1 && q.bottom > 0 && q.top < innerHeight && q.right > 0 && q.left < innerWidth; };
+        if (lit.length && !lit.some(seen)) lit[0].scrollIntoView({ block: 'nearest', inline: 'nearest' });
       });
     }
     // the excerpt's own sound (§5): "Play these bars" over its span, a tapped note over its own [on, off], through clip() and the page's bus (one sound at a time; the record decoded, so a seek is exact on
@@ -725,11 +732,11 @@ document.addEventListener('click', ev => { const b = ev.target.closest('.vis-hig
     const tell = (ex, t) => document.dispatchEvent(new CustomEvent('mt:cliptime', { detail: { src: ex.dataset.src, t, from: ex } }));
     let playing = null;    // {ex, stop}
     const halt = () => { if (playing) playing.stop(); };
-    const sound = (ex, t0, t1, btn) => {
+    const sound = (ex, t0, t1, btn, lit = t0) => {      // lit: the light starts there (a tap's clip starts before its note)
       halt();
       const me = { ex };
       if (btn) btn.setAttribute('aria-pressed', 'true');
-      me.stop = clip(ex.dataset.src, t0, t1, t => tell(ex, t), () => {
+      me.stop = clip(ex.dataset.src, t0, t1, t => tell(ex, Math.max(t, lit)), () => {
         if (playing === me) playing = null;
         if (btn) btn.setAttribute('aria-pressed', 'false');
         tell(ex, null);
@@ -744,24 +751,36 @@ document.addEventListener('click', ev => { const b = ev.target.closest('.vis-hig
         sound(ex, +ex.dataset.t0 / 1000, +ex.dataset.t1 / 1000, pb);
         return;
       }
-      // a tap a little off the head (a finger, a stem, a group's middle) still finds its note: the nearest within 10 px,
-      // as on the plates (plates.js near(); course-review's gate walk P3-G11: 0 of 8 at a group's centre)
-      let g = t.closest && t.closest('aside.hl-ex g.note[data-id]');
-      if (!g) {
-        const svg = t.closest && t.closest('aside.hl-ex svg.rp-svg');
-        if (!svg) return;
-        let bd = 1e9;
-        for (const q of svg.querySelectorAll('g.note[data-id]')) {
-          const r = q.getBoundingClientRect();
-          const d = Math.max(Math.max(r.left - e.clientX, 0, e.clientX - r.right), Math.max(r.top - e.clientY, 0, e.clientY - r.bottom));
-          if (d <= 10 && d < bd) { bd = d; g = q; }
-        }
-        if (!g) return;
-      }
+      // the note a tap means, as on the plates (plates.js pick(); course-review's gate walk P3-G11: 0 of 8 at a group's
+      // centre; studio 2026-12-02: a wider g box covered the next head): measured by its notehead's box (its g's box
+      // without one), within 10 px, a tie to the nearest head centre; a tap on a head plays that head's note
+      const svg = t.closest && t.closest('aside.hl-ex svg.rp-svg');
+      if (!svg) return;
+      let g = null;
+      { const hd = t.closest('g.notehead'), own = hd && hd.closest('g.note[data-id]');
+        if (own && svg.contains(own)) g = own;
+        else {      // first by heads; with no head within 10 px, by whole notes (a stem's middle, a group's centre)
+          const near = byHead => {
+            let best = null, bd = 1e9, bc = 1e9;
+            for (const q of svg.querySelectorAll('g.note[data-id]')) {
+              const hd = q.querySelector('g.notehead'), r = ((byHead && hd) || q).getBoundingClientRect();
+              if (!r.width && !r.height) continue;
+              const d = Math.max(Math.max(r.left - e.clientX, 0, e.clientX - r.right), Math.max(r.top - e.clientY, 0, e.clientY - r.bottom));
+              if (d > 10) continue;
+              const hr = (hd || q).getBoundingClientRect(), c = Math.hypot(e.clientX - (hr.left + hr.right) / 2, e.clientY - (hr.top + hr.bottom) / 2);
+              if (d < bd - 0.5 || (d <= bd + 0.5 && c < bc)) { bd = d; bc = c; best = q; }
+            }
+            return best;
+          };
+          g = near(true) || near(false);
+        } }
+      if (!g) return;
       const ex = g.closest('aside.hl-ex');
       let ns = ex._ns; if (!ns) { try { ns = ex._ns = JSON.parse(ex.dataset.notes || '[]'); } catch { ns = ex._ns = []; } }
       const n = ns.find(x => x[0] === g.dataset.id);
-      if (n) sound(ex, n[1], Math.max(n[2], n[1] + 0.2), null);      // the note alone, ending at its own end (clip()'s fade inside it), as on the plates
+      // the note alone, ending at its own end (clip()'s fade inside it), as on the plates: from 45 ms before its onset, so
+      // the 0.03 s fade in is over before the attack (studio's tap-level finding, 2026-12-02); lit from the onset
+      if (n) sound(ex, Math.max(0, n[1] - 0.045), Math.max(n[2], n[1] + 0.2), null, n[1]);
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && playing) halt(); });
     // the light follows the sound: the notes sounding at t, in every built excerpt of the clip's scene on the same record
@@ -820,6 +839,10 @@ function clip(src, t0, t1, onTime, onEnd) {
 }
 const visDraw = {};      // visual id -> update(t) for the visual tied to a hear button
 const visFor = id => $$(`.vis[data-for="${id}"]`).map(f => visDraw[f.id]).filter(Boolean);
+// Escape stops the clip a hear button is playing (design's gate on cc81a3e, P3, week 1), as it stops a plate's or an
+// excerpt's sound; a sheet or menu that takes the Escape itself (preventDefault) keeps the sound
+let hearStop = null;
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && hearStop && !e.defaultPrevented) hearStop(); });
 function hearButton(btn) {
   const src = btn.dataset.src, t0 = +btn.dataset.t0, t1 = +btn.dataset.t1;
   let stop = null;
@@ -828,8 +851,10 @@ function hearButton(btn) {
   if (kf) {                     // the clip plays on its aid's clock, so the aid lights in step
     const { clock } = kf._kit; let on = false;
     const tell = t => document.dispatchEvent(new CustomEvent('mt:cliptime', { detail: { src, t, from: btn } }));   // the score in place follows
+    const halt = () => clock.pause();
     const end = complete => {
       if (!on) return; on = false; btn.setAttribute('aria-pressed', 'false'); btn.style.removeProperty('--p'); tell(null);
+      if (hearStop === halt) hearStop = null;
       if (complete) { btn.classList.add('heard'); document.dispatchEvent(new CustomEvent('mt:heard', { detail: btn.id })); }
     };
     clock.on('time', t => {
@@ -841,7 +866,7 @@ function hearButton(btn) {
     clock.on('pause', () => end(false));
     btn.addEventListener('click', () => {
       if (on) { clock.pause(); return; }
-      on = true; btn.setAttribute('aria-pressed', 'true'); clock.seek(t0 * 1000); clock.play();
+      on = true; btn.setAttribute('aria-pressed', 'true'); clock.seek(t0 * 1000); clock.play(); hearStop = halt;
       const st = () => clock.pause(); st._bus = true; claim(st);
     });
     return;
@@ -856,10 +881,12 @@ function hearButton(btn) {
       vs.forEach(v => v(t)); tell(t);
     }, complete => {
       tell(null);
+      if (hearStop === me) hearStop = null;
       stop = null; btn.setAttribute('aria-pressed', 'false'); btn.style.removeProperty('--p');
       if (complete) { btn.classList.add('heard'); document.dispatchEvent(new CustomEvent('mt:heard', { detail: btn.id })); }
       vs.forEach(v => v(null));
     });
+    const me = () => stop && stop(); hearStop = me;
     claim(stop);
   });
 }

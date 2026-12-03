@@ -141,6 +141,33 @@ for (const [ti, theme] of themes.entries()) for (const [wi0, width] of widths.en
         await p.waitForTimeout(200);
         const left = await p.evaluate(id => document.getElementById(id).querySelectorAll('.sm-hl').length, r.exid);
         if (left) fail(`${where}: a second press left ${left} sign(s) lit`);
+        // pressed with the button at the window's bottom edge (a reader reaching it) and at its top edge (a reader past
+        // the box, reading the answer) (course-review SHIP P3-S1: L3 ex-v33, L5 ex-v10, L6 ex-v21 at 390 lit only signs
+        // off the window): a lit sign is on screen after the press (the page brings the first in, block 'nearest', only
+        // when none is)
+        for (const edge of ['bottom', 'top']) {
+          // the top edge is just under the page's fixed bar; the press is the button's own click(), so the browser driver
+          // does not scroll it clear of the bar first (on the ship pair it did, and hid the finding)
+          await p.evaluate(([i, edge]) => {
+            const bar = document.querySelector('header.bar'), top = bar && getComputedStyle(bar).position.match(/fixed|sticky/) ? bar.getBoundingClientRect().bottom : 0;
+            const q = document.querySelectorAll('figure.vis-highlight')[i].querySelector('button.hl-btn').getBoundingClientRect();
+            scrollBy({ top: edge === 'bottom' ? q.bottom - innerHeight + 4 : q.top - top - 4, behavior: 'instant' });
+          }, [i, edge]);
+          await p.waitForTimeout(150);
+          await p.evaluate(i => document.querySelectorAll('figure.vis-highlight')[i].querySelector('button.hl-btn').click(), i);
+          await p.waitForTimeout(700);
+          const e2 = await p.evaluate(id => {
+            const ex = document.getElementById(id), box = ex.querySelector('.rp-box').getBoundingClientRect(), lit = [...ex.querySelectorAll('.sm-hl')];
+            return { lit: lit.length, seen: lit.some(e => { const q = e.getBoundingClientRect(); return q.width + q.height > 0 && q.right > box.left + 1 && q.left < box.right - 1 && q.bottom > 0 && q.top < innerHeight && q.right > 0 && q.left < innerWidth; }) };
+          }, r.exid);
+          if (e2.lit && !e2.seen) fail(`${where}: pressed with the button at the window's ${edge} edge, no lit sign is on screen (P3-S1: bring the first in)`);
+          await p.evaluate(i => document.querySelectorAll('figure.vis-highlight')[i].querySelector('button.hl-btn').click(), i);
+          await p.waitForTimeout(200);
+        }
+        // back where the figure was (centred): the window and tap tests below read points on screen, and at an edge the
+        // page's fixed bar covered them
+        await p.evaluate(i => document.querySelectorAll('figure.vis-highlight')[i].scrollIntoView({ block: 'center', behavior: 'instant' }), i);
+        await p.waitForTimeout(150);
       }
       // its Play window (once per excerpt, at the first width): the named bars' first pass only, unless it ends on a D.C. /
       // D.S. (data-jump), which Play names; the gate walk's six end times; a tap at a note group's middle finds the note
@@ -149,6 +176,13 @@ for (const [ti, theme] of themes.entries()) for (const [wi0, width] of widths.en
           const ex = document.getElementById(id), t0 = +ex.dataset.t0, t1 = +ex.dataset.t1, rg = ex.dataset.range;
           const spec = (window.CH.guides || []).find(g => g.id === ex.dataset.track), ms = (spec && spec.score.measures) || [];
           const out = { t1, jump: ex.dataset.jump || '', play: (ex.querySelector('.hl-play') || {}).textContent || '' };
+          // its last sound: the window ends with the music, not on a silent tail (studio on L8 ex-v7: a D.C. window ran to
+          // the record's end, 4.3 s after Fine; week 1)
+          const offs = ((spec && spec.score.notes) || []).filter(n => n[1] < t1).map(n => n[2]);
+          out.tail = offs.length ? t1 - Math.max(...offs) : 0;
+          // the bars Play sounds (each bar whose onset falls inside the window): Play's words say one bar only when it
+          // plays one (course-review SHIP P3-S2: L4 ex-v25 said "Play this bar" and played bars 7-8; week 1)
+          out.nbars = new Set(ms.filter(m => m[2] >= t0 - 1 && m[2] < t1 - 1).map(m => String(m[1]))).size;
           if (rg && !ex.dataset.jump) {
             const [a, b] = rg.split('-').map(Number), firstA = ms.find(m => String(m[1]) === String(a));
             out.outside = ms.filter(m => firstA && m[2] >= firstA[2] && m[2] >= t0 && m[2] < t1 - 1 && !(+m[1] >= a && +m[1] <= b)).map(m => m[1]).slice(0, 4);
@@ -157,6 +191,11 @@ for (const [ti, theme] of themes.entries()) for (const [wi0, width] of widths.en
         }, r.exid);
         const key = Object.keys(WANT_T1).find(k => path.endsWith(k.split(' ')[0]) && k.split(' ')[1] === r.exid);
         if (key && Math.abs(w.t1 - WANT_T1[key]) > 2) fail(`${where}: ${r.exid}'s Play ends at ${w.t1} ms, not ${WANT_T1[key]} (its bars' first pass)`);
+        if (w.nbars > 1 && /\bthis bar\b|\beste compás\b/i.test(w.play)) fail(`${where}: ${r.exid}'s Play says "${w.play.trim()}" but plays ${w.nbars} bars`);
+        // a D.C. / D.S. window that ends the piece (L8 ex-v7) ends with its last note; a window that simply runs to the
+        // record's end keeps the record's own ending (L5 ex-v30: the final chord still sounds, about -40 dB, for 8 s after
+        // the score's last note-off)
+        if (w.jump && w.tail > 750) fail(`${where}: ${r.exid}'s Play runs ${(w.tail / 1000).toFixed(1)} s past the last note it holds after its ${w.jump} (a silent tail; end at Fine)`);
         if (w.outside && w.outside.length) fail(`${where}: ${r.exid}'s Play runs on into bar(s) ${w.outside.join(', ')}, outside the bars it names`);
         if (w.jump && !w.play.includes(w.jump)) fail(`${where}: ${r.exid}'s Play crosses a ${w.jump} but its label "${w.play.trim()}" does not say so`);
         const c = await p.evaluate(id => {      // a stemmed note's group: its middle, off head and stem

@@ -306,16 +306,20 @@ def write_page(out_dir: Path, lang: str, slugs=None) -> Path:
     words = {}
     for k, (gid, _) in dfn_index(lang, slugs).items():
         words.setdefault(gid, []).append(k)
-    texts = {}
+    texts, linked = {}, {}
     for n, s in chapters(slugs):
         f = Path(out_dir) / s / "index.html"
         if f.exists():
-            read = " ".join(dfn._regions(f.read_text(errors="replace"))[1::2])
+            raw = f.read_text(errors="replace")
+            read = " ".join(dfn._regions(raw)[1::2])
             texts[n] = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style|svg)\b.*?</\1>", " ", read, flags=re.S))))
+            linked[n] = set(re.findall(r'href="\.\./glossary/#([\w-]+)"', raw))
     for e in ts:
         if not e["chapters"] and e["id"] not in site_ids:
+            # its wordings in the reading text, or a first-use link to it (dfn's patterns: the Spanish says "notas ligadas",
+            # not "Ligadura de prolongación", so the words alone missed ch 12's tie and the triplets; Q-GLIN on the ship pair)
             rx = re.compile(r"(?<![\w-])(?:" + "|".join(sorted(map(re.escape, words.get(e["id"], [])), key=len, reverse=True)) + r")(?![\w-])", re.I)
-            e["chapters"] = [n for n in sorted(texts) if words.get(e["id"]) and rx.search(texts[n])]
+            e["chapters"] = [n for n in sorted(texts) if (words.get(e["id"]) and rx.search(texts[n])) or e["id"] in linked.get(n, ())]
     page = fill_template(TEMPLATE.read_text(), lang)
     fields = dict(lang_bits(lang), DESCRIPTION=i18n.esc_text(T("glossary.intro", lang)), TERMS=_dl(ts, lang, slugs),
                   N_TERMS=str(len(ts)))

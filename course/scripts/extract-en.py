@@ -23,14 +23,10 @@ from pathlib import Path
 COURSE = Path(__file__).resolve().parent.parent
 CONTENT = COURSE / "content"
 
-SKIP = {"id", "img", "source", "block", "k", "lane", "family", "gm_program", "url", "render", "svg", "sync", "piece",
-        "parts", "keys", "ensemble", "range_cite", "gate_exception", "loudness_exception", "changes", "how", "hear",
-        "cover_hear", "composer", "number", "span", "start", "end", "t", "t0", "t1",
-        "targets", "tolerance_ms", "tempo", "beats", "beat_group", "program", "melody", "accomp", "envelope", "name_id",
-        "pos", "range", "held", "meanwhile_from", "meanwhile_to", "voice", "show_accents", "slug", "score_source",
-        "form_label", "form_role", "chord_jobs", "kind", "score_kind"}   # codes the build or the kit maps (course review A1, A2, A4)
-# a list item's own key: its "id" if it has one, else its position
-IDS = {"tracks", "meanwhile", "meanwhile_lanes", "sources", "demos", "instruments"}
+# the build's own lists (src/course/i18n.py), so the extraction keys exactly what the build translates: a copy here
+# drifted (fit, y and films were missing, so 6 layout codes and 22 film paths/URLs reached en.json; director 2026-12-03)
+sys.path.insert(0, str(COURSE / "src"))
+from course.i18n import SKIP, IDS  # noqa: E402
 
 
 def has_words(s):

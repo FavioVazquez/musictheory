@@ -194,7 +194,8 @@ def main():
     if not (mods / "modules.js").exists():
         raise SystemExit(f"studio modules not found at {mods}: run `uv run studio modules --out course/work/modules` "
                          "in studio/ (or set STUDIO_MODULES)")
-    shutil.copytree(mods, out / "studio-modules", ignore=shutil.ignore_patterns("SPEC.md"))
+    # the practice bundle is loaded only from the hub's copy (the basics page, ../../studio-modules/): never per page
+    shutil.copytree(mods, out / "studio-modules", ignore=shutil.ignore_patterns("SPEC.md", "practice*"))
     shutil.copy(WEB / "course.css", out / "course.css")
     shutil.copy(WEB / "course.js", out / "course.js")
 
@@ -543,7 +544,7 @@ def main():
     for g in data.get("glossary", []):
         g["html"] = rx.sub(cite, g["html"])
     page = page.replace("{{SOURCES}}", "\n".join(
-        f'<li id="src-{n}">{by_id[sid]["text"]}{f" <a href={json.dumps(by_id[sid]["url"])}>{html.escape(_host(by_id[sid]["url"]))}</a>" if by_id[sid].get("url") else ""}</li>'
+        f'<li id="src-{n}">{by_id[sid]["text"]}{src_link(by_id[sid].get("url"))}</li>'
         for sid, n in sorted(order.items(), key=lambda kv: kv[1])))
     page = page.replace("%%N_SOURCES%%", str(len(order)))
     # records borrowed from other built chapters (ch:SLUG/TRACK clips), keyed by their page path, for the scenes'
@@ -1092,6 +1093,14 @@ def ko(h):
 def _host(url):
     m = re.match(r"https?://([^/]+)", url or "")
     return m.group(1).removeprefix("www.") if m else url
+
+
+def src_link(url):
+    """A source line's link, " <a href=...>host</a>" ("" without a url). The address is HTML-escaped in double quotes,
+    never json.dumps'd: a JSON escape (Fa\\u00edlde) is read by a browser as a "/" and opens the wrong page (Q-HREF)."""
+    if not url:
+        return ""
+    return f' <a href="{html.escape(url, quote=True)}">{html.escape(_host(url))}</a>'
 
 
 if __name__ == "__main__":

@@ -32,22 +32,36 @@ from pathlib import Path
 
 import numpy as np
 
-from .corpus import (LeakageError, check_path, chunk_abc, file_sha256, input_record, iter_records, record_mode_and_body,
-                     stable_split)
+from .corpus import (LeakageError, check_path, chunk_abc, file_sha256, held_out_record, input_record, is_v3h_at,
+                     iter_records, record_mode_and_body, stable_split)
 from .tokenizer import MusicTokenizer
 from .transpose import SHIFTS, TransposeError, epoch_shift, transpose_abc
+from .data import starts_path
+
+
+def strip_v3h_line(abc: str) -> tuple[str, bool]:
+    """(the score without its %v3h line, whether it had one): what mt-prepare --strip-v3h trains the no-header runs
+    on. Only a line at its one allowed place (corpus.is_v3h_at) is removed; nothing else changes."""
+    lines = abc.split("\n")
+    if is_v3h_at(lines, 1):
+        return "\n".join(lines[:1] + lines[2:]), True
+    return abc, False
 
 
 def stream_of(rec: dict, mode: str) -> str:
     return "abc" if mode == "abc" else (rec.get("kind") or "text")
 
 
-def encode_docs(tok: MusicTokenizer, mode: str, bodies: list[str], budget: int) -> tuple[list[list[int]], int, int]:
-    """Encode bodies as documents (ABC chunked to fit). Returns (docs, utf8 bytes, chunks)."""
+def encode_docs(tok: MusicTokenizer, mode: str, bodies: list[str], budget: int,
+                firsts: list[int] | None = None) -> tuple[list[list[int]], int, int]:
+    """Encode bodies as documents (ABC chunked to fit). Returns (docs, utf8 bytes, chunks). `firsts`, when given,
+    receives each body's first document index in `docs` (v3 M4: where a work starts in the stream)."""
     docs, nbytes = [], 0
     # encode_batch_fast skips offsets (same ids, much less memory per token)
     encs = tok.tok.encode_batch_fast(bodies, add_special_tokens=False) if bodies else []
     for body, enc in zip(bodies, encs, strict=True):
+        if firsts is not None:
+            firsts.append(len(docs))
         if mode == "abc" and len(enc.ids) > budget:
             pieces = chunk_abc(body, lambda s: len(tok.encode(s)), budget)
             for piece in pieces:
@@ -56,6 +70,16 @@ def encode_docs(tok: MusicTokenizer, mode: str, bodies: list[str], budget: int) 
             docs.append([tok.mode_ids[mode], *enc.ids, tok.eos_id])
         nbytes += len(body.encode("utf-8"))
     return docs, nbytes, len(docs)
+
+
+def write_starts(stream_file: Path, index: np.ndarray) -> dict:
+    path = starts_path(stream_file)
+    tmp = path.with_name(path.name + ".tmp")
+    with open(tmp, "wb") as f:
+        np.save(f, index)
+    tmp.replace(path)
+    return {"file": path.name, "works": int(index.shape[0]), "notes": int(index[:, 1].sum()),
+            "works_without_notes": int((index[:, 1] <= 0).sum()), "sha256": file_sha256(path)}
 
 
 class StreamWriter:
@@ -105,7 +129,7 @@ def parse_caps(spec: str) -> dict[str, int]:
 def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, block_size: int, out: str,
             val_frac: float = 0.02, augment_epochs: int = 0, seed: int = 1909, caps: dict[str, int] | None = None,
             val_cap: int = 20_000_000, chunk_records: int = 20_000, workers: int = 0,
-            chunk_chars: int = 64_000_000, scores_only: bool = False) -> dict:
+            chunk_chars: int = 64_000_000, scores_only: bool = False, strip_v3h: bool = False) -> dict:
     workers = workers or min(16, os.cpu_count() or 1)
     tok_meta_path = Path(tokenizer).with_suffix(".meta.json")
     if not tok_meta_path.exists():
@@ -122,6 +146,8 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
         check_path(p)
     # verify every input against its data-build manifest (when one lists it) before any work; recorded in meta.json
     inputs = {"train": [input_record(p) for p in train], "val": [input_record(p) for p in val]}
+    from .protocol import check_v3_tokenizer
+    check_v3_tokenizer([*inputs["train"], *inputs["val"]], file_sha256(tokenizer))  # docs/v3 data: A1's tokenizer only
     tok_builds = {r.get("manifest_sha256") for r in tok_meta.get("inputs") or [] if isinstance(r, dict)} - {None}
     our_builds = {r.get("manifest_sha256") for rs in inputs.values() for r in rs} - {None}
     if tok_builds and our_builds and tok_builds != our_builds:
@@ -136,20 +162,30 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
     skipped_text = {"train": 0, "val": 0}  # score-only control: prose records never reach a stream
     empty_records: dict[str, int] = {}  # per input file: records with an empty body (no tokens), not yielded
 
+    stripped_v3h: dict[str, set] = {"train": set(), "val": set()}  # v3 no-header runs: ids whose %v3h was dropped
+
+    def body_of(rec: dict, split: str) -> tuple[str, str]:
+        mode, body = record_mode_and_body(rec)
+        if strip_v3h and mode == "abc":  # v3 grid "no headers" (prereg 3.2): the same records without line 2
+            body, had = strip_v3h_line(body)
+            if had:
+                stripped_v3h[split].add(str(rec.get("id")))  # a set: records() runs once per pass
+        return mode, body
+
     def records():  # (split, stream, mode, id, body) for every guarded record
         for rec in iter_records(train, experiment, empty_records):
-            mode, body = record_mode_and_body(rec)
             split = stable_split(str(rec.get("id")), val_frac) if not val else "train"
+            mode, body = body_of(rec, split)
             if scores_only and mode != "abc":
                 skipped_text[split] += 1
                 continue
-            yield split, stream_of(rec, mode), mode, str(rec.get("id")), body
+            yield split, stream_of(rec, mode), mode, str(rec.get("id")), body, rec.get("notes")
         for rec in iter_records(val, experiment, empty_records):
-            mode, body = record_mode_and_body(rec)
+            mode, body = body_of(rec, "val")
             if scores_only and mode != "abc":
                 skipped_text["val"] += 1
                 continue
-            yield "val", stream_of(rec, mode), mode, str(rec.get("id")), body
+            yield "val", stream_of(rec, mode), mode, str(rec.get("id")), body, rec.get("notes")
 
     def cap_of(split: str, name: str) -> int | None:
         if name == "abc":
@@ -163,7 +199,7 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
     if caps or val_cap:
         probe: dict[tuple[str, str], list[str]] = {}
         probe_chars: dict[tuple[str, str], int] = {}
-        for split, name, mode, rid, body in records():
+        for split, name, mode, rid, body, _ in records():
             if cap_of(split, name) is None:
                 continue
             key = (split, name)
@@ -219,11 +255,13 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
             w.write(docs, sum(len(b.encode("utf-8")) for b in bodies), len(bodies))
 
     skipped_text.update(train=0, val=0)  # records() runs once per pass: count pass 2 only
-    for split, name, mode, rid, body in records():
+    abc_notes: dict[str, list] = {}
+    for split, name, mode, rid, body, notes in records():
         if mode == "abc":
             if name != "abc":
                 raise ValueError(f"score record {rid!r} in stream {name!r}")
             abc.setdefault(split, []).append(body)
+            abc_notes.setdefault(split, []).append(notes)
             continue
         key = (split, name)
         p = keep.get(key, 1.0)
@@ -242,6 +280,7 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
 
     failed = 0
     shift_counts = {s: 0 for s in SHIFTS}
+    start_files: dict[str, dict] = {}
     for split, bodies in sorted(abc.items()):
         variants = range(augment_epochs) if (split == "train" and augment_epochs > 0) else [None]
         for k in variants:
@@ -254,10 +293,18 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
                     shift_counts[s] += ok
                     failed += not ok
             w = writer(split, "abc", "abc", k)
+            starts: list[int] = []  # v3 M4: token offset of each work's first chunk in this file
             for b in range(0, len(moved), chunk_records):
                 part = moved[b : b + chunk_records]
-                docs, nbytes, _ = encode_docs(tok, "abc", part, budget)
+                firsts: list[int] = []
+                docs, nbytes, _ = encode_docs(tok, "abc", part, budget, firsts)
+                offs = np.cumsum([0] + [len(d) for d in docs])
+                starts += [w.tokens + int(offs[i]) for i in firsts]
                 w.write(docs, nbytes, len(part))
+            notes = abc_notes[split]
+            index = np.array([[s, n if isinstance(n, int) and not isinstance(n, bool) and n > 0 else 0]
+                              for s, n in zip(starts, notes, strict=True)], dtype=np.int64).reshape(-1, 2)
+            start_files[w.path.name] = write_starts(w.path, index)
 
     for w in writers.values():
         w.close()
@@ -272,6 +319,8 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
                       "records_dropped": dropped.get((split, name), 0)})
             if name == "abc" and split == "train" and augment_epochs > 0:
                 e["shifts"] = shift_counts
+            if name == "abc":
+                e["starts"] = [start_files[f] for f in e["files"]]
 
     meta = {
         "created": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
@@ -281,8 +330,10 @@ def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, b
         "tokenizer": {"path": str(Path(tokenizer).resolve()), "sha256": file_sha256(tokenizer),
                       "vocab_size": tok.vocab_size, "eos_id": tok.eos_id, "meta": tok_meta},
         "inputs": inputs,
+        "held_out": held_out_record([*train, *val]),  # what the content-hash guard checked (v3 S7), with sha256s
         "val_frac": None if val else val_frac,
         "scores_only": scores_only,
+        "v3h": {"stripped": {k: len(v) for k, v in stripped_v3h.items()}} if strip_v3h else None,
         "skipped_text_records": skipped_text if scores_only else None,
         "empty_records": empty_records,
         "caps": {"train": caps, "val_text": val_cap},
@@ -306,7 +357,7 @@ def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--train", action="append", required=True)
     ap.add_argument("--val", action="append", default=[])
-    ap.add_argument("--experiment", choices=["main1909", "calib1890"], required=True)
+    ap.add_argument("--experiment", choices=["main1909", "calib1890", "c1750"], required=True)
     ap.add_argument("--tokenizer", required=True)
     ap.add_argument("--block-size", type=int, default=2048)
     ap.add_argument("--val-frac", type=float, default=0.02)
@@ -315,12 +366,14 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--cap", default="", help="max training tokens per text stream, e.g. general=2e9 (hash-sampled)")
     ap.add_argument("--val-cap", type=float, default=2e7, help="max tokens per text stream in val (0 = no cap)")
     ap.add_argument("--scores-only", action="store_true", help="score-only control: skip prose records (counted)")
+    ap.add_argument("--strip-v3h", action="store_true",
+                    help="v3 no-header runs: drop each score's %%v3h line (line 2) before chunking (counted in meta)")
     ap.add_argument("--workers", type=int, default=0, help="transposition processes (0 = min(16, cpus))")
     ap.add_argument("--out", required=True)
     a = ap.parse_args(argv)
     meta = prepare(a.train, a.val, a.experiment, a.tokenizer, a.block_size, a.out, a.val_frac, a.augment_epochs,
                    a.seed, parse_caps(a.cap), int(a.val_cap), workers=a.workers,
-                   scores_only=a.scores_only)
+                   scores_only=a.scores_only, strip_v3h=a.strip_v3h)
     print(json.dumps({"streams": summary(meta), "augment": meta["augment"]}, indent=2))
 
 

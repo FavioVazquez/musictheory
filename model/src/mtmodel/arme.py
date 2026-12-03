@@ -489,7 +489,7 @@ class Loop:
         if not re.fullmatch(r"[0-9a-f]{40}", c.eval_src_commit or ""):
             raise SystemExit(f"eval_src_commit must be a full commit sha (the manifest amendment), not "
                              f"{c.eval_src_commit!r}")
-        if _git(self.repo, "merge-base", "--is-ancestor", c.eval_src_commit, "main").returncode != 0:
+        if _git(self.repo, "merge-base", "--is-ancestor", c.eval_src_commit, "refs/heads/main").returncode != 0:
             raise SystemExit(f"eval_src_commit {c.eval_src_commit[:12]} is not on main")
         docs = {}
         for f in ("prereg.json", "amendments.json"):  # read from the commit itself: committed, unchanged bytes

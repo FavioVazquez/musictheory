@@ -156,7 +156,8 @@ def _same_size_same_mtime_rewrite(f, old: str, new: str) -> None:
     assert (st2.st_size, st2.st_mtime_ns) == (st.st_size, st.st_mtime_ns)
 
 
-def test_marker_survives_no_same_size_same_mtime_rewrite(tmp_path, capsys):
+def test_marker_survives_no_same_size_same_mtime_rewrite(tmp_path, capsys, monkeypatch):
+    monkeypatch.setenv("MTMODEL_CANARY_CACHE", str(tmp_path / "canary-cache"))  # its own: the marker read below is this file's
     f = tmp_path / "text_train.jsonl"
     f.write_text("".join(json.dumps(rec(i, "a period sentence")) + "\n" for i in range(5)))
     assert len(list(iter_records([f], "main1909"))) == 5 and is_marked_clean(f, 1909)

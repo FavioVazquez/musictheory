@@ -120,6 +120,8 @@ class TrainConfig:
     branch_mults: str = ""  # stable run: comma-separated budget multiples to branch cooldowns from
     init_from: str = ""  # branch run: the stable run's ckpt/step_N.pt
     prereg_dir: str = "docs"  # frozen protocol the freeze gate requires: "docs" (phase one) or "docs/v2"
+    starts: str = "work"  # window starts: "work" (v2, uniform over tokens) or "note" (v3 2.3, note-weighted)
+    note_q: float = 0.5  # note-weighted: share of windows starting at a work (prereg 2.3 q; 3.2 step 4 redesign 0.75)
     rulings: str = ""  # protocol rulings the run is read under (v2: "R1 docs/v2/RULINGS.md @ main <sha>"); recorded only
 
 
@@ -134,7 +136,7 @@ INIT_LOCKED = (
     "epochs_stream", "attn_mask", "optimizer", "lr", "weight_decay", "beta1", "beta2", "muon_lr", "muon_momentum",
     "muon_weight_decay", "grad_clip", "seed", "budget_tpp", "budget_ref_abc_weight", "budget_abc_streams",
     "warmup_ref_frac", "decay_frac",
-    "min_lr_frac", "select_metric", "prereg_dir",
+    "min_lr_frac", "select_metric", "prereg_dir", "starts", "note_q",
 )
 
 log = logging.getLogger("mtmodel.train")
@@ -287,7 +289,7 @@ def freeze_files(prereg_dir: str = "docs") -> tuple[str, str]:
     return (f"{d}/prereg.json", f"{d}/PREREGISTRATION.md")
 
 
-def check_prereg_frozen(meta: dict, branch: str = "main", preregs: list | None = None,
+def check_prereg_frozen(meta: dict, branch: str = "refs/heads/main", preregs: list | None = None,
                         prereg_dir: str = "docs") -> str | None:
     """Refuse to train on a real corpus build before the evaluation protocol is frozen. Returns the repo(s) checked.
 
@@ -320,19 +322,20 @@ def check_prereg_frozen(meta: dict, branch: str = "main", preregs: list | None =
         def git(*args: str) -> subprocess.CompletedProcess:
             return subprocess.run(["git", "-C", root, *args], capture_output=True, text=True, timeout=30)
 
+        label = branch.removeprefix("refs/heads/")   # git reads refs/heads/main (never a tag); messages say main
         present = [f for f in FREEZE_FILES if (Path(root) / f).exists()]
         if not present:
             if all(git("cat-file", "-e", f"{branch}:{f}").returncode == 0 for f in FREEZE_FILES):
                 sha = git("rev-parse", "--short=12", branch).stdout.strip()
-                checked.append(f"{root} ({branch} {sha})")
+                checked.append(f"{root} ({label} {sha})")
                 if preregs is not None:
                     pre, where = json.loads(git("show", f"{branch}:{FREEZE_FILES[0]}").stdout), FREEZE_FILES[0]
                     if git("cat-file", "-e", f"{branch}:{amend}").returncode == 0:
                         pre = protocol_overlay(pre, json.loads(git("show", f"{branch}:{amend}").stdout))
                         where += f" + {Path(amend).name}"
-                    preregs.append((f"{branch}:{where} ({sha})", pre))
+                    preregs.append((f"{label}:{where} ({sha})", pre))
                 continue
-            raise SystemExit(f"pre-registration not frozen: {', '.join(FREEZE_FILES)} are not committed on {branch} "
+            raise SystemExit(f"pre-registration not frozen: {', '.join(FREEZE_FILES)} are not committed on {label} "
                              f"(repo of {root}); no training on data/build corpora until the director freezes the "
                              f"protocol")
         for f in FREEZE_FILES:
@@ -478,13 +481,32 @@ def train(overrides: dict, fresh: bool = False, on_step: Callable[[int], bool] |
         raise SystemExit(f"{meta_path} has experiment {meta.get('experiment')!r}; build data with mt-prepare")
     if cfg.attn_mask not in ("causal", "doc"):
         raise SystemExit(f"--attn-mask must be causal or doc, not {cfg.attn_mask!r}")
+    if cfg.prereg_dir.strip("/") == "docs/v3" and meta.get("block_size") != cfg.block_size:
+        # v3 (prereg 2.2): each context level trains on its own stream, prepared (chunked at context - 2) at its size
+        raise SystemExit(f"{meta_path} was prepared at block_size {meta.get('block_size')}, but this v3 run's context "
+                         f"is {cfg.block_size}; prepare the data with mt-prepare --block-size {cfg.block_size}")
     preregs: list = []
     prereg_repo = check_prereg_frozen(meta, preregs=preregs, prereg_dir=cfg.prereg_dir)
     data_pin = check_data_pinned(meta, cfg.data, preregs)
+    if cfg.prereg_dir.strip("/") == "docs/v3":
+        if not preregs and not cfg.device.startswith("cpu"):
+            # docs/v3 data must come from a pinned data build (audit of ec9dbf2, note 8): no build, no pins, no run
+            raise SystemExit(f"{meta_path}: no input from a data/build corpus, so no docs/v3 pin applies; "
+                             "refusing a docs/v3 run on unpinned data")
+        if cfg.starts not in ("work", "note") or (cfg.starts == "note" and cfg.note_q not in (0.5, 0.75)):
+            raise SystemExit(f"docs/v3: starts {cfg.starts!r} / note_q {cfg.note_q!r}; the grid uses work or note at "
+                             "q 0.5 (0.75 only in the redesign round, prereg 3.2 step 4)")
+        if preregs:  # data/build inputs: the tokenizer must be the one docs/v3 pins for that build (A1: stage 1)
+            from .protocol import tokenizer_for
+            for inp in _meta_inputs(meta):
+                pinned, want = tokenizer_for(preregs[0][1], inp.get("manifest_sha256") or "")
+                if pinned and want and meta["tokenizer"]["sha256"] != want:
+                    raise SystemExit(f"{meta_path}: tokenizer {meta['tokenizer']['sha256'][:12]} is not the tokenizer "
+                                     f"docs/v3 pins for this build ({want[:12]}); refusing to train")
     from .arme import check_arm_e
     arm_e = check_arm_e(meta, cfg.data)  # arm E data: every selection behind it is committed and re-hashes
     vocab, eos_id = meta["tokenizer"]["vocab_size"], meta["tokenizer"]["eos_id"]
-    train_mix = Mixture(cfg.data, meta, "train", cfg.mix, cfg.block_size)
+    train_mix = Mixture(cfg.data, meta, "train", cfg.mix, cfg.block_size, cfg.starts, cfg.note_q)
     val_mix = Mixture(cfg.data, meta, "val", "natural", cfg.block_size)
     tokens_per_step = cfg.micro_batch * cfg.block_size * cfg.grad_accum
     if ck is None and cfg.epochs > 0:

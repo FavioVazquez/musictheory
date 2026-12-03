@@ -33,9 +33,9 @@ def test_v2_manifests_are_not_phase_ones(tmp_path):
 
 
 def test_the_real_freeze_directory_gives_phase_ones_counts():
-    d = P.default_frozen_dir()
-    if not d.is_dir():
-        pytest.skip("no eval/frozen in the main checkout")
+    d = P.default_frozen_dir()  # None without git (a copy or an archive of the repository)
+    if d is None or not d.is_dir():
+        pytest.skip("no eval/frozen in the main checkout (or no git)")
     fz = story.frozen(d, [])
     assert all("-v1." in p["run"] and "v2" not in p["run"] for p in fz["pools"]), [p["run"] for p in fz["pools"] if "v2" in p["run"] or "-v1." not in p["run"]][:5]
     # phase one's published counts (the mount of cd90df5, 2026-11-29): 51 pools, 246,000 generations, 472,383 baseline samples

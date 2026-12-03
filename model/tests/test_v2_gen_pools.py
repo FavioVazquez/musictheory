@@ -7,6 +7,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 SCRIPTS = Path(__file__).parents[1] / "scripts"
 SCRIPT = SCRIPTS / "v2_gen_pools.sh"
 CHECK = SCRIPTS / "v2_gen_check.py"
@@ -260,6 +262,8 @@ def test_prompt_lists_pinned_by_a6(tmp_path):
     assert bad.returncode == 1 and "does not match its A6-prompts sha256" in bad.stderr
 
 
+@pytest.mark.skipif(not Path("/proc/self").is_dir(), reason="v2_gen_pools.sh tells a live chain's pid by "
+                    "/proc/<pid> (Linux); without /proc a live marker is not seen")
 def test_expc_marker_written_and_removed(tmp_path):
     runs = tmp_path / "runs"
     env = {**os.environ, "RUNS_ROOT": str(runs), "PY": sys.executable, "GIT_MAIN": str(fake_main(tmp_path / "m"))}

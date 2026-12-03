@@ -143,7 +143,7 @@ async function layout(pre, path, basics) {
           }
           box.blur(); await frame();
         } else if (box.hasAttribute('data-fade') || mask(box)) out.push(`${f.id}: a box that does not scroll is faded (the cue shows only while it scrolls)`);
-        if (width >= 390) {       // M2: never below its own size, labels readable
+        if (width >= 320) {       // M2: never below its own size, labels readable; at 320 too (design, week 1: p-staff 330 in 280 at 320, ES p-8va 338 at 375 shrank: a plate over 280 px is wide)
           const pw = parseFloat(getComputedStyle(svg).getPropertyValue('--pw'));
           if (pw && sr.width < pw * 0.98 - 0.5) out.push(`${f.id}: drawn at ${Math.round(sr.width)} px, below 98% of its own ${pw} px (shrunk to fit: labels at ${Math.round(sr.width / pw * 100)}%)`);
           let min = 1e9, by = '';

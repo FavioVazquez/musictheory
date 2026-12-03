@@ -225,9 +225,9 @@ def test_eval_fields_prompt_formats_counts_and_resume(tmp_path, data_dir):
     bad.write_text(json.dumps({"prompt_id": "x", "abc": "X:1\nT:Title\nK:C\n[V:1]C|\n"}) + "\n")
     from mtmodel.corpus import LeakageError
     with pytest.raises(LeakageError):
-        sample(str(run), "best", str(bad), 1, [1.0], max_new_tokens=4, device="cpu")
-    uncond = sample(str(run), "latest", None, None, [0.8, 1.5], n_total=3, min_p=0.05, max_new_tokens=6,
-                    device="cpu", arm="C")
+        sample(str(run), "best", str(bad), 1, [1.0], max_new_tokens=4, batch=4, device="cpu")
+    uncond = sample(str(tmp_path / "pool-C"), str(run / "ckpt" / "latest.pt"), None, None, [0.8, 1.5], n_total=3,
+                    min_p=0.05, max_new_tokens=6, batch=4, device="cpu", arm="C")  # a pool of its own
     assert len(uncond) == 6 and all(u["prompt_bars"] is None and u["prompt_category"] is None for u in uncond)
     assert all(u["min_p"] == 0.05 and u["max_total_tokens"] == 2048 for u in uncond)
 
@@ -558,9 +558,9 @@ def test_sample_unseen_flag_on_every_row(tmp_path, data_dir):
     assert all("unseen" not in r for r in sample(str(seen), "latest", None, n_total=2, max_new_tokens=8,
                                                   device="cpu"))
     from mtmodel.sample import main as sample_main
-    sample_main(["--run", str(run), "--checkpoint", "latest", "--n-total", "4", "--max-new-tokens", "8",
-                 "--device", "cpu", "--unseen"])
-    assert sum(1 for x in open(run / "samples" / "index.jsonl") if json.loads(x)["unseen"]) == 4
+    sample_main(["--run", str(run), "--checkpoint", "latest", "--n-total", "3", "--max-new-tokens", "8",
+                 "--device", "cpu", "--unseen", "--batch", "2"])   # the finished pool: nothing to add
+    assert sum(1 for x in open(run / "samples" / "index.jsonl") if json.loads(x)["unseen"]) == 3
 
 
 def test_unseen_mark_inside_every_sample_file(tmp_path, data_dir):
@@ -643,3 +643,110 @@ def test_prereg_gate_reads_the_effective_protocol(tmp_path):
     subprocess.run(git + ["-C", str(lane), "commit", "-qam", "bad"], check=True)
     with pytest.raises(SystemExit, match="bad amendment entry"):
         pins()
+
+
+@pytest.fixture(scope="module")
+def headed_run(tmp_path_factory):
+    """A tiny model trained on headed scores, so %v3h prompts can be re-derived from its own training split."""
+    from mtmodel.corpus import file_sha256
+    from mtmodel.v3prompts import header_distribution
+    d = tmp_path_factory.mktemp("headed")
+    heads = ["%v3h voices=2 bars=b3 metre=3/4", "%v3h voices=1 bars=b1 metre=4/4"]
+    recs = [{"id": f"w{i}", "abc": f"X:1\n{heads[i % 2]}\nM:3/4\nL:1/8\nK:G\n" + "GAB cde|d2B2 G2|\n" * (2 + i % 4),
+             "year": 1800, "notes": 10 + i, "experiments": ["main1909"]} for i in range(24)]
+    src = d / "train.jsonl"
+    src.write_text("".join(json.dumps(r) + "\n" for r in recs))
+    save_tokenizer(train_tokenizer([r["abc"] for r in recs], 300), d / "tok.json", "main1909")
+    prepare([str(src)], [], "main1909", str(d / "tok.json"), 32, str(d / "data"), val_frac=0.2)
+    run = d / "run"
+    train(overrides(run, d / "data", max_steps=2))
+    return run, src, header_distribution(src, "main1909"), file_sha256(src)
+
+
+def test_sample_refill_writes_the_same_samples_with_a_prompt_per_row(tmp_path, headed_run):
+    """v3 M6: mt-sample --refill runs every prompt of a temperature together (a prompt per row, finished rows
+    refilled) and writes the same files and index rows as the default lockstep path. Header prompts are drawn by
+    mtmodel.v3prompts from the model's own training split, one per sample (S9)."""
+    import shutil
+    from mtmodel.v3prompts import prompts as v3_prompts
+    run, _, (heads, p), sha = headed_run
+    rows = v3_prompts(6, 0, heads, p, sha)
+    rows[1] = {"prompt_id": "plain", "mode": "abc", "text": "X:1\nK:D\nDEF|"}
+    rows[2] = {"prompt_id": "uncond", "mode": "abc", "text": "X:1\n"}
+    prompts = tmp_path / "prompts.jsonl"
+    prompts.write_text("".join(json.dumps(r) + "\n" for r in rows))
+    out = tmp_path / "out"
+    kw = dict(n=None, n_total=6, temperatures=[0.8, 1.0], max_new_tokens=60, batch=2, device="cpu", min_p=0.05)
+    ck = str(run / "ckpt" / "latest.pt")
+    plain = sample(str(out), ck, str(prompts), **kw)
+    files = {r["sample_id"]: (out / "samples" / f"{r['sample_id']}.abc").read_text() for r in plain}
+    shutil.rmtree(out / "samples")
+    refilled = sample(str(out), ck, str(prompts), refill=True, **kw)
+    drop = lambda rows: sorted(json.dumps({k: v for k, v in r.items() if k != "refill"}) for r in rows)  # noqa: E731
+    assert drop(refilled) == drop(plain) and {r["refill"] for r in refilled} == {True}
+    assert {r["sample_id"]: (out / "samples" / f"{r['sample_id']}.abc").read_text() for r in refilled} == files
+    assert len({r["prompt_id"] for r in refilled}) == 6 and any("%v3h" in f for f in files.values())
+
+
+def test_sample_refuses_a_chosen_reused_or_foreign_header(tmp_path, headed_run):
+    """S9: mt-sample re-derives every %v3h prompt from the checkpoint's own training split and refuses, before
+    sampling, a hand-written header, a stamped but edited one, one drawn from another file, or one reused."""
+    import numpy as np
+    from mtmodel.v3prompts import prompts as v3_prompts
+    run, _, (heads, p), sha = headed_run
+    ck = str(run / "ckpt" / "latest.pt")
+
+    def try_rows(rows, **kw):
+        f = tmp_path / "p.jsonl"
+        f.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        return sample(str(tmp_path / "o"), ck, str(f), max_new_tokens=4, device="cpu", **{"n": None, **kw})
+
+    with pytest.raises(SystemExit, match="never chosen"):
+        try_rows([{"prompt_id": "h", "mode": "abc", "text": "X:1\n%v3h voices=2 bars=b3 metre=3/4\n"}], n_total=1)
+    good = v3_prompts(2, 0, heads, p, sha)
+    edited = [dict(r) for r in good]
+    edited[0]["text"] = "X:1\n" + next(h for h in heads if h not in good[0]["text"]) + "\n"
+    with pytest.raises(SystemExit, match="do not re-derive"):
+        try_rows(edited, n_total=2)
+    foreign = v3_prompts(2, 0, ["%v3h voices=4 bars=b5 metre=6/8"], np.array([1.0]), sha)
+    with pytest.raises(SystemExit, match="do not re-derive"):
+        try_rows(foreign, n_total=2)
+    other_file = v3_prompts(2, 0, heads, p, "0" * 64)
+    with pytest.raises(SystemExit, match="another training split"):
+        try_rows(other_file, n_total=2)
+    with pytest.raises(SystemExit, match="never chosen"):     # 4 samples cycle 2 prompts: seeds 2, 3 reuse them
+        try_rows(good, n_total=4)
+    assert not (tmp_path / "o" / "samples" / "index.jsonl").exists()
+    assert len(try_rows(good, n_total=2)) == 2
+
+
+
+def test_a_no_header_model_refuses_header_prompts(tmp_path, headed_run):
+    """Re-audit note b (2026-12-03): a checkpoint whose data was prepared with --strip-v3h gets X:1 prompts only."""
+    from mtmodel.v3prompts import prompts as v3_prompts
+    run, src, (heads, p), sha = headed_run
+    d = tmp_path / "stripped"
+    prepare([str(src)], [], "main1909", str(src.parent / "tok.json"), 32, str(d), val_frac=0.2, strip_v3h=True)
+    r2 = tmp_path / "r2"
+    train(overrides(r2, d, max_steps=2))
+    f = tmp_path / "p.jsonl"
+    f.write_text("".join(json.dumps(r) + "\n" for r in v3_prompts(2, 0, heads, p, sha)))
+    with pytest.raises(SystemExit, match="trained without headers"):
+        sample(str(tmp_path / "o"), str(r2 / "ckpt" / "latest.pt"), str(f), n=None, n_total=2, max_new_tokens=4,
+               device="cpu")
+
+
+def test_a_resume_must_keep_the_pools_layout(tmp_path, data_dir):
+    """Audit of ec9dbf2, finding 6: under bf16 a pool's samples depend on its batch layout, so a resume with another
+    --batch or --refill is refused; every row records both."""
+    run = tmp_path / "s"
+    train(overrides(run, data_dir, max_steps=2))
+    rows = sample(str(run), "latest", None, n_total=3, max_new_tokens=4, batch=2, device="cpu")
+    assert {(r["batch"], r["refill"]) for r in rows} == {(2, False)}
+    with pytest.raises(SystemExit, match="resuming with"):
+        sample(str(run), "latest", None, n_total=5, max_new_tokens=4, batch=3, device="cpu")
+    with pytest.raises(SystemExit, match="resuming with"):
+        sample(str(run), "latest", None, n_total=5, max_new_tokens=4, batch=2, device="cpu", refill=True)
+    with pytest.raises(SystemExit, match="one invocation"):      # the same layout: still no resume of a v3 pool
+        sample(str(run), "latest", None, n_total=5, max_new_tokens=4, batch=2, device="cpu")
+    assert sample(str(run), "latest", None, n_total=3, max_new_tokens=4, batch=2, device="cpu") == []   # finished

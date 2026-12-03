@@ -427,6 +427,10 @@ def test_pools_freeze_guard_matches_eval_manifest(tmp_path):
     assert not ok and rows[1]["sample_id"] in msg
 
 
+# the cards render audio (the SoundFont through fluidsynth, then ffmpeg); without either they stay text and carry no
+# incipit_bars (director 2026-12-03: the skip its siblings have)
+@pytest.mark.skipif(not any((page.synth.ROOT / "soundfonts").glob("*.sf[23]")) or not __import__("shutil").which("ffmpeg"),
+                    reason="no SoundFont or no ffmpeg")
 def test_pools_page_tabs_labels_prompt_bars_and_pending_banner(tmp_path):
     import json
 

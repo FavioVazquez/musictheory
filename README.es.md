@@ -433,6 +433,11 @@ Llegará con la redacción final.
   congelación, no por el texto de su encabezado. El registro público es el manifiesto SHA-256 del gist del 24 de
   noviembre de 2026 (los gists del 26 y del 30 de noviembre cubren los archivos enmendados), explicado en
   [docs/TIMESTAMPS.md](docs/TIMESTAMPS.md).
+- Algunas fuentes citadas no respondieron en la comprobación de enlaces del 3 de diciembre de 2026. Las citas se
+  quedan como están: dicen de dónde salió un dato. `brahms.ircam.fr` (Steve Reich, citado en el capítulo "Lo que vino
+  después" del sitio) estaba caído ese día. El informe de datos fechado
+  `data/reports/v2/frame/a3_kern/accounts_2026-11-23.txt` nombra dos servidores de Humdrum,
+  `data.musicxml.humdrum.org` y `wiki.humdrum.org`, que no respondieron.
 
 <a id="licence"></a>
 

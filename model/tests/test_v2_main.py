@@ -3,13 +3,29 @@ preflight of each experiment and the guard; resume; and v2_guard.sh's WATCH / co
 
 import json
 import os
+import shutil
 import subprocess
 from pathlib import Path
+
+import pytest
 
 SCRIPTS = Path(__file__).parents[1] / "scripts"
 MAIN = SCRIPTS / "v2_main.sh"
 GUARD = SCRIPTS / "v2_guard.sh"
 DIRS = ("v2-main1909-fulltext", "v2-calib1890-fulltext", "v2-main1909-scores")
+
+
+def _rulings_on_main() -> bool:
+    """v2_main.sh reads R1 from `git show main:docs/v2/RULINGS.md`: false in a copy without git or without main."""
+    if not shutil.which("git"):
+        return False
+    r = subprocess.run(["git", "-C", str(SCRIPTS.parents[1]), "show", "main:docs/v2/RULINGS.md"], capture_output=True,
+                       text=True)
+    return r.returncode == 0 and any(ln.startswith("## R1,") for ln in r.stdout.splitlines())
+
+
+needs_main_rulings = pytest.mark.skipif(not _rulings_on_main(), reason="v2_main.sh needs a git repository whose main "
+                                        "has docs/v2/RULINGS.md with R1 (git show main:)")
 
 
 def setup(tmp_path, audit=True, preflight_fail="", main_rc=0, recipe="FINAL RECIPE: 100m at 1x (pilot gate passed at 1x; no remedy)", guard_up=True):
@@ -45,6 +61,7 @@ def run(env, **extra):
     return subprocess.run(["bash", str(MAIN)], capture_output=True, text=True, env={**env, **extra}, timeout=60)
 
 
+@needs_main_rulings
 def test_full_order_and_markers(tmp_path):
     runs, state, calls, env = setup(tmp_path)
     r = run(env)
@@ -71,12 +88,14 @@ def test_full_order_and_markers(tmp_path):
     assert r2.returncode == 0 and len(calls.read_text().splitlines()) == len(lines)
 
 
+@needs_main_rulings
 def test_stops_without_data_audit(tmp_path):
     runs, state, calls, env = setup(tmp_path, audit=False)
     r = run(env)
     assert r.returncode == 1 and "MAIN STOPPED at preflight" in r.stdout and not calls.exists()
 
 
+@needs_main_rulings
 def test_stops_on_failed_preflight(tmp_path):
     runs, state, calls, env = setup(tmp_path, preflight_fail="control")
     r = run(env)
@@ -85,6 +104,7 @@ def test_stops_on_failed_preflight(tmp_path):
     assert not (state / "preflight.done").exists()
 
 
+@needs_main_rulings
 def test_stops_without_guard_and_on_failed_runs(tmp_path):
     runs, state, calls, env = setup(tmp_path, guard_up=False)
     r = run(env, GUARD_WAIT_S="5")
@@ -95,6 +115,7 @@ def test_stops_without_guard_and_on_failed_runs(tmp_path):
     assert r.returncode == 1 and "main_runs.sh exited 4" in r.stdout and not (state / "runs.done").exists()
 
 
+@needs_main_rulings
 def test_recipe_from_final_recipe_and_bad_recipe(tmp_path):
     runs, state, calls, env = setup(tmp_path, recipe="FINAL RECIPE: 100m at 2x (pilot gate failed at 1x; remedy 2x)")
     r = run(env)
@@ -105,6 +126,7 @@ def test_recipe_from_final_recipe_and_bad_recipe(tmp_path):
     assert r.returncode == 1 and "MAIN STOPPED at recipe" in r.stdout
 
 
+@needs_main_rulings
 def test_dry_run_writes_no_markers(tmp_path):
     runs, state, calls, env = setup(tmp_path, guard_up=False)
     r = run(env, DRY_RUN="1")

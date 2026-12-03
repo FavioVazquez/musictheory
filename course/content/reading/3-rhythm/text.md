@@ -262,6 +262,8 @@ aloud ("ONE and two and"), then press play to check.
 
 {{practice read k525 13.714-17.143 | Bar 9 of the second staff (Violin 2), before you hear it: which way do the stems point, on the first chord and on the eighth notes after it? | the chord up, the eighths down* | all up | the chord down, the eighths up | The chord up, the eighths down. The chord's two notes, D and B, sit below the staff, so its stem goes up; the eighth notes, C and D, sit above the middle line, so their stems go down. The direction changes nothing in the sound. Press play to hear bars 9 and 10.}}
 
+{{drills To keep reading rhythms, tapped against a count: | rhythm-R1 whole, half and quarter notes | rhythm-R3 dotted notes | rhythm-R5 sixteenths}}
+
 @@ deeper-counting
 ### Counting aloud, and the C sign
 

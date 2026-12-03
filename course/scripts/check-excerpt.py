@@ -45,5 +45,26 @@ for lang, bars, want in CASES:
         if " , " in v or "{" in v:
             bad += 1
             print(f"FAIL {lang} {bars} {k}: {v!r} has an empty part or a placeholder")
-print(f"{'ok  ' if not bad else 'FAIL'} Q-EXSTR: {n} string(s), {bad} finding(s)")
+# at:N and at:A-B (week 1, design SHIP P2-1: L6 v16's "the long wedges ... under bars 10 to 16" kept only bar 10's system,
+# the diminuendo in bars 14-16 outside the box): a sign target shows the system holding bar N, or every system holding bars
+# A to B (within the cap); the token reads both forms
+def _sys(y0, ms, kinds=()):
+    return {"y0": y0, "y1": y0 + 200, "measures": ms, "notes": set(), "kinds": set(kinds), "kind_y": {}}
+INFO = {"w": 880, "h": 2000, "suffix": "", "jumps": {},
+        "systems": [_sys(0, ["m1", "m2", "m3"], ["hairpin"]), _sys(220, ["m4", "m5", "m6"], ["hairpin"]), _sys(440, ["m7", "m8"], ["hairpin"])]}
+LAB = {f"m{i}": str(i) for i in range(1, 9)}
+for at, keep in (("2", [0]), ("5", [1]), ("2-5", [0, 1]), ("4-6", [1]), ("2-8", [0, 1])):
+    n += 1
+    got = (excerpt.choose(INFO, "hairpin", LAB, at) or {}).get("keep")
+    if got != keep:
+        bad += 1
+        print(f"FAIL choose at:{at}: keeps systems {got}, not {keep}")
+for tok, want in (("at:10", ("10", None)), ("at:10-16", ("10", "16")), ("at:x", None), ("at:10-", None)):
+    n += 1
+    m = excerpt.AT_RE.match(tok) if hasattr(excerpt, "AT_RE") else None
+    got = (m.group(1), m.group(2)) if m else None
+    if got != want:
+        bad += 1
+        print(f"FAIL token {tok}: read as {got}, not {want}")
+print(f"{'ok  ' if not bad else 'FAIL'} Q-EXSTR: {n} string(s) and case(s), {bad} finding(s)")
 sys.exit(1 if bad else 0)

@@ -5,7 +5,8 @@ scrolled back up would push the text).
 
     systems(svg_text)                       -> {"w", "h", "suffix", "systems": [{y0, y1, measures: [ids], notes: {ids}, kinds: {..}}]}
     choose(info, type, labels, at=None)     -> {"keep": [system indexes], "vb": (y0, h), "more": bool, "bars": (a, b)} or None
-                                               (at: a bar label, for a sign target: show the system holding that bar)
+                                               (at: a bar label "N", or "A-B", for a sign target: show the system
+                                               holding bar N, or the systems holding bars A to B)
 
 Units are the outer SVG's (Verovio's viewBox is 880 wide): the inner "definition-scale" drawing is scaled by w / its own
 width and moved by the page margin. A system's extent is read from its staff lines and the origins of what it draws
@@ -18,6 +19,7 @@ import re
 PAD = 24            # outer units below the chosen systems (lyrics, dynamics stay inside) ...
 PAD_TOP = 80        # ... and above: a word's origin is its baseline, so text over the staff (note names, tempo, a segno,
                     # dynamics) reaches 23-32 units above the highest origin (Q-INPLACE's crop guard, lessons 1, 2, 6, 7)
+AT_RE = re.compile(r"^at:(\d+)(?:-(\d+))?$")      # a sign target's at:N, or at:A-B (the systems holding bars A to B)
 CAP_SYSTEMS = 2     # at most two systems ...
 CAP_H = 560         # ... and at most 560 units tall at natural size (one system of a four-staff score is ~350)
 
@@ -96,11 +98,14 @@ def choose(info: dict, type_: str, labels: dict[str, str], at: str | None = None
     bars = None
     m = re.match(r"^bars:(\d+)-(\d+)$", type_)
     if at is not None and not m:      # at:N (design P2-1 on cc81a3e): the system holding bar N; the light stays type_
-        sa = sys_of_label.get(str(at))
+        # at:A-B (design SHIP P2-1, week 1): every system holding bars A to B, within the cap
+        a_, _, b_ = str(at).partition("-")
+        sa = sys_of_label.get(a_)
         if sa is None:
             return None
-        keep = _cap(info, sa, sa)
-        more = any(type_ in s["kinds"] for i, s in enumerate(ss) if i not in keep)
+        sb = max([sys_of_label[str(k)] for k in range(int(a_), int(b_) + 1) if str(k) in sys_of_label] or [sa]) if b_ else sa
+        keep = _cap(info, sa, sb)
+        more = sb > keep[-1] or any(type_ in s["kinds"] for i, s in enumerate(ss) if i not in keep)
     elif m:
         a, b = m.group(1), m.group(2)
         sa = sys_of_label.get(a)

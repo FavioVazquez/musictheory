@@ -21,6 +21,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from .corpus import is_v3h_at
+
 STEPS = "CDEFGAB"
 SEMI = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 SHARP_ORDER = "FCGDAEB"
@@ -170,7 +172,10 @@ def transpose_abc(text: str, s: int) -> str:
             voices[vid] = _Voice(*header_key)
         return voices[vid]
 
-    for line in lines:
+    for i, line in enumerate(lines):
+        if is_v3h_at(lines, i):  # v3 header (prereg 2.2): a function of notes and metre, byte-identical in every key
+            out.append(line)
+            continue
         fm = re.match(r"^([A-Za-z]):(.*)$", line)
         if fm and (in_header or not line.startswith("[")):
             name, value = fm.groups()

@@ -229,6 +229,34 @@ def site_links(text):
     return SRC_LINK.sub(page, text)
 
 
+DRILLS = re.compile(r"\{\{drills\s+([^|}]+)((?:\|[^|}]*)+)\}\}")
+
+
+def practice_built():
+    """the practice tool is in this build (as basics.practice_on, read from the modules the lesson pages copy): asked
+    for (PRACTICE=1) and studio's practice.js in the module package"""
+    mods = Path(os.environ.get("STUDIO_MODULES", COURSE / "work" / "modules" / "studio-modules"))
+    return os.environ.get("PRACTICE") == "1" and (mods / "practice.js").exists()
+
+
+def lesson_drills(text, on):
+    """{{drills LEAD | ID text | ID text ...}} in a lesson (reading-music 2026-12-02, the basics page's token): with the
+    practice tool in the build, LEAD and links to the basics page's panel at each level (#practice=ID); without it,
+    nothing (as on the basics page: no trace of a tool the build does not have)"""
+    def one(m):
+        items = [x.strip() for x in m.group(2).split("|")[1:] if x.strip()]
+        links = []
+        for it in items:
+            did, _, t = it.partition(" ")
+            if not re.fullmatch(r"[a-z]+-[A-Z]\d+", did) or not t.strip():
+                raise SystemExit(f"drills: bad item {it!r} in {m.group(0)[:80]}")
+            links.append(f"[{t.strip()}](../reading/basics/index.html#practice={did})")
+        if not links:
+            raise SystemExit(f"drills needs a lead and at least one 'ID text': {m.group(0)[:80]}")
+        return f"{m.group(1).strip()} " + ", ".join(links) + "." if on else ""
+    return DRILLS.sub(one, text)
+
+
 def generate(lang="en"):
     """work/reading-content/<site slug>/{chapter.json, text.md} for every shipped lesson; returns the site slugs"""
     tr = track(lang)
@@ -243,6 +271,7 @@ def generate(lang="en"):
         if not (ui.get("basics_line") and ui.get("basics_link")):
             raise SystemExit("reading.json ui: basics_line and basics_link are needed while the basics page ships")
         line = f'{ui["basics_line"]} [{ui["basics_link"]}](../reading/basics/index.html)'
+    drills_on = _bs.ships(tr) and practice_built()     # the lessons' {{drills}} lead to the basics page's panel
 
     for i, (n, slug, d) in enumerate(items):
         les = json.loads((d / "lesson.json").read_text())
@@ -260,7 +289,7 @@ def generate(lang="en"):
         g.mkdir(parents=True)
         (g / "chapter.json").write_text(json.dumps(chapter_data(les, n, slug, _nav(items, i, ui, lang), ui, numbered(items)),
                                                    ensure_ascii=False, indent=1) + "\n")
-        (g / "text.md").write_text(chapter_text(site_links(text), ui, line))
+        (g / "text.md").write_text(chapter_text(lesson_drills(site_links(text), drills_on), ui, line))
         slugs.append(PREFIX + slug)
     return slugs
 

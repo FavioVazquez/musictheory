@@ -106,7 +106,7 @@ A **hairpin** is a pair of lines under the notes that open or close as you read 
 closing means *diminuendo*, getting softer.[[wiki-dynamics]] Under bar 10, and from bar 12 into bar 13, the hairpins
 open; from bar 14 a long one closes to bar 16.[[brandus-1847]]
 
-{{visual highlight waltz hairpin at:10 | Look for: the long wedges between the staves under bars 10 to 16. | Under bar 10, and from bar 12 into bar 13, they open to the right: crescendo. From bar 14 to bar 16 one closes: diminuendo.}}
+{{visual highlight waltz hairpin at:10-16 | Look for: the long wedges between the staves under bars 10 to 16. | Under bar 10, and from bar 12 into bar 13, they open to the right: crescendo. From bar 14 to bar 16 one closes: diminuendo.}}
 
 @@ story-4
 ### 4. Curves and an accent

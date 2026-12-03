@@ -42,6 +42,18 @@ def ships(tr):
     return "basics" in tr.get("ship", []) and (BASICS / "page.json").exists()
 
 
+PRACTICE_PANEL = '<div class="m practice-wrap"><div class="practice-panel" id="practice"></div></div>'
+PRACTICE_HEAD = (
+    ('<link rel="stylesheet" href="../../assets/course.css">',
+     '<link rel="stylesheet" href="../../studio-modules/practice.css">'),
+    ('<script src="plates.js"></script>',
+     '<script src="../../studio-modules/practice.js"></script>\n'
+     '<script>(function(){var el=document.getElementById("practice");'
+     'if(el&&window.StudioModules&&StudioModules.ReadingPractice)'
+     'window.__practice=new StudioModules.ReadingPractice(el,{base:"../../studio-modules/",samples:"../../how-to-listen/samples/"});})();</script>'),
+)
+
+
 def practice_on(out):
     """the practice tool is in this build: asked for (PRACTICE=1) and studio's module present in the hub's copy"""
     return os.environ.get("PRACTICE") == "1" and (out / "studio-modules" / "practice.js").exists()
@@ -184,11 +196,12 @@ class Page:
             acts.append(self.see_link(see[0]))
         tap = f'<span class="rp-tap">{self.T("basics.tap_hint")}</span>' if data else ""
         pw = re.search(r'--pw:([\d.]+)', svg)
-        # wider than a phone's column (about 340 px): on a phone it scrolls in its box, so the box takes focus (keyboard).
+        # wider than the narrowest phone's column (280 px at 320; design, week 1: at 340 p-staff 330 shrank into 280 at
+        # 320 and ES p-8va 338 at 375): on a phone it scrolls in its box, so the box takes focus (keyboard).
         # These static attributes are the no-script fallback; plates.js keeps the tab stop and the role only while the box
         # really scrolls, and names it with the short data-scroll-label (design 2026-12-01: no dead tab stops on a desktop)
         wide = (f' rp-wide" tabindex="0" role="region" aria-labelledby="{cap_id}" data-scroll-label="{esc(self.T("basics.scroll_label"))}'
-                if pw and float(pw.group(1)) > 340 else "")
+                if pw and float(pw.group(1)) > 280 else "")
         return (f'<figure class="rd-plate" id="{fid}" data-plate="{pid}"{data}>'
                 f'<div class="rp-box{wide}">{svg}</div>'
                 f'<figcaption id="{cap_id}"><span class="rp-cap">{_md(cap[0])}</span>'
@@ -209,10 +222,22 @@ class Page:
             print(f"note: {pid}: its tap sprite was made from other notes (tap_src): taps play the plate's own sound")
             return None
         dst = self.out / "media" / f"{pid}.tap.mp3"
-        if not dst.exists():
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(spr), "-ac", "1", "-ar", "44100",
-                            "-b:a", "128k", str(dst)], check=True)
-        how = "plate tap sprite (each note rendered alone), transcoded, no gain"
+        # the MP3 keeps the sprite's level (Q-TAPMP3, week 1): a plain transcode came out 0.45 dB under the sprite on
+        # every note (studio, 2026-12-02), so the transcode is measured against the sprite and that offset taken back
+        # out; every note's attack within 0.25 dB of the sprite's, or the build stops
+        from course import taplevel
+        enc = lambda gain: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(spr), "-ac", "1", "-ar", "44100"]
+                                          + (["-af", f"volume={gain:.3f}dB"] if gain else []) + ["-b:a", "128k", str(dst)], check=True)
+        if not dst.exists() or taplevel.problems(spr, dst, j["tap"]):
+            enc(0)
+            off = taplevel.median_db(taplevel.note_db(spr, dst, j["tap"]))
+            if abs(off) > 0.02:
+                enc(-off)
+            bad = taplevel.problems(spr, dst, j["tap"])
+            if bad:
+                dst.unlink()
+                raise SystemExit(f"basics: {pid}.tap.mp3 is off its sprite by more than {taplevel.LIMIT_DB} dB (Q-TAPMP3): {'; '.join(bad[:5])}")
+        how = "plate tap sprite (each note rendered alone), transcoded, its level matched to the sprite"
         if self.note:
             self.note(dst.name, [self.parents[pid]], how)
         else:
@@ -311,7 +336,7 @@ def render_block(bid, md, pg, md_html):
 def build_page(out, lang, items):
     """out/reading/basics/index.html (and media/) for this language; returns the page path"""
     from . import i18n
-    from .build import md_blocks, md_html, sources_csv, write_derived_rows, _host, ko, PUBLISHABLE
+    from .build import md_blocks, md_html, sources_csv, write_derived_rows, _host, src_link, ko, PUBLISHABLE
     from .page import lang_bits
     from .reading import track
     tr = track(lang)
@@ -340,6 +365,13 @@ def build_page(out, lang, items):
             toc.append(f'<li><a href="#{bid}">{re.sub(r"<[^>]+>", "", group)}</a></li>')
         sections.append(f'<section class="blk bs-sec" id="{bid}"><div class="m prose">{h}</div></section>')
     body = "\n".join(sections)
+    if pg.practice:     # the panel the drills' #practice=ID links open (reading-music 2026-12-02): one, in the section of
+        i = body.rfind('<aside class="drills">')        # the last drills list, after its prose (outside the prose styles)
+        k = body.find("</div></section>", i)
+        if i < 0 or k < 0:
+            raise SystemExit("basics: practice is on but no drills list to put the panel after")
+        k += len("</div>")
+        body = body[:k] + PRACTICE_PANEL + body[k:]
     hero = md_html(blocks.get("hero", ""), lambda *a, **k: "")[0]
 
     # citations: [[id,...]] numbered in order of first use, page top to bottom
@@ -359,7 +391,7 @@ def build_page(out, lang, items):
     hero, body = rx.sub(cite, hero), rx.sub(cite, body)
     sources = "\n".join(
         f'<li id="src-{n}">{by_id[sid]["text"]}'
-        f'{f" <a href={json.dumps(by_id[sid]["url"])}>{esc(_host(by_id[sid]["url"]))}</a>" if by_id[sid].get("url") else ""}</li>'
+        f'{src_link(by_id[sid].get("url"))}</li>'
         for sid, n in sorted(order.items(), key=lambda kv: kv[1]))
 
     # credits: the parent row of every plate on the page (engravings inlined, sounds in media/)
@@ -393,6 +425,11 @@ def build_page(out, lang, items):
            "FOOTER_SOURCES": esc(tr.get("ui", {}).get("footer_sources", ""))}
     for k, v in rep.items():
         tpl = tpl.replace(f"%%{k}%%", v)
+    if pg.practice:     # studio's practice bundle: its stylesheet after the course's, its script after the plates'
+        for a, b in PRACTICE_HEAD:
+            if tpl.count(a) != 1:
+                raise SystemExit(f"basics: practice: the template has {tpl.count(a)} of {a!r}, want 1")
+            tpl = tpl.replace(a, a + "\n" + b)
     left = re.findall(r"\{\{[A-Za-z_]+(?::[\w.]+)?[^}]*\}\}|%%[A-Z_]+%%", tpl)
     if left:
         raise SystemExit(f"basics: unfilled {sorted(set(left))[:8]}")

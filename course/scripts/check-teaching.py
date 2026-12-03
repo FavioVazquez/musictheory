@@ -310,7 +310,11 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     strict = "--strict" in sys.argv
     out = Path(args[0]) if args and Path(args[0]).is_dir() else COURSE / "out"
-    slugs = [a for a in args if not Path(a).is_dir()] or sorted(p.name for p in out.iterdir() if (p / "index.html").exists() and (p / "data.js").exists())
+    # the chapters only: a Reading music lesson (reading-N-..., and the basics hub reading/) also has an index.html and a
+    # data.js, but no content/SLUG/chapter.json; on a reading-on tree the check stopped at reading-0-the-page (FileNotFoundError
+    # after 11 of 14 chapters, hidden by the chain's grep; week 1). A lesson is checked by check-reading.
+    slugs = [a for a in args if not Path(a).is_dir()] or sorted(p.name for p in out.iterdir() if (p / "index.html").exists() and (p / "data.js").exists()
+                                                                and (COURSE / "content" / p.name / "chapter.json").exists())
     numbers = {}
     for cj in COURSE.glob("content/*/chapter.json"):
         try:

@@ -36,6 +36,15 @@ def package(out: Path) -> Path:
     (d / "modules.js").write_text(bundle_head() + (WEB / "sound.js").read_text(encoding="utf-8") + "\n" + (MOD / "modules.js").read_text(encoding="utf-8"), encoding="utf-8")
     shutil.copy2(MOD / "SPEC.md", d / "SPEC.md")
     shutil.copy2(MOD / "OFL-Leipzig.txt", d / "OFL-Leipzig.txt")  # the clef outlines in modules.js come from Leipzig (SIL OFL 1.1)
+    # the reading-practice tool (2026-11-29): a bundle of its own, so a page that does not practise loads nothing more;
+    # its strings in every catalogue language, then its parts in load order; the glyph and rhythm files carry Leipzig
+    # outlines and sit beside OFL-Leipzig.txt (release's guard, 396c41f)
+    ptab = {lang: i18n.js_table(lang, ("practice",)) for lang in i18n.LANGS}
+    ptab = {k: v for k, v in ptab.items() if v or k == "en"}
+    (d / "practice.js").write_text(f"MT_I18N.add({json.dumps(ptab, ensure_ascii=False, separators=(',', ':'))});\n" + "\n".join(
+        (MOD / f).read_text(encoding="utf-8") for f in PRACTICE_JS), encoding="utf-8")
+    for f in ("practice.css", "practice-glyphs.json", "practice-rhythms.json"):
+        shutil.copy2(MOD / f, d / f)
     for old in (d / "fonts").glob("*"):
         old.unlink()  # only files this writer owns
     faces = [("Newsreader", "newsreader-latin-opsz-normal.woff2", "200 800", "normal", "newsreader"),
@@ -57,6 +66,7 @@ def package(out: Path) -> Path:
 
 
 I18N_NS = ("sound", "modules")
+PRACTICE_JS = ("practice-core.js", "practice-levels.js", "practice-tap.js", "practice-input.js", "practice.js")  # the practice bundle, in load order
 
 
 def bundle_head() -> str:

@@ -1,4 +1,6 @@
 import json
+import shutil
+import subprocess
 from pathlib import Path
 
 import numpy as np
@@ -9,6 +11,24 @@ from mtmodel.prepare import prepare
 from mtmodel.tokenizer import MODE_TOKENS, MusicTokenizer, save_tokenizer, train_tokenizer
 
 TOY = Path(__file__).parents[1] / "fixtures" / "toy_corpus.jsonl"
+BOX_PATH = "/usr/bin:/bin"  # the build_data.sh tests pin PATH to this
+
+
+def _box_shell_missing() -> str:
+    """Why build_data.sh cannot run under BOX_PATH here (empty when it can): it needs sha256sum and bash >= 4."""
+    if not shutil.which("sha256sum", path=BOX_PATH):
+        return f"no sha256sum on PATH={BOX_PATH}"
+    bash = shutil.which("bash", path=BOX_PATH)
+    if not bash:
+        return f"no bash on PATH={BOX_PATH}"
+    v = subprocess.run([bash, "-c", 'echo "${BASH_VERSINFO[0]}"'], capture_output=True, text=True).stdout.strip()
+    return "" if v.isdigit() and int(v) >= 4 else f"bash {v or '?'} on PATH={BOX_PATH}; build_data.sh needs bash >= 4"
+
+
+VENV_PY = Path(__file__).parents[1] / ".venv" / "bin" / "python"
+needs_venv = pytest.mark.skipif(not VENV_PY.exists(), reason="build_data.sh runs model/.venv/bin/python (uv sync "
+                                "in model/ makes it)")
+needs_box_shell = pytest.mark.skipif(bool(_box_shell_missing()), reason=_box_shell_missing() or "-")
 
 
 def write_jsonl(path, recs):
@@ -62,9 +82,24 @@ def test_guards_reject(tmp_path, rec):
         list(iter_records([p], "main1909"))
 
 
-def test_composed_before_published_after_is_allowed(tmp_path):
-    p = write_jsonl(tmp_path / "t.jsonl", [{"id": "a", "abc": "X:1\n", "year": 1905, "first_pub_year": 1915,
+def test_composed_by_the_cutoff_but_first_published_after_it_is_refused(tmp_path):
+    """INTENT's availability rule: a work counts only if composed AND (if published) first published by the cutoff,
+    i.e. the latest known date (leakage audit of v3 F1, 2026-12-03; until then the earliest date was used)."""
+    p = write_jsonl(tmp_path / "t.jsonl", [{"id": "a", "abc": "X:1\n", "year": 1909, "first_pub_year": 1912,
                                             "experiments": ["main1909"]}])
+    with pytest.raises(LeakageError, match="dated 1912 is after the main1909 cutoff 1909"):
+        list(iter_records([p], "main1909"))
+    q = write_jsonl(tmp_path / "c.jsonl", [{"id": "b", "abc": "X:1\n", "year": 1885, "first_pub_year": 1891,
+                                            "experiments": ["calib1890"]}])
+    with pytest.raises(LeakageError, match="dated 1891 is after the calib1890 cutoff 1890"):
+        list(iter_records([q], "calib1890"))
+
+
+@pytest.mark.parametrize("year,pub", [(1909, 1909), (1900, 1909), (1909, None), (None, 1909)])
+def test_every_known_date_on_or_before_the_cutoff_is_allowed(tmp_path, year, pub):
+    rec = {"id": "a", "abc": "X:1\n", "experiments": ["main1909"]}
+    rec.update({k: v for k, v in (("year", year), ("first_pub_year", pub)) if v is not None})
+    p = write_jsonl(tmp_path / "t.jsonl", [rec])
     assert len(list(iter_records([p], "main1909"))) == 1
 
 
@@ -384,6 +419,7 @@ def test_calib1890_never_reads_shared_build_files(tmp_path):
         tok_main(["--input", str(shared), "--experiment", "calib1890", "--vocab-size", "300", "--out", str(tmp_path / "t.json")])
 
 
+@needs_box_shell
 def test_build_data_sh_refuses_calib1890_without_subset(tmp_path):
     import subprocess
     build = tmp_path / "data" / "build" / "v9"
@@ -396,6 +432,8 @@ def test_build_data_sh_refuses_calib1890_without_subset(tmp_path):
     assert r.returncode == 1 and "no calib1890/ subset" in r.stderr, r.stderr
 
 
+@needs_box_shell
+@needs_venv
 def test_build_data_sh_fulltext_refuses_a_changed_tokenizer(tmp_path):
     """fulltext reuses the capped build's frozen tokenizer; a tokenizer.json whose sha256 differs from that build's
     meta.json stops the script before the canary or prepare run."""
@@ -418,6 +456,8 @@ def test_build_data_sh_fulltext_refuses_a_changed_tokenizer(tmp_path):
     assert r.returncode == 2
 
 
+@needs_box_shell
+@needs_venv
 def test_build_data_sh_tokenizer_only(tmp_path):
     """TOKENIZER_ONLY=1 (v2 section 3.1): trains the tokenizer on the train inputs only, canaries only those (a val file
     with modern text does not stop it, and is never read), writes no streams, prints the sha256."""
@@ -477,6 +517,8 @@ def test_tokenizer_meta_paths_are_repo_relative(tmp_path, tok):
     assert repo_relative(loose) == str(loose)
 
 
+@needs_box_shell
+@needs_venv
 def test_build_data_sh_fulltext_from_committed_tokenizer(tmp_path):
     """v2 data: fulltext streams with a committed frozen tokenizer (model/tokenizers/<v>/<exp>), proved by its
     ../SHA256SUMS line and tokenizer.meta.json (and TOKENIZER_SHA256 when set); any mismatch stops before streams."""

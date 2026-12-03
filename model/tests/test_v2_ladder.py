@@ -3,9 +3,13 @@ import os
 import subprocess
 from pathlib import Path
 
+import pytest
+
 SCRIPT = Path(__file__).parents[1] / "scripts" / "v2_ladder.sh"
+VENV_PY = Path(__file__).parents[1] / ".venv" / "bin" / "python"
 
 
+@pytest.mark.skipif(not VENV_PY.exists(), reason="v2_ladder.sh runs model/.venv/bin/python (uv sync in model/ makes it)")
 def test_v2_ladder_stable_then_branches_smallest_first(tmp_path):
     data = tmp_path / "data" / "v9-main1909-fulltext"
     data.mkdir(parents=True)

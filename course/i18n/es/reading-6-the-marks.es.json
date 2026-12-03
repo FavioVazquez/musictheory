@@ -30,7 +30,7 @@
  "text.story-3.7": "{{hear waltz 12.4-23.1 | compases 9 a 16}}",
  "text.story-3.8": "{{choose ¿Cómo se mueve el volumen? | crece, luego se apaga* | se apaga, luego crece | no cambia | Crece hasta lo más fuerte en los compases 12 y 13 (0:17 a 0:19) y luego se apaga hasta el compás 16 (0:22).}}",
  "text.story-3.9": "Un **regulador** es un par de líneas debajo de las notas que se abren o se cierran al leer de izquierda a derecha. Si se abre, significa *crescendo*, cada vez más fuerte;\nsi se cierra, *diminuendo*, cada vez más suave.[[wiki-dynamics]] Debajo del compás 10, y del compás 12 al 13, los\nreguladores se abren; desde el compás 14, uno largo se cierra hasta el compás 16.[[brandus-1847]]",
- "text.story-3.10": "{{visual highlight waltz hairpin at:10 | Busca: las cuñas largas entre los pentagramas, debajo de los compases 10 a 16. | Debajo del compás 10, y del compás 12 al 13, se abren hacia la derecha: crescendo. Del compás 14 al 16, uno se cierra: diminuendo.}}",
+ "text.story-3.10": "{{visual highlight waltz hairpin at:10-16 | Busca: las cuñas largas entre los pentagramas, debajo de los compases 10 a 16. | Debajo del compás 10, y del compás 12 al 13, se abren hacia la derecha: crescendo. Del compás 14 al 16, uno se cierra: diminuendo.}}",
  "text.story-4.0": "### 4. Curvas y un acento",
  "text.story-4.1": "Escucha la primerísima nota. Pon el comienzo.",
  "text.story-4.2": "{{hear waltz 0-3.9 | compases 0 a 2}}",

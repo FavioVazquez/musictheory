@@ -398,6 +398,10 @@ Coming with the final write-up.
   is the SHA-256 manifest in the 24 November 2026 gist (the 26 and 30 November gists cover the amended files), explained in
   [docs/TIMESTAMPS.md](docs/TIMESTAMPS.md).
 - Known issue (found 2026-11-24, after phase one): one main1909 arm B prompt came from a score with an arranger credit. Prompt B-main1909-rag_cakewalk-02 is the first 5 bars (4 plus a pickup) of James Scott's 'Frog Legs Rag' (1906), PDMX record pdmx:QmP459Gg8em3qE6QpfaoCogABdTCaPp16WSM2ZP41nUu4o, a v1.4.2 test record. Its MusicXML names an arranger (Jake Schembri) for the single piano part. Phase one's screens did not read that field. Whether this encoding's notes differ from the 1906 Stark print is unknown, since no comparison was made. The prompt started 75 of arm B's 6,000 main1909 samples (25 per seed, 1 of 81 prompts), and the record is one of the 825 main1909 test pieces in the held-out comparisons. Phase one's results, verdicts and frozen files are unchanged. v2 applies its arranger-creator screen to every record and excludes this one.
+- Some cited sources did not answer the link check of 3 December 2026. The citations stay as written: they say
+  where a fact came from. `brahms.ircam.fr` (Steve Reich, cited in the site's chapter "What came after") was down
+  that day. The dated data report `data/reports/v2/frame/a3_kern/accounts_2026-11-23.txt` names two Humdrum hosts,
+  `data.musicxml.humdrum.org` and `wiki.humdrum.org`, that did not answer.
 
 ## Licence
 

@@ -82,6 +82,11 @@ if ! shipped=$("$here/.venv/bin/python" scripts/check-shipped.py "$out.new"); th
   echo "build-public: shipped media without a SOURCES.csv row (above): out-public left as it was" >&2
   exit 4
 fi
+# Q-HREF (director 2026-12-03): every link reads as the address it was written from (a json.dumps'd href shipped
+# Fa\u00edlde, which a browser opens as Fa/u00edlde): scripts/check-hrefs.py, its unit case and the tree
+if ! hr=$("$here/.venv/bin/python" scripts/check-hrefs.py "$out.new" 2>&1); then
+  grep -v '^ok' <<< "$hr" | head -20 >&2; echo "build-public: Q-HREF (above): out-public left as it was" >&2; exit 17
+fi
 # the recording gate (TEACHING.md "Recordings"; director 2026-11-27: a gate FAIL without an owner exception is a hard fail)
 if ! gate=$("$here/.venv/bin/python" scripts/check-gate.py "$out.new" ${chapters//,/ } 2>&1); then
   grep -E '^FAIL|^gate' <<< "$gate" >&2
@@ -165,6 +170,9 @@ fi
 if ! i18=$("$here/.venv/bin/python" scripts/check-i18n.py "$out" "$out_es.new" 2>&1); then   # Q-I18N
   grep -v '^ok' <<< "$i18" | head -40 >&2; echo "build-public: Q-I18N (above): out-public-es left as it was" >&2; exit 10
 fi
+if ! hr=$("$here/.venv/bin/python" scripts/check-hrefs.py "$out_es.new" 2>&1); then   # Q-HREF, the Spanish tree
+  grep -v '^ok' <<< "$hr" | head -20 >&2; echo "build-public: Q-HREF (above): out-public-es left as it was" >&2; exit 17
+fi
 # Q-STAVES (director 2026-11-29): no Spanish score shows an English staff name ("Violin 1" on the Spanish K. 525)
 if ! stv=$(python3 -I "$here/scripts/check-staves.py" "$out_es.new" "$out" 2>&1); then
   grep -v '^ok' <<< "$stv" | head -20 >&2; echo "build-public: English staff names on Spanish scores (above): out-public-es left as it was" >&2; exit 15
@@ -192,3 +200,19 @@ fi
 manifest "$out_es.new" course-es
 rm -rf "$out_es.old"; [ -d "$out_es" ] && mv "$out_es" "$out_es.old"; mv "$out_es.new" "$out_es"; rm -rf "$out_es.old"
 echo "build-public: $out_es from ${sha:0:12}"
+# READING-PAIR.json (studio, 2026-12-03): a pair built with the Reading music track on leaves a pointer in this worktree's
+# work/ for studio/tests/test_reading_highlight.py: {"en", "es", "sha" (40 chars, = en/build-manifest.json git_sha),
+# "built" (ISO UTC end time)}. Written last, after both trees passed every gate, via temp + mv; a -noreading pair writes none.
+if [ -f "$out/reading/index.html" ] && "$here/.venv/bin/python" -I -c "import json,sys; sys.exit(0 if json.load(open('content/course.json')).get('reading') else 1)"; then
+  python3 -I - "$here/work/READING-PAIR.json" "$out" "$out_es" "$sha" <<'PY'
+import json, os, sys, time
+dst, en, es, sha = sys.argv[1:5]
+assert len(sha) == 40 and json.load(open(os.path.join(en, "build-manifest.json")))["git_sha"] == sha, "manifest sha differs"
+tmp = f"{dst}.tmp.{os.getpid()}"
+with open(tmp, "w") as f:
+    json.dump({"en": en, "es": es, "sha": sha, "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, f, indent=1)
+    f.write("\n")
+os.replace(tmp, dst)
+print("build-public: wrote", dst)
+PY
+fi

@@ -3,12 +3,19 @@
 // (figure.rd-plate[data-src] with data-notes) on the pages given, every note is tapped once, the page's output is
 // recorded at the AudioContext's destination (an analyser on every connection to it, as Q-SIGNAL), and its onsets are
 // counted (a new attack: the level doubling back up to half its peak). One tap, one onset; a note under 0.2 s at least one. Before the fix every tap ran 150 ms (or more: a 350 ms floor) past its note's end, into the next
-// note's attack, over the first note's tail. A tap is also as loud as the same note in Play: its attack within 1.5 dB.
+// note's attack, over the first note's tail.
+// A tap is also as loud as the clip it should play (week 1, studio's rule, director 2026-12-02): its attack at the
+// destination (the peak 1024-sample RMS in its first 0.35 s) against the same clip computed from the shipped file (the
+// tap sprite's span, or the plate's own sound from the note's onset to max(end, onset + 0.2 s); starting TAP_PRE = 45 ms
+// before the onset, a 0.03 s fade in, MTSound's 0.15 s fade out ending at the clip's end), decoded in the page and read the
+// same way (studio's tapref.py, in JS). d = 20 log10(tap / ref); the page's median d (the bus level) is subtracted; a
+// tap more than 1 dB off is a finding. This replaced the comparison with Play, whose own tails and fade misread notes.
 //   node check-tap.mjs BASE PATH...      (PATHs as served)      exit 1 on a finding
 const { chromium } = await import(process.env.PLAYWRIGHT_CORE);
 const [base, ...paths] = process.argv.slice(2);
 const b = await chromium.launch({ executablePath: process.env.STUDIO_CHROME });
 let bad = 0, taps = 0, plates = 0;
+const levels = [];
 const fail = w => { bad++; console.log(`FAIL ${w}`); };
 const tap = () => {
   const taps = [], orig = AudioNode.prototype.connect;
@@ -19,10 +26,22 @@ const tap = () => {
   };
   const level = () => { let best = 0; const buf = new Float32Array(1024); for (const a of taps) { a.getFloatTimeDomainData(buf); let s = 0; for (const x of buf) s += x * x; best = Math.max(best, Math.sqrt(s / buf.length)); } return best; };
   window.__rec = ms => new Promise(res => { const env = [], t0 = performance.now(); const id = setInterval(() => { env.push(level()); if (performance.now() - t0 > ms) { clearInterval(id); res(env); } }, 8); });
-  // a Play's level against the record's own clock (the clip's <audio> element), to read each note's attack in Play
-  window.__recClock = ms => new Promise(res => { const env = [], t0 = performance.now(); const id = setInterval(() => { const au = window.__au; env.push([au ? au.currentTime * 1000 : -1, level()]); if (performance.now() - t0 > ms) { clearInterval(id); res(env); } }, 8); });
-  const hook = () => { const S = window.MTSound; if (!S || !S.playClip || S.__hooked) return; const pc = S.playClip; S.playClip = (...a) => { const c = pc(...a); window.__au = c && c.audio; return c; }; S.__hooked = true; };
-  document.addEventListener('DOMContentLoaded', hook); setTimeout(hook, 0);
+  // the reference: the clip a tap should play, from the file (tapref.py's clip() and peak(), in the page's decoder)
+  const dec = new Map();
+  window.__ref = async (src, a, z, pre) => {
+    if (!dec.has(src)) dec.set(src, (async () => { const b = await (await fetch(src)).arrayBuffer(); return new OfflineAudioContext(1, 1, 48000).decodeAudioData(b); })());
+    const buf = await dec.get(src), SR = buf.sampleRate, n = buf.numberOfChannels, start = Math.max(0, a - pre);
+    const i0 = Math.floor(start * SR), i1 = Math.min(buf.length, Math.floor((z + 0.05) * SR)), L = Math.max(0, i1 - i0);
+    const y = new Float32Array(L), ch = []; for (let c = 0; c < n; c++) ch.push(buf.getChannelData(c));
+    for (let i = 0; i < L; i++) {
+      let x = 0; for (let c = 0; c < n; c++) x += ch[c][i0 + i]; x /= n;
+      const t = i / SR; y[i] = x * Math.min(1, Math.max(0, t / 0.03)) * Math.min(1, Math.max(0, (z - start - t) / 0.15));
+    }
+    const W = 1024, H = 96, from = Math.floor((a - start) * SR), to = Math.floor((a - start + 0.35) * SR);
+    let best = 0;
+    for (let i = from; i < Math.max(from + 1, to - W); i += H) { let s = 0; for (let k = i; k < Math.min(L, i + W); k++) s += y[k] * y[k]; best = Math.max(best, Math.sqrt(s / W)); }
+    return best;
+  };
 };
 const onsets = (env, floor = 0.002, at = null) => {
   // an onset: an attack. The level at least doubling from the lowest it fell to after the last peak, after a real fall
@@ -54,7 +73,9 @@ for (const path of paths) {
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(base + path, { waitUntil: 'load' });
   if (await p.evaluate(() => !!window.MTSound && window.MTSound.muted)) await p.evaluate(() => window.MTSound.setMuted(false));
-  const figs = await p.$$eval('figure.rd-plate[data-src][data-notes]', fs => fs.map(f => ({ id: f.id, notes: JSON.parse(f.getAttribute('data-notes') || '[]') })));
+  const figs = await p.$$eval('figure.rd-plate[data-src][data-notes]', fs => fs.map(f => ({ id: f.id, src: f.getAttribute('data-src'), notes: JSON.parse(f.getAttribute('data-notes') || '[]'),
+    tsrc: f.getAttribute('data-tap-src'), tnotes: JSON.parse(f.getAttribute('data-tap-notes') || '[]') })));
+  const PRE = +(process.env.TAP_PRE || 0.045), lv = [];      // [label, d] for every tap with a reference: the page's median comes off
   if (figs.length) {      // one Play and Stop first, as a reader's first press: the bus wires its graph to the destination
     const btn = `#${figs[0].id} .rp-play`;
     await p.evaluate(i => { for (let d = document.getElementById(i).closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true; }, figs[0].id);
@@ -66,29 +87,7 @@ for (const path of paths) {
     plates++;
     await p.evaluate(i => { for (let d = document.getElementById(i).closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true; }, f.id);
     await p.locator(`#${f.id}`).scrollIntoViewIfNeeded();
-    // the plate's Play, recorded on the record's clock: each note's attack level in Play (its first 0.3 s)
-    let playAt = null;
-    {
-      const btn = `#${f.id} .rp-play`, dur = Math.max(...f.notes.map(x => x[2])) * 1000 + 600;
-      await p.evaluate(() => window.__au = null);
-      const rec = p.evaluate(ms => window.__recClock(ms), dur);
-      await p.click(btn);
-      const env = await rec;
-      if (await p.getAttribute(btn, 'aria-pressed') === 'true') await p.click(btn);
-      await p.waitForTimeout(300);
-      // the note's own attack in Play: its peak in the first 0.3 s, less what was already sounding just before its onset
-      // (the previous note's tail; powers add): a tap plays the note alone, so it is compared with the note alone
-      playAt = n => {
-        let m = 0, tail = Infinity;
-        for (const [t, e] of env) {
-          if (t >= n[1] * 1000 && t < n[1] * 1000 + 300) m = Math.max(m, e);
-          if (t >= n[1] * 1000 - 60 && t < n[1] * 1000) tail = Math.min(tail, e);
-        }
-        if (!isFinite(tail)) tail = 0;
-        return Math.sqrt(Math.max(m * m - tail * tail, 0));
-      };
-    }
-    const seen = new Set(), multi = [], soft = [];
+    const seen = new Set(), multi = [], wrong = [];
     for (const n of f.notes) {
       if (seen.has(n[0])) continue;
       seen.add(n[0]);
@@ -96,27 +95,41 @@ for (const path of paths) {
       if (!(await p.locator(sel).count())) continue;
       await p.waitForTimeout(250);      // the last tap's tail gone
       const rec = p.evaluate(ms => window.__rec(ms), Math.round((n[2] - n[1]) * 1000) + 700);
-      await p.locator(sel).first().click({ force: true });
+      // tapped at its notehead's centre, as a finger would (studio 2026-12-02: ES a4's wider g box covered a5's head, so a
+      // tap there played a4): the note lit is the note tapped
+      const at0 = await p.$eval(sel, g => { const h = g.querySelector('g.notehead') || g; h.scrollIntoView({ block: 'center', inline: 'center' }); const r = h.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; });
+      await p.mouse.click(at0[0], at0[1]);
+      await p.waitForTimeout(120);
+      const lit = await p.$$eval(`#${f.id} g.note.rp-on`, gs => [...new Set(gs.map(g => g.getAttribute('data-id')))]);
       const env = await rec;
       taps++;
+      if (lit.length && !(lit.length === 1 && lit[0] === n[0])) wrong.push(`${n[0]} lit ${lit.join(',')}`);
       const at = [], k = onsets(env, 0.002, at);
-      // the tap as loud as the same note in Play: its attack (first 0.35 s) within 1.5 dB (studio's sound gate on cc81a3e:
-      // taps were 3.5-11.6 dB under, from a 0.5 s fade-in and a 3 dB gain); not for a note in Play's own first 0.6 s
-      // (the bus's fade-in) nor one under 0.2 s
-      if (playAt && n[1] >= 0.6 && n[2] - n[1] >= 0.2) {
-        const pl = playAt(n), tp = Math.max(0, ...env.slice(0, Math.round(350 / 8) + Math.max(0, env.findIndex(e => e > 0.002))));
-        if (pl > 0.002 && tp > 0) { const db = 20 * Math.log10(tp / pl); if (Math.abs(db) > 1.5) soft.push(`${n[0]} ${db > 0 ? '+' : ''}${db.toFixed(1)} dB`); }
+      // the tap as loud as its clip computed from the file (the header): its attack, from the first poll above the floor
+      {
+        const tn = f.tsrc && f.tnotes.find(x => x[0] === n[0]);
+        const [src, a, z] = tn ? [f.tsrc, tn[1], tn[2]] : [f.src, n[1], Math.max(n[2], n[1] + 0.2)];
+        const ref = await p.evaluate(([s, a, z, pre]) => window.__ref(s, a, z, pre), [src, a, z, PRE]);
+        const i0 = Math.max(0, env.findIndex(e => e > 0.002)), tp = Math.max(0, ...env.slice(i0, i0 + Math.round(350 / 8) + 1));
+        if (ref > 0.002 && tp > 0) lv.push([`${path} ${f.id} ${n[0]}`, 20 * Math.log10(tp / ref)]);
       }
       // a grace note or an ornament's note (under 0.2 s) plays at least 0.2 s, so the bus's fade fits: it may touch the
       // next note; it must sound
       if (k !== 1 && !(n[2] - n[1] < 0.2 && k >= 1)) multi.push(`${n[0]} (${(n[2] - n[1]).toFixed(2)} s): ${k} onsets${at.length ? ' [' + at.join(', ') + ']' : ''}`);
     }
-    if (soft.length) fail(`${path} ${f.id}: ${soft.length} tap(s) not as loud as the same note in Play (1.5 dB): ${soft.slice(0, 5).join('; ')}`);
+    if (wrong.length) fail(`${path} ${f.id}: ${wrong.length} tap(s) at a notehead's centre lit another note: ${wrong.slice(0, 5).join('; ')}`);
     if (multi.length) fail(`${path} ${f.id}: ${multi.length} of ${seen.size} taps are not one note: ${multi.slice(0, 4).join('; ')}`);
+  }
+  if (lv.length) {
+    const ds = lv.map(x => x[1]).sort((x, y) => x - y), med = ds[Math.floor(ds.length / 2)];
+    const off = lv.filter(x => Math.abs(x[1] - med) > 1).map(x => `${x[0].split(' ').slice(1).join(' ')} ${x[1] - med > 0 ? '+' : ''}${(x[1] - med).toFixed(1)} dB`);
+    levels.push(`${path}: ${lv.length} taps, bus ${med.toFixed(1)} dB, spread ${(ds[ds.length - 1] - ds[0]).toFixed(1)} dB`);
+    if (off.length) fail(`${path}: ${off.length} of ${lv.length} tap(s) more than 1 dB from their clip computed from the file (page median ${med.toFixed(1)} dB off): ${off.slice(0, 8).join('; ')}`);
   }
   if (errs.length) fail(`${path}: page errors: ${errs.slice(0, 3).join(' | ')}`);
   await ctx.close();
 }
 await b.close();
+if (process.env.TAP_LEVELS) for (const l of levels) console.log(`level ${l}`);
 console.log(`Q-TAP: ${taps} tap(s) on ${plates} plate(s), ${paths.length} page(s), ${bad} finding(s)`);
 process.exit(bad ? 1 : 0);

@@ -205,6 +205,8 @@ Five short rounds. Turn "Note names" off first; after each answer, turn it on to
 
 {{practice read bwv846 88.1-92.5 | Bar 21, lower staff (bass clef), before you hear it: the low note hangs just below the bottom line. Count down from the bottom line's G: which note is it? | F* | E | D | F: one step below G, the bottom line, so one letter back. Just after it the left hand plays another F, an octave higher, on a landmark: the line between the clef's two dots. Press play to hear the two.}}
 
+{{drills To keep naming notes at your own pace (the ones you miss come back more often): | treble-N1 treble clef | bass-N1 bass clef | treble-N2 with ledger lines}}
+
 @@ deeper-clefs
 ### Why the clefs look as they do
 

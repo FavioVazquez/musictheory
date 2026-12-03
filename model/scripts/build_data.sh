@@ -55,7 +55,7 @@ if [[ "$VARIANT" == fulltext ]]; then CAP="${CAP-}"; else CAP="${CAP:-general=2e
 THREADS="${THREADS:-8}"   # tokenizer threads and transposition processes (CLAUDE.md "Heavy jobs": at most 8 cores)
 export RAYON_NUM_THREADS="$THREADS" RAYON_RS_NUM_CPUS="$THREADS" OMP_NUM_THREADS="$THREADS"
 
-case "$EXP" in main1909|calib1890) ;; *) echo "experiment must be main1909 or calib1890" >&2; exit 2 ;; esac
+case "$EXP" in main1909|calib1890|c1750) ;; *) echo "experiment must be main1909, calib1890 or c1750" >&2; exit 2 ;; esac
 case "$VARIANT" in ""|scores|fulltext) ;; *) echo "third argument must be empty, 'scores' or 'fulltext'" >&2; exit 2 ;; esac
 FROZEN=""  # copy a frozen tokenizer instead of training one: always for fulltext; for scores when TOKENIZER_FROM is set
 if [[ "$VARIANT" == fulltext || ( "$VARIANT" == scores && -n "${TOKENIZER_FROM:-}" ) ]]; then FROZEN=1; fi

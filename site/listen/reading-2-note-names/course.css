@@ -1321,7 +1321,7 @@ figure.vis .seg button.shown { color: var(--color-ink); border-bottom: 2px solid
 #close li > button.hear { display: flex; width: fit-content; max-width: 100%; margin: 4px 0; }
 /* Korean (credits of chapter 3's Hallelujah): break only at the spaces between words, as Korean is typeset */
 :lang(ko) { word-break: keep-all; }
-/* director 2026-11-26: every chapter closes by saying the experiment is still running and its results come later */
+/* director 2026-11-26: every chapter closes with one line on the site's bigger experiment and a link to its results on the Experiment page */
 .end-exp { margin-top: 48px; color: var(--color-ink-2); font-size: var(--text-sm); max-width: 62ch;
   grid-column: 1 / span calc(var(--mcols) + var(--gcols)); }   /* design CR3: it sits in .flow's grid, outside a .blk */
 @media (max-width: 760px) { .end-exp { grid-column: 1 / -1; } }
