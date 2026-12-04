@@ -10,7 +10,7 @@ from mtmodel import btune as bt
 
 F2 = {"d_grid": [0.1, 0.3, 0.5], "h_grid": [0.25, 1.0], "rounds": 5, "pd_mean": "tokens", "uncounted": "disqualify",
       "tie_h": "lower", "g0_val": {"salt": "20261203|v3|bval|", "mod": 10, "fallback_mod": 5, "min_records": 20},
-      "exclude_linked_next": False}
+      "exclude_linked_next": False, "header_source": "g0_train"}
 TS = ["1550-1599", "1600-1649", "1650-1699"]
 
 
@@ -103,6 +103,18 @@ def test_the_twin_path_is_fixed_and_a_bool_node_elsewhere_cannot_stand_in():   #
                                                                        if k != "exclude_linked_next"}})
     with pytest.raises(ValueError, match="committed twin's design_b.rounds"):   # 5.0 is not the int 5
         bt.validate({**cfg, "f2": {**F2, "rounds": 5.0}}, {"design_b": dict(F2)})
+
+
+def test_header_source_is_an_f2_value_and_only_g0_train(tmp_path):   # F2 leakage audit L1 (2026-12-04)
+    cfg = {"prereg_dir": "docs/v3", "f2": dict(F2)}
+    assert "header_source" in bt.F2_KEYS and bt.validate(cfg, {"design_b": dict(F2)})
+    with pytest.raises(ValueError, match="no defaults"):
+        bt.validate({**cfg, "f2": {k: v for k, v in F2.items() if k != "header_source"}}, {"design_b": dict(F2)})
+    for hs in ("c_train", "c_val", None, ["g0_train"], "G0_TRAIN"):
+        with pytest.raises(ValueError, match="header_source must be one of"):
+            bt.validate({**cfg, "f2": {**F2, "header_source": hs}}, {"design_b": {**F2, "header_source": hs}})
+    with pytest.raises(ValueError, match="design_b.header_source"):   # the twin must hold it
+        bt.validate(cfg, {"design_b": {k: v for k, v in F2.items() if k != "header_source"}})
 
 
 def results(pds: dict[str, list[float]], fail: set = frozenset()) -> dict:

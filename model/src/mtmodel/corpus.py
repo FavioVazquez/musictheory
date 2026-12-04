@@ -253,10 +253,38 @@ OWN_SUBSET = ("calib1890", "c1750")  # c1750: ported from experiment_c/vendor (v
 STRICT_SOURCE = ("c1750",)  # inputs outside data/build/ are refused, not just unchecked (ported, v3 M14)
 
 
+# v3 stage 1, design B (director's ruling 2026-12-04): the only inputs outside data/build/ a c1750 prepare may read are
+# the two files of one stamped btune window, each proven record by record to be a byte-identical copy of the pinned
+# build's c_train (mtmodel.prepare.check_btune_inputs). Exact resolved paths -> their build dir; set only inside
+# stamped_split_inputs(), empty otherwise.
+_STAMPED_SPLIT_INPUTS: dict[str, Path] = {}
+
+
+class stamped_split_inputs:
+    """Context: the exact files mtmodel.prepare.check_btune_inputs has proven, each mapped to its pinned build dir
+    (so the build's held-out sets apply to them too). Every other path is checked as always."""
+
+    def __init__(self, mapping: dict[str, Path]):
+        self.mapping = {str(Path(k).resolve()): Path(v) for k, v in mapping.items()}
+
+    def __enter__(self):
+        if _STAMPED_SPLIT_INPUTS:
+            raise LeakageError("stamped split inputs are already set")
+        _STAMPED_SPLIT_INPUTS.update(self.mapping)
+        return self
+
+    def __exit__(self, *exc):
+        _STAMPED_SPLIT_INPUTS.clear()
+        return False
+
+
 def check_experiment_source(path: str | Path, experiment: str) -> None:
     """For experiments in OWN_SUBSET, an input from a data build (a path under data/build/) must sit in
-    data/build/<version>/<experiment>/; otherwise LeakageError. Checked on the given and the resolved path."""
+    data/build/<version>/<experiment>/; otherwise LeakageError. Checked on the given and the resolved path. The one
+    exception: a file of a stamped btune window proven by mtmodel.prepare.check_btune_inputs (exact resolved path)."""
     if experiment not in OWN_SUBSET:
+        return
+    if experiment == "c1750" and str(Path(path).resolve()) in _STAMPED_SPLIT_INPUTS:
         return
     p = Path(path)
     for q in {p.absolute(), p.resolve()}:
@@ -292,6 +320,9 @@ def build_dirs_of(path: str | Path) -> list[Path]:
     checks both: a symlink inside one build that points elsewhere gets both builds' held-out sets. Empty outside any
     data build."""
     out: list[Path] = []
+    stamped = _STAMPED_SPLIT_INPUTS.get(str(Path(path).resolve()))
+    if stamped is not None:   # a proven btune window file: its pinned build's held-out sets apply
+        out.append(stamped)
     for q in (Path(path).absolute(), Path(path).resolve()):
         parts = q.parts
         for k in range(len(parts) - 2):

@@ -30,9 +30,10 @@ h_grid, rounds, pd_mean ("tokens" = sum NLL / sum tokens, "pieces" = mean of per
 ("disqualify" or "zero"), tie_h ("lower" or "higher"), g0_val {salt, mod, fallback_mod, min_records} (no fallback
 past fallback_mod: B refuses), exclude_linked_next (bool: drop from window t's PD pieces the t+1 records whose
 connected work group over A <= 1749 holds a record with A <= end of t; the direct-link count is reported beside it;
-an open item of the F2 leakage audit). Protocol-lane drafts of
+ruled true by connected groups at the F2 leakage audit, 2026-12-04), header_source ("g0_train": B's prompt headers
+come from window t's g0_train only; leakage audit L1). Protocol-lane drafts of
 2026-12-03 (2782478, DRAFT until the F2 freeze, no B run before it): pieces, disqualify, lower,
-{"20261203|v3|bval|", 10, 5, 20}, exclusion rule pending the audit.
+{"20261203|v3|bval|", 10, 5, 20}; exclude_linked_next true and header_source "g0_train" (F2 leakage audit, 2026-12-04).
 
     python -m mtmodel.btune split --config configs/btune-<name>.json --build data/build/c1750v3 --out runs/v3-btune/splits
         # writes t<i>/{g0_train,g0_val,next}.jsonl and splits.json
@@ -55,12 +56,15 @@ EXCLUDED_YEAR = 1750
 MARGIN = 0.03          # "3 points" on a share in [0, 1]
 DECIMALS = 12          # the coherence margin is compared after rounding (0.77 >= 0.80 - 0.03)
 YEAR_KEY = "expc_availability_year"
-F2_KEYS = ("d_grid", "h_grid", "rounds", "pd_mean", "uncounted", "tie_h", "g0_val", "exclude_linked_next")
+F2_KEYS = ("d_grid", "h_grid", "rounds", "pd_mean", "uncounted", "tie_h", "g0_val", "exclude_linked_next",
+           "header_source")
 G0_VAL_KEYS = ("salt", "mod", "fallback_mod", "min_records")
 HALVES_PATH = "eval/src/mteval/halves.py"   # the eval lane's work grouping (2.5), called from main
 TWIN_NS = "design_b"   # F2 values live at <twin>.design_b.<key>; fixed here, never chosen by a config (audit H2)
 MAIN_REF = "refs/heads/main"   # never a tag or another ref named main (audit L2)
-CHOICES = {"pd_mean": ("tokens", "pieces"), "uncounted": ("disqualify", "zero"), "tie_h": ("lower", "higher")}
+CHOICES = {"pd_mean": ("tokens", "pieces"), "uncounted": ("disqualify", "zero"), "tie_h": ("lower", "higher"),
+           # B draws its %v3h headers from G_0^t's training split only (F2 12.3; leakage audit L1, 2026-12-04)
+           "header_source": ("g0_train",)}
 
 
 def _ids_sha(ids: list[str]) -> str:
@@ -340,19 +344,26 @@ def write_stamp(split_dir: Path, cfg_path: Path, twin: dict, build: Path, repo: 
     return stamp
 
 
+def committed_on_main_file(path: Path, repo: Path, what: str) -> Path:
+    """path must lie inside the PROJECT repository (repo) and be committed on refs/heads/main with these very bytes;
+    the stamp file's own repo is never asked (audit T1)."""
+    path, repo = Path(path).resolve(), Path(repo)
+    top = Path(_git(repo, "rev-parse", "--show-toplevel").stdout.strip() or "/nonexistent").resolve()
+    try:
+        rel = str(path.relative_to(top))
+    except ValueError:
+        raise ValueError(f"{path}: {what} is not inside the project repository {top}") from None
+    tracked = _git(repo, "ls-files", "--full-name", "--error-unmatch", "--", rel).returncode == 0
+    on_main = _git(repo, "show", f"{MAIN_REF}:{rel}", text=False)
+    if not tracked or on_main.returncode != 0 or on_main.stdout != path.read_bytes():
+        raise ValueError(f"{path}: {what} is not committed on main as it is")
+    return path
+
+
 def check_stamp(split_dir: Path, stamp_path: Path, repo: Path) -> dict:
     """A split's grouping counts as checked only by a stamp from write_stamp that is committed on main with these very
     bytes, names this splits.json's sha256, and was made against the halves.py main has now (else re-stamp)."""
-    stamp_path, repo = Path(stamp_path).resolve(), Path(repo)
-    top = Path(_git(repo, "rev-parse", "--show-toplevel").stdout.strip() or "/nonexistent").resolve()
-    try:   # the PROJECT repository's main is asked, never the stamp file's own repo (audit T1)
-        rel = str(stamp_path.relative_to(top))
-    except ValueError:
-        raise ValueError(f"{stamp_path}: the stamp is not inside the project repository {top}") from None
-    tracked = _git(repo, "ls-files", "--full-name", "--error-unmatch", "--", rel).returncode == 0
-    on_main = _git(repo, "show", f"{MAIN_REF}:{rel}", text=False)
-    if not tracked or on_main.returncode != 0 or on_main.stdout != stamp_path.read_bytes():
-        raise ValueError(f"{stamp_path}: the split's stamp is not committed on main as it is")
+    stamp_path = committed_on_main_file(stamp_path, repo, "the split's stamp")
     st = json.loads(stamp_path.read_text())
     if st.get("splits_sha256") != _sha(Path(split_dir) / "splits.json"):
         raise ValueError(f"{split_dir}: splits.json is not the one the stamp checked")

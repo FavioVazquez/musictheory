@@ -66,28 +66,51 @@ def _pick(tmp_path: Path, ctx: int, stripped: bool, train: Path) -> Path:
                                                     train.read_bytes()).hexdigest()}], "val": []}}))
     run = tmp_path / f"pick-{ctx}-{stripped}"
     (run / "ckpt").mkdir(parents=True)
-    for f in ("frac_0.10.pt", "frac_0.30.pt", "best.pt"):
-        (run / "ckpt" / f).write_text(f"{f} {ctx} {stripped}")
-    (run / "config.json").write_text(json.dumps({"config": {"block_size": ctx, "seed": 1337, "data": str(data)}}))
+    import torch
+    cfg = {"block_size": ctx, "seed": 1337, "data": str(data)}
+    for f, step in (("frac_0.10.pt", 10), ("frac_0.30.pt", 30), ("best.pt", 100)):
+        torch.save({"config": cfg, "data_meta_sha256": "d" * 64, "step": step, "tag": f"{f} {ctx} {stripped}"}, run / "ckpt" / f)
+    (run / "config.json").write_text(json.dumps({"config": cfg, "max_steps": 100}))
     return run
 
 
-def _committed_pick(tmp_path: Path, run_dir: Path, commit: bool = True) -> Path:
-    k = 0
-    while (tmp_path / f"pickrepo{k}").exists():
-        k += 1
-    repo = tmp_path / f"pickrepo{k}"
-    repo.mkdir()
+def _code(tmp_path: Path) -> tuple[Path, str]:
+    """A scratch code checkout: model/ entries link to this one (results/ real), main holds an A7 amendment commit."""
+    repo = tmp_path / "code"
     g = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t"]
+    if not repo.exists():
+        (repo / "model" / "results").mkdir(parents=True)
+        for child in MODEL.iterdir():
+            if child.name != "results":
+                (repo / "model" / child.name).symlink_to(child)
+        (repo / "docs" / "v3").mkdir(parents=True)
+        (repo / "docs" / "v3" / "amendments.json").write_text(json.dumps([{"path": "stage0_5.a7.pick"}]))
+        subprocess.run(["git", "init", "-q", "-b", "main", str(repo)], check=True)
+        subprocess.run([*g, "add", "docs"], check=True)
+        subprocess.run([*g, "commit", "-q", "-m", "A7"], check=True)
+    a7 = subprocess.run(["git", "-C", str(repo), "log", "--format=%H", "--reverse"], capture_output=True, text=True).stdout.split()[0]
+    return repo, a7
+
+
+def _committed_pick(tmp_path: Path, run_dir: Path, commit: bool = True, rel: str = "model/results/v3-stage05-pick-a7.json",
+                    a7: bool = True, a7_commit: str | None = None) -> Path:
     import hashlib
-    subprocess.run(["git", "init", "-q", "-b", "main", str(repo)], check=True)
-    f = repo / "pick.json"
+    repo, a7c = _code(tmp_path)
+    g = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t"]
+    f = repo / rel
+    f.parent.mkdir(parents=True, exist_ok=True)
     ck = hashlib.sha256((run_dir / "ckpt" / "best.pt").read_bytes()).hexdigest()
-    f.write_text(json.dumps({"pick": "x", "pick_run_dir": f"runs/{run_dir.name}", "pick_checkpoint_sha256": ck}))
+    f.write_text(json.dumps({"pick": "x", "pick_run_dir": f"runs/{run_dir.name}", "pick_checkpoint_sha256": ck,
+                             **({"grid": {"a7": True}, "a7": {"a7_commit": a7_commit or a7c}} if a7 else {"grid": {}})}))
     if commit:
-        subprocess.run([*g, "add", "pick.json"], check=True)
-        subprocess.run([*g, "commit", "-q", "-m", "pick"], check=True)
+        subprocess.run([*g, "add", rel], check=True)
+        subprocess.run([*g, "commit", "-q", "--allow-empty", "-m", "pick"], check=True)
     return f
+
+
+def _script(pj: Path) -> str:
+    """The pool script inside the pick's (scratch) code checkout: its 'on main' checks ask that repository."""
+    return str(pj.parents[2] / "model" / "scripts" / "v3_ckpt_pools.sh")
 
 
 def _env(tmp_path):
@@ -100,7 +123,7 @@ def test_dry_run_plans_seeds_cap_prompts_and_unseen_refill_pools(tmp_path, ctx, 
     train = _train(tmp_path / "data/build/v9/c1750/train.jsonl")
     pick = _pick(tmp_path, ctx, stripped, train)
     pj = _committed_pick(tmp_path, pick)
-    r = subprocess.run(["bash", str(SCRIPT), str(pj), str(pick), str(train), str(tmp_path / "out")],
+    r = subprocess.run(["bash", _script(pj), str(pj), str(pick), str(train), str(tmp_path / "out")],
                        capture_output=True, text=True, env=_env(tmp_path), timeout=60)
     assert r.returncode == 0, r.stdout + r.stderr
     plans = [ln for ln in r.stdout.splitlines() if ln.startswith("plan ")]
@@ -143,10 +166,10 @@ def test_pool_script_refuses_a_train_file_that_is_not_the_picks_split(tmp_path):
     other = _train(tmp_path / "data/build/v9/c1750/val.jsonl", ((1, 100), (2, 100)))
     env = {**_env(tmp_path), "SEED_OFFSET": "123"}
     pj = _committed_pick(tmp_path, pick)
-    r = subprocess.run(["bash", str(SCRIPT), str(pj), str(pick), str(other), str(tmp_path / "out")], capture_output=True,
+    r = subprocess.run(["bash", _script(pj), str(pj), str(pick), str(other), str(tmp_path / "out")], capture_output=True,
                        text=True, env=env, timeout=60)
     assert r.returncode == 2 and "not the pick's training split" in r.stdout
-    r = subprocess.run(["bash", str(SCRIPT), str(pj), str(pick), str(train), str(tmp_path / "out")], capture_output=True,
+    r = subprocess.run(["bash", _script(pj), str(pj), str(pick), str(train), str(tmp_path / "out")], capture_output=True,
                        text=True, env=env, timeout=60)
     assert r.returncode == 0 and "--seed 1341000000" in r.stdout      # SEED_OFFSET from the environment is ignored
 
@@ -155,7 +178,7 @@ def test_pool_script_needs_the_committed_pick_of_this_run(tmp_path):
     """Audit of db46266 MED 2: no ckpt sampling before the pick commit (3.2 step 5), and only for the picked run."""
     train = _train(tmp_path / "data/build/v9/c1750/train.jsonl")
     pick = _pick(tmp_path, 8192, False, train)
-    run = lambda pj, p=pick: subprocess.run(["bash", str(SCRIPT), str(pj), str(p), str(train), str(tmp_path / "out")],  # noqa: E731
+    run = lambda pj, p=pick: subprocess.run(["bash", _script(pj), str(pj), str(p), str(train), str(tmp_path / "out")],  # noqa: E731
                                             capture_output=True, text=True, env=_env(tmp_path), timeout=60)
     loose = _committed_pick(tmp_path, pick, commit=False)
     r = run(loose)
@@ -168,9 +191,71 @@ def test_pool_script_needs_the_committed_pick_of_this_run(tmp_path):
     other = _pick(tmp_path, 2048, True, train)
     r = run(pj, other)
     assert r.returncode == 2 and "picks runs/pick-8192-False, not pick-2048-True" in r.stdout
+    orig = (pick / "ckpt" / "best.pt").read_bytes()
     (pick / "ckpt" / "best.pt").write_text("retrained")
     r = run(pj)
     assert r.returncode == 2 and "is not the checkpoint" in r.stdout
-    (pick / "ckpt" / "best.pt").write_text("best.pt 8192 False")
+    (pick / "ckpt" / "best.pt").write_bytes(orig)
     r = run(pj)
-    assert r.returncode == 0 and "pick.json sha256" in r.stdout
+    assert r.returncode == 0 and "v3-stage05-pick-a7.json sha256" in r.stdout
+    import re
+    assert re.search(r"v3-stage05-pick-a7.json sha256 [0-9a-f]{12}, commit [0-9a-f]{12}\)", r.stdout), r.stdout   # commit found
+
+
+def test_pool_script_takes_the_pick_only_from_a7s_pick_file(tmp_path):   # director 2026-12-03
+    train = tmp_path / "train.jsonl"
+    train.write_text("")
+    pick = _pick(tmp_path, 2048, True, train)
+    for rel, a7, msg in (("model/results/v3-stage05-pick.json", True, "is not model/results/v3-stage05-pick-a7.json"),
+                         ("model/results/v3-stage05-pick-redesign.json", True, "is not model/results/v3-stage05-pick-a7.json"),
+                         ("model/results/v3-stage05-pick-a7.json", False, "is not an A7 pick file")):
+        pj = _committed_pick(tmp_path, pick, rel=rel, a7=a7)
+        r = subprocess.run(["bash", _script(pj), str(pj), str(pick), str(train), str(tmp_path / "out")],
+                           capture_output=True, text=True, env=_env(tmp_path), timeout=60)
+        assert r.returncode == 2 and msg in r.stdout + r.stderr, (rel, r.stdout + r.stderr)
+
+
+def test_on_main_checks_ask_the_project_repository_not_the_picks_own(tmp_path):   # audit C1
+    train = tmp_path / "train.jsonl"
+    train.write_text("")
+    pick = _pick(tmp_path, 2048, True, train)
+    pj = _committed_pick(tmp_path, pick)
+    other = tmp_path / "scratch"                                   # a pick committed in some other repo
+    (other / "model" / "results").mkdir(parents=True)
+    (other / "model" / "results" / pj.name).write_text(pj.read_text())
+    g = ["git", "-C", str(other), "-c", "user.name=t", "-c", "user.email=t@t"]
+    subprocess.run(["git", "init", "-q", "-b", "main", str(other)], check=True)
+    subprocess.run([*g, "add", "model"], check=True)
+    subprocess.run([*g, "commit", "-q", "-m", "x"], check=True)
+    r = subprocess.run(["bash", _script(pj), str(other / "model" / "results" / pj.name), str(pick), str(train),
+                        str(tmp_path / "out")], capture_output=True, text=True, env=_env(tmp_path), timeout=60)
+    assert r.returncode == 2 and "is not inside the project repository" in r.stdout
+
+
+def test_a7_commit_must_be_a7s_commit_on_main(tmp_path):   # audit C2
+    train = tmp_path / "train.jsonl"
+    train.write_text("")
+    pick = _pick(tmp_path, 2048, True, train)
+    pj = _committed_pick(tmp_path, pick, a7_commit="f" * 40)
+    r = subprocess.run(["bash", _script(pj), str(pj), str(pick), str(train), str(tmp_path / "out")],
+                       capture_output=True, text=True, env=_env(tmp_path), timeout=60)
+    assert r.returncode == 2 and "a7_commit is not A7's commit on main" in r.stdout
+
+
+def test_frac_checkpoints_must_be_the_picks_own(tmp_path):   # audit C3
+    import torch
+    train = tmp_path / "train.jsonl"
+    train.write_text("")
+    pick = _pick(tmp_path, 2048, True, train)
+    pj = _committed_pick(tmp_path, pick)
+    run = lambda: subprocess.run(["bash", _script(pj), str(pj), str(pick), str(train), str(tmp_path / "out")],  # noqa: E731
+                                 capture_output=True, text=True, env=_env(tmp_path), timeout=60)
+    assert run().returncode == 0, run().stdout
+    ck = pick / "ckpt" / "frac_0.30.pt"
+    good = ck.read_bytes()
+    d = torch.load(ck, weights_only=True)
+    for bad in ({"step": 50}, {"data_meta_sha256": "e" * 64}, {"config": {**d["config"], "seed": 7}}):
+        torch.save({**d, **bad}, ck)
+        r = run()
+        assert r.returncode == 2 and "not its own 10% / 30% checkpoints" in r.stdout, bad
+    ck.write_bytes(good)

@@ -136,7 +136,7 @@ def reference_at(ref: dict, cap: int) -> dict:
             "cap_share": sum(wi for x, wi in zip(works, w) if int(x["tokens"]) > cap) / tot, "voices": voices}
 
 
-def gate(run: dict, ref: dict) -> dict:
+def gate(run: dict, ref: dict, voice_key: str = "voices") -> dict:
     cap = int(run["context"])
     r = reference_at(ref, cap)
     smp = run["samples"]
@@ -157,11 +157,15 @@ def gate(run: dict, ref: dict) -> dict:
     ok &= at_most(out["ks"], KS_MAX)
     out["cap_share"], out["cap_share_max"] = len(hits) / len(smp), r["cap_share"] + CAP_MARGIN
     ok &= at_most(out["cap_share"], out["cap_share_max"])
+    if any(voice_key not in s for s in smp):
+        raise ValueError(f"run {run['name']!r}: a sample lacks {voice_key!r}")
     sv = {b: 0.0 for b in VOICE_BINS}
     for s in smp:
-        sv[voice_bin(s["voices"])] += 1 / len(smp)
+        sv[voice_bin(s[voice_key])] += 1 / len(smp)
     out["tv_voices"] = tv(sv, r["voices"])
-    out["voices_0"] = sum(1 for s in smp if s["voices"] == 0)
+    out["voices_0"] = sum(1 for s in smp if s[voice_key] == 0)
+    if voice_key != "voices":   # only A7 rows say so: round 1 / redesign rows stay byte-equal (audit W5)
+        out["voice_count"] = voice_key
     ok &= at_most(out["tv_voices"], TV_MAX)
     out["pass"] = bool(ok)
     return out
@@ -225,7 +229,7 @@ def _close(a: float, b: float) -> bool:
     return round(float(a), DECIMALS) == round(float(b), DECIMALS)
 
 
-def verify_run(r: dict, runs_root: Path, samples_root: Path, ref: dict) -> dict:
+def verify_run(r: dict, runs_root: Path, samples_root: Path, ref: dict, seed_base: int | None = None) -> dict:
     """Re-derive a run from its own files; a run JSON is never trusted (audits of ec9dbf2 and cb42a90).
     - runs_root/<run_dir>/config.json: context (block_size), starts, note_q, train seed; its data meta.json must hash
       to config.json's data_meta_sha256 and gives headers (v3h stripped = none), the tokenizer (must be the
@@ -278,7 +282,7 @@ def verify_run(r: dict, runs_root: Path, samples_root: Path, ref: dict) -> dict:
     if not idx_p.is_file() or _sha(str(idx_p)) != pv["index_sha256"]:
         raise ValueError(f"run {r['name']!r}: {idx_p} does not hash to index_sha256")
     rows = [json.loads(x) for x in idx_p.read_text().splitlines() if x.strip()]
-    base = int(cfg["seed"]) * 1_000_000
+    base = int(cfg["seed"]) * 1_000_000 if seed_base is None else int(seed_base)   # A7: the twin's gate_seed_base
     by_seed = {int(x["seed"]): x for x in rows}
     if len(rows) != GATE_SAMPLES or sorted(by_seed) != list(range(base, base + GATE_SAMPLES)):
         raise ValueError(f"run {r['name']!r}: the pool is not {GATE_SAMPLES} samples with seeds {base}..")
@@ -299,6 +303,373 @@ def cell_key(r: dict) -> str:
     return f"{int(r['context'])}/{r['starts']}/{'headers' if r['headers'] else 'no-headers'}"
 
 
+def _choice(runs: list[dict], gates: dict, bpb: dict) -> tuple[list[dict], dict | None, list[dict]]:
+    """3.2 Choice: drop gate failures; along the fixed order a later run replaces the pick only if its BPB is lower by
+    >= 1% relative (12-decimal comparisons)."""
+    ordered = sorted(runs, key=lambda r: (int(r["context"]), ORDER[(r["starts"], bool(r["headers"]))]))
+    pick, steps = None, []
+    for r in ordered:
+        if not gates[r["name"]]["pass"]:
+            steps.append({"name": r["name"], "action": "out (gate)"})
+            continue
+        if pick is None or at_most(bpb[r["name"]], bpb[pick["name"]] * (1 - ONE_PERCENT)):
+            steps.append({"name": r["name"], "action": "pick" if pick is None else f"replaces {pick['name']}"})
+            pick = r
+        else:
+            steps.append({"name": r["name"], "action": f"kept {pick['name']} (BPB not lower by >= 1%)"})
+    return ordered, pick, steps
+
+
+def a7_pick_rules(twin: dict | None) -> dict:
+    """Amendment A7's pick block from the effective twin (stage0_5.a7.pick); refused while A7 is not on main."""
+    a7 = (((twin or {}).get("stage0_5") or {}).get("a7") or {}).get("pick")
+    if not isinstance(a7, dict):
+        raise ValueError("Amendment A7 (stage0_5.a7.pick) is not in the effective twin on main: no A7 choice")
+    missing = [k for k in ("gate_seed_base", "gate_seed_count", "checkpoints", "choose_mode") if k not in a7]
+    if "choose_mode" in a7 and "input_sha256" not in (a7["choose_mode"] or {}):
+        missing.append("choose_mode.input_sha256")
+    if missing:
+        raise ValueError(f"the effective twin's stage0_5.a7.pick lacks {missing} (audit X1)")
+    if type(a7["gate_seed_base"]) is not int or a7["gate_seed_count"] != GATE_SAMPLES:
+        raise ValueError(f"A7 gate seeds must be an int base and {GATE_SAMPLES} samples")
+    return a7
+
+
+A7_BEGIN_PATH = "model/results/v3-stage05-a7-begin.json"
+A7_POOL_DIR = "gate-a7"   # the fresh pools' dir under the stage 0.5 root (director's ruling 2026-12-03: in the record)
+ADAPTER_PATH = "eval/src/mtcoh/stage05.py"   # the stage 0.5 adapter; with A7's counter (declared_voice_count)
+A7_BEGIN_KEYS = ("a7_commit", "gate_seed_base", "gate_seed_count", "layout", "runs", "adapter_sha256",
+                 "adapter_eval_commit", "pool_dir", "reference_sha256", "reference_adapter_sha256", "untouched")
+
+
+def _commit_file_sha(repo: Path, commit: str, rel: str) -> str | None:
+    import subprocess
+    r = subprocess.run(["git", "-C", str(repo), "show", f"{commit}:{rel}"], capture_output=True)
+    return hashlib.sha256(r.stdout).hexdigest() if r.returncode == 0 else None
+
+
+def check_adapter_commit(repo: Path, commit: str, adapter_sha256: str) -> None:
+    """The adapter is pinned BY EVAL COMMIT (director 2026-12-03: eval's counter does not go to main before the pick):
+    a full sha that exists in the repository, whose eval/src/mtcoh/stage05.py hashes to adapter_sha256 and holds
+    declared_voice_count. Main's own copy is never consulted, so no later edit on either side changes it (audit Y2)."""
+    if not (isinstance(commit, str) and len(commit) == 40 and all(c in "0123456789abcdef" for c in commit)):
+        raise ValueError("the begin record's adapter_eval_commit must be a full 40-hex sha")
+    if _git(repo, "cat-file", "-e", f"{commit}^{{commit}}").returncode != 0:
+        raise ValueError(f"adapter_eval_commit {commit[:12]} is not a commit in this repository")
+    text = _git(repo, "show", f"{commit}:{ADAPTER_PATH}").stdout
+    if _commit_file_sha(repo, commit, ADAPTER_PATH) != adapter_sha256:
+        raise ValueError(f"{ADAPTER_PATH} at {commit[:12]} is not the begin record's adapter_sha256")
+    if "def declared_voice_count" not in text:
+        raise ValueError(f"{ADAPTER_PATH} at {commit[:12]} holds no declared_voice_count (A7's counter)")
+SAMPLER_PATH = "model/src/mtmodel/sample.py"   # the sampler code the begin record pins (the redesign round's)
+A7_LAYOUT = {"batch": GATE_LAYOUT[0], "refill": GATE_LAYOUT[1], "cap": "context", "temperature": 1.0, "top_k": 0,
+             "top_p": 1.0, "min_p": 0.0, "unseen": True}
+
+
+def _git(repo: Path, *args: str):
+    import subprocess
+    return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
+
+
+def check_a7_commit(repo: Path, a7_commit: str) -> str:
+    """A7's commit: a full sha on refs/heads/main whose docs/v3/amendments.json holds the stage0_5.a7 block."""
+    if not (isinstance(a7_commit, str) and len(a7_commit) == 40 and all(c in "0123456789abcdef" for c in a7_commit)):
+        raise ValueError(f"A7's commit must be a full 40-hex sha, not {a7_commit!r}")
+    if _git(repo, "merge-base", "--is-ancestor", a7_commit, "refs/heads/main").returncode != 0:
+        raise ValueError(f"A7's commit {a7_commit[:12]} is not on main")
+    am = _git(repo, "show", f"{a7_commit}:docs/v3/amendments.json")
+    if am.returncode != 0 or "stage0_5.a7" not in am.stdout:
+        raise ValueError(f"commit {a7_commit[:12]}: docs/v3/amendments.json holds no stage0_5.a7 block")
+    return a7_commit
+
+
+def _main_file_sha(repo: Path, rel: str) -> str | None:
+    import subprocess
+    r = subprocess.run(["git", "-C", str(repo), "show", f"refs/heads/main:{rel}"], capture_output=True)
+    return hashlib.sha256(r.stdout).hexdigest() if r.returncode == 0 else None
+
+
+def a7_reference_sha(twin: dict) -> str:
+    """The reference A7 names as unchanged (stage0_5.a7.count.c_train_check.reference quotes its sha256)."""
+    import re
+    s = str((((twin.get("stage0_5") or {}).get("a7") or {}).get("count") or {}).get("c_train_check", {}).get("reference", ""))
+    m = re.findall(r"\b[0-9a-f]{64}\b", s)
+    if len(m) != 1:
+        raise ValueError("A7's count block does not quote exactly one reference sha256")
+    return m[0]
+
+
+def a7_untouched(twin: dict) -> dict:
+    """A7 item 8's byte-identity pins (implementation.untouched_byte_identity): file -> sha256."""
+    u = ((((twin.get("stage0_5") or {}).get("a7") or {}).get("implementation") or {}).get("untouched_byte_identity") or {})
+    pins = {k: v for k, v in u.items() if "/" in k and _hex(v)}
+    if not pins:
+        raise ValueError("A7's implementation block pins no untouched file")
+    return pins
+
+
+def check_untouched(repo: Path, pins: dict, commit: str | None = None) -> None:
+    """A7 item 8's byte pins on main, or at `commit` (the adapter's eval commit, whose parser the re-derivation runs;
+    audit Z-c)."""
+    for rel, want in sorted(pins.items()):
+        got = _main_file_sha(repo, rel) if commit is None else _commit_file_sha(repo, commit, rel)
+        if got != want:
+            raise ValueError(f"{'main' if commit is None else commit[:12]}'s {rel} is not the byte-identical file A7 "
+                             f"pins ({want[:12]})")
+
+
+def a7_begin_record(repo: Path, runs_root: Path, twin: dict, a7_commit: str, reference: str,
+                    adapter_eval_commit: str) -> dict:
+    """A7 item 3's begin record, committed to main BEFORE any fresh sample: per run the name, best_pt_sha256 (the
+    twin's checkpoint, which the run's ckpt/best.pt must be) and context; the twin's gate_seed_base / count; the
+    layout and the sampler code's sha256 on main; A7's commit; and (director's ruling, the stricter form of A7's
+    layout and code pins) the adapter's sha256 on main (it must hold declared_voice_count), the pool dir, the
+    reference's sha256 (the file given must be the one A7 names) and A7's untouched byte pins, checked on main."""
+    a7 = a7_pick_rules(twin)
+    check_a7_commit(repo, a7_commit)
+    ref_sha = a7_reference_sha(twin)
+    if _sha(reference) != ref_sha:
+        raise ValueError(f"{reference} is not the reference A7 names ({ref_sha[:12]})")
+    adapter_sha = _commit_file_sha(repo, adapter_eval_commit, ADAPTER_PATH) or ""
+    check_adapter_commit(repo, adapter_eval_commit, adapter_sha)
+    ref_adapter = (json.loads(Path(reference).read_text()).get("provenance") or {}).get("adapter_sha256")
+    if not _hex(ref_adapter):
+        raise ValueError(f"{reference} records no adapter_sha256")
+    untouched = a7_untouched(twin)
+    check_untouched(repo, untouched)
+    check_untouched(repo, untouched, adapter_eval_commit)
+    runs = []
+    for name, ck in sorted(a7["checkpoints"].items()):
+        d = Path(runs_root) / name
+        if _sha(str(d / "ckpt" / "best.pt")) != ck:
+            raise ValueError(f"run {name!r}: ckpt/best.pt is not A7's checkpoint {ck[:12]}")
+        cfg = json.loads((d / "config.json").read_text())["config"]
+        runs.append({"name": name, "best_pt_sha256": ck, "context": int(cfg["block_size"])})
+    sampler = _git_show(repo, SAMPLER_PATH)
+    if sampler is None:
+        raise ValueError(f"{SAMPLER_PATH} is not on main")
+    return {"a7_commit": a7_commit, "gate_seed_base": a7["gate_seed_base"], "gate_seed_count": a7["gate_seed_count"],
+            "layout": {**A7_LAYOUT, "sampler": SAMPLER_PATH,
+                       "sampler_sha256": hashlib.sha256(sampler.encode()).hexdigest()}, "runs": runs,
+            "adapter": ADAPTER_PATH, "adapter_sha256": adapter_sha, "adapter_eval_commit": adapter_eval_commit,
+            "reference_adapter_sha256": ref_adapter,
+            "pool_dir": A7_POOL_DIR, "reference_sha256": ref_sha, "untouched": untouched}
+
+
+def check_a7_begin(repo: Path, begin_path: str, runs_root: Path, twin: dict, code_dir: Path) -> dict:
+    """The runner's and choose's gate: the begin record is committed on main as it is (at A7_BEGIN_PATH), names
+    A7's commit and the twin's seeds, and every field matches the runs as they are now (each best.pt, the context)
+    and the sampler code that would run (code_dir's sample.py). Returns {"record", "sha256"}."""
+    rel = committed_on_main(repo, begin_path)
+    if rel != A7_BEGIN_PATH:
+        raise ValueError(f"the begin record must be {A7_BEGIN_PATH}, not {rel}")
+    rec = json.loads(Path(begin_path).read_text())
+    missing = [k for k in A7_BEGIN_KEYS if k not in rec]
+    if missing:
+        raise ValueError(f"the begin record lacks {missing}")
+    a7 = a7_pick_rules(twin)
+    check_a7_commit(repo, rec.get("a7_commit", ""))
+    if rec["pool_dir"] != A7_POOL_DIR or rec["reference_sha256"] != a7_reference_sha(twin):
+        raise ValueError("the begin record's pool_dir or reference_sha256 is not A7's")
+    check_adapter_commit(repo, rec["adapter_eval_commit"], rec["adapter_sha256"])
+    check_untouched(repo, rec["untouched"], rec["adapter_eval_commit"])
+    if not _hex(rec["reference_adapter_sha256"]):
+        raise ValueError("the begin record's reference_adapter_sha256 is not a sha256")
+    if rec["untouched"] != a7_untouched(twin):
+        raise ValueError("the begin record's untouched pins are not A7's")
+    check_untouched(repo, rec["untouched"])
+    if rec.get("gate_seed_base") != a7["gate_seed_base"] or rec.get("gate_seed_count") != a7["gate_seed_count"]:
+        raise ValueError("the begin record's seeds are not the twin's")
+    lay = rec.get("layout") or {}
+    if any(lay.get(k) != v for k, v in A7_LAYOUT.items()):
+        raise ValueError("the begin record's layout is not A7's")
+    if lay.get("sampler_sha256") != _sha(str(Path(code_dir) / SAMPLER_PATH)):
+        raise ValueError(f"the sampler code in {code_dir} is not the one the begin record pins")
+    got = {r["name"]: r for r in rec.get("runs") or []}
+    if sorted(got) != sorted(a7["checkpoints"]):
+        raise ValueError("the begin record's runs are not A7's 8 checkpoints")
+    for name, ck in a7["checkpoints"].items():
+        d = Path(runs_root) / name
+        cfg = json.loads((d / "config.json").read_text())["config"]
+        if got[name].get("best_pt_sha256") != ck or _sha(str(d / "ckpt" / "best.pt")) != ck \
+                or got[name].get("context") != int(cfg["block_size"]):
+            raise ValueError(f"run {name!r}: not the begin record's checkpoint or context")
+    return {"record": rec, "sha256": _sha(begin_path)}
+
+
+def a7_disclosure(run: dict, samples_root: Path) -> dict:
+    """Report-only (A7 items 3 and 6): the eval run JSON's undeclared-voice rate and undeclared-note share and, for a
+    header run, the share of samples whose binned voices_a7 equals its prompt's %v3h voices= bin (seed -> index row
+    -> prompt row, from samples_root/<run>/samples/index.jsonl and samples_root/<run>.prompts.jsonl)."""
+    import re
+    for k in ("undeclared_voice_rate", "undeclared_note_share"):
+        if k not in run:
+            raise ValueError(f"run {run['name']!r}: the eval run JSON lacks {k!r} (A7 item 6)")
+    out = {"undeclared_voice_rate": run["undeclared_voice_rate"], "undeclared_note_share": run["undeclared_note_share"]}
+    if run["headers"]:
+        name = Path(run["provenance"]["run_dir"]).name
+        rows = {int(x["seed"]): x for x in map(json.loads, open(Path(samples_root) / name / "samples" / "index.jsonl"))}
+        prompts = {x["prompt_id"]: x["text"] for x in map(json.loads, open(Path(samples_root) / f"{name}.prompts.jsonl"))}
+        eq = 0
+        for s in run["samples"]:
+            m = re.search(r"^%v3h voices=(1|2|3|4|5\+) ", prompts[rows[int(s["seed"])]["prompt_id"]], re.M)
+            if not m:
+                raise ValueError(f"run {run['name']!r}: seed {s['seed']}'s prompt has no %v3h voices= bin")
+            eq += voice_bin(int(s["voices_a7"])) == m.group(1)
+        out["a7_count_equals_prompt_v3h_bin"] = eq / len(run["samples"])
+    return out
+
+
+def check_pool_side(samples_root: Path, begin: dict, runs: list[dict]) -> None:
+    """The pools were drawn after the begin check (audit X2): samples_root/a7-begin-checked.json, written by the runner
+    right after a7-check-begin passed, names this begin record's sha256; each run's pool_record.json (written after its
+    pool) names it too, with the layout, seeds and checkpoint (audit X3)."""
+    sr = Path(samples_root)
+    proof = sr / "a7-begin-checked.json"
+    if not proof.is_file() or json.loads(proof.read_text()).get("begin_sha256") != begin["sha256"]:
+        raise ValueError(f"{proof}: no proof that the pools were drawn after this begin record was checked")
+    rec = begin["record"]
+    for r in runs:
+        pr = sr / Path(r["provenance"]["run_dir"]).name / "pool_record.json"
+        if not pr.is_file():
+            raise ValueError(f"run {r['name']!r}: no {pr}")
+        x = json.loads(pr.read_text())
+        want = {"begin_sha256": begin["sha256"], "checkpoint_sha256": r["provenance"]["checkpoint_sha256"],
+                "gate_seed_base": rec["gate_seed_base"], "gate_seed_count": rec["gate_seed_count"],
+                "sampler_sha256": rec["layout"]["sampler_sha256"], "batch": rec["layout"]["batch"],
+                "refill": rec["layout"]["refill"], "cap": int(r["context"])}
+        if any(x.get(k) != v for k, v in want.items()):
+            raise ValueError(f"run {r['name']!r}: pool_record.json does not match the begin record")
+
+
+RUN_COUNTS = ("undeclared_voice_samples", "attacked_notes", "undeclared_attacked_notes")
+
+
+def rederive_voices_a7(repo: Path, runs: list[dict], samples_root: Path, adapter_sha256: str,
+                       adapter_eval_commit: str) -> dict:
+    """Director's ruling (2026-12-03): every fresh sample's voices_a7 is re-derived with the begin record's counter
+    (mtcoh.stage05.declared_voice_count(abc) -> {"voices_a7", "undeclared_voices", "attacked_notes",
+    "undeclared_attacked_notes"}; eval 9b91dcf), run from a git archive of adapter_eval_commit (its adapter =
+    adapter_sha256; not main) at the repo layout, and the choice is refused if any sample's voices_a7, or any run's
+    undeclared_voice_samples / attacked_notes / undeclared_attacked_notes, differs from the eval run JSON. Returns
+    the per-run counts."""
+    import subprocess
+    import sys
+    import tempfile
+    check_adapter_commit(repo, adapter_eval_commit, adapter_sha256)
+    jobs = []
+    for r in runs:
+        name = Path(r["provenance"]["run_dir"]).name
+        rows = {int(x["seed"]): x for x in map(json.loads, open(Path(samples_root) / name / "samples" / "index.jsonl"))}
+        for s in r["samples"]:
+            f = Path(samples_root) / name / "samples" / f"{rows[int(s['seed'])]['sample_id']}.abc"
+            jobs.append({"run": r["name"], "seed": int(s["seed"]), "path": str(f), "want": int(s["voices_a7"])})
+    with tempfile.TemporaryDirectory() as td:
+        arch = subprocess.run(["git", "-C", str(repo), "archive", adapter_eval_commit, "eval/src", "experiment_c/src"],
+                              capture_output=True)
+        if arch.returncode != 0:
+            raise ValueError("cannot archive the adapter commit's eval/src and experiment_c/src")
+        subprocess.run(["tar", "-x", "-C", td], input=arch.stdout, check=True)
+        if _sha(str(Path(td) / ADAPTER_PATH)) != adapter_sha256:
+            raise ValueError("the archived adapter is not the begin record's: re-derivation refused")
+        jf = Path(td) / "jobs.json"
+        jf.write_text(json.dumps(jobs))
+        code = ("import json, sys\nsys.path[:0] = [sys.argv[1] + '/eval/src', sys.argv[1] + '/experiment_c/src']\n"
+                "from mtcoh.stage05 import declared_voice_count\n"
+                "out = []\n"
+                "for j in json.load(open(sys.argv[2])):\n"
+                "    d = declared_voice_count(open(j['path'], encoding='utf-8').read())\n"
+                "    out.append({k: int(d[k]) for k in ('voices_a7', 'undeclared_voices', 'attacked_notes', "
+                "'undeclared_attacked_notes')})\n"
+                "json.dump(out, sys.stdout)\n")
+        res = subprocess.run([sys.executable, "-I", "-c", code, td, str(jf)], capture_output=True, text=True)
+    if res.returncode != 0:
+        raise ValueError(f"re-deriving voices_a7 failed: {res.stderr.strip()[-300:]}")
+    got = json.loads(res.stdout)
+    if len(got) != len(jobs):
+        raise ValueError("re-derivation returned another number of samples")
+    bad = [(j["run"], j["seed"], j["want"], g["voices_a7"]) for j, g in zip(jobs, got) if g["voices_a7"] != j["want"]]
+    if bad:
+        raise ValueError(f"voices_a7 differs from the counter for {len(bad)} samples (e.g. {bad[0]})")
+    counts = {}
+    for j, g in zip(jobs, got):
+        c = counts.setdefault(j["run"], {k: 0 for k in RUN_COUNTS})
+        c["undeclared_voice_samples"] += g["undeclared_voices"] > 0
+        c["attacked_notes"] += g["attacked_notes"]
+        c["undeclared_attacked_notes"] += g["undeclared_attacked_notes"]
+    for r in runs:
+        if any(r.get(k) != counts[r["name"]][k] for k in RUN_COUNTS):
+            raise ValueError(f"run {r['name']!r}: the undeclared-voice counts differ from the counter's")
+    return counts
+
+
+def check_order(repo: Path, samples_root: Path, runs: list[dict]) -> dict:
+    """Audit Y3 (not a hard guarantee; file times can be set): every fresh pool's index.jsonl must be written after the
+    begin record first reached main. Returns both times for the pick file."""
+    t0 = _git(repo, "log", "--diff-filter=A", "--format=%ct", "refs/heads/main", "--", A7_BEGIN_PATH).stdout.split()
+    if not t0:
+        raise ValueError("the begin record has no commit on main")
+    begin_time = int(t0[-1])
+    first = min(int((Path(samples_root) / Path(r["provenance"]["run_dir"]).name / "samples" / "index.jsonl").stat().st_mtime)
+                for r in runs)
+    if first < begin_time:
+        raise ValueError("a fresh pool was written before the begin record reached main")
+    return {"begin_committed_unix": begin_time, "first_pool_index_unix": first,
+            "note": "file times, not a hard guarantee (audit Y3)"}
+
+
+def choose_a7(runs: list[dict], ref: dict, a7: dict, input_pick: dict, runs_root: Path, samples_root: Path,
+              begin: dict, input_sha256: str, reference_sha256: str, disclose: bool = True) -> dict:
+    """Amendment A7's choice (stage0_5.a7.pick): the 8 redesign-set checkpoints, unchanged, gated on FRESH pools
+    (seeds gate_seed_base + 0..gate_seed_count-1, from the twin) with criterion 4 on the eval adapter's A7 voice count
+    (each sample's voices_a7; criteria 1-3 as committed), then the unchanged choice on the input pick file's BPB table.
+    From the input file (the committed redesign pick, by the twin's sha256): the cells, their best_pt / config /
+    data_meta sha256s, the order and the BPB table."""
+    check_grid(runs, ref, False, True)
+    rec = begin["record"]
+    if input_sha256 != a7["choose_mode"]["input_sha256"]:
+        raise ValueError("the input pick is not the one A7 names (audit W6)")
+    if reference_sha256 != rec["reference_sha256"]:
+        raise ValueError("the reference is not the one the begin record names (audit W4)")
+    if ref["provenance"]["adapter_sha256"] != rec["reference_adapter_sha256"]:   # round 1's adapter (director)
+        raise ValueError("the reference's own adapter_sha256 is not the begin record's reference_adapter_sha256")
+    adapters = {r["provenance"]["adapter_sha256"] for r in runs}
+    if adapters != {rec["adapter_sha256"]}:   # the adapter that wrote voices_a7 is the begin record's (audit W1)
+        raise ValueError(f"every fresh run's adapter_sha256 must be the begin record's {rec['adapter_sha256'][:12]}")
+    sr = Path(samples_root)
+    if sr.name != rec["pool_dir"]:
+        raise ValueError(f"the fresh pools are {rec['pool_dir']}/, not {sr.name}/ (audit W2)")
+    moved = sorted(x.name for x in sr.glob("*.partial-*")) if sr.is_dir() else []
+    if moved:
+        raise ValueError(f"{sr} holds a moved-aside pool ({moved[0]}): a fresh pool is drawn once (A7 item 3)")
+    cells_in, ver_in, bpb_in = input_pick.get("cells") or {}, input_pick.get("verified") or {}, input_pick.get("bpb") or {}
+    if sorted(r["name"] for r in runs) != sorted(bpb_in) or sorted(bpb_in) != sorted(a7["checkpoints"]):
+        raise ValueError("A7 runs must be exactly the input pick's 8 cells, which are the twin's A7 checkpoints")
+    verified = {}
+    for r in runs:
+        v = verify_run(r, runs_root, samples_root, ref, seed_base=a7["gate_seed_base"])
+        ck = r["provenance"]["checkpoint_sha256"]
+        if ck != a7["checkpoints"][r["name"]] or cells_in.get(cell_key(r)) != ck or \
+                any(v[k] != (ver_in.get(r["name"]) or {}).get(k) for k in ("config_sha256", "data_meta_sha256", "best_pt_sha256")):
+            raise ValueError(f"run {r['name']!r}: not the input pick's / A7's checkpoint, config or data meta")
+        if not _close(r["bpb"], bpb_in[r["name"]]):
+            raise ValueError(f"run {r['name']!r}: its bpb is not the input pick's BPB table")
+        verified[r["name"]] = v
+    check_pool_side(sr, begin, runs)
+    gates = {r["name"]: gate(r, ref, "voices_a7") for r in runs}
+    ordered, pick, steps = _choice(runs, gates, {k: float(x) for k, x in bpb_in.items()})
+    return {"order": [r["name"] for r in ordered], "steps": steps, "pick": None if pick is None else pick["name"],
+            "pick_run_dir": None if pick is None else pick["provenance"]["run_dir"],
+            "pick_checkpoint_sha256": None if pick is None else pick["provenance"]["checkpoint_sha256"],
+            "gate": [gates[r["name"]] for r in ordered], "bpb": {r["name"]: bpb_in[r["name"]] for r in ordered},
+            "verified": verified, "cells": {cell_key(r): r["provenance"]["checkpoint_sha256"] for r in ordered},
+            "disclosure": {r["name"]: a7_disclosure(r, samples_root) for r in ordered} if disclose else None,
+            "grid": {"contexts": sorted({int(r["context"]) for r in runs}), "redesign": True, "note_q": REDESIGN_Q,
+                     "a7": True, "gate_seed_base": a7["gate_seed_base"], "gate_seed_count": a7["gate_seed_count"]},
+            "thresholds": {"coherent_margin": COHERENT_MARGIN, "ks_max": KS_MAX, "cap_margin": CAP_MARGIN,
+                           "tv_max": TV_MAX, "one_percent": ONE_PERCENT, "compare_decimals": DECIMALS}}
+
+
 def choose(runs: list[dict], ref: dict, with_16k: bool = False, redesign: bool = False,
            runs_root: Path | None = None, samples_root: Path | None = None, first_round: dict | None = None) -> dict:
     """The pick. The CLI always gives runs_root and samples_root, so every run is re-derived (verify_run). In the
@@ -315,17 +686,7 @@ def choose(runs: list[dict], ref: dict, with_16k: bool = False, redesign: bool =
                 raise ValueError(f"run {r['name']!r}: the redesign keeps the first round's work-weighted runs; "
                                  f"{cell_key(r)} is not the same checkpoint")
     gates = {r["name"]: gate(r, ref) for r in runs}
-    ordered = sorted(runs, key=lambda r: (int(r["context"]), ORDER[(r["starts"], bool(r["headers"]))]))
-    pick, steps = None, []
-    for r in ordered:
-        if not gates[r["name"]]["pass"]:
-            steps.append({"name": r["name"], "action": "out (gate)"})
-            continue
-        if pick is None or at_most(r["bpb"], pick["bpb"] * (1 - ONE_PERCENT)):
-            steps.append({"name": r["name"], "action": "pick" if pick is None else f"replaces {pick['name']}"})
-            pick = r
-        else:
-            steps.append({"name": r["name"], "action": f"kept {pick['name']} (BPB not lower by >= 1%)"})
+    ordered, pick, steps = _choice(runs, gates, {r["name"]: r["bpb"] for r in runs})
     return {"order": [r["name"] for r in ordered], "steps": steps, "pick": None if pick is None else pick["name"],
             "pick_run_dir": None if pick is None else pick["provenance"]["run_dir"],
             "pick_checkpoint_sha256": None if pick is None else pick["provenance"]["checkpoint_sha256"],
@@ -449,7 +810,22 @@ def main(argv: list[str] | None = None) -> None:
                    f"{LOG_PATH} (STAGE05_16K)")
     c.add_argument("--redesign", metavar="FIRST_PICK", help="the one redesign round (note runs at q = 0.75): the first "
                    "round's pick file, committed on main, with pick null")
+    c.add_argument("--a7", metavar="REDESIGN_PICK", help="Amendment A7's choice: the committed redesign pick file (the "
+                   "twin's stage0_5.a7.pick.choose_mode.input_sha256); fresh pools at the twin's gate_seed_base")
+    c.add_argument("--a7-begin", help=f"with --a7: the begin record ({A7_BEGIN_PATH}), committed on main")
     c.add_argument("--repo", default=str(Path(__file__).resolve().parents[3]), help="repository whose main holds docs/v3")
+    b = sub.add_parser("a7-begin", help="write A7's begin record (then commit it to main before any fresh sample)")
+    b.add_argument("--runs-root", required=True)
+    b.add_argument("--a7-commit", required=True, help="A7's commit on main (the director gives it)")
+    b.add_argument("--reference", required=True, help="the committed reference.json A7 names (its sha256 is checked)")
+    b.add_argument("--adapter-eval-commit", required=True, help="eval's commit holding A7's counter (director: 9b91dcf)")
+    b.add_argument("--repo", default=str(Path(__file__).resolve().parents[3]))
+    b.add_argument("--out", required=True)
+    cb = sub.add_parser("a7-check-begin", help="the FRESH runner's gate: the begin record on main matches the runs")
+    cb.add_argument("--begin", required=True)
+    cb.add_argument("--runs-root", required=True)
+    cb.add_argument("--code-dir", required=True, help="the checkout whose sampler would run")
+    cb.add_argument("--repo", default=str(Path(__file__).resolve().parents[3]))
     c.add_argument("--out", required=True)
     k = sub.add_parser("tokens")
     k.add_argument("--train", required=True)
@@ -457,6 +833,27 @@ def main(argv: list[str] | None = None) -> None:
     k.add_argument("--experiment", default="c1750")
     k.add_argument("--out", required=True)
     a = ap.parse_args(argv)
+    if getattr(a, "repo", None) is not None:
+        from .btune import check_repo
+        try:
+            check_repo(Path(a.repo))   # never another clone's main (audit X4)
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+    if a.cmd in ("a7-begin", "a7-check-begin"):
+        from .protocol import effective
+        try:
+            if a.cmd == "a7-begin":
+                rec = a7_begin_record(Path(a.repo), Path(a.runs_root), effective(Path(a.repo)), a.a7_commit, a.reference,
+                                      a.adapter_eval_commit)
+                Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+                Path(a.out).write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
+                print(f"A7 begin record -> {a.out} (commit it to main before any fresh sample)")
+            else:
+                got = check_a7_begin(Path(a.repo), a.begin, Path(a.runs_root), effective(Path(a.repo)), Path(a.code_dir))
+                print(f"A7 begin record ok: {got['sha256']}")
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        return
     if a.cmd == "tokens":
         tf = tokens_file(a.train, a.tokenizer, a.experiment)
         Path(a.out).parent.mkdir(parents=True, exist_ok=True)
@@ -467,8 +864,26 @@ def main(argv: list[str] | None = None) -> None:
     if sixteen_k_decision(repo) != a.with_16k:
         raise SystemExit(f"--with-16k {'given' if a.with_16k else 'absent'}, but main's {LOG_PATH} says the 16k level "
                          f"is {'run' if not a.with_16k else 'not run'}")
+    if a.redesign and a.a7:
+        raise SystemExit("--redesign and --a7 are separate choices")
     first = None
-    if a.redesign:
+    if a.a7:
+        from .protocol import effective
+        twin = effective(repo)
+        if not a.a7_begin:
+            raise SystemExit("--a7 needs --a7-begin, the committed begin record (A7 item 3)")
+        try:
+            a7 = a7_pick_rules(twin)
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        rel = committed_on_main(repo, a.a7)
+        if _sha(a.a7) != a7["choose_mode"]["input_sha256"]:
+            raise SystemExit(f"--a7 {rel} is not the input A7 names ({a7['choose_mode']['input_sha256'][:12]})")
+        want_out = str(a7.get("pick_file") or "").split(":")[0].strip()
+        if want_out and Path(a.out).name != Path(want_out).name:
+            raise SystemExit(f"A7's pick file is {want_out}, not {a.out}")
+        first = json.loads(Path(a.a7).read_text())
+    elif a.redesign:
         rel = committed_on_main(repo, a.redesign)
         first = json.loads(Path(a.redesign).read_text())
         if first.get("pick") is not None or (first.get("grid") or {}).get("redesign"):
@@ -482,12 +897,38 @@ def main(argv: list[str] | None = None) -> None:
     if not tok_pin or rp["tokenizer_sha256"] != tok_pin:
         raise SystemExit(f"reference tokenizer {rp['tokenizer_sha256'][:12]} is not docs/v3's stage 1 tokenizer {tok_pin!r}")
     ref_check = check_reference_files(ref, a.tokens, repo, a.train)
-    res = choose(runs, ref, a.with_16k, bool(a.redesign), Path(a.runs_root), Path(a.samples_root), first)
+    if a.a7:
+        try:
+            begin = check_a7_begin(repo, a.a7_begin, Path(a.runs_root), twin, Path(__file__).resolve().parents[3])
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        res = choose_a7(runs, ref, a7, first, Path(a.runs_root), Path(a.samples_root), begin,
+                        input_sha256=_sha(a.a7), reference_sha256=_sha(a.reference))
+        try:
+            counts = rederive_voices_a7(repo, runs, Path(a.samples_root), begin["record"]["adapter_sha256"],
+                                        begin["record"]["adapter_eval_commit"])
+            order = check_order(repo, Path(a.samples_root), runs)
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
+        res["a7"] = {"voices_a7_rederived": sum(len(r["samples"]) for r in runs), "undeclared_counts_rederived": counts,
+                     "order": order, "reference_note": "the reference is pinned by its sha256 (A7-count), not by a "
+                     "path on main (audit Y4)"}
+        import subprocess
+        main_sha = subprocess.run(["git", "-C", str(repo), "rev-parse", "--verify", "refs/heads/main^{commit}"],
+                                  capture_output=True, text=True).stdout.strip()
+        am = _git_show(repo, "docs/v3/amendments.json")
+        res["a7"] = {**res["a7"], "a7_commit": begin["record"]["a7_commit"], "begin_sha256": begin["sha256"],
+                     "begin_record": A7_BEGIN_PATH, "main_commit": main_sha,
+                     "amendments_sha256": hashlib.sha256((am or "").encode()).hexdigest() if am is not None else None,
+                     "a7_block_sha256": hashlib.sha256(json.dumps(twin["stage0_5"]["a7"], sort_keys=True).encode()).hexdigest()}
+    else:
+        res = choose(runs, ref, a.with_16k, bool(a.redesign), Path(a.runs_root), Path(a.samples_root), first)
     res["reference_checked"] = ref_check
     res["inputs"] = {"reference": {"file": Path(a.reference).name, "sha256": _sha(a.reference)},
                      "runs": [{"file": Path(p).name, "sha256": _sha(p)} for p in a.runs],
                      "stage05_log": {"path": LOG_PATH, "sixteen_k": a.with_16k},
-                     "first_round_pick": {"file": Path(a.redesign).name, "sha256": _sha(a.redesign)} if a.redesign else None}
+                     "first_round_pick": {"file": Path(a.redesign).name, "sha256": _sha(a.redesign)} if a.redesign else None,
+                     "a7_input_pick": {"file": Path(a.a7).name, "sha256": _sha(a.a7)} if a.a7 else None}
     res["a1_pins"] = {"build_manifest_sha256": rp["build_manifest_sha256"], "tokenizer_sha256": tok_pin}
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)

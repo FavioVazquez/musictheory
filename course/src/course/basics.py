@@ -10,7 +10,7 @@ with two tokens of its own (course lane, 2026-12-01):
         sound, as a reading guide's tap does), and "See it in lesson N, scene M" when see= names a lesson scene.
     {{drills LEAD | ID text | ...}}
         studio's practice tool: renders NOTHING while the build has no practice tool (agreed with reading-music and
-        design, 2026-12-01; page.json "practice"); with it (PRACTICE=1 and the modules' practice.js), LEAD and a list of
+        design, 2026-12-01; page.json "practice"); with it (on unless PRACTICE=0, and the modules' practice.js), LEAD and a list of
         links to #practice=ID.
 
 Built by reading.build_track when reading.json "ship" lists "basics". Citations [[id]] number in order of use against
@@ -54,9 +54,26 @@ PRACTICE_HEAD = (
 )
 
 
-def practice_on(out):
-    """the practice tool is in this build: asked for (PRACTICE=1) and studio's module present in the hub's copy"""
-    return os.environ.get("PRACTICE") == "1" and (out / "studio-modules" / "practice.js").exists()
+def practice_flag():
+    """the practice tool is ON by default (owner 2026-12-03 via the director: "Neutral look now", from the second
+    update); PRACTICE=0 builds without it. page.py's hub copy reads the same switch."""
+    return os.environ.get("PRACTICE", "1") != "0"
+
+
+def practice_on(out=None):
+    """the practice tool is in this build: the switch is on and studio's practice.js is in the module package the hub
+    copies (STUDIO_MODULES, else work/modules). Read from the package, not the hub's copy (out/studio-modules): a full
+    build makes the Reading track before build_index copies the modules, so the hub's copy is not there yet. `out` is
+    kept for the caller and unused."""
+    mods = Path(os.environ.get("STUDIO_MODULES", COURSE / "work" / "modules" / "studio-modules"))
+    return practice_flag() and (mods / "practice.js").exists()
+
+
+def practice_ships(reading_on, tr):
+    """the hub copies the practice bundle (page.py build_index): only when its one page is built, i.e. the Reading music
+    track is on (course.json "reading"), its basics page ships (reading.json "ship"), and practice_on(). Course lane
+    2026-12-03: a READING=off twin must not carry practice* as dead files (Q-NOREAD looks only for reading paths)."""
+    return bool(reading_on) and ships(tr) and practice_on()
 
 
 def _scope_ids(seg, suffix):

@@ -126,10 +126,98 @@ def parse_caps(spec: str) -> dict[str, int]:
     return {k.strip(): int(float(v)) for k, v in (p.split("=") for p in spec.split(",") if p.strip())} if spec else {}
 
 
+BEGIN_RECORD = "model/results/v3-stage1-begin.json"
+
+
+def check_btune_inputs(train: list[str], val: list[str], split: str, stamp: str, window: int, build: str,
+                       btune_config: str, repo: str) -> dict:
+    """The proof that lets mt-prepare read one stamped btune window's g0_train / g0_val outside data/build/
+    (director's ruling 2026-12-04, v3 stage 1 design B):
+      - the begin record is on main and names this build's manifest; the build is one the v3 twin pins and its
+        c1750/train.jsonl matches the manifest;
+      - the stamp is committed on main and names this splits.json (btune.check_stamp), and the split re-derives from
+        the build (btune.verify_split);
+      - --train / --val are exactly <split>/t<window>/g0_train.jsonl and g0_val.jsonl (resolved paths), with the
+        sha256s the stamped splits.json names;
+      - every record (line) of both is byte-identical to the build's c_train line with the same id; the first one
+        that is not refuses.
+    Returns what goes into meta["btune"]."""
+    from . import btune
+    from .protocol import effective
+    repo_p, build_p, split_p = btune.check_repo(Path(repo)), Path(build), Path(split)   # the code's own repository
+    begin = json.loads(btune.committed_on_main_file(repo_p / BEGIN_RECORD, repo_p, "the stage 1 begin record").read_text())
+    man = file_sha256(build_p / "manifest.json")
+    if man != (begin.get("build") or {}).get("manifest_sha256"):
+        raise LeakageError(f"{build}: not the build the begin record names")
+    twin = effective(repo_p)
+    btune.check_pin(man, twin)
+    btune.check_stamp(split_p, Path(stamp), repo_p)
+    btune.verify_split(split_p, Path(btune_config), twin, build_p)
+    row = json.loads((split_p / "splits.json").read_text())["transitions"][int(window)]
+    want = {"train": split_p / f"t{int(window)}" / "g0_train.jsonl", "val": split_p / f"t{int(window)}" / "g0_val.jsonl"}
+    for name, given in (("train", train), ("val", val)):
+        if [str(Path(x).resolve()) for x in given] != [str(want[name].resolve())]:
+            raise LeakageError(f"--{name} must be exactly {want[name]} for a stamped btune window")
+        if file_sha256(want[name]) != row[f"g0_{name}_sha256"]:
+            raise LeakageError(f"{want[name]} is not the file the stamped splits.json names")
+    ctrain = build_p / "c1750" / "train.jsonl"
+    if file_sha256(ctrain) != btune.manifest_file_sha(build_p, "c1750/train.jsonl"):
+        raise LeakageError(f"{ctrain} does not match the build manifest")
+    by_id = {}
+    for raw in open(ctrain, "rb"):
+        if raw.strip():
+            line = raw.rstrip(b"\n")
+            rid = json.loads(line)["id"]
+            if rid in by_id:   # the proof must not depend on line order (audit E3)
+                raise LeakageError(f"{ctrain}: duplicate record id {rid!r}")
+            by_id[rid] = line
+    n = 0
+    for name in ("train", "val"):
+        for lineno, raw in enumerate(open(want[name], "rb"), 1):
+            if not raw.strip():
+                continue
+            line = raw.rstrip(b"\n")
+            rid = json.loads(line).get("id")
+            if by_id.get(rid) != line:
+                raise LeakageError(f"{want[name]}:{lineno}: record {rid!r} is not byte-identical to a c_train record of "
+                                   f"the pinned build")
+            n += 1
+    return {"split_sha256": file_sha256(split_p / "splits.json"), "stamp_sha256": file_sha256(Path(stamp)),
+            "window": int(window), "t": row["t"], "build_manifest_sha256": man,
+            "g0_train_sha256": row["g0_train_sha256"], "g0_val_sha256": row["g0_val_sha256"],
+            "records_proven": n, "build_dir": build_p}
+
+
 def prepare(train: list[str], val: list[str], experiment: str, tokenizer: str, block_size: int, out: str,
             val_frac: float = 0.02, augment_epochs: int = 0, seed: int = 1909, caps: dict[str, int] | None = None,
             val_cap: int = 20_000_000, chunk_records: int = 20_000, workers: int = 0,
-            chunk_chars: int = 64_000_000, scores_only: bool = False, strip_v3h: bool = False) -> dict:
+            chunk_chars: int = 64_000_000, scores_only: bool = False, strip_v3h: bool = False,
+            btune: dict | None = None) -> dict:
+    """btune: {split, stamp, window, build, btune_config, repo} when train / val are a stamped btune window's files
+    (design B). prepare itself runs check_btune_inputs on them before the allow-list is entered (audit E2)."""
+    if btune is not None:
+        if experiment != "c1750":
+            raise LeakageError("a stamped btune window is c1750 data only")
+        from .corpus import stamped_split_inputs
+        args = dict(btune)
+        btune = check_btune_inputs(train, val, **btune)
+        build_dir = btune["build_dir"]
+        with stamped_split_inputs({str(train[0]): build_dir, str(val[0]): build_dir}):
+            meta = prepare(train, val, experiment, tokenizer, block_size, out, val_frac, augment_epochs, seed, caps,
+                           val_cap, chunk_records, workers, chunk_chars, scores_only, strip_v3h)
+        # the proof's result, and its arguments so mt-train re-proves the same files on every run (never committed)
+        from .data import starts_path
+        files = sorted({f for info in meta["streams"].values() for split in ("train", "val")
+                        for f in (info.get(split) or {}).get("files", [])})
+        files += sorted(starts_path(f).name for f in files if (Path(out) / starts_path(f).name).exists())
+        meta["btune"] = {**{k: v for k, v in btune.items() if k != "build_dir"},
+                         "stream_files_sha256": {f: file_sha256(Path(out) / f) for f in files},   # audit T-a
+                         "args": {k: (int(v) if k == "window" else str(Path(v).resolve()))
+                                  for k, v in args.items()}}
+        tmp = Path(out) / "meta.json.tmp"
+        tmp.write_text(json.dumps(meta, indent=2) + "\n")
+        tmp.replace(Path(out) / "meta.json")
+        return meta
     workers = workers or min(16, os.cpu_count() or 1)
     tok_meta_path = Path(tokenizer).with_suffix(".meta.json")
     if not tok_meta_path.exists():
@@ -370,10 +458,25 @@ def main(argv: list[str] | None = None) -> None:
                     help="v3 no-header runs: drop each score's %%v3h line (line 2) before chunking (counted in meta)")
     ap.add_argument("--workers", type=int, default=0, help="transposition processes (0 = min(16, cpus))")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--btune-split", help="v3 design B: the stamped btune split dir whose window files --train / --val are")
+    ap.add_argument("--btune-stamp", help="v3 design B: the split's stamp, committed on main")
+    ap.add_argument("--btune-window", type=int, help="v3 design B: the window index t")
+    ap.add_argument("--btune-config", help="v3 design B: the btune config the split was written under")
+    ap.add_argument("--build", help="v3 design B: the pinned build the split was derived from")
+    ap.add_argument("--repo", default=str(Path(__file__).resolve().parents[3]))
     a = ap.parse_args(argv)
+    bt = None
+    if any(x is not None for x in (a.btune_split, a.btune_stamp, a.btune_window, a.btune_config, a.build)):
+        if any(x is None for x in (a.btune_split, a.btune_stamp, a.btune_window, a.btune_config, a.build)):
+            raise SystemExit("a stamped btune window needs --btune-split, --btune-stamp, --btune-window, "
+                             "--btune-config and --build")
+        from .btune import check_repo
+        check_repo(Path(a.repo))
+        bt = {"split": a.btune_split, "stamp": a.btune_stamp, "window": a.btune_window, "build": a.build,
+              "btune_config": a.btune_config, "repo": a.repo}
     meta = prepare(a.train, a.val, a.experiment, a.tokenizer, a.block_size, a.out, a.val_frac, a.augment_epochs,
                    a.seed, parse_caps(a.cap), int(a.val_cap), workers=a.workers,
-                   scores_only=a.scores_only, strip_v3h=a.strip_v3h)
+                   scores_only=a.scores_only, strip_v3h=a.strip_v3h, btune=bt)
     print(json.dumps({"streams": summary(meta), "augment": meta["augment"]}, indent=2))
 
 

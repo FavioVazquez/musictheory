@@ -63,7 +63,7 @@ from pathlib import Path
 import torch
 
 from .corpus import CUTOFFS, file_sha256
-from .data import Mixture, bytes_per_token, load_meta, train_rng, val_rng
+from .data import Mixture, bytes_per_token, load_meta, parse_mix, train_rng, val_rng
 from .model import GPT, build_model, doc_block_mask
 
 L40S_BF16_DENSE_TFLOPS = 362.0
@@ -119,6 +119,7 @@ class TrainConfig:
     budget_abc_streams: str = "abc"  # streams whose summed mix weight is "the abc weight" (arm E: "abc,sel")
     branch_mults: str = ""  # stable run: comma-separated budget multiples to branch cooldowns from
     init_from: str = ""  # branch run: the stable run's ckpt/step_N.pt
+    init_weights: str = ""  # v3 mechanism fine-tune (12.2 step 4): this checkpoint's weights, fresh optimizer and schedule
     prereg_dir: str = "docs"  # frozen protocol the freeze gate requires: "docs" (phase one) or "docs/v2"
     starts: str = "work"  # window starts: "work" (v2, uniform over tokens) or "note" (v3 2.3, note-weighted)
     note_q: float = 0.5  # note-weighted: share of windows starting at a work (prereg 2.3 q; 3.2 step 4 redesign 0.75)
@@ -287,6 +288,58 @@ FREEZE_FILES = ("docs/prereg.json", "docs/PREREGISTRATION.md")  # phase one (pre
 def freeze_files(prereg_dir: str = "docs") -> tuple[str, str]:
     d = prereg_dir.strip("/")
     return (f"{d}/prereg.json", f"{d}/PREREGISTRATION.md")
+
+
+def check_v3_data(meta: dict, meta_path: Path, preregs: list, device: str) -> dict | None:
+    """docs/v3 data comes from a pinned data build (audit of ec9dbf2, note 8), or it is a stamped btune window's data
+    (meta["btune"], v3 stage 1 design B; or a round's data built on it), which is re-proved here on every run, on
+    any device (director's ruling 2026-12-04): prepare.check_btune_inputs on the meta's own inputs (the begin record,
+    the stamp, verify_split, exact paths and sha256s, every record byte-identical to the pinned build's c_train), the
+    inputs equal to the proven files' sha256s, and the tokenizer the v3 twin pins for stage 1. Returns how B data met
+    the pin (None for build data). The one relaxation left: toy data with neither a build input nor a btune block is
+    allowed on cpu only (tests), so no GPU run can use it."""
+    bt = meta.get("btune")
+    if bt:
+        from .prepare import check_btune_inputs
+        from .protocol import effective, stage1_tokenizer
+        args = bt.get("args") or {}
+        need = ("split", "stamp", "window", "build", "btune_config", "repo")
+        if any(k not in args for k in need):
+            raise SystemExit(f"{meta_path}: its btune block does not name {need}; rebuild it with mt-prepare")
+        ins = meta.get("inputs") or {}
+        train = [i["path"] for i in ins.get("train") or []]
+        val = [i["path"] for i in ins.get("val") or []]
+        got = check_btune_inputs(train, val, args["split"], args["stamp"], int(args["window"]), args["build"],
+                                 args["btune_config"], args["repo"])
+        if sorted(i["sha256"] for i in ins.get("train") or []) != [got["g0_train_sha256"]] or \
+                sorted(i["sha256"] for i in ins.get("val") or []) != [got["g0_val_sha256"]]:
+            raise SystemExit(f"{meta_path}: its inputs are not the proven window files")
+        if meta["tokenizer"]["sha256"] != stage1_tokenizer(effective(Path(args["repo"]))):
+            raise SystemExit(f"{meta_path}: not the tokenizer the v3 twin pins for stage 1")
+        # the token files the trainer reads are the ones prepare wrote from the proven records (audit T-a); a round's
+        # data symlinks them, and its sel stream is hashed by mround.check_mecha_data
+        sums = bt.get("stream_files_sha256")
+        if not sums:
+            raise SystemExit(f"{meta_path}: its btune block names no stream file sha256s; rebuild it with mt-prepare")
+        from .data import starts_path
+        listed = {f for name, info in meta["streams"].items() if name != "sel" for split in ("train", "val")
+                  for f in (info.get(split) or {}).get("files", [])}   # a round's sel stream: check_mecha_data
+        named = {f for f in sums if not f.endswith(".starts.npy")}
+        if listed != named:
+            raise SystemExit(f"{meta_path}: its streams are not the files mt-prepare hashed ({sorted(listed ^ named)})")
+        missing = [starts_path(f).name for f in listed if (Path(meta_path).parent / starts_path(f).name).exists()
+                   and starts_path(f).name not in sums]
+        if missing:
+            raise SystemExit(f"{meta_path}: start indexes not hashed by mt-prepare: {missing}")
+        bad = [f for f, h in sums.items() if file_sha256(Path(meta_path).parent / f) != h]
+        if bad:
+            raise SystemExit(f"{meta_path}: stream files changed since mt-prepare wrote them: {bad}")
+        return {"btune": {k: got[k] for k in ("window", "t", "split_sha256", "stamp_sha256", "build_manifest_sha256",
+                                              "records_proven")}}
+    if not preregs and not str(device).startswith("cpu"):
+        raise SystemExit(f"{meta_path}: no input from a data/build corpus, so no docs/v3 pin applies; "
+                         "refusing a docs/v3 run on unpinned data")
+    return None
 
 
 def check_prereg_frozen(meta: dict, branch: str = "refs/heads/main", preregs: list | None = None,
@@ -489,10 +542,9 @@ def train(overrides: dict, fresh: bool = False, on_step: Callable[[int], bool] |
     prereg_repo = check_prereg_frozen(meta, preregs=preregs, prereg_dir=cfg.prereg_dir)
     data_pin = check_data_pinned(meta, cfg.data, preregs)
     if cfg.prereg_dir.strip("/") == "docs/v3":
-        if not preregs and not cfg.device.startswith("cpu"):
-            # docs/v3 data must come from a pinned data build (audit of ec9dbf2, note 8): no build, no pins, no run
-            raise SystemExit(f"{meta_path}: no input from a data/build corpus, so no docs/v3 pin applies; "
-                             "refusing a docs/v3 run on unpinned data")
+        v3_data = check_v3_data(meta, meta_path, preregs, cfg.device)
+        if v3_data:
+            data_pin = v3_data
         if cfg.starts not in ("work", "note") or (cfg.starts == "note" and cfg.note_q not in (0.5, 0.75)):
             raise SystemExit(f"docs/v3: starts {cfg.starts!r} / note_q {cfg.note_q!r}; the grid uses work or note at "
                              "q 0.5 (0.75 only in the redesign round, prereg 3.2 step 4)")
@@ -505,6 +557,16 @@ def train(overrides: dict, fresh: bool = False, on_step: Callable[[int], bool] |
                                      f"docs/v3 pins for this build ({want[:12]}); refusing to train")
     from .arme import check_arm_e
     arm_e = check_arm_e(meta, cfg.data)  # arm E data: every selection behind it is committed and re-hashes
+    from .mround import check_mecha_data
+    mecha_data = check_mecha_data(meta, cfg.data)  # a v3 round's data: its kept list is committed and re-hashes
+    if cfg.init_weights and (cfg.init_from or cfg.branch_mults or cfg.budget_tpp > 0):
+        raise SystemExit("--init-weights (a v3 fine-tune) takes max_steps, not a token budget or a branch")
+    if mecha_data:   # a round's data trains only G_k's fine-tune, at the round's own mix (audits K1, K6)
+        if not cfg.init_weights or file_sha256(cfg.init_weights) != mecha_data["g_k_sha256"]:
+            raise SystemExit(f"{cfg.data} is round data for G_k {mecha_data['g_k_sha256'][:12]}; --init-weights must "
+                             "be that checkpoint")
+        if parse_mix(cfg.mix) != parse_mix(mecha_data["mix"]):
+            raise SystemExit(f"--mix {cfg.mix!r} is not the round's {mecha_data['mix']!r} (abc = 1 - d, sel = d)")
     vocab, eos_id = meta["tokenizer"]["vocab_size"], meta["tokenizer"]["eos_id"]
     train_mix = Mixture(cfg.data, meta, "train", cfg.mix, cfg.block_size, cfg.starts, cfg.note_q)
     val_mix = Mixture(cfg.data, meta, "val", "natural", cfg.block_size)
@@ -524,6 +586,19 @@ def train(overrides: dict, fresh: bool = False, on_step: Callable[[int], bool] |
     torch.manual_seed(cfg.seed)
     model = build_model(cfg.preset, n_layer=cfg.n_layer, n_head=cfg.n_head, n_embd=cfg.n_embd,
                         vocab_size=vocab, block_size=cfg.block_size, dropout=cfg.dropout).to(cfg.device)
+    init_w = None
+    if cfg.init_weights and ck is None:   # fresh optimizer, step 0; only the weights come from the checkpoint
+        ck0 = torch.load(cfg.init_weights, map_location="cpu", weights_only=False)
+        want = {k: v for k, v in model.cfg.to_dict().items() if k != "dropout"}
+        got = {k: v for k, v in ck0["model_config"].items() if k != "dropout"}
+        if want != got:
+            raise SystemExit(f"--init-weights {cfg.init_weights}: another architecture ({got} vs {want})")
+        if (ck0.get("tokenizer") or {}).get("sha256") != meta["tokenizer"]["sha256"]:
+            raise SystemExit(f"--init-weights {cfg.init_weights}: trained with another tokenizer than {cfg.data}")
+        model.load_state_dict(ck0["model"])
+        init_w = {"path": str(Path(cfg.init_weights).resolve()), "sha256": file_sha256(cfg.init_weights),
+                  "step": ck0.get("step"), "data_meta_sha256": ck0.get("data_meta_sha256")}
+        del ck0
     plan = None
     if cfg.budget_tpp > 0 and (ck is None or is_init):
         score_w = sum(train_mix.weights.get(n.strip(), 0.0) for n in cfg.budget_abc_streams.split(",") if n.strip())
@@ -571,7 +646,8 @@ def train(overrides: dict, fresh: bool = False, on_step: Callable[[int], bool] |
             "tokens_total": cfg.max_steps * tokens_per_step,
             "epochs_per_stream": {n: train_mix.epochs_at(n, cfg.max_steps * tokens_per_step)
                                   for n in train_mix.weights}, "select_metric": metric,
-            "prereg_checked_in": prereg_repo, "data_pin": data_pin, "arm_e": arm_e, "budget_plan": plan,
+            "prereg_checked_in": prereg_repo, "data_pin": data_pin, "arm_e": arm_e, "mecha_data": mecha_data,
+            "init_weights": init_w, "budget_plan": plan,
             "branches": (plan or {}).get("branches"),
             "init_from": {"path": str(Path(cfg.init_from).resolve()), "sha256": file_sha256(cfg.init_from),
                           "step": step} if is_init else None,

@@ -1,0 +1,122 @@
+/* Reading practice (practice.js): a neutral look on the site's tokens until design's concept call; the staff on the
+   scores' paper and ink, every target at least 44 px, text at 4.5:1 or more in both themes. */
+.pr{font-family:var(--sans);color:var(--ink);display:flex;flex-direction:column;gap:12px;max-width:760px}
+.pr [hidden]{display:none!important}
+.pr-head{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
+.pr-title{font:400 1.5rem var(--serif);margin:0}
+.pr-lab{font:400 .9rem var(--mono);color:var(--ink-2);display:inline-flex;gap:6px;align-items:center}
+.pr select{font:400 1rem var(--sans);color:var(--ink);background:var(--paper,transparent);border:1px solid var(--line-2,currentColor);border-radius:6px;min-height:44px;padding:0 8px;max-width:100%}
+.pr-desc,.pr-q{margin:0;color:var(--ink-2);line-height:1.45}
+.pr-q{color:var(--ink);font:400 1.05rem var(--serif)}
+.pr-staffbox,.pr-bar{background:var(--score-paper);color:var(--score-ink);border-radius:4px;padding:10px 14px;outline-offset:3px}
+.pr-staffbox:focus-visible,.pr button:focus-visible,.pr select:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.pr-staff{display:block;height:clamp(120px,30vw,168px);width:auto;max-width:100%;margin:0 auto;fill:currentColor}  /* one height for every staff, note or none */
+.pr-staff[data-grand]{height:clamp(200px,52vw,280px)}  /* two staves and a brace: each staff as tall as a single one */
+.pr-staff line{stroke:currentColor;stroke-width:1.1}
+.pr-hidden-staff .pr-staff{visibility:hidden}
+.pr-bar svg{display:block;width:min(100%,420px);height:auto;margin:0 auto;color:var(--score-ink)}
+.pr-marks{position:relative;height:28px;margin-top:-6px}
+.pr-mark{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--ink)}
+.pr-mark.pr-on{background:var(--ink)}
+.pr-mark.pr-early,.pr-mark.pr-late{border-style:dashed}
+.pr-mark.pr-missed{border-color:var(--ink-2);opacity:.6}
+.pr-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pr-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pr-answerbox{display:flex;flex-direction:column;gap:8px}
+.pr .pr-target{min-height:44px;min-width:44px;font:500 1rem var(--sans);color:var(--ink);background:transparent;border:1px solid var(--line-2,currentColor);border-radius:22px;padding:0 14px;cursor:pointer}
+.pr .pr-target[disabled]{opacity:.55;cursor:default}
+.pr-letters{display:flex;gap:6px;flex-wrap:wrap}
+.pr-letters .pr-letter{flex:1 1 44px}
+.pr .pr-ok,.pr .pr-right{background:var(--ink);color:var(--paper,#fff);border-color:var(--ink)}
+.pr .pr-wrong{text-decoration:line-through}
+/* the piano (design QA on f0fe87c): the level's range only, in rows that fit the box (practice.js sets --kw and --bw,
+   24 to 44 px); the keys keep a piano's colours in both themes, on the scores' paper and ink, as the staff does (P2-2) */
+.pr-keys{display:flex;position:relative;height:124px}
+.pr-keys+.pr-keys{margin-top:8px}
+.pr .pr-key{border-radius:0 0 8px 8px;padding:0;position:relative;font-size:.7rem;flex:0 0 var(--kw,34px);min-width:var(--kw,34px)}
+.pr .pr-key.pr-white{height:120px;background:var(--score-paper);color:var(--score-ink);border-color:color-mix(in srgb,var(--score-ink) 40%,transparent)}
+.pr .pr-key.pr-black{background:var(--score-ink);color:var(--score-paper);border-color:var(--score-ink);flex:0 0 var(--bw,24px);min-width:var(--bw,24px);height:78px;margin:0 calc(var(--bw,24px) / -2);z-index:1}
+.pr-keyname{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center}
+.pr-black .pr-keyname{display:none}
+/* a marked key, white or black (P2-1): a ring inside it, solid for the right key and dashed for yours, and its name in a
+   chip at its foot; the key keeps its own colour, so a marked white key never reads as a black one */
+.pr .pr-key.pr-ok,.pr .pr-key.pr-right{box-shadow:inset 0 0 0 4px var(--score-ink)}
+.pr .pr-key.pr-black.pr-ok,.pr .pr-key.pr-black.pr-right{box-shadow:inset 0 0 0 3px var(--score-paper)}
+.pr .pr-key.pr-wrong{outline:2px dashed var(--score-ink);outline-offset:-6px;text-decoration:none}
+.pr .pr-key.pr-black.pr-wrong{outline-color:var(--score-paper);outline-offset:-5px}
+.pr .pr-key:is(.pr-ok,.pr-right,.pr-wrong) .pr-keyname{display:block;bottom:5px;padding:1px 5px;border-radius:8px;font:600 .72rem var(--sans);background:var(--score-ink);color:var(--score-paper);z-index:2}
+.pr .pr-key.pr-black:is(.pr-ok,.pr-right,.pr-wrong) .pr-keyname{background:var(--score-paper);color:var(--score-ink);box-shadow:0 0 0 1px var(--score-ink)}
+.pr .pr-key.pr-wrong .pr-keyname{text-decoration:line-through}
+/* your chip sits one step above the right one, so two neighbouring marked keys (F#/G#, or two narrow white keys at 320)
+   never lay their names over each other; on a white key it stays below the black keys' ends */
+.pr .pr-key.pr-white.pr-wrong .pr-keyname{bottom:24px}
+.pr .pr-key.pr-black.pr-wrong .pr-keyname{bottom:28px}
+.pr-keysrow,.pr-answers-keys{display:flex;flex-wrap:wrap;gap:6px}
+.pr-say{margin:0;flex:1 1 240px;font:400 1rem var(--serif);min-height:1.5em}
+.pr-count{margin:0;font:400 .9rem var(--mono);color:var(--ink-2)}
+.pr-dots{display:flex;gap:3px;flex-wrap:wrap}
+.pr-dots i{width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.pr-dots i.no{background:none;border:1.5px solid var(--ink);width:5px;height:5px}
+.pr-ready{margin:0;font:500 .95rem var(--sans)}
+.pr-foot{margin:0;font:400 .85rem var(--sans);color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pr .pr-tappad{min-height:88px;flex:1 1 200px;border-radius:12px;font-size:1.1rem}
+/* the tapping, made plain (owner 2026-12-04): what to do before Start; the beat numbers lit with each click (dashed in
+   the count-in, filled in the bar); a line that runs through the bar; at each tap a line on the bar where it fell, joined
+   to its note under the staff, and a short label (filled: on time; outlined: early or late; dashed: extra; dotted: a
+   missed note), in up to four rows in a strip under the staff, with a thin dashed tick at the note; the per-note circles under the bar stay for screen readers only */
+.pr-rhythmhow{margin:0;font:400 1rem var(--serif);line-height:1.45;color:var(--ink)}
+.pr-bar{position:relative;padding-bottom:54px}
+.pr-taplayer{position:absolute;inset:0;pointer-events:none}
+.pr-tap{position:absolute;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--score-ink)}
+.pr-tap.pr-tap-early,.pr-tap.pr-tap-late{opacity:.8}
+.pr-tap.pr-tap-extra{opacity:.45}
+.pr-tapnote{position:absolute;width:0;margin-left:-.75px;border-left:1.5px dashed var(--score-ink)}
+.pr-tapjoin{position:absolute;height:3px;border-radius:2px;background:var(--score-ink)}
+.pr-tapchip{position:absolute;transform:translateX(-50%);white-space:nowrap;padding:1px 6px;border-radius:8px;font:600 .74rem/1.3 var(--sans);border:1.5px solid var(--score-ink);background:var(--score-paper);color:var(--score-ink)}
+.pr-tapchip.pr-tap-on{background:var(--score-ink);color:var(--score-paper)}
+.pr-tapchip.pr-tap-extra{border-style:dashed}
+.pr-tapchip.pr-tap-missed{border-style:dotted;opacity:.8}
+.pr-tapchip.pr-tapchip-nolabel{font-size:0;padding:0;width:9px;height:9px;border-radius:50%}
+.pr-head-line{position:absolute;width:2px;margin-left:-1px;background:var(--score-ink);opacity:.55}
+.pr-head-line.pr-head-wait{opacity:.25}
+.pr-beats{display:flex;gap:10px;justify-content:center;margin:2px 0 0}
+.pr-beat{box-sizing:border-box;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:600 1rem var(--mono);color:var(--ink-2);border:1.5px solid var(--line-2)}
+.pr-beats-in .pr-beat-now{border:2px dashed var(--ink);color:var(--ink)}
+.pr-beats-bar .pr-beat-now{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.pr-taplive{margin:0;min-height:1.4em;text-align:center;font:600 1rem var(--sans);color:var(--ink)}
+.pr-marks{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@keyframes pr-hit{from{background:var(--ink);color:var(--paper)}}
+.pr .pr-tappad.pr-hit{animation:pr-hit .2s ease-out}
+.pr-accs{display:flex;gap:6px}
+.pr .pr-acc{font-size:1.35rem;line-height:1;min-width:52px}
+.pr .pr-acc[aria-pressed="true"]{background:var(--ink);color:var(--paper,#fff);border-color:var(--ink)}  /* the sign the answer will carry */
+/* one tool on the page (reading-music 2026-12-02, before design's concept call): a frame round the panel, the reading
+   first (staff, question, answers, result), then the progress line, then the panel's options below a hairline */
+.pr{border:1px solid var(--line,rgba(0,0,0,.14));border-radius:12px;padding:clamp(14px,3vw,24px)}
+.pr-head{padding-bottom:4px}
+.pr-progress{padding-top:2px}
+.pr-tools{border-top:1px solid var(--line,rgba(0,0,0,.14));padding-top:14px;margin-top:4px}
+.pr-tools .pr-target,.pr-foot .pr-target{font-size:.92rem}
+.pr-foot{padding-top:2px}
+/* the level menu never wider than the panel: the label takes the row, the menu what is left of it (i18n-es at 320:
+   the Spanish menu ran 49 px past the panel and its arrow was cut) */
+.pr-head .pr-lab{max-width:100%;min-width:0}.pr-head select{min-width:0;text-overflow:ellipsis}
+@media (max-width:480px){.pr-head{flex-direction:column;align-items:stretch}.pr-head .pr-lab{display:flex;flex-wrap:wrap;width:100%}.pr-head select{flex:1 1 0;width:100%}}
+/* seven letters do not fit one row at 44 px on a phone: two even rows (4 + 3), never one letter alone on a row */
+@media (max-width:440px){.pr-letters .pr-letter{flex:1 1 calc(25% - 6px)}}
+.pr-lat{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line,rgba(0,0,0,.14));padding-top:12px}
+.pr-lattitle,.pr-latmsg{margin:0;font:400 .92rem var(--sans);color:var(--ink-2)}
+.pr-lattitle strong{color:var(--ink);font-weight:600}
+.pr-lat .pr-target{font-size:.92rem}
+@media (prefers-reduced-motion:reduce){.pr *{transition:none!important;animation:none!important}}
+/* design QA on f0fe87c: Hear and name says its state and replays beside the box (P2-5); the keyboard line (P2-4); the
+   Spanish letters switch set apart from the seven answers (P2-6); the sound-off chip's anchor under the head (P2-7) */
+.pr .pr-hear[aria-pressed="true"]{background:var(--ink);color:var(--paper,#fff);border-color:var(--ink)}
+.pr-staffbox{position:relative}
+.pr-heardesc{display:none}
+.pr-hidden-staff .pr-heardesc{display:flex;position:absolute;inset:0;margin:0;padding:0 16px;align-items:center;justify-content:center;text-align:center;font:400 1.05rem var(--serif);color:var(--score-ink)}
+.pr-kbdhint{margin:0;font:400 .85rem var(--sans);color:var(--ink-2)}
+.pr-answers-letters{display:flex;flex-direction:column;gap:8px}
+.pr .pr-names{align-self:flex-end;font-size:.9rem;border-style:dashed}
+.pr .pr-names[aria-pressed="true"]{border-style:solid}
+.pr-askslot:empty{display:none}   /* takes no gap in the panel until the sound-off box is in it */

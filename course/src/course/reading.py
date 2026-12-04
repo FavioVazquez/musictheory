@@ -233,10 +233,11 @@ DRILLS = re.compile(r"\{\{drills\s+([^|}]+)((?:\|[^|}]*)+)\}\}")
 
 
 def practice_built():
-    """the practice tool is in this build (as basics.practice_on, read from the modules the lesson pages copy): asked
-    for (PRACTICE=1) and studio's practice.js in the module package"""
-    mods = Path(os.environ.get("STUDIO_MODULES", COURSE / "work" / "modules" / "studio-modules"))
-    return os.environ.get("PRACTICE") == "1" and (mods / "practice.js").exists()
+    """the practice tool is in this build: the same test as the basics page's panel (basics.practice_on: on unless
+    PRACTICE=0, and studio's practice.js in the module package), so a lesson links to #practice= only when the panel
+    is there"""
+    from . import basics as _b
+    return _b.practice_on()
 
 
 def lesson_drills(text, on):

@@ -66,7 +66,7 @@ def hash_manifest(run_dir: str, relative_keys: bool = False) -> dict:
     samples: dict[str, str] = {}
     counts: dict[str, int] = {}
     ckpts: set[str] = set()
-    for it in iter_run(run_dir):
+    for it in iter_run(run_dir, _for_manifest=True):
         row = json.dumps(it.meta, sort_keys=True)
         samples[it.id] = hashlib.sha256((row + "\n" + (it.abc or "")).encode("utf-8")).hexdigest()
         key = f"{it.meta.get('arm')}|{it.meta.get('train_seed')}"

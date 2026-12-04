@@ -1,5 +1,8 @@
 Leipzig music font. Copyright (c) 2014, Etienne Darbellay, Jean-Francois Marti and Laurent Pugin (info@rism.digital), with Reserved Font Name "Leipzig". The font's notice (version 5.2.102): Created by Etienne Darbellay, Jean-Francois Marti, Laurent Pugin, and Klaus Rettinghaus.
 The outlines of its G clef (U+E050) and F clef (U+E062) are embedded in studio-modules/modules.js for the strip's clefs.
+The outlines of 12 of its glyphs (clefs U+E050 U+E062 U+E05C, noteheads U+E0A2-U+E0A4, accidentals U+E260-U+E264,
+brace U+E000) are in studio-modules/practice-glyphs.json for the reading-practice tool, as Verovio 6.4.1 (commit
+fbe8f46) ships them in its data/Leipzig folder.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

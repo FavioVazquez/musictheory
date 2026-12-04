@@ -156,19 +156,22 @@ function answerRow(kind, opts = {}) {
       row.append(sw);
     }
   } else if (kind === 'piano') {
-    const r = opts.range || { lo: 60, hi: 72 }, fifths = opts.fifths || 0;
-    const keys = el(doc, 'div', { class: 'pr-keys' });
-    const pad = m => keys.append(el(doc, 'span', { class: 'pr-key pr-white pr-pad', 'data-midi': m, 'aria-hidden': 'true' }));
-    if (BLACK.has(r.lo % 12)) pad(r.lo - 1);  // no key drawn in part: a dimmed white key beside an edge black key
-    for (let m = r.lo; m <= r.hi; m++) {
-      const n = midiToNote(m, fifths), name = noteName(n, { lang: L, T, names: opts.names });
-      const b = button(doc, `pr-key ${BLACK.has(m % 12) ? 'pr-black' : 'pr-white'}`, { 'data-midi': m, 'data-value': m, 'aria-label': name },
-        el(doc, 'span', { class: 'pr-keyname', 'aria-hidden': 'true' }, name));
-      b.addEventListener('click', () => onAnswer(Object.assign(midiToNote(m, fifths), { midi: m })));
-      keys.append(b);
+    // opts.rows: [{lo, hi}] drawn top to bottom, low row first (a range too wide for its box comes in rows; the grand
+    // staff as a bass row and a treble row), else opts.range as one row, each drawn as given (the panel starts and ends
+    // a row on white keys). opts.kw / opts.bw: white and black key widths (px).
+    const fifths = opts.fifths || 0, rows = opts.rows || [opts.range || { lo: 60, hi: 72 }];
+    for (const r of rows) {
+      const keys = el(doc, 'div', { class: 'pr-keys' });
+      if (opts.kw) keys.setAttribute('style', `--kw:${opts.kw}px;--bw:${opts.bw || 24}px`);
+      for (let m = r.lo; m <= r.hi; m++) {
+        const n = midiToNote(m, fifths), name = noteName(n, { lang: L, T, names: opts.names });
+        const b = button(doc, `pr-key ${BLACK.has(m % 12) ? 'pr-black' : 'pr-white'}`, { 'data-midi': m, 'data-value': m, 'aria-label': name },
+          el(doc, 'span', { class: 'pr-keyname', 'aria-hidden': 'true' }, name));
+        b.addEventListener('click', () => onAnswer(Object.assign(midiToNote(m, fifths), { midi: m })));
+        keys.append(b);
+      }
+      row.append(keys);
     }
-    if (BLACK.has(r.hi % 12)) pad(r.hi + 1);
-    row.append(keys);
   } else if (kind === 'keys') {
     const mode = opts.mode === 'minor' ? 'minor' : 'major';
     for (const f of KEY_ORDER) {

@@ -1112,8 +1112,13 @@ def build_index():
     mods = Path(os.environ.get("STUDIO_MODULES", COURSE / "work" / "modules" / "studio-modules"))
     shutil.rmtree(out / "studio-modules", ignore_errors=True)
     # modules.js too: the hub's sound control and its one sound bus (MTSound; design on 5964a9e)
-    # the practice bundle (studio's practice*.js/css/json) only when this build has the tool (PRACTICE=1, basics.practice_on)
-    skip = ("SPEC.md", "modules.css", ".claude") + (() if os.environ.get("PRACTICE") == "1" else ("practice*",))
+    # the practice bundle (studio's practice*.js/css/json) only when this build has the tool and its page: the Reading
+    # music track on, its basics page shipped, on unless PRACTICE=0, practice.js in the package (basics.practice_ships)
+    practice = False
+    if course_index().get("reading"):
+        from . import reading as _rd, basics as _bs
+        practice = _bs.practice_ships(True, _rd.track(LANG))
+    skip = ("SPEC.md", "modules.css", ".claude") + (() if practice else ("practice*",))
     shutil.copytree(mods, out / "studio-modules", ignore=shutil.ignore_patterns(*skip))
     (out / "course.css").unlink(missing_ok=True)   # the index's stylesheet lives in assets/ now
     shutil.rmtree(out / "assets" / "openings", ignore_errors=True)

@@ -480,3 +480,265 @@ def test_the_reference_is_rechecked_against_tokens_json_and_mains_manifest(tmp_p
     with pytest.raises(SystemExit, match="not counted with the reference's tokenizer"):
         s5.check_reference_files({**ref, "provenance": {**prov, "tokens_sha256": _sha(other.read_bytes())}},
                                  str(other), repo, str(train))
+
+
+A7_BASE = 1_342_000_000
+BEGIN_SHA = H("5")
+
+
+def _begin(ref_sha=H("8"), adapter=H("c")):
+    return {"sha256": BEGIN_SHA, "record": {
+        "a7_commit": "a" * 40, "gate_seed_base": A7_BASE, "gate_seed_count": 500, "pool_dir": "gate-a7",
+        "adapter_sha256": adapter, "adapter_eval_commit": "b" * 40, "reference_sha256": ref_sha,
+        "reference_adapter_sha256": H("c"), "untouched": {},
+        "layout": {**s5.A7_LAYOUT, "sampler": s5.SAMPLER_PATH, "sampler_sha256": H("6")}, "runs": []}}
+
+
+def _a7_world(tmp_path, voices_a7=None, voices=None):
+    """The redesign set (note runs at q 0.75) with fresh pools at A7's seed base in gate-a7/, each sample carrying
+    voices_a7, the runner's begin proof and a pool_record.json per run."""
+    notes = ("2048-note-n", "2048-note-h", "8192-note-n", "8192-note-h")
+    g = grid(**{n: {"q": 0.75, "seed": A7_BASE // 1_000_000, **({"voices": voices} if voices else {})} for n in notes},
+             **{n: {"seed": A7_BASE // 1_000_000, **({"voices": voices} if voices else {})}
+                for n in ("2048-work-n", "2048-work-h", "8192-work-n", "8192-work-h")})
+    for r in g:
+        for i, s in enumerate(r["samples"]):
+            s["voices_a7"] = s["voices"] if voices_a7 is None else voices_a7[i % len(voices_a7)]
+    sr = tmp_path / "gate-a7"
+    root = training_runs(tmp_path / "runs", g, sr)
+    (sr / "a7-begin-checked.json").write_text(json.dumps({"begin_sha256": BEGIN_SHA, "checked_at": "t"}))
+    for r in g:
+        (sr / r["name"] / "pool_record.json").write_text(json.dumps({
+            "begin_sha256": BEGIN_SHA, "checkpoint_sha256": ck_sha(r["name"]), "gate_seed_base": A7_BASE,
+            "gate_seed_count": 500, "sampler_sha256": H("6"), "batch": 128, "refill": True, "cap": r["context"]}))
+    a7 = {"gate_seed_base": A7_BASE, "gate_seed_count": 500, "checkpoints": {r["name"]: ck_sha(r["name"]) for r in g},
+          "choose_mode": {"input_sha256": H("9")}}
+    pick_in = {"cells": {s5.cell_key(r): ck_sha(r["name"]) for r in g},
+               "verified": {r["name"]: s5.verify_run(r, root, sr, REF, seed_base=A7_BASE) for r in g},
+               "bpb": {r["name"]: r["bpb"] for r in g}}
+    return g, root, a7, pick_in, sr
+
+
+def _choose(g, a7, pick_in, root, sr, begin=None, **kw):
+    return s5.choose_a7(g, REF, a7, pick_in, root, sr, begin or _begin(), kw.pop("input_sha256", H("9")),
+                        kw.pop("reference_sha256", H("8")), disclose=False, **kw)
+
+
+def test_a7_gates_fresh_pools_on_the_a7_voice_count_with_the_input_bpb(tmp_path):
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    res = _choose(g, a7, pick_in, root, sr)
+    assert res["grid"]["a7"] and res["grid"]["gate_seed_base"] == A7_BASE and res["pick"] == "2048-work-n"
+    assert all(x["voice_count"] == "voices_a7" for x in res["gate"])
+    bad = [9] * 100
+    g2, root2, a72, in2, sr2 = _a7_world(tmp_path / "b", voices=bad)
+    assert _choose(g2, a72, in2, root2, sr2)["pick"] is None
+    g3, root3, a73, in3, sr3 = _a7_world(tmp_path / "c", voices=bad, voices_a7=[1] * 22 + [2] * 22 + [4] * 45 + [5] * 11)
+    assert _choose(g3, a73, in3, root3, sr3)["pick"] == "2048-work-n"         # criterion 4 reads voices_a7
+
+
+def test_a7_refuses_old_seeds_other_checkpoints_and_other_bpb(tmp_path):
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    with pytest.raises(ValueError, match="seeds"):
+        _choose(g, {**a7, "gate_seed_base": SEED * 1_000_000}, pick_in, root, sr)
+    with pytest.raises(ValueError, match="not the input pick's / A7's checkpoint"):
+        _choose(g, {**a7, "checkpoints": {**a7["checkpoints"], "2048-work-n": H("7")}}, pick_in, root, sr)
+    with pytest.raises(ValueError, match="BPB table"):
+        _choose(g, a7, {**pick_in, "bpb": {**pick_in["bpb"], "8192-note-h": 0.5}}, root, sr)
+    with pytest.raises(ValueError, match="not the stage 0.5 grid|exactly the input pick's 8 cells"):
+        _choose(g[:-1], a7, pick_in, root, sr)
+    for r in g:
+        r["samples"][0].pop("voices_a7")
+    with pytest.raises(ValueError, match="lacks 'voices_a7'"):
+        _choose(g, a7, pick_in, root, sr)
+
+
+def test_a7_rules_come_from_the_twin_and_name_a_missing_key():   # audit X1
+    with pytest.raises(ValueError, match="not in the effective twin"):
+        s5.a7_pick_rules(None)
+    with pytest.raises(ValueError, match=r"lacks \['gate_seed_count', 'checkpoints', 'choose_mode'\]"):
+        s5.a7_pick_rules({"stage0_5": {"a7": {"pick": {"gate_seed_base": A7_BASE}}}})
+    ok = {"gate_seed_base": A7_BASE, "gate_seed_count": 500, "checkpoints": {}, "choose_mode": {"input_sha256": H("9")}}
+    assert s5.a7_pick_rules({"stage0_5": {"a7": {"pick": ok}}}) == ok        # main's A7 shape: no pins in the twin
+    with pytest.raises(ValueError, match="500 samples"):
+        s5.a7_pick_rules({"stage0_5": {"a7": {"pick": {**ok, "gate_seed_count": 499}}}})
+
+
+def test_a7_pins_come_from_the_begin_record(tmp_path):   # audits W1, W2, W4, W6 (director: in the begin record)
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    with pytest.raises(ValueError, match="adapter_sha256 must be the begin record's"):
+        _choose(g, a7, pick_in, root, sr, begin=_begin(adapter=H("e")))
+    b = _begin()
+    b["record"]["pool_dir"] = "gate-a7b"
+    with pytest.raises(ValueError, match="the fresh pools are gate-a7b/"):
+        _choose(g, a7, pick_in, root, sr, begin=b)
+    with pytest.raises(ValueError, match="not the one A7 names"):
+        _choose(g, a7, pick_in, root, sr, input_sha256=H("0"))
+    with pytest.raises(ValueError, match="not the one the begin record names"):
+        _choose(g, a7, pick_in, root, sr, reference_sha256=H("0"))
+    (sr / "2048-work-n.partial-20261204T000000").mkdir()
+    with pytest.raises(ValueError, match="moved-aside pool"):
+        _choose(g, a7, pick_in, root, sr)
+
+
+def test_a7_pools_must_prove_they_followed_the_begin_check(tmp_path):   # audits X2, X3
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    (sr / "a7-begin-checked.json").write_text(json.dumps({"begin_sha256": H("4")}))
+    with pytest.raises(ValueError, match="no proof that the pools were drawn after"):
+        _choose(g, a7, pick_in, root, sr)
+    (sr / "a7-begin-checked.json").write_text(json.dumps({"begin_sha256": BEGIN_SHA}))
+    pr = sr / "8192-note-h" / "pool_record.json"
+    pr.write_text(json.dumps({**json.loads(pr.read_text()), "batch": 64}))
+    with pytest.raises(ValueError, match="pool_record.json does not match"):
+        _choose(g, a7, pick_in, root, sr)
+    pr.unlink()
+    with pytest.raises(ValueError, match="no .*pool_record.json"):
+        _choose(g, a7, pick_in, root, sr)
+
+
+def test_round_1_and_redesign_gate_rows_keep_their_keys():   # audit W5
+    assert "voice_count" not in s5.gate(run("x"), REF)
+
+
+def _git_repo(path, files: dict) -> str:
+    import subprocess as sp
+    for rel, text in files.items():
+        (path / rel).parent.mkdir(parents=True, exist_ok=True)
+        (path / rel).write_text(text)
+    gi = ["git", "-C", str(path), "-c", "user.name=t", "-c", "user.email=t@t"]
+    if not (path / ".git").exists():
+        sp.run(["git", "init", "-q", "-b", "main", str(path)], check=True)
+    sp.run([*gi, "add", "-f", *files], check=True)
+    sp.run([*gi, "commit", "-q", "-m", "c"], check=True)
+    return sp.run(["git", "-C", str(path), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+
+
+def test_a7_begin_record_carries_the_pins_and_is_checked(tmp_path):   # A7 item 3 + director's rulings
+    import subprocess as sp
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    repo = tmp_path / "repo"
+    ref_file = tmp_path / "reference.json"
+    ref_file.write_text(json.dumps({"provenance": {"adapter_sha256": H("1")}}) + "\n")
+    ref_sha = _sha(ref_file.read_bytes())
+    untouched = {"eval/src/mtcoh/coherence.py": "def voice_count(p): ...\n"}
+    twin = {"stage0_5": {"a7": {"pick": a7, "count": {"c_train_check": {"reference": f"unchanged (reference.json {ref_sha})"}},
+                                "implementation": {"untouched_byte_identity": {k: _sha(v.encode()) for k, v in untouched.items()}}}}}
+    a7c = _git_repo(repo, {"docs/v3/amendments.json": json.dumps([{"path": "stage0_5.a7.pick"}]),
+                           s5.SAMPLER_PATH: "# the sampler\n", s5.ADAPTER_PATH: "def flags(x): ...\n", **untouched})
+    gi = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t"]
+    sp.run([*gi, "checkout", "-q", "-b", "eval-a7"], check=True)        # eval's counter lives OFF main
+    adapter_text = "def flags(x): ...\ndef declared_voice_count(abc): ...\n"
+    ev = _git_repo(repo, {s5.ADAPTER_PATH: adapter_text})
+    sp.run([*gi, "checkout", "-q", "main"], check=True)
+    with pytest.raises(ValueError, match="holds no declared_voice_count"):
+        s5.a7_begin_record(repo, root, twin, a7c, str(ref_file), a7c)
+    with pytest.raises(ValueError, match="not the reference A7 names"):
+        s5.a7_begin_record(repo, root, twin, a7c, str(tmp_path / "runs" / "2048-work-n" / "config.json"), ev)
+    rec = s5.a7_begin_record(repo, root, twin, a7c, str(ref_file), ev)
+    assert rec["adapter_eval_commit"] == ev and rec["adapter_sha256"] == _sha(adapter_text.encode())
+    assert rec["reference_sha256"] == ref_sha and rec["reference_adapter_sha256"] == H("1") and rec["pool_dir"] == "gate-a7"
+    assert rec["a7_commit"] == a7c and rec["untouched"] == twin["stage0_5"]["a7"]["implementation"]["untouched_byte_identity"]
+    out = repo / s5.A7_BEGIN_PATH
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
+    with pytest.raises(SystemExit, match="not committed on main"):
+        s5.check_a7_begin(repo, str(out), root, twin, repo)
+    _git_repo(repo, {s5.A7_BEGIN_PATH: out.read_text()})
+    assert s5.check_a7_begin(repo, str(out), root, twin, repo)["sha256"] == _sha(out.read_bytes())
+    bad = {**rec, "adapter_sha256": H("2")}
+    out.write_text(json.dumps(bad, indent=1, sort_keys=True) + "\n")
+    _git_repo(repo, {s5.A7_BEGIN_PATH: out.read_text()})
+    with pytest.raises(ValueError, match="is not the begin record's adapter_sha256"):
+        s5.check_a7_begin(repo, str(out), root, twin, repo)
+    out.write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
+    _git_repo(repo, {s5.A7_BEGIN_PATH: out.read_text()})
+    (root / "2048-work-n" / "ckpt" / "best.pt").write_bytes(b"swapped")
+    with pytest.raises(ValueError, match="not the begin record's checkpoint"):
+        s5.check_a7_begin(repo, str(out), root, twin, repo)
+    (root / "2048-work-n" / "ckpt" / "best.pt").write_bytes(b"ckpt 2048-work-n")
+    _git_repo(repo, {"eval/src/mtcoh/coherence.py": "edited\n"})
+    with pytest.raises(ValueError, match="not the byte-identical file A7 pins"):
+        s5.check_a7_begin(repo, str(out), root, twin, repo)
+
+
+def test_the_untouched_pins_are_checked_at_the_adapters_eval_commit_too(tmp_path):   # audit Z-c
+    import subprocess as sp
+    repo = tmp_path / "repo"
+    good = "def voice_count(p): ...\n"
+    pins = {"eval/src/mtcoh/coherence.py": _sha(good.encode())}
+    _git_repo(repo, {"eval/src/mtcoh/coherence.py": good})
+    gi = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t"]
+    sp.run([*gi, "checkout", "-q", "-b", "eval-a7"], check=True)
+    ev = _git_repo(repo, {"eval/src/mtcoh/coherence.py": "edited on the eval branch\n"})
+    sp.run([*gi, "checkout", "-q", "main"], check=True)
+    s5.check_untouched(repo, pins)                                             # main is fine
+    with pytest.raises(ValueError, match="is not the byte-identical file A7 pins"):
+        s5.check_untouched(repo, pins, ev)
+
+
+def test_the_reference_keeps_its_own_round_1_adapter(tmp_path):   # director 2026-12-03
+    g, root, a7, pick_in, sr = _a7_world(tmp_path)
+    b = _begin()
+    b["record"]["reference_adapter_sha256"] = H("1")                    # REF's own adapter is H("c")
+    with pytest.raises(ValueError, match="reference's own adapter_sha256"):
+        _choose(g, a7, pick_in, root, sr, begin=b)
+
+
+def test_voices_a7_and_the_run_counts_are_rederived_with_the_pinned_counter(tmp_path):   # director 2026-12-03, Y2
+    repo = tmp_path / "repo"
+    counter = ("def declared_voice_count(abc):\n    v = abc.count('[V:')\n    u = abc.count('[V:9]')\n"
+               "    return {'voices_a7': v - u, 'undeclared_voices': u, 'attacked_notes': 2 * v, 'undeclared_attacked_notes': 2 * u}\n")
+    c1 = _git_repo(repo, {s5.ADAPTER_PATH: counter, "experiment_c/src/expc/__init__.py": ""})
+    adapter = _sha((repo / s5.ADAPTER_PATH).read_bytes())
+    sr = tmp_path / "gate-a7"
+    (sr / "r" / "samples").mkdir(parents=True)
+    texts = ["[V:1]a|[V:2]b|", "[V:1]c|[V:9]d|", "x"]
+    (sr / "r" / "samples" / "index.jsonl").write_text("".join(json.dumps({"seed": A7_BASE + i, "sample_id": f"s{i}"}) + "\n" for i in range(3)))
+    for i, x in enumerate(texts):
+        (sr / "r" / "samples" / f"s{i}.abc").write_text(x)
+    r = {"name": "r", "provenance": {"run_dir": "runs/r"}, "undeclared_voice_samples": 1, "attacked_notes": 8,
+         "undeclared_attacked_notes": 2, "samples": [{"seed": A7_BASE + i, "voices_a7": v} for i, v in enumerate((2, 1, 0))]}
+    assert s5.rederive_voices_a7(repo, [r], sr, adapter, c1) == {"r": {"undeclared_voice_samples": 1, "attacked_notes": 8,
+                                                                       "undeclared_attacked_notes": 2}}
+    _git_repo(repo, {s5.ADAPTER_PATH: counter + "# edited later\n"})
+    assert s5.rederive_voices_a7(repo, [r], sr, adapter, c1)                     # the pinned commit is archived, not main's tip
+    with pytest.raises(ValueError, match="differ from the counter's"):
+        s5.rederive_voices_a7(repo, [{**r, "attacked_notes": 7}], sr, adapter, c1)
+    r["samples"][1]["voices_a7"] = 2
+    with pytest.raises(ValueError, match="differs from the counter for 1 samples"):
+        s5.rederive_voices_a7(repo, [r], sr, adapter, c1)
+    with pytest.raises(ValueError, match="not the begin record's adapter_sha256"):
+        s5.rederive_voices_a7(repo, [r], sr, H("1"), c1)
+
+
+def test_pools_must_postdate_the_begin_record_on_main(tmp_path):   # audit Y3 (file times; not a hard guarantee)
+    import os
+    repo = tmp_path / "repo"
+    _git_repo(repo, {s5.A7_BEGIN_PATH: "{}\n"})
+    sr = tmp_path / "gate-a7"
+    (sr / "r" / "samples").mkdir(parents=True)
+    idx = sr / "r" / "samples" / "index.jsonl"
+    idx.write_text("")
+    r = {"name": "r", "provenance": {"run_dir": "runs/r"}}
+    assert s5.check_order(repo, sr, [r])["first_pool_index_unix"] >= s5.check_order(repo, sr, [r])["begin_committed_unix"]
+    os.utime(idx, (1_000_000_000, 1_000_000_000))
+    with pytest.raises(ValueError, match="written before the begin record"):
+        s5.check_order(repo, sr, [r])
+
+
+def test_a7_disclosure_reports_undeclared_rates_and_the_prompt_bin_match(tmp_path):   # A7 items 3 and 6
+    sr = tmp_path / "gate-a7"
+    (sr / "r-h" / "samples").mkdir(parents=True)
+    voices_a7 = [4, 5, 7, 2]
+    prompts = ["%v3h voices=4 bars=b1 metre=3/4", "%v3h voices=5+ bars=b1 metre=3/4", "%v3h voices=5+ bars=b2 metre=none",
+               "%v3h voices=3 bars=b1 metre=4/4"]
+    (sr / "r-h.prompts.jsonl").write_text("".join(json.dumps({"prompt_id": f"p{i}", "text": f"X:1\n{p}\n"}) + "\n"
+                                                for i, p in enumerate(prompts)))
+    (sr / "r-h" / "samples" / "index.jsonl").write_text("".join(json.dumps({"seed": A7_BASE + i, "prompt_id": f"p{i}"}) + "\n"
+                                                              for i in range(4)))
+    r = {"name": "r-h", "headers": True, "provenance": {"run_dir": "runs/r-h"}, "undeclared_voice_rate": 0.25,
+         "undeclared_note_share": 0.01, "samples": [{"seed": A7_BASE + i, "voices_a7": v} for i, v in enumerate(voices_a7)]}
+    d = s5.a7_disclosure(r, sr)
+    assert d == {"undeclared_voice_rate": 0.25, "undeclared_note_share": 0.01, "a7_count_equals_prompt_v3h_bin": 0.75}
+    assert "a7_count_equals_prompt_v3h_bin" not in s5.a7_disclosure({**r, "headers": False}, sr)
+    with pytest.raises(ValueError, match="lacks 'undeclared_note_share'"):
+        s5.a7_disclosure({k: v for k, v in r.items() if k != "undeclared_note_share"}, sr)

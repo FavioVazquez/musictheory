@@ -33,8 +33,37 @@ def iter_jsonl(path: str, experiment: str | None = None, limit: int | None = Non
                 return
 
 
-def iter_run(run_dir: str) -> Iterator[Item]:
+# v3 confirm-half isolation (docs/v3/PREREGISTRATION.md 6.2 step 4; leakage audit of 7d528f0): a run under a directory
+# holding this marker file is a confirm-half pool. iter_run refuses it unless its confirm directory has been opened by
+# mtgate.isolation.begin_confirm_run, the only code that adds to _CONFIRM_OPEN (a test scans the sources). Hashing a
+# pool for its frozen manifest (mteval.freezing.hash_manifest sets `_for_manifest`) is allowed: it yields digests
+# only, and a test checks that no other caller passes it.
+CONFIRM_MARK = ".confirm-half"
+_CONFIRM_OPEN: set[str] = set()
+
+
+class ConfirmPoolRefused(SystemExit):
+    pass
+
+
+def confirm_root_of(path: str) -> str | None:
+    """The confirm directory holding `path`, resolved through symlinks (realpath), else None."""
+    p = os.path.realpath(path)
+    while True:
+        if os.path.isfile(os.path.join(p, CONFIRM_MARK)):
+            return p
+        up = os.path.dirname(p)
+        if up == p:
+            return None
+        p = up
+
+
+def iter_run(run_dir: str, _for_manifest: bool = False) -> Iterator[Item]:
     """Generation run: runs/<run>/samples/index.jsonl + <sample_id>.abc (ARCHITECTURE.md "Generations")."""
+    root = confirm_root_of(run_dir)
+    if root is not None and not _for_manifest and os.path.realpath(root) not in _CONFIRM_OPEN:
+        raise ConfirmPoolRefused(f"{run_dir} is a confirm-half pool; only the v3 confirm run reads it "
+                                 "(PREREGISTRATION.md 6.2 step 4)")
     sdir = os.path.join(run_dir, "samples") if os.path.isdir(os.path.join(run_dir, "samples")) else run_dir
     idx = os.path.join(sdir, "index.jsonl")
     if os.path.exists(idx):

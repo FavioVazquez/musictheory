@@ -240,7 +240,7 @@ def check_arm_e(meta: dict, data_dir: str | Path) -> dict | None:
     is committed and re-hashes, and the selections in it are exactly the ones the commit files list."""
     ae = meta.get("arm_e")
     if not ae:
-        if "sel" in meta.get("streams", {}):
+        if "sel" in meta.get("streams", {}) and not meta.get("mecha"):   # a v3 round's data: mround.check_mecha_data
             raise SystemExit(f"{data_dir} has a 'sel' stream but no arm_e record; only build_gen_data may add one")
         return None
     src = Path(ae["source_data"])

@@ -62,7 +62,8 @@ MT_I18N.add({"en":{"modules.ab.label":"Two versions","modules.ab.switch_aria":"{
      on the phone); narrow: the media query at which it is one 44 px button opening the sheet (default '(max-width:380px)';
      the home bar passes '(max-width:519px)'); labels: a host's own words by key (as in SOUND_TEXT below). Its words come
      from the page's catalogue (MT_I18N) when there is one, else from SOUND_TEXT in the page's <html lang> (en, es).
-   - ask(button): a Play pressed while muted shows "Sound is off · Turn on" beside it and plays only once turned on
+   - ask(button, {slot, anchor}): a Play pressed while muted shows "Sound is off · Turn on" beside it (or in a host's slot,
+     or over its anchor's corner) and plays only once turned on
      (resolves true; false if left muted); every [data-sm-play] / [data-mt-play] button goes through it on its own.
    - a pause on its way always lands (a second pause or another owner's claim never puts it off); a press (pointerdown,
      keydown, click) wakes the page's AudioContext in the capture phase, before any host's handler (Safari's rule).
@@ -261,6 +262,7 @@ const CSS = `.mt-sound{position:relative;display:inline-flex;align-items:center;
   background:var(--paper,var(--bg,#FAF7F0));color:var(--ink,#1B1A17);border:1px solid var(--line,rgba(0,0,0,.12));box-shadow:var(--shadow-sheet,0 12px 32px -12px rgba(0,0,0,.35));font:400 .84rem var(--mono,ui-monospace,monospace)}
 .mt-sound-ask button{min-height:32px;padding:0 10px;border:1px solid currentColor;border-radius:16px;background:none;color:inherit;font:inherit;cursor:pointer}
 @media (pointer:coarse){.mt-sound-ask button{min-height:44px}}
+.mt-sound-ask.mt-sound-ask-in{position:static;display:inline-flex;margin:8px 0;scroll-margin:8px;max-width:100%;white-space:normal;box-shadow:none}
 .mt-sound-note button{min-height:32px;padding:0 10px;border:1px solid currentColor;border-radius:16px;background:none;color:inherit;font:inherit;cursor:pointer}
 @media (pointer:coarse){.mt-sound-note button{min-height:44px}}
 @media (max-width:760px),(pointer:coarse){.mt-sound-mute{width:44px;height:44px}.mt-sound>.mt-sound-vol{display:none}.mt-sound-chev{display:block}}
@@ -324,6 +326,12 @@ S.control = (opts = {}) => {
 // S.ask(button) -> Promise<bool>: true at once when sound is on, else when the visitor turns it on (a host's own Play:
 // `if (await MTSound.ask(btn)) play()`). The studio's players need no call: a press on a [data-sm-play] or [data-mt-play]
 // button that is not already playing (aria-pressed is not "true") goes through ask() first.
+// Where the box goes (design's practice gate 2026-12-03, P2-7: under the first answer it covered the answers), for a host
+// whose button sits among other controls; focus returns to the button either way. Without either, under the button.
+// - opts.slot (an element): the box is put inside it, in the page's flow (it floats over nothing, so it covers nothing;
+//   what follows the slot moves down while it shows, so a host puts the slot where nothing under a finger moves);
+// - opts.anchor (an element): over the page, inside that element's box at its top-right corner 8 px in, kept inside
+//   the window (for an anchor whose corner holds nothing the reader needs).
 let askEl = null, askDone = null;
 const askClose = ok => { if (!askEl) return; const el = askEl, done = askDone; askEl = askDone = null; el.remove(); done && done(ok); };
 S.ask = (button, opts = {}) => {
@@ -339,15 +347,27 @@ S.ask = (button, opts = {}) => {
     askEl = box; askDone = res;
     b.addEventListener('click', e => { e.stopPropagation(); S.setMuted(false); askClose(true); if (button && button.focus) button.focus({ preventScroll: true }); });
     box.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); askClose(false); if (button && button.focus) button.focus({ preventScroll: true }); } });
-    document.body.append(box);
+    const slot = opts.slot && opts.slot.append ? opts.slot : null;
+    if (slot) { box.classList.add('mt-sound-ask-in'); slot.append(box); } else document.body.append(box);
+    const anchor = opts.anchor && opts.anchor.getBoundingClientRect ? opts.anchor : null;
     const place = () => {  // under the button (above it when there is no room), inside the window
-      if (!box.isConnected) return;
+      if (!box.isConnected || slot) return;
+      if (anchor) {  // inside the anchor, top-right, 8 px in; the window wins where the two disagree
+        const a = anchor.getBoundingClientRect(), aw = box.offsetWidth, ah = box.offsetHeight;
+        box.style.left = `${Math.round(scrollX + Math.max(8, Math.min(a.right - 8 - aw, innerWidth - aw - 8)))}px`;
+        box.style.top = `${Math.round(scrollY + Math.max(8, Math.min(a.top + 8, innerHeight - ah - 8)))}px`;
+        return;
+      }
       const r = button && button.getBoundingClientRect ? button.getBoundingClientRect() : { left: innerWidth / 2, right: innerWidth / 2, top: innerHeight / 2, bottom: innerHeight / 2 };
       const w = box.offsetWidth, hgt = box.offsetHeight, below = r.bottom + 8 + hgt <= innerHeight;
       box.style.left = `${Math.round(scrollX + Math.min(Math.max(8, (r.left + r.right) / 2 - w / 2), innerWidth - w - 8))}px`;
       box.style.top = `${Math.round(scrollY + (below ? r.bottom + 8 : r.top - 8 - hgt))}px`;
     };
-    place(); requestAnimationFrame(place);
+    // in a slot, after the host's own changes of the same press have laid out: brought into view with the least scroll
+    // when the flow put it outside the window (a 320 x 640 phone)
+    const reveal = () => { if (!slot || askEl !== box) return; const r = box.getBoundingClientRect();
+      if (r.top < 8 || r.bottom > innerHeight - 8) box.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+    place(); requestAnimationFrame(() => { place(); reveal(); });
     b.focus({ preventScroll: true });
     const off = e => { if (askEl === box && !box.contains(e.target)) askClose(false); };
     setTimeout(() => document.addEventListener('pointerdown', off, { capture: true }), 0);

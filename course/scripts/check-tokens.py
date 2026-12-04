@@ -15,7 +15,10 @@ For every index.html under SITE_DIR (scripts and styles left out of the text sca
   T5 ids are unique on every page that has plates (54 inlined engravings share Verovio's id seed)
   T6 every in-page link (href="#x") reaches an element with that id on the same page (the rail's "Hear the ideas" on
      reading L4/L5 pointed at a section the page never drew: every demo sat in a scene; i18n-es 2026-12-01)
-A fail-first copy: --selftest builds six broken copies of the first page with plates and expects each to fail.
+  In T4 and T6 a #practice=ID link is the practice panel's address, not an element id (the panel reads the hash; the
+  update-2 pair, 2026-12-04, is the first to ship them): it passes when ID is one of studio's practice levels and the
+  page it points at carries the panel (an element id="practice" and the practice.js script).
+A fail-first copy: --selftest builds eight broken copies of the first page with plates and expects each to fail.
 """
 from __future__ import annotations
 
@@ -97,10 +100,28 @@ def parse(p: Path) -> Doc:
 _cache = {}
 
 
-def ids_of(p: Path):
+def doc_of(p: Path) -> Doc:
     if p not in _cache:
-        _cache[p] = parse(p).ids
+        _cache[p] = parse(p)
     return _cache[p]
+
+
+def ids_of(p: Path):
+    return doc_of(p).ids
+
+
+# studio's practice levels, as practice-levels.js builds LEVELS: treble and bass N1-N5, grand N1-N3, keys K1-K4,
+# rhythm R1-R7 (studio 8c4acec). A change there that adds levels shows here as a T4/T6 finding on the new links.
+PRACTICE_LEVEL = re.compile(r"practice=(?:(?:treble|bass)-N[1-5]|grand-N[1-3]|keys-K[1-4]|rhythm-R[1-7])")
+
+
+def has_panel(d: Doc) -> bool:
+    return d.ids.get("practice", 0) > 0 and any(x.split("?")[0].endswith("practice.js") for x in d.scripts)
+
+
+def practice_link_ok(anchor: str, d: Doc) -> bool:
+    """a #practice=ID link (anchor without the #) to the page parsed as d: a known level, and the panel on that page"""
+    return bool(PRACTICE_LEVEL.fullmatch(anchor)) and has_panel(d)
 
 
 def check_page(p: Path, root: Path):
@@ -149,9 +170,12 @@ def check_page(p: Path, root: Path):
             tgt = tgt / "index.html"
         if not tgt.is_file():
             out.append(f"T4 {rel}: link {h} reaches no page")
+        elif anchor.startswith("practice="):
+            if not practice_link_ok(anchor, doc_of(tgt)):
+                out.append(f"T4 {rel}: link {h}: not a practice level, or that page has no practice panel")
         elif anchor and anchor not in ids_of(tgt):
             out.append(f"T4 {rel}: link {h}: no element #{anchor} on that page")
-    dead = sorted(h for h in d.hashes if h not in d.ids)
+    dead = sorted(h for h in d.hashes if h not in d.ids and not (h.startswith("practice=") and practice_link_ok(h, d)))
     if dead:
         out.append(f"T6 {rel}: in-page link(s) with no target: {['#' + h for h in dead[:6]]}")
     if d.figs:
@@ -180,7 +204,7 @@ def run(root: Path):
 
 
 def selftest(root: Path):
-    """six broken copies of the first page with plates: a token left as text, a sound file gone, a see= anchor that
+    """eight broken copies of the first page with plates: a token left as text, a sound file gone, a see= anchor that
     does not exist; each must give a finding"""
     first = next((p for p in sorted(root.rglob("index.html")) if 'class="rd-plate"' in p.read_text(errors="replace")), None)
     if not first:
@@ -193,7 +217,9 @@ def selftest(root: Path):
             ("anchor", "T4", lambda s: re.sub(r'(class="rp-see" href="[^"#]+#)[\w-]+', r"\1scene-99", s, count=1)),
             ("player", "T3", lambda s: s.replace('src="plates.js"', 'src="plates-gone.js"', 1)),
             ("in-page", "T6", lambda s: s.replace("</main>", '<p><a href="#nowhere-x">x</a></p></main>', 1)),
-            ("dup-id", "T5", lambda s: s.replace("</main>", '<p id="bs-toc-h">x</p></main>', 1))):
+            ("dup-id", "T5", lambda s: s.replace("</main>", '<p id="bs-toc-h">x</p></main>', 1)),
+            ("practice", "T4", lambda s: s.replace("</main>", '<p><a href="../basics/index.html#practice=treble-N9">x</a></p></main>', 1)),
+            ("practice-here", "T6", lambda s: s.replace("</main>", '<p><a href="#practice=rhythm-R9">x</a></p></main>', 1))):
         with tempfile.TemporaryDirectory() as t:
             dst = Path(t) / first.relative_to(root)
             dst.parent.mkdir(parents=True)
